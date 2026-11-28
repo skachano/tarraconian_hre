@@ -9,10 +9,10 @@
       "Track_C_Choronym": 507,
       "Track_C_Sino": 328
     },
-    "disambiguation_applied_total": 118,
+    "disambiguation_applied_total": 65,
     "disambiguation_methods": {
-      "step1_sub_barony": 97,
-      "step2_areal_pool": 21
+      "step1_sub_barony": 63,
+      "step2_areal_pool": 2
     },
     "adjacent_collisions_remaining": 0,
     "intra_duchy_collision_groups_remaining": 0,
@@ -54,12 +54,12 @@
     },
     "c_BAL_central_hoewon": {
       "county_key": "c_BAL_central_hoewon",
-      "name": "Mohêburch",
-      "c_tarr_direct": "Mohêhoton",
-      "c_tarr_hist": "Mohêburch",
-      "c_ipa": "[ˈmɔ.heː.bʊrx]",
-      "c_adj": "Mohêburchisch",
-      "c_hanzi": "靺鞨",
+      "name": "Wândâschânburch",
+      "c_tarr_direct": "Wândâschânhoton",
+      "c_tarr_hist": "Wândâschânburch",
+      "c_ipa": "[ˈwaːn.daː.ʃaːn.bʊrx]",
+      "c_adj": "Wândâschânburchisch",
+      "c_hanzi": "完達山",
       "hierarchy": {
         "county": "c_BAL_central_hoewon",
         "duchy": "d_BAL_hoewon",
@@ -705,12 +705,12 @@
     },
     "c_BAL_north_anwon": {
       "county_key": "c_BAL_north_anwon",
-      "name": "Malgalberch",
-      "c_tarr_direct": "Malgalhat",
-      "c_tarr_hist": "Malgalberch",
-      "c_ipa": "[ˈmal.ɡal.bɛrx]",
-      "c_adj": "Malgalberchisch",
-      "c_hanzi": "",
+      "name": "Suîfênhêberch",
+      "c_tarr_direct": "Suîfênhêhat",
+      "c_tarr_hist": "Suîfênhêberch",
+      "c_ipa": "[ˈsʊ.iː.feːn.heː.bɛrx]",
+      "c_adj": "Suîfênhêberchisch",
+      "c_hanzi": "綏芬河",
       "hierarchy": {
         "county": "c_BAL_north_anwon",
         "duchy": "d_BAL_anwon",
@@ -1767,11 +1767,11 @@
     },
     "c_BOR_taiao": {
       "county_key": "c_BOR_taiao",
-      "name": "Kahayantempel",
-      "c_tarr_direct": "Kahayan",
-      "c_tarr_hist": "Kahayantempel",
-      "c_ipa": "[ka.ha.jan.tɛm.ˈpəl]",
-      "c_adj": "Kahayantempeler",
+      "name": "Baritotempel",
+      "c_tarr_direct": "Candi Barito",
+      "c_tarr_hist": "Baritotempel",
+      "c_ipa": "[ba.rɪ.tɔ.tɛm.ˈpəl]",
+      "c_adj": "Baritotempeler",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_BOR_taiao",
@@ -1953,11 +1953,11 @@
     },
     "c_EM_khiltsaiz": {
       "county_key": "c_EM_khiltsaiz",
-      "name": "Schiwei",
-      "c_tarr_direct": "Schiveichote",
-      "c_tarr_hist": "Schiwei",
-      "c_ipa": "[ʃɪ.ˈwɛɪ]",
-      "c_adj": "Schiweier",
+      "name": "Ononburch",
+      "c_tarr_direct": "Ononchote",
+      "c_tarr_hist": "Ononburch",
+      "c_ipa": "[ˈɔ.nɔn.bʊrx]",
+      "c_adj": "Ononburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_EM_khiltsaiz",
@@ -1979,20 +1979,16 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Schiveiburch",
-        "collided_with": "c_SW_talbai",
-        "method": "step2_areal_pool:tribe:Shiwei"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (prefixed_capital) inheriting regenerated capital b_FIC_Mong_Khiltsaiz."
     },
     "c_EM_khoyorgol": {
       "county_key": "c_EM_khoyorgol",
-      "name": "Schiveiveste",
-      "c_tarr_direct": "Schiveihisar",
-      "c_tarr_hist": "Schiveiveste",
-      "c_ipa": "[ʃɪ.vɛɪ.ˈvɛs.tə]",
-      "c_adj": "Schiveivester",
+      "name": "Ononveste",
+      "c_tarr_direct": "Ononhisar",
+      "c_tarr_hist": "Ononveste",
+      "c_ipa": "[ɔ.nɔn.ˈvɛs.tə]",
+      "c_adj": "Ononvester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_EM_khoyorgol",
@@ -2112,11 +2108,11 @@
     },
     "c_EM_tsetsen": {
       "county_key": "c_EM_tsetsen",
-      "name": "Tatarburch",
-      "c_tarr_direct": "Tatardschou",
-      "c_tarr_hist": "Tatarburch",
-      "c_ipa": "[ˈta.tar.bʊrx]",
-      "c_adj": "Tatarburchisch",
+      "name": "Ergüneburch",
+      "c_tarr_direct": "Ergünedschou",
+      "c_tarr_hist": "Ergüneburch",
+      "c_ipa": "[ˈɛr.ɡyː.nɛ.bʊrx]",
+      "c_adj": "Ergüneburchisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_EM_tsetsen",
@@ -2918,12 +2914,12 @@
     },
     "c_LIAO_horqinan": {
       "county_key": "c_LIAO_horqinan",
-      "name": "Schiwêitôr",
-      "c_tarr_direct": "Schiwêiguan",
-      "c_tarr_hist": "Schiwêitôr",
-      "c_ipa": "[ʃɪ.weː.ɪ.ˈtoːr]",
-      "c_adj": "Schiwêitôrer",
-      "c_hanzi": "室韋",
+      "name": "Tâoêrhêtôr",
+      "c_tarr_direct": "Tâoêrhêguan",
+      "c_tarr_hist": "Tâoêrhêtôr",
+      "c_ipa": "[taː.ɔ.eːr.heː.ˈtoːr]",
+      "c_adj": "Tâoêrhêtôrer",
+      "c_hanzi": "洮兒河",
       "hierarchy": {
         "county": "c_LIAO_horqinan",
         "duchy": "d_LIAO_shangjing",
@@ -3042,12 +3038,12 @@
     },
     "c_LIAO_longhuazhou": {
       "county_key": "c_LIAO_longhuazhou",
-      "name": "Tschidânwerc",
-      "c_tarr_direct": "Tschidândschen",
-      "c_tarr_hist": "Tschidânwerc",
-      "c_ipa": "[ˈtʃɪ.daːn.wɛrk]",
-      "c_adj": "Tschidânwercer",
-      "c_hanzi": "契丹",
+      "name": "Schîlâmulûnhêwerc",
+      "c_tarr_direct": "Schîlâmulûnhêdschen",
+      "c_tarr_hist": "Schîlâmulûnhêwerc",
+      "c_ipa": "[ˈʃiː.laː.mʊ.luːn.heː.wɛrk]",
+      "c_adj": "Schîlâmulûnhêwercer",
+      "c_hanzi": "西拉木倫河",
       "hierarchy": {
         "county": "c_LIAO_longhuazhou",
         "duchy": "d_LIAO_linhuang",
@@ -4251,11 +4247,11 @@
     },
     "c_PHI_south_palawan": {
       "county_key": "c_PHI_south_palawan",
-      "name": "Mantalingajan",
+      "name": "Kuyonontempel",
       "c_tarr_direct": "Candi Kuyonon",
-      "c_tarr_hist": "Mantalingajan",
-      "c_ipa": "[man.ta.lɪ.ŋa.ˈjan]",
-      "c_adj": "Mantalingajanisch",
+      "c_tarr_hist": "Kuyonontempel",
+      "c_ipa": "[kʊ.jɔ.nɔn.tɛm.ˈpəl]",
+      "c_adj": "Kuyonontempelisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_PHI_south_palawan",
@@ -4277,11 +4273,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": true,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Kuyonontempel",
-        "collided_with": "c_PHI_taytay",
-        "method": "step2_areal_pool:oronym:Mantalingajan"
-      },
+      "disambiguation_applied": null,
       "rationale": "Modern directional label; inherit regenerated capital v2."
     },
     "c_PHI_sulu": {
@@ -4348,11 +4340,11 @@
     },
     "c_PHI_taytay": {
       "county_key": "c_PHI_taytay",
-      "name": "Kuyonontempel",
-      "c_tarr_direct": "Candi Kuyonon",
-      "c_tarr_hist": "Kuyonontempel",
-      "c_ipa": "[kʊ.jɔ.nɔn.tɛm.ˈpəl]",
-      "c_adj": "Kuyonontempeler",
+      "name": "Sulutempel",
+      "c_tarr_direct": "Candi Sulu",
+      "c_tarr_hist": "Sulutempel",
+      "c_ipa": "[sʊ.lʊ.tɛm.ˈpəl]",
+      "c_adj": "Sulutempeler",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_PHI_taytay",
@@ -5411,7 +5403,7 @@
       "c_tarr_hist": "Dschingbeitôr",
       "c_ipa": "[dʒɪŋ.bɛɪ.ˈtoːr]",
       "c_adj": "Dschingbeitôrisch",
-      "c_hanzi": "索倫",
+      "c_hanzi": "小興安嶺",
       "hierarchy": {
         "county": "c_SW_heilonghean",
         "duchy": "d_SW_puyudao",
@@ -5437,12 +5429,12 @@
     },
     "c_SW_heilonglin": {
       "county_key": "c_SW_heilonglin",
-      "name": "Sanjiang",
-      "c_tarr_direct": "Hedschêtscheng",
-      "c_tarr_hist": "Sanjiang",
-      "c_ipa": "[ˈsa.ɲɪ.aŋ]",
-      "c_adj": "Sanjianger",
-      "c_hanzi": "赫哲",
+      "name": "Pînblômenflôz",
+      "c_tarr_direct": "Sônghuâtscheng",
+      "c_tarr_hist": "Pînblômenflôz",
+      "c_ipa": "[ˈpiːn.bloː.mɛn.floːts]",
+      "c_adj": "Pînblômenflôzer",
+      "c_hanzi": "松花江",
       "hierarchy": {
         "county": "c_SW_heilonglin",
         "duchy": "d_SW_sushenguo",
@@ -5463,11 +5455,7 @@
       "is_imperial_frontier_county": true,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Hedschêburch",
-        "collided_with": "c_SW_gonghejiang",
-        "method": "step2_areal_pool:choronym:Sanjiang"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (prefixed_capital) inheriting regenerated capital b_FIC_Amur_Heilonglin."
     },
     "c_SW_hongxingan": {
@@ -5508,7 +5496,7 @@
       "c_tarr_hist": "Weidschentôr",
       "c_ipa": "[wɛɪ.dʒən.ˈtoːr]",
       "c_adj": "Weidschentôrer",
-      "c_hanzi": "室韋",
+      "c_hanzi": "大興安嶺",
       "hierarchy": {
         "county": "c_SW_huangtouguo",
         "duchy": "d_SW_qingxingan",
@@ -5627,12 +5615,12 @@
     },
     "c_SW_luotuoguo": {
       "county_key": "c_SW_luotuoguo",
-      "name": "Schiwêiveste",
-      "c_tarr_direct": "Schiwêibao",
-      "c_tarr_hist": "Schiwêiveste",
-      "c_ipa": "[ʃɪ.weː.ɪ.ˈvɛs.tə]",
-      "c_adj": "Schiwêivester",
-      "c_hanzi": "室韋",
+      "name": "Tâoêrhêveste",
+      "c_tarr_direct": "Tâoêrhêbao",
+      "c_tarr_hist": "Tâoêrhêveste",
+      "c_ipa": "[taː.ɔ.eːr.heː.ˈvɛs.tə]",
+      "c_adj": "Tâoêrhêvester",
+      "c_hanzi": "洮兒河",
       "hierarchy": {
         "county": "c_SW_luotuoguo",
         "duchy": "d_SW_qingxingan",
@@ -5658,12 +5646,12 @@
     },
     "c_SW_lupingyuan": {
       "county_key": "c_SW_lupingyuan",
-      "name": "Suschenburch",
-      "c_tarr_direct": "Suschentscheng",
-      "c_tarr_hist": "Suschenburch",
-      "c_ipa": "[ˈsʊ.ʃən.bʊrx]",
-      "c_adj": "Suschenburcher",
-      "c_hanzi": "肅慎",
+      "name": "Âschîhêburch",
+      "c_tarr_direct": "Âschîhêtscheng",
+      "c_tarr_hist": "Âschîhêburch",
+      "c_ipa": "[ˈaː.ʃiː.heː.bʊrx]",
+      "c_adj": "Âschîhêburcher",
+      "c_hanzi": "阿什河",
       "hierarchy": {
         "county": "c_SW_lupingyuan",
         "duchy": "d_SW_sushenguo",
@@ -5725,7 +5713,7 @@
       "c_tarr_hist": "Anbiantôr",
       "c_ipa": "[an.bɪ.an.ˈtoːr]",
       "c_adj": "Anbiantôrisch",
-      "c_hanzi": "室韋",
+      "c_hanzi": "嫩江",
       "hierarchy": {
         "county": "c_SW_nabeiguo",
         "duchy": "d_SW_qingxingan",
@@ -5751,12 +5739,12 @@
     },
     "c_SW_pibeihe": {
       "county_key": "c_SW_pibeihe",
-      "name": "Schiwêi",
-      "c_tarr_direct": "Schiwêi",
-      "c_tarr_hist": "Schiwêi",
-      "c_ipa": "[ˈʃɪ.weː.ɪ]",
-      "c_adj": "Schiwêier",
-      "c_hanzi": "室韋",
+      "name": "Hailâerhê",
+      "c_tarr_direct": "Hailâerhê",
+      "c_tarr_hist": "Hailâerhê",
+      "c_ipa": "[haɪ.laː.ɛr.ˈheː]",
+      "c_adj": "Hailâerhêer",
+      "c_hanzi": "海拉爾河",
       "hierarchy": {
         "county": "c_SW_pibeihe",
         "duchy": "d_SW_dashiweiguo",
@@ -5782,12 +5770,12 @@
     },
     "c_SW_powoguo": {
       "county_key": "c_SW_powoguo",
-      "name": "Schiwêiguan",
-      "c_tarr_direct": "Schiwêiguan",
-      "c_tarr_hist": "Schiwêiguan",
-      "c_ipa": "[ʃɪ.weː.ɪ.ɣʊ.ˈan]",
-      "c_adj": "Schiwêiguaner",
-      "c_hanzi": "室韋",
+      "name": "Hêilôngguan",
+      "c_tarr_direct": "Hêilôngguan",
+      "c_tarr_hist": "Hêilôngguan",
+      "c_ipa": "[heː.ɪ.loːŋ.ɡʊ.ˈan]",
+      "c_adj": "Hêilôngguaner",
+      "c_hanzi": "黑龍江",
       "hierarchy": {
         "county": "c_SW_powoguo",
         "duchy": "d_SW_lingxiguo",
@@ -5875,12 +5863,12 @@
     },
     "c_SW_shanbeiguo": {
       "county_key": "c_SW_shanbeiguo",
-      "name": "Schiwêiveste",
-      "c_tarr_direct": "Schiwêibao",
-      "c_tarr_hist": "Schiwêiveste",
-      "c_ipa": "[ʃɪ.weː.ɪ.ˈvɛs.tə]",
-      "c_adj": "Schiwêivester",
-      "c_hanzi": "室韋",
+      "name": "Hûblômenflôz",
+      "c_tarr_direct": "Hûlânhêbao",
+      "c_tarr_hist": "Hûblômenflôz",
+      "c_ipa": "[ˈhuː.bloː.mɛn.floːts]",
+      "c_adj": "Hûblômenflôzer",
+      "c_hanzi": "呼蘭河",
       "hierarchy": {
         "county": "c_SW_shanbeiguo",
         "duchy": "d_SW_puyudao",
@@ -5906,12 +5894,12 @@
     },
     "c_SW_suihua": {
       "county_key": "c_SW_suihua",
-      "name": "Suschenstein",
-      "c_tarr_direct": "Suschenstein",
-      "c_tarr_hist": "Suschenstein",
-      "c_ipa": "[sʊ.ʃən.ˈstɛɪn]",
-      "c_adj": "Suschensteiner",
-      "c_hanzi": "肅慎",
+      "name": "Schiaoschîngânlingstein",
+      "c_tarr_direct": "Schiaoschîngânlingstein",
+      "c_tarr_hist": "Schiaoschîngânlingstein",
+      "c_ipa": "[ʃɪ.a.ɔ.ʃiː.ŋaːn.lɪŋ.ˈstɛɪn]",
+      "c_adj": "Schiaoschîngânlingsteiner",
+      "c_hanzi": "小興安嶺",
       "hierarchy": {
         "county": "c_SW_suihua",
         "duchy": "d_SW_sushenguo",
@@ -5937,11 +5925,11 @@
     },
     "c_SW_talbai": {
       "county_key": "c_SW_talbai",
-      "name": "Schiveiburch",
-      "c_tarr_direct": "Schiveichote",
-      "c_tarr_hist": "Schiveiburch",
-      "c_ipa": "[ˈʃɪ.vɛɪ.bʊrx]",
-      "c_adj": "Schiveiburcher",
+      "name": "Schilkeburch",
+      "c_tarr_direct": "Schilke",
+      "c_tarr_hist": "Schilkeburch",
+      "c_ipa": "[ˈʃɪl.kɛ.bʊrx]",
+      "c_adj": "Schilkeburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_SW_talbai",
@@ -6061,11 +6049,11 @@
     },
     "c_SuMa_ajatappareng": {
       "county_key": "c_SuMa_ajatappareng",
-      "name": "Bugistempel",
-      "c_tarr_direct": "Candi Bugis",
-      "c_tarr_hist": "Bugistempel",
-      "c_ipa": "[bʊ.ɣɪs.tɛm.ˈpəl]",
-      "c_adj": "Bugistempelisch",
+      "name": "Tempetempel",
+      "c_tarr_direct": "Candi Tempe",
+      "c_tarr_hist": "Tempetempel",
+      "c_ipa": "[tɛm.pɛ.tɛm.ˈpəl]",
+      "c_adj": "Tempetempelisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_SuMa_ajatappareng",
@@ -6561,11 +6549,11 @@
     },
     "c_SuMa_tamboeko": {
       "county_key": "c_SuMa_tamboeko",
-      "name": "Bugistempel",
-      "c_tarr_direct": "Candi Bugis",
-      "c_tarr_hist": "Bugistempel",
-      "c_ipa": "[bʊ.ɣɪs.tɛm.ˈpəl]",
-      "c_adj": "Bugistempelisch",
+      "name": "Laronatempel",
+      "c_tarr_direct": "Candi Larona",
+      "c_tarr_hist": "Laronatempel",
+      "c_ipa": "[la.rɔ.na.tɛm.ˈpəl]",
+      "c_adj": "Laronatempelisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_SuMa_tamboeko",
@@ -7464,11 +7452,11 @@
     },
     "c_adanse": {
       "county_key": "c_adanse",
-      "name": "Ofinstat",
-      "c_tarr_direct": "Birni Akanfo",
-      "c_tarr_hist": "Ofinstat",
-      "c_ipa": "[ˈɔ.fɪn.stat]",
-      "c_adj": "Ofinstater",
+      "name": "Birni Akan",
+      "c_tarr_direct": "Birni Akan",
+      "c_tarr_hist": "Birni Akan",
+      "c_ipa": "[ˈbɪr.nɪ a.ˈkan]",
+      "c_adj": "Birni Akaner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_adanse",
@@ -7490,11 +7478,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Birni Akanfo",
-        "collided_with": "c_wassa",
-        "method": "step1_sub_barony:b_adaboye"
-      },
+      "disambiguation_applied": null,
       "rationale": "Short stem of post-867 capital b_adanse_manso."
     },
     "c_adoni": {
@@ -7658,11 +7642,11 @@
     },
     "c_afram": {
       "county_key": "c_afram",
-      "name": "Firawstat",
-      "c_tarr_direct": "Tata Guan",
-      "c_tarr_hist": "Firawstat",
-      "c_ipa": "[ˈfɪ.raw.stat]",
-      "c_adj": "Firawstater",
+      "name": "Tata Kwawu",
+      "c_tarr_direct": "Tata Kwawu",
+      "c_tarr_hist": "Tata Kwawu",
+      "c_ipa": "[ˈta.ta ˈkwa.wʊ]",
+      "c_adj": "Tata Kwawuer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_afram",
@@ -7684,11 +7668,7 @@
       "is_imperial_frontier_county": true,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Tata Guan",
-        "collided_with": "c_nanumba",
-        "method": "step1_sub_barony:b_bassa-afram"
-      },
+      "disambiguation_applied": null,
       "rationale": "Matched sub-barony b_afram is both unoccupied in 1194 and post-867 (unattested_indigenous_or_minor); inherit occupied capital b_ganeboafo (Tata Guan)."
     },
     "c_agadir": {
@@ -7724,11 +7704,11 @@
     },
     "c_agairik": {
       "county_key": "c_agairik",
-      "name": "Karlukkaya",
-      "c_tarr_direct": "Karlukkaya",
-      "c_tarr_hist": "Karlukkaya",
-      "c_ipa": "[ˈkar.lʊ.ka.ja]",
-      "c_adj": "Karlukkayaer",
+      "name": "Zaisankaye",
+      "c_tarr_direct": "Zaisankaye",
+      "c_tarr_hist": "Zaisankaye",
+      "c_ipa": "[tsaɪ.za.ˈŋka.jɛ]",
+      "c_adj": "Zaisankayer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_agairik",
@@ -8189,11 +8169,11 @@
     },
     "c_ak-dzulpas": {
       "county_key": "c_ak-dzulpas",
-      "name": "Ogyzdarburch",
-      "c_tarr_direct": "Ogyzdarkerman",
-      "c_tarr_hist": "Ogyzdarburch",
-      "c_ipa": "[ˈɔ.ɣɪts.dar.bʊrx]",
-      "c_adj": "Ogyzdarburcher",
+      "name": "Aralburch",
+      "c_tarr_direct": "Aralkerman",
+      "c_tarr_hist": "Aralburch",
+      "c_ipa": "[ˈa.ral.bʊrx]",
+      "c_adj": "Aralburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_ak-dzulpas",
@@ -8344,11 +8324,11 @@
     },
     "c_akkityk": {
       "county_key": "c_akkityk",
-      "name": "Sarmattarburch",
-      "c_tarr_direct": "Sarmattarkerman",
-      "c_tarr_hist": "Sarmattarburch",
-      "c_ipa": "[ˈsar.ma.tar.bʊrx]",
-      "c_adj": "Sarmattarburcher",
+      "name": "Sarmatburch",
+      "c_tarr_direct": "Sarmatkerman",
+      "c_tarr_hist": "Sarmatburch",
+      "c_ipa": "[ˈsar.mat.bʊrx]",
+      "c_adj": "Sarmatburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_akkityk",
@@ -9274,11 +9254,11 @@
     },
     "c_allenstein": {
       "county_key": "c_allenstein",
-      "name": "Frîmarct",
+      "name": "Galindowieburch",
       "c_tarr_direct": "Galindowiegrot",
-      "c_tarr_hist": "Frîmarct",
-      "c_ipa": "[ˈfriː.markt]",
-      "c_adj": "Frîmarcter",
+      "c_tarr_hist": "Galindowieburch",
+      "c_ipa": "[ˈɡa.lɪn.dɔ.wɪ.ɛ.bʊrx]",
+      "c_adj": "Galindowieburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_allenstein",
@@ -9300,11 +9280,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Galindowieburch",
-        "collided_with": "c_angerburg",
-        "method": "step1_sub_barony:b_niedenburg"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_allenstein."
     },
     "c_almader": {
@@ -9433,11 +9409,11 @@
     },
     "c_along": {
       "county_key": "c_along",
-      "name": "Sijomtempel",
-      "c_tarr_direct": "Lhopala",
-      "c_tarr_hist": "Sijomtempel",
-      "c_ipa": "[sɪ.jɔm.tɛm.ˈpəl]",
-      "c_adj": "Sijomtempeler",
+      "name": "Lhoklûse",
+      "c_tarr_direct": "Lhola",
+      "c_tarr_hist": "Lhoklûse",
+      "c_ipa": "[lhɔ.ˈkluː.zə]",
+      "c_adj": "Lhoklûser",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_along",
@@ -9459,11 +9435,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Lhopaklûse",
-        "collided_with": "c_itanagar",
-        "method": "step1_sub_barony:b_mechuka"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_along."
     },
     "c_alpsee": {
@@ -10119,11 +10091,11 @@
     },
     "c_angerburg": {
       "county_key": "c_angerburg",
-      "name": "Galindowieburch",
-      "c_tarr_direct": "Galindowiegrôt",
-      "c_tarr_hist": "Galindowieburch",
-      "c_ipa": "[ˈɡa.lɪn.dɔ.wɪ.ɛ.bʊrx]",
-      "c_adj": "Galindowieburcher",
+      "name": "Mamryburch",
+      "c_tarr_direct": "Mamrygrôt",
+      "c_tarr_hist": "Mamryburch",
+      "c_ipa": "[ˈmam.rɪ.bʊrx]",
+      "c_adj": "Mamryburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_angerburg",
@@ -10429,11 +10401,11 @@
     },
     "c_anket": {
       "county_key": "c_anket",
-      "name": "Chazartorn",
-      "c_tarr_direct": "Chazarpyrch",
-      "c_tarr_hist": "Chazartorn",
-      "c_ipa": "[ˈxa.tsar.tɔrn]",
-      "c_adj": "Chazartornisch",
+      "name": "Kazbektorn",
+      "c_tarr_direct": "Kazbekpirgos",
+      "c_tarr_hist": "Kazbektorn",
+      "c_ipa": "[ˈkats.bɛk.tɔrn]",
+      "c_adj": "Kazbektornisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_anket",
@@ -10739,11 +10711,11 @@
     },
     "c_aowin": {
       "county_key": "c_aowin",
-      "name": "Akanfoveste",
-      "c_tarr_direct": "Tata Akanfo",
-      "c_tarr_hist": "Akanfoveste",
-      "c_ipa": "[a.kan.fɔ.ˈvɛs.tə]",
-      "c_adj": "Akanfovester",
+      "name": "Tanoburch",
+      "c_tarr_direct": "Tano",
+      "c_tarr_hist": "Tanoburch",
+      "c_ipa": "[ˈta.nɔ.bʊrx]",
+      "c_adj": "Tanoburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_aowin",
@@ -10956,11 +10928,11 @@
     },
     "c_arad": {
       "county_key": "c_arad",
-      "name": "Dâkokwart",
-      "c_tarr_direct": "Dâkokör",
-      "c_tarr_hist": "Dâkokwart",
-      "c_ipa": "[ˈdaː.kɔk.wart]",
-      "c_adj": "Dâkokwarter",
+      "name": "Maroswart",
+      "c_tarr_direct": "Maroschör",
+      "c_tarr_hist": "Maroswart",
+      "c_ipa": "[ˈma.rɔs.wart]",
+      "c_adj": "Maroswarter",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_arad",
@@ -11359,11 +11331,11 @@
     },
     "c_arkalyk": {
       "county_key": "c_arkalyk",
-      "name": "Kîptschakburch",
-      "c_tarr_direct": "Kîptschakkerman",
-      "c_tarr_hist": "Kîptschakburch",
-      "c_ipa": "[ˈkiːp.tʃak.bʊrx]",
-      "c_adj": "Kîptschakburcher",
+      "name": "Ulîtaustein",
+      "c_tarr_direct": "Ulîtaukaya",
+      "c_tarr_hist": "Ulîtaustein",
+      "c_ipa": "[ʊ.liː.tɔʊs.ˈtɛɪn]",
+      "c_adj": "Ulîtausteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_arkalyk",
@@ -11926,11 +11898,11 @@
     },
     "c_astana": {
       "county_key": "c_astana",
-      "name": "Kyptschaklarveste",
-      "c_tarr_direct": "Kyptschaklarhisar",
-      "c_tarr_hist": "Kyptschaklarveste",
-      "c_ipa": "[kɪp.tʃa.klar.ˈvɛs.tə]",
-      "c_adj": "Kyptschaklarvester",
+      "name": "Kyptschakveste",
+      "c_tarr_direct": "Kyptschachisar",
+      "c_tarr_hist": "Kyptschakveste",
+      "c_ipa": "[kɪp.tʃak.ˈvɛs.tə]",
+      "c_adj": "Kyptschakvester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_astana",
@@ -12050,11 +12022,11 @@
     },
     "c_astrakhanka": {
       "county_key": "c_astrakhanka",
-      "name": "Ischemburch",
-      "c_tarr_direct": "Ischem",
-      "c_tarr_hist": "Ischemburch",
-      "c_ipa": "[ˈɪ.ʃɛm.bʊrx]",
-      "c_adj": "Ischemburcher",
+      "name": "Saryarkastein",
+      "c_tarr_direct": "Sary Arkakaya",
+      "c_tarr_hist": "Saryarkastein",
+      "c_ipa": "[sar.jar.kas.ˈtɛɪn]",
+      "c_adj": "Saryarkasteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_astrakhanka",
@@ -12205,11 +12177,11 @@
     },
     "c_atamansku": {
       "county_key": "c_atamansku",
-      "name": "Baschkurdstein",
-      "c_tarr_direct": "Baschkurdkaya",
-      "c_tarr_hist": "Baschkurdstein",
-      "c_ipa": "[baʃ.kʊrd.ˈstɛɪn]",
-      "c_adj": "Baschkurdsteiner",
+      "name": "Sîrtstein",
+      "c_tarr_direct": "Sîrtkaya",
+      "c_tarr_hist": "Sîrtstein",
+      "c_ipa": "[siːrts.ˈtɛɪn]",
+      "c_adj": "Sîrtsteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_atamansku",
@@ -12267,11 +12239,11 @@
     },
     "c_atbasar": {
       "county_key": "c_atbasar",
-      "name": "Kypschaktarveste",
-      "c_tarr_direct": "Kypschaktarhisar",
-      "c_tarr_hist": "Kypschaktarveste",
-      "c_ipa": "[kɪp.ʃak.tar.ˈvɛs.tə]",
-      "c_adj": "Kypschaktarvester",
+      "name": "Kyptschakenveste",
+      "c_tarr_direct": "Kyptschachisar",
+      "c_tarr_hist": "Kyptschakenveste",
+      "c_ipa": "[kɪp.tʃa.kən.ˈvɛs.tə]",
+      "c_adj": "Kyptschakenvester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_atbasar",
@@ -12360,11 +12332,11 @@
     },
     "c_atkarsk": {
       "county_key": "c_atkarsk",
-      "name": "Sâvîrîburch",
-      "c_tarr_direct": "Sâvîrîkermen",
-      "c_tarr_hist": "Sâvîrîburch",
-      "c_ipa": "[ˈsaː.viː.riː.bʊrx]",
-      "c_adj": "Sâvîrîburcher",
+      "name": "Syryburch",
+      "c_tarr_direct": "Syrykermen",
+      "c_tarr_hist": "Syryburch",
+      "c_ipa": "[ˈsɪ.rɪ.bʊrx]",
+      "c_adj": "Syryburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_atkarsk",
@@ -12422,11 +12394,11 @@
     },
     "c_attie": {
       "county_key": "c_attie",
-      "name": "Birni Akanfo",
-      "c_tarr_direct": "Birni Akanfo",
-      "c_tarr_hist": "Birni Akanfo",
-      "c_ipa": "[ˈbɪr.nɪ ˈa.kan.fɔ]",
-      "c_adj": "Birni Akanfoer",
+      "name": "Birni Komoê",
+      "c_tarr_direct": "Birni Komoê",
+      "c_tarr_hist": "Birni Komoê",
+      "c_ipa": "[ˈbɪr.nɪ kɔ.mɔ.ˈeː]",
+      "c_adj": "Birni Komoêer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_attie",
@@ -13356,11 +13328,11 @@
     },
     "c_babruysk": {
       "county_key": "c_babruysk",
-      "name": "Dryhawitschyburch",
-      "c_tarr_direct": "Dryhawitschygorot",
-      "c_tarr_hist": "Dryhawitschyburch",
-      "c_ipa": "[ˈdrɪ.ha.wɪ.tʃɪ.bʊrx]",
-      "c_adj": "Dryhawitschyburcher",
+      "name": "Byarezinaburch",
+      "c_tarr_direct": "Byarezinagorot",
+      "c_tarr_hist": "Byarezinaburch",
+      "c_ipa": "[ˈbja.rɛ.tsɪ.na.bʊrx]",
+      "c_adj": "Byarezinaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_babruysk",
@@ -13697,11 +13669,11 @@
     },
     "c_baguirmi": {
       "county_key": "c_baguirmi",
-      "name": "Fîtrîstat",
+      "name": "Sârâveste",
       "c_tarr_direct": "Tata Sârâ",
-      "c_tarr_hist": "Fîtrîstat",
-      "c_ipa": "[ˈfiː.triːs.tat]",
-      "c_adj": "Fîtrîstater",
+      "c_tarr_hist": "Sârâveste",
+      "c_ipa": "[saː.raː.ˈvɛs.tə]",
+      "c_adj": "Sârâvester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_baguirmi",
@@ -13723,11 +13695,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Sârâveste",
-        "collided_with": "c_masa",
-        "method": "step1_sub_barony:b_baguirmi"
-      },
+      "disambiguation_applied": null,
       "rationale": "Both capital b_massenya (Sârâveste) and sub-barony b_baguirmi (Fîtrîstat) are post-867; default to capital barony v2 (with Stage C4 areal fallback if colliding)."
     },
     "c_bahnasa": {
@@ -13984,11 +13952,11 @@
     },
     "c_baingoin": {
       "county_key": "c_baingoin",
-      "name": "Yangpaveste",
-      "c_tarr_direct": "Yangpachar",
-      "c_tarr_hist": "Yangpaveste",
-      "c_ipa": "[jaŋ.pa.ˈvɛs.tə]",
-      "c_adj": "Yangpavestisch",
+      "name": "Namveste",
+      "c_tarr_direct": "Namchar",
+      "c_tarr_hist": "Namveste",
+      "c_ipa": "[nam.ˈvɛs.tə]",
+      "c_adj": "Namvestisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_baingoin",
@@ -14232,11 +14200,11 @@
     },
     "c_balachev": {
       "county_key": "c_balachev",
-      "name": "Komânburch",
-      "c_tarr_direct": "Komânburch",
-      "c_tarr_hist": "Komânburch",
-      "c_ipa": "[ˈkɔ.maːn.bʊrx]",
-      "c_adj": "Komânburcher",
+      "name": "Voronaburch",
+      "c_tarr_direct": "Voronaborch",
+      "c_tarr_hist": "Voronaburch",
+      "c_ipa": "[ˈvɔ.rɔ.na.bʊrx]",
+      "c_adj": "Voronaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_balachev",
@@ -14825,11 +14793,11 @@
     },
     "c_baol": {
       "county_key": "c_baol",
-      "name": "Sêrereburch",
-      "c_tarr_direct": "Birni Sêrere",
-      "c_tarr_hist": "Sêrereburch",
-      "c_ipa": "[ˈseː.rɛ.rɛ.bʊrx]",
-      "c_adj": "Sêrereburchisch",
+      "name": "Seereerburch",
+      "c_tarr_direct": "Birni Seereer",
+      "c_tarr_hist": "Seereerburch",
+      "c_ipa": "[ˈsɛ.ɛ.rɛ.ɛr.bʊrx]",
+      "c_adj": "Seereerburchisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_baol",
@@ -15453,11 +15421,11 @@
     },
     "c_bartenstein": {
       "county_key": "c_bartenstein",
-      "name": "Bartaipils",
-      "c_tarr_direct": "Bartaipils",
-      "c_tarr_hist": "Bartaipils",
-      "c_ipa": "[ˈbar.taɪ.pɪls]",
-      "c_adj": "Bartaipilser",
+      "name": "Bartpils",
+      "c_tarr_direct": "Bartpils",
+      "c_tarr_hist": "Bartpils",
+      "c_ipa": "[ˈbart.pɪls]",
+      "c_adj": "Bartpilser",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_bartenstein",
@@ -15887,11 +15855,11 @@
     },
     "c_bazarka": {
       "county_key": "c_bazarka",
-      "name": "Karlukveste",
-      "c_tarr_direct": "Karluchisar",
-      "c_tarr_hist": "Karlukveste",
-      "c_ipa": "[kar.lʊk.ˈvɛs.tə]",
-      "c_adj": "Karlukvester",
+      "name": "Alakölveste",
+      "c_tarr_direct": "Alakölhisar",
+      "c_tarr_hist": "Alakölveste",
+      "c_ipa": "[a.la.køːl.ˈvɛs.tə]",
+      "c_adj": "Alakölvester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_bazarka",
@@ -16139,11 +16107,11 @@
     },
     "c_behabad": {
       "county_key": "c_behabad",
-      "name": "Sagârtîburch",
-      "c_tarr_direct": "Kalat Sagârtî",
-      "c_tarr_hist": "Sagârtîburch",
-      "c_ipa": "[ˈsa.ɣaːr.tiː.bʊrx]",
-      "c_adj": "Sagârtîburcher",
+      "name": "Sagârtiburch",
+      "c_tarr_direct": "Kalat Sagârti",
+      "c_tarr_hist": "Sagârtiburch",
+      "c_ipa": "[ˈsa.ɣaːr.tɪ.bʊrx]",
+      "c_adj": "Sagârtiburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_behabad",
@@ -16325,11 +16293,11 @@
     },
     "c_bekes": {
       "county_key": "c_bekes",
-      "name": "Gepidâkör",
-      "c_tarr_direct": "Gepidâkör",
-      "c_tarr_hist": "Gepidâkör",
-      "c_ipa": "[ˈɡɛ.pɪ.daː.køːr]",
-      "c_adj": "Gepidâkörer",
+      "name": "Köröschör",
+      "c_tarr_direct": "Köröschör",
+      "c_tarr_hist": "Köröschör",
+      "c_ipa": "[ˈkøː.røː.ʃøːr]",
+      "c_adj": "Köröschörer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_bekes",
@@ -16511,11 +16479,11 @@
     },
     "c_belz": {
       "county_key": "c_belz",
-      "name": "Wîltrûtstein",
+      "name": "Wîltrûtenstein",
       "c_tarr_direct": "Wiltrudkö",
-      "c_tarr_hist": "Wîltrûtstein",
-      "c_ipa": "[wiːl.truːts.ˈtɛɪn]",
-      "c_adj": "Wîltrûtsteiner",
+      "c_tarr_hist": "Wîltrûtenstein",
+      "c_ipa": "[wiːl.truː.tən.ˈstɛɪn]",
+      "c_adj": "Wîltrûtensteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_belz",
@@ -17131,11 +17099,11 @@
     },
     "c_besinada": {
       "county_key": "c_besinada",
-      "name": "Alanîstein",
-      "c_tarr_direct": "Alanîkaya",
-      "c_tarr_hist": "Alanîstein",
-      "c_ipa": "[a.la.niːs.ˈtɛɪn]",
-      "c_adj": "Alanîsteiner",
+      "name": "Kafkasstein",
+      "c_tarr_direct": "Kafkaskaya",
+      "c_tarr_hist": "Kafkasstein",
+      "c_ipa": "[kaf.kas.ˈtɛɪn]",
+      "c_adj": "Kafkassteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_besinada",
@@ -17255,11 +17223,11 @@
     },
     "c_bezichi": {
       "county_key": "c_bezichi",
-      "name": "Kriwitschiburch",
-      "c_tarr_direct": "Kriwitschipils",
-      "c_tarr_hist": "Kriwitschiburch",
-      "c_ipa": "[ˈkrɪ.wɪ.tʃɪ.bʊrx]",
-      "c_adj": "Kriwitschiburcher",
+      "name": "Kriwitz",
+      "c_tarr_direct": "Kriwitz",
+      "c_tarr_hist": "Kriwitz",
+      "c_ipa": "[ˈkrɪ.wɪts]",
+      "c_adj": "Kriwitzer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_bezichi",
@@ -17503,11 +17471,11 @@
     },
     "c_bihar": {
       "county_key": "c_bihar",
-      "name": "Dâkokwart",
-      "c_tarr_direct": "Dâkokör",
-      "c_tarr_hist": "Dâkokwart",
-      "c_ipa": "[ˈdaː.kɔk.wart]",
-      "c_adj": "Dâkokwartisch",
+      "name": "Dâkenwart",
+      "c_tarr_direct": "Dâkör",
+      "c_tarr_hist": "Dâkenwart",
+      "c_ipa": "[ˈdaː.kən.wart]",
+      "c_adj": "Dâkenwartisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_bihar",
@@ -17627,11 +17595,11 @@
     },
     "c_bilma": {
       "county_key": "c_bilma",
-      "name": "Hisn Tûbû",
-      "c_tarr_direct": "Hisn Tûbû",
-      "c_tarr_hist": "Hisn Tûbû",
-      "c_ipa": "[hɪsn tuː.ˈbuː]",
-      "c_adj": "Hisn Tûbûer",
+      "name": "Hisn Kawâr",
+      "c_tarr_direct": "Hisn Kawâr",
+      "c_tarr_hist": "Hisn Kawâr",
+      "c_ipa": "[hɪsn ka.ˈwaːr]",
+      "c_adj": "Hisn Kawârer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_bilma",
@@ -17906,11 +17874,11 @@
     },
     "c_birsk": {
       "county_key": "c_birsk",
-      "name": "Baschkorttarveste",
-      "c_tarr_direct": "Baschkorttarhisar",
-      "c_tarr_hist": "Baschkorttarveste",
-      "c_ipa": "[baʃ.kɔr.tar.ˈvɛs.tə]",
-      "c_adj": "Baschkorttarvester",
+      "name": "Agidelveste",
+      "c_tarr_direct": "Agidelhisar",
+      "c_tarr_hist": "Agidelveste",
+      "c_ipa": "[a.ɣɪ.dɛl.ˈvɛs.tə]",
+      "c_adj": "Agidelvester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_birsk",
@@ -18557,11 +18525,11 @@
     },
     "c_bonduku": {
       "county_key": "c_bonduku",
-      "name": "Komoe",
-      "c_tarr_direct": "Birni Soninke",
-      "c_tarr_hist": "Komoe",
-      "c_ipa": "[kɔ.ˈmɔ.ɛ]",
-      "c_adj": "Komoer",
+      "name": "Mouhounburch",
+      "c_tarr_direct": "Mouhoun",
+      "c_tarr_hist": "Mouhounburch",
+      "c_ipa": "[ˈmɔʊ.hɔʊn.bʊrx]",
+      "c_adj": "Mouhounburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_bonduku",
@@ -18583,20 +18551,16 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Soninkeburch",
-        "collided_with": "c_begho",
-        "method": "step2_areal_pool:hydronym:Komoé"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_bonduku."
     },
     "c_bono": {
       "county_key": "c_bono",
-      "name": "Birni Akanfo",
-      "c_tarr_direct": "Birni Akanfo",
-      "c_tarr_hist": "Birni Akanfo",
-      "c_ipa": "[ˈbɪr.nɪ ˈa.kan.fɔ]",
-      "c_adj": "Birni Akanfoer",
+      "name": "Birni Pru",
+      "c_tarr_direct": "Birni Pru",
+      "c_tarr_hist": "Birni Pru",
+      "c_ipa": "[ˈbɪr.nɪ prʊ]",
+      "c_adj": "Birni Pruer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_bono",
@@ -18778,11 +18742,11 @@
     },
     "c_boron": {
       "county_key": "c_boron",
-      "name": "Senufoveste",
-      "c_tarr_direct": "Tata Senufo",
-      "c_tarr_hist": "Senufoveste",
-      "c_ipa": "[sɛ.nʊ.fɔ.ˈvɛs.tə]",
-      "c_adj": "Senufovester",
+      "name": "Bandamaveste",
+      "c_tarr_direct": "Tata Bandama",
+      "c_tarr_hist": "Bandamaveste",
+      "c_ipa": "[ban.da.ma.ˈvɛs.tə]",
+      "c_adj": "Bandamavester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_boron",
@@ -19243,11 +19207,11 @@
     },
     "c_brandenburg": {
       "county_key": "c_brandenburg",
-      "name": "Stodorjaneburch",
-      "c_tarr_direct": "Stodorjanegrôt",
-      "c_tarr_hist": "Stodorjaneburch",
-      "c_ipa": "[ˈstɔ.dɔr.ja.nɛ.bʊrx]",
-      "c_adj": "Stodorjaneburcher",
+      "name": "Hevellenburch",
+      "c_tarr_direct": "Hevellgrôt",
+      "c_tarr_hist": "Hevellenburch",
+      "c_ipa": "[ˈhɛ.vɛl.lɛn.bʊrx]",
+      "c_adj": "Hevellenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_brandenburg",
@@ -19305,11 +19269,11 @@
     },
     "c_braslau": {
       "county_key": "c_braslau",
-      "name": "Kriwaiburch",
-      "c_tarr_direct": "Kriwaipils",
-      "c_tarr_hist": "Kriwaiburch",
-      "c_ipa": "[ˈkrɪ.waɪ.bʊrx]",
-      "c_adj": "Kriwaiburcher",
+      "name": "Kriwenburch",
+      "c_tarr_direct": "Kriwpils",
+      "c_tarr_hist": "Kriwenburch",
+      "c_ipa": "[ˈkrɪ.wən.bʊrx]",
+      "c_adj": "Kriwenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_braslau",
@@ -19336,11 +19300,11 @@
     },
     "c_bratsk": {
       "county_key": "c_bratsk",
-      "name": "Kurykans",
-      "c_tarr_direct": "Kurikanbalgas",
-      "c_tarr_hist": "Kurykans",
-      "c_ipa": "[ˈkʊ.rɪ.kans]",
-      "c_adj": "Kurykanser",
+      "name": "Angarmörenburch",
+      "c_tarr_direct": "Angarmörenbalgas",
+      "c_tarr_hist": "Angarmörenburch",
+      "c_ipa": "[ˈa.ŋar.møː.rən.bʊrx]",
+      "c_adj": "Angarmörenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_bratsk",
@@ -19362,11 +19326,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Kurikanburch",
-        "collided_with": "c_tulun",
-        "method": "step2_areal_pool:tribe:Kurykans"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_bratsk."
     },
     "c_brecknockshire": {
@@ -19495,11 +19455,11 @@
     },
     "c_brene": {
       "county_key": "c_brene",
-      "name": "Sorbenschans",
-      "c_tarr_direct": "Sorbenschans",
-      "c_tarr_hist": "Sorbenschans",
-      "c_ipa": "[ˈsɔr.bən.ʃans]",
-      "c_adj": "Sorbenschanser",
+      "name": "Elbeschans",
+      "c_tarr_direct": "Elbeschans",
+      "c_tarr_hist": "Elbeschans",
+      "c_ipa": "[ˈɛl.bɛ.ʃans]",
+      "c_adj": "Elbeschanser",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_brene",
@@ -19557,11 +19517,11 @@
     },
     "c_breslau": {
       "county_key": "c_breslau",
-      "name": "Slenschanieburch",
-      "c_tarr_direct": "Slenschaniegrot",
-      "c_tarr_hist": "Slenschanieburch",
-      "c_ipa": "[ˈslɛn.ʃa.nɪ.ɛ.bʊrx]",
-      "c_adj": "Slenschanieburcher",
+      "name": "Slenschenburch",
+      "c_tarr_direct": "Slenschgrot",
+      "c_tarr_hist": "Slenschenburch",
+      "c_ipa": "[ˈslɛn.ʃən.bʊrx]",
+      "c_adj": "Slenschenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_breslau",
@@ -19991,11 +19951,11 @@
     },
     "c_bugurslan": {
       "county_key": "c_bugurslan",
-      "name": "Îsenburch",
-      "c_tarr_direct": "Demirkerman",
-      "c_tarr_hist": "Îsenburch",
-      "c_ipa": "[ˈiː.zən.bʊrx]",
-      "c_adj": "Îsenburcher",
+      "name": "Îsenstein",
+      "c_tarr_direct": "Demirkaya",
+      "c_tarr_hist": "Îsenstein",
+      "c_ipa": "[iː.zən.ˈstɛɪn]",
+      "c_adj": "Îsensteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_bugurslan",
@@ -20208,11 +20168,11 @@
     },
     "c_bura": {
       "county_key": "c_bura",
-      "name": "Wakoreveste",
-      "c_tarr_direct": "Tata Wakore",
-      "c_tarr_hist": "Wakoreveste",
-      "c_ipa": "[wa.kɔ.rɛ.ˈvɛs.tə]",
-      "c_adj": "Wakorevester",
+      "name": "Sirbaveste",
+      "c_tarr_direct": "Tata Sirba",
+      "c_tarr_hist": "Sirbaveste",
+      "c_ipa": "[sɪr.ba.ˈvɛs.tə]",
+      "c_adj": "Sirbavester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_bura",
@@ -20580,11 +20540,11 @@
     },
     "c_bussa": {
       "county_key": "c_bussa",
-      "name": "Olimeschit",
-      "c_tarr_direct": "Hisn Bariba",
-      "c_tarr_hist": "Olimeschit",
-      "c_ipa": "[ɔ.lɪ.mɛ.ˈʃɪt]",
-      "c_adj": "Olimeschiter",
+      "name": "Kwaraveste",
+      "c_tarr_direct": "Hisn Kwara",
+      "c_tarr_hist": "Kwaraveste",
+      "c_ipa": "[kwa.ra.ˈvɛs.tə]",
+      "c_adj": "Kwaravester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_bussa",
@@ -20606,11 +20566,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Baribaveste",
-        "collided_with": "c_ilesa",
-        "method": "step1_sub_barony:b_kaiama"
-      },
+      "disambiguation_applied": null,
       "rationale": "Orthographic variant of capital b_busa."
     },
     "c_buthrotum": {
@@ -20801,11 +20757,11 @@
     },
     "c_cabardinia": {
       "county_key": "c_cabardinia",
-      "name": "Alanîklde",
-      "c_tarr_direct": "Alanîklde",
-      "c_tarr_hist": "Alanîklde",
-      "c_ipa": "[a.la.ˈniːkl.dɛ]",
-      "c_adj": "Alanîklder",
+      "name": "Strôvilklde",
+      "c_tarr_direct": "Strôvilklde",
+      "c_tarr_hist": "Strôvilklde",
+      "c_ipa": "[stroː.ˈvɪlkl.dɛ]",
+      "c_adj": "Strôvilklder",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_cabardinia",
@@ -21917,11 +21873,11 @@
     },
     "c_caslav": {
       "county_key": "c_caslav",
-      "name": "Tschechenstein",
-      "c_tarr_direct": "Tschechenstein",
-      "c_tarr_hist": "Tschechenstein",
-      "c_ipa": "[tʃɛ.çən.ˈstɛɪn]",
-      "c_adj": "Tschechensteiner",
+      "name": "Daubrawastein",
+      "c_tarr_direct": "Daubrawastein",
+      "c_tarr_hist": "Daubrawastein",
+      "c_ipa": "[dɔʊ.bra.was.ˈtɛɪn]",
+      "c_adj": "Daubrawasteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_caslav",
@@ -22231,11 +22187,11 @@
     },
     "c_chadrinsk": {
       "county_key": "c_chadrinsk",
-      "name": "Wogulyburch",
-      "c_tarr_direct": "Woguljosch",
-      "c_tarr_hist": "Wogulyburch",
-      "c_ipa": "[ˈwɔ.ɣʊ.lɪ.bʊrx]",
-      "c_adj": "Wogulyburcher",
+      "name": "Wogulenburch",
+      "c_tarr_direct": "Wogulosch",
+      "c_tarr_hist": "Wogulenburch",
+      "c_ipa": "[ˈwɔ.ɣʊ.lɛn.bʊrx]",
+      "c_adj": "Wogulenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_chadrinsk",
@@ -22913,11 +22869,11 @@
     },
     "c_cheboksary": {
       "county_key": "c_cheboksary",
-      "name": "Môrdenwerc",
-      "c_tarr_direct": "Môrdenvirki",
-      "c_tarr_hist": "Môrdenwerc",
-      "c_ipa": "[ˈmoːr.dən.wɛrk]",
-      "c_adj": "Môrdenwercer",
+      "name": "Rhawerc",
+      "c_tarr_direct": "Rhavirki",
+      "c_tarr_hist": "Rhawerc",
+      "c_ipa": "[ˈrha.wɛrk]",
+      "c_adj": "Rhawercer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_cheboksary",
@@ -23161,11 +23117,11 @@
     },
     "c_cherik": {
       "county_key": "c_cherik",
-      "name": "Sakenburch",
-      "c_tarr_direct": "Sakenburtsch",
-      "c_tarr_hist": "Sakenburch",
-      "c_ipa": "[ˈsa.kən.bʊrx]",
-      "c_adj": "Sakenburcher",
+      "name": "Sâcenburch",
+      "c_tarr_direct": "Sâcburtsch",
+      "c_tarr_hist": "Sâcenburch",
+      "c_ipa": "[ˈsaː.tsən.bʊrx]",
+      "c_adj": "Sâcenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_cherik",
@@ -23192,11 +23148,11 @@
     },
     "c_cherkassy": {
       "county_key": "c_cherkassy",
-      "name": "Roszelle",
-      "c_tarr_direct": "Zafartübe",
-      "c_tarr_hist": "Roszelle",
-      "c_ipa": "[rɔs.ˈtsɛl.lɛ]",
-      "c_adj": "Roszeller",
+      "name": "Tyasminburch",
+      "c_tarr_direct": "Tyasmin",
+      "c_tarr_hist": "Tyasminburch",
+      "c_ipa": "[ˈtjas.mɪn.bʊrx]",
+      "c_adj": "Tyasminburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_cherkassy",
@@ -23218,20 +23174,16 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Walbühil",
-        "collided_with": "c_uman",
-        "method": "step1_sub_barony:b_sacacatce"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_cherkassy."
     },
     "c_chernigov": {
       "county_key": "c_chernigov",
-      "name": "Sewerjaneburch",
-      "c_tarr_direct": "Sewerjanegorot",
-      "c_tarr_hist": "Sewerjaneburch",
-      "c_ipa": "[ˈsɛ.wɛr.ja.nɛ.bʊrx]",
-      "c_adj": "Sewerjaneburcher",
+      "name": "Sewerenburch",
+      "c_tarr_direct": "Sewergorot",
+      "c_tarr_hist": "Sewerenburch",
+      "c_ipa": "[ˈsɛ.wɛ.rən.bʊrx]",
+      "c_adj": "Sewerenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_chernigov",
@@ -23289,11 +23241,11 @@
     },
     "c_cherven": {
       "county_key": "c_cherven",
-      "name": "Lendjanestein",
-      "c_tarr_direct": "Lendjanekö",
-      "c_tarr_hist": "Lendjanestein",
-      "c_ipa": "[lɛnd.ja.nɛs.ˈtɛɪn]",
-      "c_adj": "Lendjanesteiner",
+      "name": "Lendzanenstein",
+      "c_tarr_direct": "Lendzanenkö",
+      "c_tarr_hist": "Lendzanenstein",
+      "c_ipa": "[lɛnd.tsa.nən.ˈstɛɪn]",
+      "c_adj": "Lendzanensteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_cherven",
@@ -23731,11 +23683,11 @@
     },
     "c_choklema": {
       "county_key": "c_choklema",
-      "name": "Benkestokkirchen",
+      "name": "Mêrenwerc",
       "c_tarr_direct": "Mêrenvirki",
-      "c_tarr_hist": "Benkestokkirchen",
-      "c_ipa": "[ˈbɛ.ŋkɛs.tɔ.kɪr.xən]",
-      "c_adj": "Benkestokkirchener",
+      "c_tarr_hist": "Mêrenwerc",
+      "c_ipa": "[ˈmeː.rən.wɛrk]",
+      "c_adj": "Mêrenwercer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_choklema",
@@ -23757,11 +23709,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Mêrenwerc",
-        "collided_with": "c_lyubim",
-        "method": "step1_sub_barony:b_boborossa"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_choklema."
     },
     "c_cholamandalam": {
@@ -23828,11 +23776,11 @@
     },
     "c_chornobyl": {
       "county_key": "c_chornobyl",
-      "name": "Derewlyanyburch",
-      "c_tarr_direct": "Derewlyanyburch",
-      "c_tarr_hist": "Derewlyanyburch",
-      "c_ipa": "[ˈdɛ.rɛw.ʎa.nɪ.bʊrx]",
-      "c_adj": "Derewlyanyburcher",
+      "name": "Prypyatburch",
+      "c_tarr_direct": "Prypyatburch",
+      "c_tarr_hist": "Prypyatburch",
+      "c_ipa": "[ˈprɪp.jat.bʊrx]",
+      "c_adj": "Prypyatburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_chornobyl",
@@ -24200,11 +24148,11 @@
     },
     "c_churuk": {
       "county_key": "c_churuk",
-      "name": "Wartburch",
-      "c_tarr_direct": "Demirkerman",
-      "c_tarr_hist": "Wartburch",
-      "c_ipa": "[ˈwart.bʊrx]",
-      "c_adj": "Wartburcher",
+      "name": "Wartstein",
+      "c_tarr_direct": "Demirkaja",
+      "c_tarr_hist": "Wartstein",
+      "c_ipa": "[warts.ˈtɛɪn]",
+      "c_adj": "Wartsteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_churuk",
@@ -24359,11 +24307,11 @@
     },
     "c_cieszyn": {
       "county_key": "c_cieszyn",
-      "name": "Holasitzistrâsch",
-      "c_tarr_direct": "Holasitzistrâsch",
-      "c_tarr_hist": "Holasitzistrâsch",
-      "c_ipa": "[hɔ.la.zɪ.tsɪs.ˈtraːʃ]",
-      "c_adj": "Holasitzistrâscher",
+      "name": "Holasicstrâsch",
+      "c_tarr_direct": "Holasicstrâsch",
+      "c_tarr_hist": "Holasicstrâsch",
+      "c_ipa": "[hɔ.la.zɪks.ˈtraːʃ]",
+      "c_adj": "Holasicstrâscher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_cieszyn",
@@ -25103,11 +25051,11 @@
     },
     "c_cottbus": {
       "county_key": "c_cottbus",
-      "name": "Sorbenwart",
-      "c_tarr_direct": "Sorbenstrôza",
-      "c_tarr_hist": "Sorbenwart",
-      "c_ipa": "[ˈsɔr.bən.wart]",
-      "c_adj": "Sorbenwarter",
+      "name": "Spreewart",
+      "c_tarr_direct": "Spreestrôza",
+      "c_tarr_hist": "Spreewart",
+      "c_ipa": "[ˈsprɛ.ɛ.wart]",
+      "c_adj": "Spreewarter",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_cottbus",
@@ -25165,11 +25113,11 @@
     },
     "c_cozhelhoma": {
       "county_key": "c_cozhelhoma",
-      "name": "Yangpaklûse",
-      "c_tarr_direct": "Yangpala",
-      "c_tarr_hist": "Yangpaklûse",
-      "c_ipa": "[jaŋ.pa.ˈkluː.zə]",
-      "c_adj": "Yangpaklûser",
+      "name": "Yangklûse",
+      "c_tarr_direct": "Yangla",
+      "c_tarr_hist": "Yangklûse",
+      "c_ipa": "[jaŋk.ˈluː.zə]",
+      "c_adj": "Yangklûser",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_cozhelhoma",
@@ -25258,11 +25206,11 @@
     },
     "c_csanad": {
       "county_key": "c_csanad",
-      "name": "Gepidâkburch",
-      "c_tarr_direct": "Gepidâkwâr",
-      "c_tarr_hist": "Gepidâkburch",
-      "c_ipa": "[ˈɡɛ.pɪ.daːk.bʊrx]",
-      "c_adj": "Gepidâkburcher",
+      "name": "Marosburch",
+      "c_tarr_direct": "Maroschwâr",
+      "c_tarr_hist": "Marosburch",
+      "c_ipa": "[ˈma.rɔs.bʊrx]",
+      "c_adj": "Marosburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_csanad",
@@ -25289,11 +25237,11 @@
     },
     "c_csongrad": {
       "county_key": "c_csongrad",
-      "name": "Awarokör",
-      "c_tarr_direct": "Awarokör",
-      "c_tarr_hist": "Awarokör",
-      "c_ipa": "[ˈa.wa.rɔ.køːr]",
-      "c_adj": "Awarokörer",
+      "name": "Awarör",
+      "c_tarr_direct": "Awarör",
+      "c_tarr_hist": "Awarör",
+      "c_ipa": "[ˈa.wa.røːr]",
+      "c_adj": "Awarörer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_csongrad",
@@ -25506,11 +25454,11 @@
     },
     "c_cykma": {
       "county_key": "c_cykma",
-      "name": "Tscheremisyburch",
-      "c_tarr_direct": "Tscheremisjosch",
-      "c_tarr_hist": "Tscheremisyburch",
-      "c_ipa": "[ˈtʃɛ.rɛ.mɪ.zɪ.bʊrx]",
-      "c_adj": "Tscheremisyburcher",
+      "name": "Wolgaburch",
+      "c_tarr_direct": "Wolgaosch",
+      "c_tarr_hist": "Wolgaburch",
+      "c_ipa": "[ˈwɔl.ɡa.bʊrx]",
+      "c_adj": "Wolgaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_cykma",
@@ -25538,7 +25486,7 @@
     "c_czerska": {
       "county_key": "c_czerska",
       "name": "Zant-Zênôn",
-      "c_tarr_direct": "Mazowischaneör",
+      "c_tarr_direct": "Weichselör",
       "c_tarr_hist": "Zant-Zênôn",
       "c_ipa": "[tsant tseː.ˈnoːn]",
       "c_adj": "Zant-Zênôner",
@@ -25564,7 +25512,7 @@
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
       "disambiguation_applied": {
-        "original_name": "Mazowischanewart",
+        "original_name": "Weichselwart",
         "collided_with": "c_plocka",
         "method": "step1_sub_barony:b_brodno"
       },
@@ -25603,11 +25551,11 @@
     },
     "c_daboya": {
       "county_key": "c_daboya",
-      "name": "Guanburch",
-      "c_tarr_direct": "Birni Guan",
-      "c_tarr_hist": "Guanburch",
-      "c_ipa": "[ˈɡʊ.an.bʊrx]",
-      "c_adj": "Guanburcher",
+      "name": "Nakambêburch",
+      "c_tarr_direct": "Birni Nakambê",
+      "c_tarr_hist": "Nakambêburch",
+      "c_ipa": "[ˈna.kam.beː.bʊrx]",
+      "c_adj": "Nakambêburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_daboya",
@@ -26564,11 +26512,11 @@
     },
     "c_danzig": {
       "county_key": "c_danzig",
-      "name": "Pomorjanewart",
-      "c_tarr_direct": "Pomorjaneör",
-      "c_tarr_hist": "Pomorjanewart",
-      "c_ipa": "[ˈpɔ.mɔr.ja.nɛ.wart]",
-      "c_adj": "Pomorjanewarter",
+      "name": "Weichselwart",
+      "c_tarr_direct": "Weichselör",
+      "c_tarr_hist": "Weichselwart",
+      "c_ipa": "[ˈwɛɪç.sɛl.wart]",
+      "c_adj": "Weichselwarter",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_danzig",
@@ -28455,11 +28403,11 @@
     },
     "c_dirku": {
       "county_key": "c_dirku",
-      "name": "Tûbûburch",
-      "c_tarr_direct": "Tûbû",
-      "c_tarr_hist": "Tûbûburch",
-      "c_ipa": "[ˈtuː.buː.bʊrx]",
-      "c_adj": "Tûbûburcher",
+      "name": "Kawârburch",
+      "c_tarr_direct": "Kawâr",
+      "c_tarr_hist": "Kawârburch",
+      "c_ipa": "[ˈka.waːr.bʊrx]",
+      "c_adj": "Kawârburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_dirku",
@@ -28579,11 +28527,11 @@
     },
     "c_djado": {
       "county_key": "c_djado",
-      "name": "Hisn Kawâr",
+      "name": "Zant-Angelo",
       "c_tarr_direct": "Hisn Kawâr",
-      "c_tarr_hist": "Hisn Kawâr",
-      "c_ipa": "[hɪsn ka.ˈwaːr]",
-      "c_adj": "Hisn Kawârer",
+      "c_tarr_hist": "Zant-Angelo",
+      "c_ipa": "[tsant ˈa.ŋɛ.lɔ]",
+      "c_adj": "Zant-Angeloer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_djado",
@@ -28605,7 +28553,11 @@
       "is_imperial_frontier_county": true,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": null,
+      "disambiguation_applied": {
+        "original_name": "Hisn Kawâr",
+        "collided_with": "c_bilma",
+        "method": "step1_sub_barony:b_sakadame"
+      },
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_djado."
     },
     "c_djanet": {
@@ -28641,11 +28593,11 @@
     },
     "c_djarin": {
       "county_key": "c_djarin",
-      "name": "Ketema al-Budschâ",
-      "c_tarr_direct": "Ketema al-Budschâ",
-      "c_tarr_hist": "Ketema al-Budschâ",
-      "c_ipa": "[ˈkɛ.tɛ.ma al bʊ.ˈdʒaː]",
-      "c_adj": "Ketema al-Budschâer",
+      "name": "Ketema Baraka",
+      "c_tarr_direct": "Ketema Baraka",
+      "c_tarr_hist": "Ketema Baraka",
+      "c_ipa": "[ˈkɛ.tɛ.ma ˈba.ra.ka]",
+      "c_adj": "Ketema Barakaer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_djarin",
@@ -28703,11 +28655,11 @@
     },
     "c_djugu": {
       "county_key": "c_djugu",
-      "name": "Okparastat",
+      "name": "Baribaveste",
       "c_tarr_direct": "Tata Bariba",
-      "c_tarr_hist": "Okparastat",
-      "c_ipa": "[ˈɔk.pa.ras.tat]",
-      "c_adj": "Okparastater",
+      "c_tarr_hist": "Baribaveste",
+      "c_ipa": "[ba.rɪ.ba.ˈvɛs.tə]",
+      "c_adj": "Baribavester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_djugu",
@@ -28729,11 +28681,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Baribaveste",
-        "collided_with": "c_bussa",
-        "method": "step1_sub_barony:b_parakou"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_djugu."
     },
     "c_dnipro": {
@@ -28769,11 +28717,11 @@
     },
     "c_dobrzynska": {
       "county_key": "c_dobrzynska",
-      "name": "Zolmarct",
+      "name": "Prendotaburch",
       "c_tarr_direct": "Prendotagrôt",
-      "c_tarr_hist": "Zolmarct",
-      "c_ipa": "[ˈtsɔl.markt]",
-      "c_adj": "Zolmarcter",
+      "c_tarr_hist": "Prendotaburch",
+      "c_ipa": "[ˈprɛn.dɔ.ta.bʊrx]",
+      "c_adj": "Prendotaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_dobrzynska",
@@ -28795,11 +28743,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Prendotaburch",
-        "collided_with": "c_osterode",
-        "method": "step1_sub_barony:b_michalowo"
-      },
+      "disambiguation_applied": null,
       "rationale": "Polish ziemia adjective of post-867 capital b_dobrzyn."
     },
     "c_dodugu": {
@@ -28897,11 +28841,11 @@
     },
     "c_dolgujar": {
       "county_key": "c_dolgujar",
-      "name": "Sabirs",
-      "c_tarr_direct": "Sawirykar",
-      "c_tarr_hist": "Sabirs",
-      "c_ipa": "[ˈsa.bɪrs]",
-      "c_adj": "Sabirser",
+      "name": "Jemetzburch",
+      "c_tarr_direct": "Jemetz",
+      "c_tarr_hist": "Jemetzburch",
+      "c_ipa": "[ˈjɛ.mɛts.bʊrx]",
+      "c_adj": "Jemetzburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_dolgujar",
@@ -28923,11 +28867,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Sawiryburch",
-        "collided_with": "c_sibir",
-        "method": "step2_areal_pool:tribe:Sabirs"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_dolgujar."
     },
     "c_dondan_oilik": {
@@ -29149,11 +29089,11 @@
     },
     "c_dorohoi": {
       "county_key": "c_dorohoi",
-      "name": "Karpenkirchen",
-      "c_tarr_direct": "Tschetate Ampelas",
-      "c_tarr_hist": "Karpenkirchen",
-      "c_ipa": "[ˈkar.pɛ.ŋkɪr.xən]",
-      "c_adj": "Karpenkirchener",
+      "name": "Costobotschiburch",
+      "c_tarr_direct": "Costobotschi",
+      "c_tarr_hist": "Costobotschiburch",
+      "c_ipa": "[ˈkɔs.tɔ.bɔ.tʃɪ.bʊrx]",
+      "c_adj": "Costobotschiburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_dorohoi",
@@ -29175,20 +29115,16 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Ampelasburch",
-        "collided_with": "c_suceava",
-        "method": "step1_sub_barony:b_harlau"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_dorohoi."
     },
     "c_dorohychyn": {
       "county_key": "c_dorohychyn",
-      "name": "Jatwyahyaltburch",
-      "c_tarr_direct": "Gorodische-Jatwyahy",
-      "c_tarr_hist": "Jatwyahyaltburch",
-      "c_ipa": "[ˈjatw.jah.jalt.bʊrx]",
-      "c_adj": "Jatwyahyaltburcher",
+      "name": "Jatwyahenaltburch",
+      "c_tarr_direct": "Gorodische-Jatwyah",
+      "c_tarr_hist": "Jatwyahenaltburch",
+      "c_ipa": "[ˈjatw.ja.hɛ.nalt.bʊrx]",
+      "c_adj": "Jatwyahenaltburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_dorohychyn",
@@ -29370,11 +29306,11 @@
     },
     "c_doudleby": {
       "county_key": "c_doudleby",
-      "name": "Boierstein",
-      "c_tarr_direct": "Boierstein",
-      "c_tarr_hist": "Boierstein",
-      "c_ipa": "[bɔ.jɛr.ˈstɛɪn]",
-      "c_adj": "Boiersteiner",
+      "name": "Boistein",
+      "c_tarr_direct": "Boistein",
+      "c_tarr_hist": "Boistein",
+      "c_ipa": "[bɔɪs.ˈtɛɪn]",
+      "c_adj": "Boisteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_doudleby",
@@ -29432,11 +29368,11 @@
     },
     "c_dresden": {
       "county_key": "c_dresden",
-      "name": "Glomatschenjowart",
-      "c_tarr_direct": "Glomatschenjostrôscha",
-      "c_tarr_hist": "Glomatschenjowart",
-      "c_ipa": "[ˈɡlɔ.ma.tʃɛ.ɲɔ.wart]",
-      "c_adj": "Glomatschenjowarter",
+      "name": "Glomatschenwart",
+      "c_tarr_direct": "Glomatschstrôscha",
+      "c_tarr_hist": "Glomatschenwart",
+      "c_ipa": "[ˈɡlɔ.ma.tʃən.wart]",
+      "c_adj": "Glomatschenwarter",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_dresden",
@@ -29525,11 +29461,11 @@
     },
     "c_dubrovytsia": {
       "county_key": "c_dubrovytsia",
-      "name": "Stochidzelle",
-      "c_tarr_direct": "Dryhawitschyburch",
-      "c_tarr_hist": "Stochidzelle",
-      "c_ipa": "[stɔ.xɪd.ˈtsɛl.lɛ]",
-      "c_adj": "Stochidzeller",
+      "name": "Horynburch",
+      "c_tarr_direct": "Horynburch",
+      "c_tarr_hist": "Horynburch",
+      "c_ipa": "[ˈhɔ.rɪn.bʊrx]",
+      "c_adj": "Horynburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_dubrovytsia",
@@ -29551,11 +29487,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Dryhawitschyburch",
-        "collided_with": "c_turov",
-        "method": "step1_sub_barony:b_liubeshiv"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_dubrovytsia."
     },
     "c_duklja": {
@@ -29746,11 +29678,11 @@
     },
     "c_durovka": {
       "county_key": "c_durovka",
-      "name": "Chazarwerc",
-      "c_tarr_direct": "Chazarvirki",
-      "c_tarr_hist": "Chazarwerc",
-      "c_ipa": "[ˈxa.tsar.wɛrk]",
-      "c_adj": "Chazarwercer",
+      "name": "Bityugwerc",
+      "c_tarr_direct": "Bityugvirki",
+      "c_tarr_hist": "Bityugwerc",
+      "c_ipa": "[ˈbɪt.jʊɡ.wɛrk]",
+      "c_adj": "Bityugwercer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_durovka",
@@ -30211,11 +30143,11 @@
     },
     "c_edd": {
       "county_key": "c_edd",
-      "name": "Kafarcastel",
-      "c_tarr_direct": "Kafarkastron",
-      "c_tarr_hist": "Kafarcastel",
-      "c_ipa": "[ka.far.kas.ˈtɛl]",
-      "c_adj": "Kafarcasteler",
+      "name": "Mallahlecastel",
+      "c_tarr_direct": "Mallahlekastron",
+      "c_tarr_hist": "Mallahlecastel",
+      "c_ipa": "[mal.lah.lɛ.kas.ˈtɛl]",
+      "c_adj": "Mallahlecasteler",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_edd",
@@ -30529,11 +30461,11 @@
     },
     "c_em_akhulun": {
       "county_key": "c_em_akhulun",
-      "name": "Tatars",
-      "c_tarr_direct": "Tatardschou",
-      "c_tarr_hist": "Tatars",
-      "c_ipa": "[ˈta.tars]",
-      "c_adj": "Tatarsisch",
+      "name": "Buirburch",
+      "c_tarr_direct": "Buirdschou",
+      "c_tarr_hist": "Buirburch",
+      "c_ipa": "[ˈbʊ.ɪr.bʊrx]",
+      "c_adj": "Buirburchisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_em_akhulun",
@@ -30555,11 +30487,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Tatarburch",
-        "collided_with": "c_em_hepung",
-        "method": "step2_areal_pool:tribe:Tatars"
-      },
+      "disambiguation_applied": null,
       "rationale": "Mod-coined steppe county; inherit regenerated capital v2."
     },
     "c_em_dadaels": {
@@ -30626,11 +30554,11 @@
     },
     "c_em_gobidada": {
       "county_key": "c_em_gobidada",
-      "name": "Buir",
-      "c_tarr_direct": "Tatartscheng",
-      "c_tarr_hist": "Buir",
-      "c_ipa": "[ˈbʊ.ɪr]",
-      "c_adj": "Buirisch",
+      "name": "Chölönburch",
+      "c_tarr_direct": "Chölöntscheng",
+      "c_tarr_hist": "Chölönburch",
+      "c_ipa": "[ˈxøː.løːn.bʊrx]",
+      "c_adj": "Chölönburchisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_em_gobidada",
@@ -30652,20 +30580,16 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Tatarburch",
-        "collided_with": "c_em_kherulendada",
-        "method": "step2_areal_pool:hydronym:Buir"
-      },
+      "disambiguation_applied": null,
       "rationale": "Mod-coined steppe compound; inherit regenerated capital v2."
     },
     "c_em_hepung": {
       "county_key": "c_em_hepung",
-      "name": "Cherlen",
-      "c_tarr_direct": "Tatardschou",
-      "c_tarr_hist": "Cherlen",
-      "c_ipa": "[ˈxɛr.lɛn]",
-      "c_adj": "Cherlener",
+      "name": "Chölönburch",
+      "c_tarr_direct": "Chölöndschou",
+      "c_tarr_hist": "Chölönburch",
+      "c_ipa": "[ˈxøː.løːn.bʊrx]",
+      "c_adj": "Chölönburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_em_hepung",
@@ -30687,20 +30611,16 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Tatarburch",
-        "collided_with": "c_em_karakopi",
-        "method": "step2_areal_pool:hydronym:Kherlen"
-      },
+      "disambiguation_applied": null,
       "rationale": "Prefix-stripped alias of capital b_mong_hepung."
     },
     "c_em_karakopi": {
       "county_key": "c_em_karakopi",
-      "name": "Buir",
+      "name": "Tatarburch",
       "c_tarr_direct": "Tatartscheng",
-      "c_tarr_hist": "Buir",
-      "c_ipa": "[ˈbʊ.ɪr]",
-      "c_adj": "Buirisch",
+      "c_tarr_hist": "Tatarburch",
+      "c_ipa": "[ˈta.tar.bʊrx]",
+      "c_adj": "Tatarburchisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_em_karakopi",
@@ -30722,11 +30642,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Tatarburch",
-        "collided_with": "c_em_kherulendada",
-        "method": "step2_areal_pool:hydronym:Buir"
-      },
+      "disambiguation_applied": null,
       "rationale": "Mod-coined steppe county; inherit regenerated capital v2."
     },
     "c_em_khartereg": {
@@ -30762,11 +30678,11 @@
     },
     "c_em_kherulendada": {
       "county_key": "c_em_kherulendada",
-      "name": "Tatarburch",
-      "c_tarr_direct": "Tatarchote",
-      "c_tarr_hist": "Tatarburch",
-      "c_ipa": "[ˈta.tar.bʊrx]",
-      "c_adj": "Tatarburchisch",
+      "name": "Ononburch",
+      "c_tarr_direct": "Onon",
+      "c_tarr_hist": "Ononburch",
+      "c_ipa": "[ˈɔ.nɔn.bʊrx]",
+      "c_adj": "Ononburchisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_em_kherulendada",
@@ -30793,11 +30709,11 @@
     },
     "c_em_zhen": {
       "county_key": "c_em_zhen",
-      "name": "Chünnüburch",
-      "c_tarr_direct": "Chünnüdschou",
-      "c_tarr_hist": "Chünnüburch",
-      "c_ipa": "[ˈxyː.nyː.bʊrx]",
-      "c_adj": "Chünnüburcher",
+      "name": "Chölönsê",
+      "c_tarr_direct": "Chölön",
+      "c_tarr_hist": "Chölönsê",
+      "c_ipa": "[xøː.løːn.ˈseː]",
+      "c_adj": "Chölönsêer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_em_zhen",
@@ -30824,11 +30740,11 @@
     },
     "c_eman_amgun": {
       "county_key": "c_eman_amgun",
-      "name": "Negidaltzyhat",
-      "c_tarr_direct": "Negidaltzyhat",
-      "c_tarr_hist": "Negidaltzyhat",
-      "c_ipa": "[nɛ.ɣɪ.dal.tsɪ.ˈhat]",
-      "c_adj": "Negidaltzyhater",
+      "name": "Elkanhat",
+      "c_tarr_direct": "Elkanhat",
+      "c_tarr_hist": "Elkanhat",
+      "c_ipa": "[ɛl.kan.ˈhat]",
+      "c_adj": "Elkanhater",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_eman_amgun",
@@ -31351,11 +31267,11 @@
     },
     "c_eman_urmi": {
       "county_key": "c_eman_urmi",
-      "name": "Tunguskastat",
-      "c_tarr_direct": "Nanaihat",
-      "c_tarr_hist": "Tunguskastat",
-      "c_ipa": "[ˈtʊ.ŋʊs.kas.tat]",
-      "c_adj": "Tunguskastater",
+      "name": "Nanaiburch",
+      "c_tarr_direct": "Nanai",
+      "c_tarr_hist": "Nanaiburch",
+      "c_ipa": "[ˈna.naɪ.bʊrx]",
+      "c_adj": "Nanaiburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_eman_urmi",
@@ -31377,11 +31293,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Nanaiberch",
-        "collided_with": "c_eman_choripi",
-        "method": "step1_sub_barony:b_fic_eman_kirga"
-      },
+      "disambiguation_applied": null,
       "rationale": "Prefix-stripped alias of capital b_fic_eman_urmi."
     },
     "c_eman_vanda": {
@@ -35641,11 +35553,11 @@
     },
     "c_gidaya": {
       "county_key": "c_gidaya",
-      "name": "Sûmâlburch",
-      "c_tarr_direct": "Kalat al-Sûmâl",
-      "c_tarr_hist": "Sûmâlburch",
-      "c_ipa": "[ˈsuː.maːl.bʊrx]",
-      "c_adj": "Sûmâlburcher",
+      "name": "Fâfanburch",
+      "c_tarr_direct": "Kalat Fâfan",
+      "c_tarr_hist": "Fâfanburch",
+      "c_ipa": "[ˈfaː.fan.bʊrx]",
+      "c_adj": "Fâfanburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_gidaya",
@@ -35951,11 +35863,11 @@
     },
     "c_gnezdovo": {
       "county_key": "c_gnezdovo",
-      "name": "Kriwitschiwerc",
-      "c_tarr_direct": "Kriwitschiostroch",
-      "c_tarr_hist": "Kriwitschiwerc",
-      "c_ipa": "[ˈkrɪ.wɪ.tʃɪ.wɛrk]",
-      "c_adj": "Kriwitschiwercer",
+      "name": "Kriwitz",
+      "c_tarr_direct": "Kriwitz",
+      "c_tarr_hist": "Kriwitz",
+      "c_ipa": "[ˈkrɪ.wɪts]",
+      "c_adj": "Kriwitzer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_gnezdovo",
@@ -35982,11 +35894,11 @@
     },
     "c_gnieznienska": {
       "county_key": "c_gnieznienska",
-      "name": "Wartheveste",
-      "c_tarr_direct": "Polaniegrôt",
-      "c_tarr_hist": "Wartheveste",
-      "c_ipa": "[wart.hɛ.ˈvɛs.tə]",
-      "c_adj": "Warthevester",
+      "name": "Welnaburch",
+      "c_tarr_direct": "Welnagrôt",
+      "c_tarr_hist": "Welnaburch",
+      "c_ipa": "[ˈwɛl.na.bʊrx]",
+      "c_adj": "Welnaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_gnieznienska",
@@ -36008,11 +35920,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Polanieburch",
-        "collided_with": "c_sieradzka",
-        "method": "step1_sub_barony:b_konin"
-      },
+      "disambiguation_applied": null,
       "rationale": "Polish ziemia adjective of capital b_gniezno."
     },
     "c_goalpara": {
@@ -36048,11 +35956,11 @@
     },
     "c_gobi_abakhai": {
       "county_key": "c_gobi_abakhai",
-      "name": "Castel-Costantîn",
-      "c_tarr_direct": "Castel-Constantine",
-      "c_tarr_hist": "Castel-Costantîn",
-      "c_ipa": "[kas.ˈtɛl kɔs.tan.ˈtiːn]",
-      "c_adj": "Castel-Costantînsch",
+      "name": "Costantînstein",
+      "c_tarr_direct": "Constantinestein",
+      "c_tarr_hist": "Costantînstein",
+      "c_ipa": "[kɔs.tan.tiːn.ˈstɛɪn]",
+      "c_adj": "Costantînsteinisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_gobi_abakhai",
@@ -36079,11 +35987,11 @@
     },
     "c_gobi_abga": {
       "county_key": "c_gobi_abga",
-      "name": "Benedictburch",
-      "c_tarr_direct": "Benedictburtsch",
-      "c_tarr_hist": "Benedictburch",
-      "c_ipa": "[ˈbɛ.nɛ.dɪkt.bʊrx]",
-      "c_adj": "Benedictburchisch",
+      "name": "Benedictstein",
+      "c_tarr_direct": "Benedictztein",
+      "c_tarr_hist": "Benedictstein",
+      "c_ipa": "[bɛ.nɛ.dɪkts.ˈtɛɪn]",
+      "c_adj": "Benedictsteinisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_gobi_abga",
@@ -36110,12 +36018,12 @@
     },
     "c_gobi_dorngovi": {
       "county_key": "c_gobi_dorngovi",
-      "name": "Schâtuôbao",
-      "c_tarr_direct": "Schâtuôbao",
-      "c_tarr_hist": "Schâtuôbao",
-      "c_ipa": "[ˈʃaː.tʊ.oː.ba.ɔ]",
-      "c_adj": "Schâtuôbaosch",
-      "c_hanzi": "沙陀",
+      "name": "Yînschânbao",
+      "c_tarr_direct": "Yînschânbao",
+      "c_tarr_hist": "Yînschânbao",
+      "c_ipa": "[ˈjiːn.ʃaːn.ba.ɔ]",
+      "c_adj": "Yînschânbaosch",
+      "c_hanzi": "陰山",
       "hierarchy": {
         "county": "c_gobi_dorngovi",
         "duchy": "d_gobi_shatuoguo",
@@ -36234,11 +36142,11 @@
     },
     "c_gobi_sonkhot": {
       "county_key": "c_gobi_sonkhot",
-      "name": "Castel-Pêter",
-      "c_tarr_direct": "Castel-Peter",
-      "c_tarr_hist": "Castel-Pêter",
-      "c_ipa": "[kas.ˈtɛl ˈpeː.tər]",
-      "c_adj": "Castel-Pêterisch",
+      "name": "Pêterstein",
+      "c_tarr_direct": "Peterstein",
+      "c_tarr_hist": "Pêterstein",
+      "c_ipa": "[peː.tɛr.ˈstɛɪn]",
+      "c_adj": "Pêtersteinisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_gobi_sonkhot",
@@ -36796,11 +36704,11 @@
     },
     "c_gonja": {
       "county_key": "c_gonja",
-      "name": "Birni Guan",
-      "c_tarr_direct": "Birni Guan",
-      "c_tarr_hist": "Birni Guan",
-      "c_ipa": "[ˈbɪr.nɪ ɡʊ.ˈan]",
-      "c_adj": "Birni Guanisch",
+      "name": "Birni Swartz-Volta",
+      "c_tarr_direct": "Birni Swartz-Volta",
+      "c_tarr_hist": "Birni Swartz-Volta",
+      "c_ipa": "[ˈbɪr.nɪ swarts ˈvɔl.ta]",
+      "c_adj": "Birni Swartz-Voltasch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_gonja",
@@ -36858,11 +36766,11 @@
     },
     "c_gorlitz": {
       "county_key": "c_gorlitz",
-      "name": "Militschaneburch",
-      "c_tarr_direct": "Militschanewâr",
-      "c_tarr_hist": "Militschaneburch",
-      "c_ipa": "[ˈmɪ.lɪ.tʃa.nɛ.bʊrx]",
-      "c_adj": "Militschaneburcher",
+      "name": "Milzenburch",
+      "c_tarr_direct": "Milzenwâr",
+      "c_tarr_hist": "Milzenburch",
+      "c_ipa": "[ˈmɪl.tsɛn.bʊrx]",
+      "c_adj": "Milzenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_gorlitz",
@@ -37106,11 +37014,11 @@
     },
     "c_grebo": {
       "county_key": "c_grebo",
-      "name": "Birni Klao",
-      "c_tarr_direct": "Birni Klao",
-      "c_tarr_hist": "Birni Klao",
-      "c_ipa": "[ˈbɪr.nɪ ˈkla.ɔ]",
-      "c_adj": "Birni Klaoer",
+      "name": "Birni Sinoe",
+      "c_tarr_direct": "Birni Sinoe",
+      "c_tarr_hist": "Birni Sinoe",
+      "c_ipa": "[ˈbɪr.nɪ sɪ.ˈnɔ.ɛ]",
+      "c_adj": "Birni Sinoer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_grebo",
@@ -37571,11 +37479,11 @@
     },
     "c_guidimaka": {
       "county_key": "c_guidimaka",
-      "name": "Marakaburch",
-      "c_tarr_direct": "Agadir Maraka",
-      "c_tarr_hist": "Marakaburch",
-      "c_ipa": "[ˈma.ra.ka.bʊrx]",
-      "c_adj": "Marakaburcher",
+      "name": "Tagantklûse",
+      "c_tarr_direct": "Tizi Tagant",
+      "c_tarr_hist": "Tagantklûse",
+      "c_ipa": "[ta.ɣant.ˈkluː.zə]",
+      "c_adj": "Tagantklûser",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_guidimaka",
@@ -38137,11 +38045,11 @@
     },
     "c_guwari": {
       "county_key": "c_guwari",
-      "name": "Lavunmarct",
-      "c_tarr_direct": "Kalat Tapa",
-      "c_tarr_hist": "Lavunmarct",
-      "c_ipa": "[ˈla.vʊn.markt]",
-      "c_adj": "Lavunmarcter",
+      "name": "Dschosburch",
+      "c_tarr_direct": "Kalat Dschos",
+      "c_tarr_hist": "Dschosburch",
+      "c_ipa": "[ˈdʒɔs.bʊrx]",
+      "c_adj": "Dschosburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_guwari",
@@ -38163,11 +38071,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Tapaburch",
-        "collided_with": "c_kyadya",
-        "method": "step1_sub_barony:b_minna"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_guwari."
     },
     "c_guzgan": {
@@ -39133,11 +39037,11 @@
     },
     "c_halych": {
       "county_key": "c_halych",
-      "name": "Pyrêtkirkja",
-      "c_tarr_direct": "Emelrichstein",
-      "c_tarr_hist": "Pyrêtkirkja",
-      "c_ipa": "[ˈpɪ.reːt.kɪrk.ja]",
-      "c_adj": "Pyrêtkirkjaer",
+      "name": "Wîz-Croatschburch",
+      "c_tarr_direct": "Wîz-Croatsch",
+      "c_tarr_hist": "Wîz-Croatschburch",
+      "c_ipa": "[wiːts ˈkrɔ.atʃ.bʊrx]",
+      "c_adj": "Wîz-Croatschburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_halych",
@@ -39159,11 +39063,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": true,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Emelrîchsstein",
-        "collided_with": "c_lviv",
-        "method": "step1_sub_barony:b_kolomyia"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_halych."
     },
     "c_hama": {
@@ -41470,11 +41370,11 @@
     },
     "c_hradec": {
       "county_key": "c_hradec",
-      "name": "Benedictstat",
-      "c_tarr_direct": "Tschechenwart",
-      "c_tarr_hist": "Benedictstat",
-      "c_ipa": "[ˈbɛ.nɛ.dɪkts.tat]",
-      "c_adj": "Benedictstater",
+      "name": "Elbewart",
+      "c_tarr_direct": "Elbewart",
+      "c_tarr_hist": "Elbewart",
+      "c_ipa": "[ˈɛl.bɛ.wart]",
+      "c_adj": "Elbewarter",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_hradec",
@@ -41496,20 +41396,16 @@
       "is_imperial_frontier_county": true,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Tschechenwart",
-        "collided_with": "c_praha",
-        "method": "step1_sub_barony:b_dvur-chvojno"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_hradec."
     },
     "c_hradyzk": {
       "county_key": "c_hradyzk",
-      "name": "Severians",
-      "c_tarr_direct": "Poljaneosch",
-      "c_tarr_hist": "Severians",
-      "c_ipa": "[ˈsɛ.vɛ.rɪ.ans]",
-      "c_adj": "Severianser",
+      "name": "Deneprburch",
+      "c_tarr_direct": "Deneprosch",
+      "c_tarr_hist": "Deneprburch",
+      "c_ipa": "[ˈdɛ.nɛpr.bʊrx]",
+      "c_adj": "Deneprburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_hradyzk",
@@ -41531,11 +41427,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Poljaneburch",
-        "collided_with": "c_pereyaslavl",
-        "method": "step2_areal_pool:tribe:Severians"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_hradyzk."
     },
     "c_hsenwi": {
@@ -42439,11 +42331,11 @@
     },
     "c_ife": {
       "county_key": "c_ife",
-      "name": "Yorubâburch",
-      "c_tarr_direct": "Birni Yorubâ",
-      "c_tarr_hist": "Yorubâburch",
-      "c_ipa": "[ˈjɔ.rʊ.baː.bʊrx]",
-      "c_adj": "Yorubâburcher",
+      "name": "Osunburch",
+      "c_tarr_direct": "Birni Odôsun",
+      "c_tarr_hist": "Osunburch",
+      "c_ipa": "[ˈɔ.zʊn.bʊrx]",
+      "c_adj": "Osunburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_ife",
@@ -42501,11 +42393,11 @@
     },
     "c_ifonyin": {
       "county_key": "c_ifonyin",
-      "name": "Yorubâveste",
-      "c_tarr_direct": "Tata Yorubâ",
-      "c_tarr_hist": "Yorubâveste",
-      "c_ipa": "[jɔ.rʊ.baː.ˈvɛs.tə]",
-      "c_adj": "Yorubâvester",
+      "name": "Yewaveste",
+      "c_tarr_direct": "Tata Yewa",
+      "c_tarr_hist": "Yewaveste",
+      "c_ipa": "[jɛ.wa.ˈvɛs.tə]",
+      "c_adj": "Yewavester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_ifonyin",
@@ -42718,11 +42610,11 @@
     },
     "c_ijebu": {
       "county_key": "c_ijebu",
-      "name": "Ogûnhâven",
-      "c_tarr_direct": "Tata Yorubâ",
-      "c_tarr_hist": "Ogûnhâven",
-      "c_ipa": "[ˈɔ.ɣuːn.haː.vən]",
-      "c_adj": "Ogûnhâvener",
+      "name": "Osunveste",
+      "c_tarr_direct": "Tata Odôsun",
+      "c_tarr_hist": "Osunveste",
+      "c_ipa": "[ɔ.zʊn.ˈvɛs.tə]",
+      "c_adj": "Osunvester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_ijebu",
@@ -42744,11 +42636,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Yorubâveste",
-        "collided_with": "c_ifonyin",
-        "method": "step1_sub_barony:b_ikorodu"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_ijebu."
     },
     "c_ikh_bogd": {
@@ -42877,11 +42765,11 @@
     },
     "c_ilesa": {
       "county_key": "c_ilesa",
-      "name": "Bariba",
-      "c_tarr_direct": "Hisn Bariba",
-      "c_tarr_hist": "Bariba",
-      "c_ipa": "[ˈba.rɪ.ba]",
-      "c_adj": "Baribaer",
+      "name": "Okparaveste",
+      "c_tarr_direct": "Hisn Okpara",
+      "c_tarr_hist": "Okparaveste",
+      "c_ipa": "[ɔk.pa.ra.ˈvɛs.tə]",
+      "c_adj": "Okparavester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_ilesa",
@@ -42903,11 +42791,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Baribaveste",
-        "collided_with": "c_ilo",
-        "method": "step2_areal_pool:tribe:Bariba"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_ilesa."
     },
     "c_ilga": {
@@ -42974,11 +42858,11 @@
     },
     "c_ilo": {
       "county_key": "c_ilo",
-      "name": "Baribaveste",
-      "c_tarr_direct": "Hisn Bariba",
-      "c_tarr_hist": "Baribaveste",
-      "c_ipa": "[ba.rɪ.ba.ˈvɛs.tə]",
-      "c_adj": "Baribavester",
+      "name": "Kwaraburch",
+      "c_tarr_direct": "Kwara",
+      "c_tarr_hist": "Kwaraburch",
+      "c_ipa": "[ˈkwa.ra.bʊrx]",
+      "c_adj": "Kwaraburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_ilo",
@@ -43005,11 +42889,11 @@
     },
     "c_ilorin": {
       "county_key": "c_ilorin",
-      "name": "Yorubâburch",
-      "c_tarr_direct": "Birni Yorubâ",
-      "c_tarr_hist": "Yorubâburch",
-      "c_ipa": "[ˈjɔ.rʊ.baː.bʊrx]",
-      "c_adj": "Yorubâburcher",
+      "name": "Erinleveste",
+      "c_tarr_direct": "Birni Erinle",
+      "c_tarr_hist": "Erinleveste",
+      "c_ipa": "[ɛ.rɪn.lɛ.ˈvɛs.tə]",
+      "c_adj": "Erinlevester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_ilorin",
@@ -43377,12 +43261,12 @@
     },
     "c_ioci": {
       "county_key": "c_ioci",
-      "name": "Ezoberch",
-      "c_tarr_direct": "Ezohat",
-      "c_tarr_hist": "Ezoberch",
-      "c_ipa": "[ˈɛ.tsɔ.bɛrx]",
-      "c_adj": "Ezobercher",
-      "c_hanzi": "蝦夷",
+      "name": "Schâphôfberch",
+      "c_tarr_direct": "Jôteizanhat",
+      "c_tarr_hist": "Schâphôfberch",
+      "c_ipa": "[ˈʃaːp.hoːf.bɛrx]",
+      "c_adj": "Schâphôfbercher",
+      "c_hanzi": "羊蹄山",
       "hierarchy": {
         "county": "c_ioci",
         "duchy": "d_sum",
@@ -43966,11 +43850,11 @@
     },
     "c_itanagar": {
       "county_key": "c_itanagar",
-      "name": "Lhopaklûse",
-      "c_tarr_direct": "Lhopala",
-      "c_tarr_hist": "Lhopaklûse",
-      "c_ipa": "[lhɔ.pa.ˈkluː.zə]",
-      "c_adj": "Lhopaklûser",
+      "name": "Lhoburch",
+      "c_tarr_direct": "Lho",
+      "c_tarr_hist": "Lhoburch",
+      "c_ipa": "[ˈlhɔ.bʊrx]",
+      "c_adj": "Lhoburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_itanagar",
@@ -44586,11 +44470,11 @@
     },
     "c_jambalar": {
       "county_key": "c_jambalar",
-      "name": "Kyptschakyburch",
-      "c_tarr_direct": "Kyptschakykerman",
-      "c_tarr_hist": "Kyptschakyburch",
-      "c_ipa": "[ˈkɪp.tʃa.kɪ.bʊrx]",
-      "c_adj": "Kyptschakyburcher",
+      "name": "Kyptschakenburch",
+      "c_tarr_direct": "Kyptschakkerman",
+      "c_tarr_hist": "Kyptschakenburch",
+      "c_ipa": "[ˈkɪp.tʃa.kən.bʊrx]",
+      "c_adj": "Kyptschakenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_jambalar",
@@ -44834,11 +44718,11 @@
     },
     "c_jasky_kart": {
       "county_key": "c_jasky_kart",
-      "name": "Kîptschakburch",
-      "c_tarr_direct": "Kîptschakkerman",
-      "c_tarr_hist": "Kîptschakburch",
-      "c_ipa": "[ˈkiːp.tʃak.bʊrx]",
-      "c_adj": "Kîptschakburcher",
+      "name": "Karkaralîstein",
+      "c_tarr_direct": "Karkaralîkaya",
+      "c_tarr_hist": "Karkaralîstein",
+      "c_ipa": "[kar.ka.ra.liːs.ˈtɛɪn]",
+      "c_adj": "Karkaralîsteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_jasky_kart",
@@ -45051,11 +44935,11 @@
     },
     "c_jersika": {
       "county_key": "c_jersika",
-      "name": "Lettenör",
-      "c_tarr_direct": "Lettenör",
-      "c_tarr_hist": "Lettenör",
-      "c_ipa": "[ˈlɛ.tɛ.nøːr]",
-      "c_adj": "Lettenörer",
+      "name": "Dünaör",
+      "c_tarr_direct": "Dünaör",
+      "c_tarr_hist": "Dünaör",
+      "c_ipa": "[ˈdyː.na.øːr]",
+      "c_adj": "Dünaörer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_jersika",
@@ -46043,11 +45927,11 @@
     },
     "c_jiren_suat": {
       "county_key": "c_jiren_suat",
-      "name": "Kîptschakburch",
-      "c_tarr_direct": "Kîptschakkale",
-      "c_tarr_hist": "Kîptschakburch",
-      "c_ipa": "[ˈkiːp.tʃak.bʊrx]",
-      "c_adj": "Kîptschakburcher",
+      "name": "Nuraburch",
+      "c_tarr_direct": "Nurakale",
+      "c_tarr_hist": "Nuraburch",
+      "c_ipa": "[ˈnʊ.ra.bʊrx]",
+      "c_adj": "Nuraburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_jiren_suat",
@@ -46632,11 +46516,11 @@
     },
     "c_juterbog": {
       "county_key": "c_juterbog",
-      "name": "Serbywart",
-      "c_tarr_direct": "Serbystrôscha",
-      "c_tarr_hist": "Serbywart",
-      "c_ipa": "[ˈsɛr.bɪ.wart]",
-      "c_adj": "Serbywarter",
+      "name": "Elbewart",
+      "c_tarr_direct": "Elbestrôza",
+      "c_tarr_hist": "Elbewart",
+      "c_ipa": "[ˈɛl.bɛ.wart]",
+      "c_adj": "Elbewarter",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_juterbog",
@@ -48845,11 +48729,11 @@
     },
     "c_karachev": {
       "county_key": "c_karachev",
-      "name": "Wentitjiburch",
-      "c_tarr_direct": "Wentitjigrot",
-      "c_tarr_hist": "Wentitjiburch",
-      "c_ipa": "[ˈwɛn.tɪt.jɪ.bʊrx]",
-      "c_adj": "Wentitjiburcher",
+      "name": "Wyatitz",
+      "c_tarr_direct": "Wyatitz",
+      "c_tarr_hist": "Wyatitz",
+      "c_ipa": "[ˈwja.tɪts]",
+      "c_adj": "Wyatitzer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_karachev",
@@ -48938,11 +48822,11 @@
     },
     "c_karamay": {
       "county_key": "c_karamay",
-      "name": "Üysinburch",
-      "c_tarr_direct": "Üysinkale",
-      "c_tarr_hist": "Üysinburch",
-      "c_ipa": "[ˈyː.ɪ.zɪn.bʊrx]",
-      "c_adj": "Üysinburcher",
+      "name": "Wûsûnburch",
+      "c_tarr_direct": "Wûsûnkale",
+      "c_tarr_hist": "Wûsûnburch",
+      "c_ipa": "[ˈwuː.zuːn.bʊrx]",
+      "c_adj": "Wûsûnburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_karamay",
@@ -49124,11 +49008,11 @@
     },
     "c_karauda": {
       "county_key": "c_karauda",
-      "name": "Kîrkîzburch",
-      "c_tarr_direct": "Kîrkîzbalgas",
-      "c_tarr_hist": "Kîrkîzburch",
-      "c_ipa": "[ˈkiːr.kiːts.bʊrx]",
-      "c_adj": "Kîrkîzburcher",
+      "name": "Chüteyburch",
+      "c_tarr_direct": "Chüteybalgas",
+      "c_tarr_hist": "Chüteyburch",
+      "c_ipa": "[ˈxyː.tɛɪ.bʊrx]",
+      "c_adj": "Chüteyburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_karauda",
@@ -49434,11 +49318,11 @@
     },
     "c_kartauzh": {
       "county_key": "c_kartauzh",
-      "name": "Irtyschhêl",
+      "name": "Mânschtschiburch",
       "c_tarr_direct": "Mânschtschikar",
-      "c_tarr_hist": "Irtyschhêl",
-      "c_ipa": "[ɪr.tɪʃ.ˈheːl]",
-      "c_adj": "Irtyschhêler",
+      "c_tarr_hist": "Mânschtschiburch",
+      "c_ipa": "[ˈmaːnʃ.tʃɪ.bʊrx]",
+      "c_adj": "Mânschtschiburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kartauzh",
@@ -49460,11 +49344,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Mânschtschiburch",
-        "collided_with": "c_kharam-vosh",
-        "method": "step1_sub_barony:b_kandiskaya"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_kartauzh."
     },
     "c_kartli": {
@@ -49748,11 +49628,11 @@
     },
     "c_kassala": {
       "county_key": "c_kassala",
-      "name": "Budschâburch",
-      "c_tarr_direct": "Ketema al-Budschâ",
-      "c_tarr_hist": "Budschâburch",
-      "c_ipa": "[ˈbʊ.dʒaː.bʊrx]",
-      "c_adj": "Budschâburcher",
+      "name": "Tâkâstein",
+      "c_tarr_direct": "Amba al-Tâkâ",
+      "c_tarr_hist": "Tâkâstein",
+      "c_ipa": "[taː.kaːs.ˈtɛɪn]",
+      "c_adj": "Tâkâsteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kassala",
@@ -50182,11 +50062,11 @@
     },
     "c_kazanskaya": {
       "county_key": "c_kazanskaya",
-      "name": "Kyptschakiburch",
-      "c_tarr_direct": "Kyptschakikermen",
-      "c_tarr_hist": "Kyptschakiburch",
-      "c_ipa": "[ˈkɪp.tʃa.kɪ.bʊrx]",
-      "c_adj": "Kyptschakiburcher",
+      "name": "Jergeniburch",
+      "c_tarr_direct": "Jergenikermen",
+      "c_tarr_hist": "Jergeniburch",
+      "c_ipa": "[ˈjɛr.ɡɛ.nɪ.bʊrx]",
+      "c_adj": "Jergeniburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kazanskaya",
@@ -50213,11 +50093,11 @@
     },
     "c_kazanskoye": {
       "county_key": "c_kazanskoye",
-      "name": "Sabirs",
-      "c_tarr_direct": "Kyptschakikar",
-      "c_tarr_hist": "Sabirs",
-      "c_ipa": "[ˈsa.bɪrs]",
-      "c_adj": "Sabirser",
+      "name": "Sorburch",
+      "c_tarr_direct": "Sorkar",
+      "c_tarr_hist": "Sorburch",
+      "c_ipa": "[ˈsɔr.bʊrx]",
+      "c_adj": "Sorburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kazanskoye",
@@ -50239,11 +50119,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Kyptschakiburch",
-        "collided_with": "c_petropavolsk",
-        "method": "step2_areal_pool:tribe:Sabirs"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_kazanskoye."
     },
     "c_kazusa": {
@@ -50372,11 +50248,11 @@
     },
     "c_keffi": {
       "county_key": "c_keffi",
-      "name": "Yergamveste",
-      "c_tarr_direct": "Hisn Yergam",
-      "c_tarr_hist": "Yergamveste",
-      "c_ipa": "[jɛr.ɡam.ˈvɛs.tə]",
-      "c_adj": "Yergamvester",
+      "name": "Guraraveste",
+      "c_tarr_direct": "Hisn Gurara",
+      "c_tarr_hist": "Guraraveste",
+      "c_ipa": "[ɡʊ.ra.ra.ˈvɛs.tə]",
+      "c_adj": "Guraravester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_keffi",
@@ -50713,11 +50589,11 @@
     },
     "c_kernave": {
       "county_key": "c_kernave",
-      "name": "Lietuwiaiburch",
-      "c_tarr_direct": "Lietuwiaipils",
-      "c_tarr_hist": "Lietuwiaiburch",
-      "c_ipa": "[ˈlɪ.ɛ.tʊ.wɪ.aɪ.bʊrx]",
-      "c_adj": "Lietuwiaiburcher",
+      "name": "Lietuwenburch",
+      "c_tarr_direct": "Lietuwpils",
+      "c_tarr_hist": "Lietuwenburch",
+      "c_ipa": "[ˈlɪ.ɛ.tʊ.wən.bʊrx]",
+      "c_adj": "Lietuwenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kernave",
@@ -50806,11 +50682,11 @@
     },
     "c_kevrola": {
       "county_key": "c_kevrola",
-      "name": "Castel-Bjarmar",
-      "c_tarr_direct": "Castel-Bjarmar",
-      "c_tarr_hist": "Castel-Bjarmar",
-      "c_ipa": "[kas.ˈtɛl ˈbjar.mar]",
-      "c_adj": "Castel-Bjarmarer",
+      "name": "Castel-Bjarm",
+      "c_tarr_direct": "Castel-Bjarm",
+      "c_tarr_hist": "Castel-Bjarm",
+      "c_ipa": "[kas.ˈtɛl bjarm]",
+      "c_adj": "Castel-Bjarmer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kevrola",
@@ -51023,11 +50899,11 @@
     },
     "c_kharam-vosh": {
       "county_key": "c_kharam-vosh",
-      "name": "Mânschtschiburch",
-      "c_tarr_direct": "Mânschtschiosch",
-      "c_tarr_hist": "Mânschtschiburch",
-      "c_ipa": "[ˈmaːnʃ.tʃɪ.bʊrx]",
-      "c_adj": "Mânschtschiburcher",
+      "name": "Chondaburch",
+      "c_tarr_direct": "Chondaosch",
+      "c_tarr_hist": "Chondaburch",
+      "c_ipa": "[ˈxɔn.da.bʊrx]",
+      "c_adj": "Chondaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kharam-vosh",
@@ -51426,11 +51302,11 @@
     },
     "c_kholmogory": {
       "county_key": "c_kholmogory",
-      "name": "Bjarmiansburch",
-      "c_tarr_direct": "Bjarmiansburch",
-      "c_tarr_hist": "Bjarmiansburch",
-      "c_ipa": "[ˈbjar.mɪ.ans.bʊrx]",
-      "c_adj": "Bjarmiansburcher",
+      "name": "Nort-Dvinaburch",
+      "c_tarr_direct": "Nort-Dvinaburch",
+      "c_tarr_hist": "Nort-Dvinaburch",
+      "c_ipa": "[nɔrt ˈdvɪ.na.bʊrx]",
+      "c_adj": "Nort-Dvinaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kholmogory",
@@ -51984,11 +51860,11 @@
     },
     "c_kintus": {
       "county_key": "c_kintus",
-      "name": "Sâmitstein",
-      "c_tarr_direct": "Sâmitbâkti",
-      "c_tarr_hist": "Sâmitstein",
-      "c_ipa": "[saː.mɪts.ˈtɛɪn]",
-      "c_adj": "Sâmitsteiner",
+      "name": "Finnstein",
+      "c_tarr_direct": "Finnbâkti",
+      "c_tarr_hist": "Finnstein",
+      "c_ipa": "[fɪn.ˈstɛɪn]",
+      "c_adj": "Finnsteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kintus",
@@ -52325,11 +52201,11 @@
     },
     "c_kittila": {
       "county_key": "c_kittila",
-      "name": "Kemisamerburch",
-      "c_tarr_direct": "Kemisamerborch",
-      "c_tarr_hist": "Kemisamerburch",
-      "c_ipa": "[ˈkɛ.mɪ.za.mɛr.bʊrx]",
-      "c_adj": "Kemisamerburcher",
+      "name": "Ylläsberch",
+      "c_tarr_direct": "Ylläsfell",
+      "c_tarr_hist": "Ylläsberch",
+      "c_ipa": "[ˈɪl.lɛs.bɛrx]",
+      "c_adj": "Ylläsbercher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kittila",
@@ -52759,11 +52635,11 @@
     },
     "c_kokenois": {
       "county_key": "c_kokenois",
-      "name": "Latgaliaipilis",
-      "c_tarr_direct": "Latgaliaipilis",
-      "c_tarr_hist": "Latgaliaipilis",
-      "c_ipa": "[ˈlat.ɡa.lɪ.aɪ.pɪ.lɪs]",
-      "c_adj": "Latgaliaipiliser",
+      "name": "Latgalpilis",
+      "c_tarr_direct": "Latgalpilis",
+      "c_tarr_hist": "Latgalpilis",
+      "c_ipa": "[ˈlat.ɡal.pɪ.lɪs]",
+      "c_adj": "Latgalpiliser",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kokenois",
@@ -52852,11 +52728,11 @@
     },
     "c_koksemey": {
       "county_key": "c_koksemey",
-      "name": "Karlukburch",
-      "c_tarr_direct": "Karlukkerman",
-      "c_tarr_hist": "Karlukburch",
-      "c_ipa": "[ˈkar.lʊk.bʊrx]",
-      "c_adj": "Karlukburchisch",
+      "name": "Zaysanburch",
+      "c_tarr_direct": "Zaysankerman",
+      "c_tarr_hist": "Zaysanburch",
+      "c_ipa": "[ˈtsaɪ.zan.bʊrx]",
+      "c_adj": "Zaysanburchisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_koksemey",
@@ -52949,11 +52825,11 @@
     },
     "c_kolobrzeg": {
       "county_key": "c_kolobrzeg",
-      "name": "Pomorjaneburch",
-      "c_tarr_direct": "Pomorjanewâr",
-      "c_tarr_hist": "Pomorjaneburch",
-      "c_ipa": "[ˈpɔ.mɔr.ja.nɛ.bʊrx]",
-      "c_adj": "Pomorjaneburcher",
+      "name": "Stettinerburch",
+      "c_tarr_direct": "Stettinerwâr",
+      "c_tarr_hist": "Stettinerburch",
+      "c_ipa": "[ˈstɛ.tɪ.nɛr.bʊrx]",
+      "c_adj": "Stettinerburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kolobrzeg",
@@ -53015,11 +52891,11 @@
     },
     "c_kolyn": {
       "county_key": "c_kolyn",
-      "name": "Udmurtdschosburch",
-      "c_tarr_direct": "Udmurtdschososch",
-      "c_tarr_hist": "Udmurtdschosburch",
-      "c_ipa": "[ˈʊd.mʊrt.dʒɔs.bʊrx]",
-      "c_adj": "Udmurtdschosburcher",
+      "name": "Udmurtburch",
+      "c_tarr_direct": "Udmurtosch",
+      "c_tarr_hist": "Udmurtburch",
+      "c_ipa": "[ˈʊd.mʊrt.bʊrx]",
+      "c_adj": "Udmurtburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kolyn",
@@ -53108,11 +52984,11 @@
     },
     "c_konda_ob": {
       "county_key": "c_konda_ob",
-      "name": "Sâvîrîveste",
-      "c_tarr_direct": "Sâvîrîfeste",
-      "c_tarr_hist": "Sâvîrîveste",
-      "c_ipa": "[saː.viː.riː.ˈvɛs.tə]",
-      "c_adj": "Sâvîrîvester",
+      "name": "Obveste",
+      "c_tarr_direct": "Obfeste",
+      "c_tarr_hist": "Obveste",
+      "c_ipa": "[ɔb.ˈvɛs.tə]",
+      "c_adj": "Obvester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_konda_ob",
@@ -53418,11 +53294,11 @@
     },
     "c_kopathal": {
       "county_key": "c_kopathal",
-      "name": "Karlukburch",
-      "c_tarr_direct": "Karlukkerman",
-      "c_tarr_hist": "Karlukburch",
-      "c_ipa": "[ˈkar.lʊk.bʊrx]",
-      "c_adj": "Karlukburcher",
+      "name": "Schuburch",
+      "c_tarr_direct": "Schukerman",
+      "c_tarr_hist": "Schuburch",
+      "c_ipa": "[ˈʃʊ.bʊrx]",
+      "c_adj": "Schuburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kopathal",
@@ -53604,11 +53480,11 @@
     },
     "c_korosten": {
       "county_key": "c_korosten",
-      "name": "Derewlyanyveste",
-      "c_tarr_direct": "Derewlyanyfeste",
-      "c_tarr_hist": "Derewlyanyveste",
-      "c_ipa": "[dɛ.rɛw.ʎa.nɪ.ˈvɛs.tə]",
-      "c_adj": "Derewlyanyvester",
+      "name": "Derewlenveste",
+      "c_tarr_direct": "Derewlfeste",
+      "c_tarr_hist": "Derewlenveste",
+      "c_ipa": "[dɛ.rɛw.lɛn.ˈvɛs.tə]",
+      "c_adj": "Derewlenvester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_korosten",
@@ -53728,11 +53604,11 @@
     },
     "c_kosh_kurbay": {
       "county_key": "c_kosh_kurbay",
-      "name": "Savromâtêburch",
-      "c_tarr_direct": "Savromâtêkale",
-      "c_tarr_hist": "Savromâtêburch",
-      "c_ipa": "[ˈsa.vrɔ.maː.teː.bʊrx]",
-      "c_adj": "Savromâtêburcher",
+      "name": "Sarmatenburch",
+      "c_tarr_direct": "Sarmatkale",
+      "c_tarr_hist": "Sarmatenburch",
+      "c_ipa": "[ˈsar.ma.tən.bʊrx]",
+      "c_adj": "Sarmatenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kosh_kurbay",
@@ -53759,11 +53635,11 @@
     },
     "c_koshuki": {
       "county_key": "c_koshuki",
-      "name": "Pelym",
-      "c_tarr_direct": "Mânschtschiosch",
-      "c_tarr_hist": "Pelym",
-      "c_ipa": "[ˈpɛ.lɪm]",
-      "c_adj": "Pelymer",
+      "name": "Tâvtburch",
+      "c_tarr_direct": "Tâvtosch",
+      "c_tarr_hist": "Tâvtburch",
+      "c_ipa": "[ˈtaːvt.bʊrx]",
+      "c_adj": "Tâvtburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_koshuki",
@@ -53785,11 +53661,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Mânschtschiburch",
-        "collided_with": "c_tabary",
-        "method": "step2_areal_pool:hydronym:Pelym"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_koshuki."
     },
     "c_kostanay": {
@@ -54074,7 +53946,7 @@
     "c_kozelsk": {
       "county_key": "c_kozelsk",
       "name": "Dschizdraburch",
-      "c_tarr_direct": "Dschizdra",
+      "c_tarr_direct": "Dschizdragrot",
       "c_tarr_hist": "Dschizdraburch",
       "c_ipa": "[ˈdʒɪts.dra.bʊrx]",
       "c_adj": "Dschizdraburcher",
@@ -54104,11 +53976,11 @@
     },
     "c_kozlov": {
       "county_key": "c_kozlov",
-      "name": "Komânwerc",
-      "c_tarr_direct": "Komânvirki",
-      "c_tarr_hist": "Komânwerc",
-      "c_ipa": "[ˈkɔ.maːn.wɛrk]",
-      "c_adj": "Komânwercer",
+      "name": "Mokschawerc",
+      "c_tarr_direct": "Mokschavirki",
+      "c_tarr_hist": "Mokschawerc",
+      "c_ipa": "[ˈmɔk.ʃa.wɛrk]",
+      "c_adj": "Mokschawercer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kozlov",
@@ -54232,11 +54104,11 @@
     },
     "c_krakowska": {
       "county_key": "c_krakowska",
-      "name": "Wisljanewart",
-      "c_tarr_direct": "Wisljaneör",
-      "c_tarr_hist": "Wisljanewart",
-      "c_ipa": "[ˈwɪs.ʎa.nɛ.wart]",
-      "c_adj": "Wisljanewarter",
+      "name": "Wislanenwart",
+      "c_tarr_direct": "Wislanenör",
+      "c_tarr_hist": "Wislanenwart",
+      "c_ipa": "[ˈwɪs.la.nən.wart]",
+      "c_adj": "Wislanenwarter",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_krakowska",
@@ -54329,11 +54201,11 @@
     },
     "c_krasnoyarsk": {
       "county_key": "c_krasnoyarsk",
-      "name": "Kîrkîz",
-      "c_tarr_direct": "Kîrkîz",
-      "c_tarr_hist": "Kîrkîz",
-      "c_ipa": "[kiːr.ˈkiːts]",
-      "c_adj": "Kîrkîzer",
+      "name": "Kem",
+      "c_tarr_direct": "Kem",
+      "c_tarr_hist": "Kem",
+      "c_ipa": "[kɛm]",
+      "c_adj": "Kemer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_krasnoyarsk",
@@ -54422,11 +54294,11 @@
     },
     "c_kropot": {
       "county_key": "c_kropot",
-      "name": "Tölisburch",
-      "c_tarr_direct": "Tölischota",
-      "c_tarr_hist": "Tölisburch",
-      "c_ipa": "[ˈtøː.lɪs.bʊrx]",
-      "c_adj": "Tölisburcher",
+      "name": "Achaburch",
+      "c_tarr_direct": "Achachota",
+      "c_tarr_hist": "Achaburch",
+      "c_ipa": "[ˈa.xa.bʊrx]",
+      "c_adj": "Achaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kropot",
@@ -54484,11 +54356,11 @@
     },
     "c_ku_jeku": {
       "county_key": "c_ku_jeku",
-      "name": "Sêgeburch",
-      "c_tarr_direct": "Batyrkerman",
-      "c_tarr_hist": "Sêgeburch",
-      "c_ipa": "[ˈseː.ɣɛ.bʊrx]",
-      "c_adj": "Sêgeburcher",
+      "name": "Sêgestein",
+      "c_tarr_direct": "Batyrkaya",
+      "c_tarr_hist": "Sêgestein",
+      "c_ipa": "[seː.ɣɛs.ˈtɛɪn]",
+      "c_adj": "Sêgesteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_ku_jeku",
@@ -54949,11 +54821,11 @@
     },
     "c_kumertau": {
       "county_key": "c_kumertau",
-      "name": "Baschkirs",
+      "name": "Landesburch",
       "c_tarr_direct": "Aslankale",
-      "c_tarr_hist": "Baschkirs",
-      "c_ipa": "[ˈbaʃ.kɪrs]",
-      "c_adj": "Baschkirser",
+      "c_tarr_hist": "Landesburch",
+      "c_ipa": "[ˈlan.dɛs.bʊrx]",
+      "c_adj": "Landesburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kumertau",
@@ -54975,11 +54847,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Landesburch",
-        "collided_with": "c_salavat",
-        "method": "step2_areal_pool:tribe:Bashkirs"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_kumertau."
     },
     "c_kumkol": {
@@ -55232,11 +55100,11 @@
     },
     "c_kurgan": {
       "county_key": "c_kurgan",
-      "name": "Kyptschakiburch",
-      "c_tarr_direct": "Kyptschakikar",
-      "c_tarr_hist": "Kyptschakiburch",
-      "c_ipa": "[ˈkɪp.tʃa.kɪ.bʊrx]",
-      "c_adj": "Kyptschakiburcher",
+      "name": "Uyburch",
+      "c_tarr_direct": "Uykar",
+      "c_tarr_hist": "Uyburch",
+      "c_ipa": "[ˈʊ.ɪ.bʊrx]",
+      "c_adj": "Uyburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kurgan",
@@ -55294,11 +55162,11 @@
     },
     "c_kurmaed": {
       "county_key": "c_kurmaed",
-      "name": "Scharphyogspaklûse",
-      "c_tarr_direct": "Scharphyogspala",
-      "c_tarr_hist": "Scharphyogspaklûse",
-      "c_ipa": "[ʃarph.jɔɡ.spa.ˈkluː.zə]",
-      "c_adj": "Scharphyogspaklûser",
+      "name": "Scharphyogsklûse",
+      "c_tarr_direct": "Scharphyogsla",
+      "c_tarr_hist": "Scharphyogsklûse",
+      "c_ipa": "[ʃarph.jɔɡs.ˈkluː.zə]",
+      "c_adj": "Scharphyogsklûser",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kurmaed",
@@ -55356,11 +55224,11 @@
     },
     "c_kursk": {
       "county_key": "c_kursk",
-      "name": "Sewerjanewerc",
-      "c_tarr_direct": "Sewerjaneostroch",
-      "c_tarr_hist": "Sewerjanewerc",
-      "c_ipa": "[ˈsɛ.wɛr.ja.nɛ.wɛrk]",
-      "c_adj": "Sewerjanewercer",
+      "name": "Sewerenwerc",
+      "c_tarr_direct": "Sewerostroch",
+      "c_tarr_hist": "Sewerenwerc",
+      "c_ipa": "[ˈsɛ.wɛ.rən.wɛrk]",
+      "c_adj": "Sewerenwercer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kursk",
@@ -55387,11 +55255,11 @@
     },
     "c_kurtysh": {
       "county_key": "c_kurtysh",
-      "name": "Dâhehhâburch",
-      "c_tarr_direct": "Dâhehhâgirt",
-      "c_tarr_hist": "Dâhehhâburch",
-      "c_ipa": "[ˈdaː.hɛh.haː.bʊrx]",
-      "c_adj": "Dâhehhâburcher",
+      "name": "Dâhehburch",
+      "c_tarr_direct": "Dâhehgirt",
+      "c_tarr_hist": "Dâhehburch",
+      "c_ipa": "[ˈdaː.hɛh.bʊrx]",
+      "c_adj": "Dâhehburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kurtysh",
@@ -55635,11 +55503,11 @@
     },
     "c_kuzeytorg": {
       "county_key": "c_kuzeytorg",
-      "name": "Chazarburch",
-      "c_tarr_direct": "Chazarburch",
-      "c_tarr_hist": "Chazarburch",
-      "c_ipa": "[ˈxa.tsar.bʊrx]",
-      "c_adj": "Chazarburcher",
+      "name": "Ponticcaspianburch",
+      "c_tarr_direct": "Ponticcaspianburch",
+      "c_tarr_hist": "Ponticcaspianburch",
+      "c_ipa": "[ˈpɔn.tɪ.kas.pɪ.an.bʊrx]",
+      "c_adj": "Ponticcaspianburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kuzeytorg",
@@ -55825,11 +55693,11 @@
     },
     "c_kyin": {
       "county_key": "c_kyin",
-      "name": "KuznetzkAlatau",
+      "name": "Kîptschakburch",
       "c_tarr_direct": "Kîptschakkerman",
-      "c_tarr_hist": "KuznetzkAlatau",
-      "c_ipa": "[kʊts.nɛts.ka.la.ˈtɔʊ]",
-      "c_adj": "KuznetzkAlatauer",
+      "c_tarr_hist": "Kîptschakburch",
+      "c_ipa": "[ˈkiːp.tʃak.bʊrx]",
+      "c_adj": "Kîptschakburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_kyin",
@@ -55851,11 +55719,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Kîptschakburch",
-        "collided_with": "c_torema",
-        "method": "step2_areal_pool:oronym:Kuznetsk Alatau"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_kyin."
     },
     "c_kymyl_tey": {
@@ -56077,11 +55941,11 @@
     },
     "c_lachyk-uba": {
       "county_key": "c_lachyk-uba",
-      "name": "Sâvîrîburch",
-      "c_tarr_direct": "Sâvîrîvorch",
-      "c_tarr_hist": "Sâvîrîburch",
-      "c_ipa": "[ˈsaː.viː.riː.bʊrx]",
-      "c_adj": "Sâvîrîburcher",
+      "name": "Suraburch",
+      "c_tarr_direct": "Suraborch",
+      "c_tarr_hist": "Suraburch",
+      "c_ipa": "[ˈsʊ.ra.bʊrx]",
+      "c_adj": "Suraburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_lachyk-uba",
@@ -56139,11 +56003,11 @@
     },
     "c_ladyzyn": {
       "county_key": "c_ladyzyn",
-      "name": "Sarmatyburch",
-      "c_tarr_direct": "Sarmatykermen",
-      "c_tarr_hist": "Sarmatyburch",
-      "c_ipa": "[ˈsar.ma.tɪ.bʊrx]",
-      "c_adj": "Sarmatyburcher",
+      "name": "Sarmatenburch",
+      "c_tarr_direct": "Sarmatkermen",
+      "c_tarr_hist": "Sarmatenburch",
+      "c_ipa": "[ˈsar.ma.tən.bʊrx]",
+      "c_adj": "Sarmatenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_ladyzyn",
@@ -56453,11 +56317,11 @@
     },
     "c_lamu": {
       "county_key": "c_lamu",
-      "name": "Zandschburch",
-      "c_tarr_direct": "Ingome Zantsch",
-      "c_tarr_hist": "Zandschburch",
-      "c_ipa": "[ˈtsandʒ.bʊrx]",
-      "c_adj": "Zandschburcher",
+      "name": "Mandaburch",
+      "c_tarr_direct": "Ingome Manda",
+      "c_tarr_hist": "Mandaburch",
+      "c_ipa": "[ˈman.da.bʊrx]",
+      "c_adj": "Mandaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_lamu",
@@ -56949,11 +56813,11 @@
     },
     "c_leczycka": {
       "county_key": "c_leczycka",
-      "name": "Warthemarct",
-      "c_tarr_direct": "Polaniegrot",
-      "c_tarr_hist": "Warthemarct",
-      "c_ipa": "[ˈwart.hɛ.markt]",
-      "c_adj": "Warthemarcter",
+      "name": "Bezuraburch",
+      "c_tarr_direct": "Bezuragrot",
+      "c_tarr_hist": "Bezuraburch",
+      "c_ipa": "[ˈbɛ.tsʊ.ra.bʊrx]",
+      "c_adj": "Bezuraburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_leczycka",
@@ -56975,17 +56839,13 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Polanieburch",
-        "collided_with": "c_gnieznienska",
-        "method": "step1_sub_barony:b_klodawa"
-      },
+      "disambiguation_applied": null,
       "rationale": "Polish ziemia adjective of post-867 capital b_leczyca."
     },
     "c_legnica": {
       "county_key": "c_legnica",
       "name": "Katschawaburch",
-      "c_tarr_direct": "Katschawa",
+      "c_tarr_direct": "Katschawagrôt",
       "c_tarr_hist": "Katschawaburch",
       "c_ipa": "[ˈka.tʃa.wa.bʊrx]",
       "c_adj": "Katschawaburcher",
@@ -57701,12 +57561,12 @@
     },
     "c_liao_fengzhou": {
       "county_key": "c_liao_fengzhou",
-      "name": "Dingpalz",
-      "c_tarr_direct": "Lutscheng",
-      "c_tarr_hist": "Dingpalz",
-      "c_ipa": "[ˈdɪŋ.palts]",
-      "c_adj": "Dingpalzer",
-      "c_hanzi": "陸",
+      "name": "Daschîngânlingburch",
+      "c_tarr_direct": "Daschîngânling",
+      "c_tarr_hist": "Daschîngânlingburch",
+      "c_ipa": "[ˈda.ʃiː.ŋaːn.lɪŋ.bʊrx]",
+      "c_adj": "Daschîngânlingburcher",
+      "c_hanzi": "大興安嶺",
       "hierarchy": {
         "county": "c_liao_fengzhou",
         "duchy": "d_LIAO_zhongjing",
@@ -57727,11 +57587,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Luburch",
-        "collided_with": "c_LIAO_linhuang",
-        "method": "step1_sub_barony:b_Liao_Yikunzhou"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_Liao_Fengzhou."
     },
     "c_liaoquan": {
@@ -60162,11 +60018,11 @@
     },
     "c_lxj_huanzhou": {
       "county_key": "c_lxj_huanzhou",
-      "name": "Schîburch",
-      "c_tarr_direct": "Schîtscheng",
-      "c_tarr_hist": "Schîburch",
-      "c_ipa": "[ˈʃiː.bʊrx]",
-      "c_adj": "Schîburcher",
+      "name": "Kumoschîburch",
+      "c_tarr_direct": "Kumoschîtscheng",
+      "c_tarr_hist": "Kumoschîburch",
+      "c_ipa": "[ˈkʊ.mɔ.ʃiː.bʊrx]",
+      "c_adj": "Kumoschîburcher",
       "c_hanzi": "奚",
       "hierarchy": {
         "county": "c_lxj_huanzhou",
@@ -60193,12 +60049,12 @@
     },
     "c_lxj_yangchengzhou": {
       "county_key": "c_lxj_yangchengzhou",
-      "name": "Schîwerc",
-      "c_tarr_direct": "Schîdschen",
-      "c_tarr_hist": "Schîwerc",
-      "c_ipa": "[ˈʃiː.wɛrk]",
-      "c_adj": "Schîwercer",
-      "c_hanzi": "奚",
+      "name": "Allergrôzstganc",
+      "c_tarr_direct": "Taihângdschen",
+      "c_tarr_hist": "Allergrôzstganc",
+      "c_ipa": "[ˈal.lɛr.ɡroːtst.ɡaŋk]",
+      "c_adj": "Allergrôzstgancer",
+      "c_hanzi": "太行",
       "hierarchy": {
         "county": "c_lxj_yangchengzhou",
         "duchy": "d_yanyun_yuyi",
@@ -60255,12 +60111,12 @@
     },
     "c_lxj_yuyidong": {
       "county_key": "c_lxj_yuyidong",
-      "name": "Schîtôr",
-      "c_tarr_direct": "Schîguan",
-      "c_tarr_hist": "Schîtôr",
-      "c_ipa": "[ʃiː.ˈtoːr]",
-      "c_adj": "Schîtôrisch",
-      "c_hanzi": "奚",
+      "name": "Swalwenberch",
+      "c_tarr_direct": "Yânschânguan",
+      "c_tarr_hist": "Swalwenberch",
+      "c_ipa": "[ˈswal.wɛn.bɛrx]",
+      "c_adj": "Swalwenberchisch",
+      "c_hanzi": "燕山",
       "hierarchy": {
         "county": "c_lxj_yuyidong",
         "duchy": "d_LIAO_zhongjing",
@@ -60472,11 +60328,11 @@
     },
     "c_lyubim": {
       "county_key": "c_lyubim",
-      "name": "Mêrenwerc",
-      "c_tarr_direct": "Mêrenvirki",
-      "c_tarr_hist": "Mêrenwerc",
-      "c_ipa": "[ˈmeː.rən.wɛrk]",
-      "c_adj": "Mêrenwercer",
+      "name": "Obnorawerc",
+      "c_tarr_direct": "Obnoravirki",
+      "c_tarr_hist": "Obnorawerc",
+      "c_ipa": "[ˈɔb.nɔ.ra.wɛrk]",
+      "c_adj": "Obnorawercer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_lyubim",
@@ -60972,11 +60828,11 @@
     },
     "c_mafaza": {
       "county_key": "c_mafaza",
-      "name": "Asagartija",
-      "c_tarr_direct": "Asagartija",
-      "c_tarr_hist": "Asagartija",
-      "c_ipa": "[ˈa.za.ɣar.tɪ.ja]",
-      "c_adj": "Asagartijasch",
+      "name": "Kawîr",
+      "c_tarr_direct": "Kawîr",
+      "c_tarr_hist": "Kawîr",
+      "c_ipa": "[ka.ˈwiːr]",
+      "c_adj": "Kawîrisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_mafaza",
@@ -61410,11 +61266,11 @@
     },
     "c_makhir": {
       "county_key": "c_makhir",
-      "name": "Sumâlêburch",
-      "c_tarr_direct": "Sumâlê",
-      "c_tarr_hist": "Sumâlêburch",
-      "c_ipa": "[ˈsʊ.maː.leː.bʊrx]",
-      "c_adj": "Sumâlêburcher",
+      "name": "Amba Calmadow",
+      "c_tarr_direct": "Amba Calmadow",
+      "c_tarr_hist": "Amba Calmadow",
+      "c_ipa": "[ˈam.ba ˈkal.ma.dɔw]",
+      "c_adj": "Amba Calmadower",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_makhir",
@@ -61596,11 +61452,11 @@
     },
     "c_malindi": {
       "county_key": "c_malindi",
-      "name": "Hisn Zantsch",
-      "c_tarr_direct": "Hisn Zantsch",
-      "c_tarr_hist": "Hisn Zantsch",
-      "c_ipa": "[hɪsn tsantʃ]",
-      "c_adj": "Hisn Zantscher",
+      "name": "Hisn Sabaki",
+      "c_tarr_direct": "Hisn Sabaki",
+      "c_tarr_hist": "Hisn Sabaki",
+      "c_ipa": "[hɪsn ˈsa.ba.kɪ]",
+      "c_adj": "Hisn Sabakier",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_malindi",
@@ -62317,11 +62173,11 @@
     },
     "c_manturovo": {
       "county_key": "c_manturovo",
-      "name": "Merjaburch",
-      "c_tarr_direct": "Merjaosch",
-      "c_tarr_hist": "Merjaburch",
-      "c_ipa": "[ˈmɛr.ja.bʊrx]",
-      "c_adj": "Merjaburcher",
+      "name": "Mêrenburch",
+      "c_tarr_direct": "Mêrenosch",
+      "c_tarr_hist": "Mêrenburch",
+      "c_ipa": "[ˈmeː.rən.bʊrx]",
+      "c_adj": "Mêrenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_manturovo",
@@ -62697,11 +62553,11 @@
     },
     "c_marmaros": {
       "county_key": "c_marmaros",
-      "name": "Kostobokokör",
-      "c_tarr_direct": "Kostobokokör",
-      "c_tarr_hist": "Kostobokokör",
-      "c_ipa": "[ˈkɔs.tɔ.bɔ.kɔ.køːr]",
-      "c_adj": "Kostobokokörer",
+      "name": "Kostobokör",
+      "c_tarr_direct": "Kostobokör",
+      "c_tarr_hist": "Kostobokör",
+      "c_ipa": "[ˈkɔs.tɔ.bɔ.køːr]",
+      "c_adj": "Kostobokörer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_marmaros",
@@ -62883,11 +62739,11 @@
     },
     "c_masa": {
       "county_key": "c_masa",
-      "name": "Sârâveste",
-      "c_tarr_direct": "Tata Sârâ",
-      "c_tarr_hist": "Sârâveste",
-      "c_ipa": "[saː.raː.ˈvɛs.tə]",
-      "c_adj": "Sârâvester",
+      "name": "Fiangaveste",
+      "c_tarr_direct": "Tata Fianga",
+      "c_tarr_hist": "Fiangaveste",
+      "c_ipa": "[fɪ.a.ŋa.ˈvɛs.tə]",
+      "c_adj": "Fiangavester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_masa",
@@ -62945,11 +62801,11 @@
     },
     "c_masalit": {
       "county_key": "c_masalit",
-      "name": "Dâdschûburch",
-      "c_tarr_direct": "Birni Dâdschû",
-      "c_tarr_hist": "Dâdschûburch",
-      "c_ipa": "[ˈdaː.dʒuː.bʊrx]",
-      "c_adj": "Dâdschûburcher",
+      "name": "Marraburch",
+      "c_tarr_direct": "Birni Marra",
+      "c_tarr_hist": "Marraburch",
+      "c_ipa": "[ˈma.ra.bʊrx]",
+      "c_adj": "Marraburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_masalit",
@@ -63259,11 +63115,11 @@
     },
     "c_mazongshan": {
       "county_key": "c_mazongshan",
-      "name": "Juncwazzer",
-      "c_tarr_direct": "Tieguanguan",
-      "c_tarr_hist": "Juncwazzer",
-      "c_ipa": "[ˈjʊŋk.wats.tsər]",
-      "c_adj": "Juncwazzer",
+      "name": "Huîguburch",
+      "c_tarr_direct": "Huîgu",
+      "c_tarr_hist": "Huîguburch",
+      "c_ipa": "[ˈhʊ.iː.ɣʊ.bʊrx]",
+      "c_adj": "Huîguburcher",
       "c_hanzi": "回鶻",
       "hierarchy": {
         "county": "c_mazongshan",
@@ -63285,11 +63141,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Tieguantôr",
-        "collided_with": "c_tongcheng",
-        "method": "step1_sub_barony:b_saihantaolai"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_mazongshan."
     },
     "c_mearns": {
@@ -63387,11 +63239,11 @@
     },
     "c_mecklenburg": {
       "county_key": "c_mecklenburg",
-      "name": "Obodritiburch",
-      "c_tarr_direct": "Obodritiwâr",
-      "c_tarr_hist": "Obodritiburch",
-      "c_ipa": "[ˈɔ.bɔ.drɪ.tɪ.bʊrx]",
-      "c_adj": "Obodritiburchisch",
+      "name": "Abodritenburch",
+      "c_tarr_direct": "Abodritenvâr",
+      "c_tarr_hist": "Abodritenburch",
+      "c_ipa": "[ˈa.bɔ.drɪ.tən.bʊrx]",
+      "c_adj": "Abodritenburchisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_mecklenburg",
@@ -64255,11 +64107,11 @@
     },
     "c_messukyla": {
       "county_key": "c_messukyla",
-      "name": "Tafêistwerc",
-      "c_tarr_direct": "Tafêistvirki",
-      "c_tarr_hist": "Tafêistwerc",
-      "c_ipa": "[ˈta.feː.ɪst.wɛrk]",
-      "c_adj": "Tafêistwercer",
+      "name": "Näsijärviwerc",
+      "c_tarr_direct": "Näsijärvivirki",
+      "c_tarr_hist": "Näsijärviwerc",
+      "c_ipa": "[ˈnɛ.zɪ.jɛr.vɪ.wɛrk]",
+      "c_adj": "Näsijärviwercer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_messukyla",
@@ -64379,11 +64231,11 @@
     },
     "c_miastko": {
       "county_key": "c_miastko",
-      "name": "Wipperstat",
-      "c_tarr_direct": "Pomorjaneör",
-      "c_tarr_hist": "Wipperstat",
-      "c_ipa": "[ˈwɪ.pɛr.stat]",
-      "c_adj": "Wipperstater",
+      "name": "Küddowwart",
+      "c_tarr_direct": "Küddowör",
+      "c_tarr_hist": "Küddowwart",
+      "c_ipa": "[ˈkyː.dɔw.wart]",
+      "c_adj": "Küddowwarter",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_miastko",
@@ -64405,11 +64257,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Pomorjanewart",
-        "collided_with": "c_danzig",
-        "method": "step1_sub_barony:b_miastko"
-      },
+      "disambiguation_applied": null,
       "rationale": "Both capital b_hammerstein (Pomorjanewart) and sub-barony b_miastko (Wipperstat) are post-867; default to capital barony v2 (with Stage C4 areal fallback if colliding)."
     },
     "c_middlesex": {
@@ -64507,11 +64355,11 @@
     },
     "c_miliez": {
       "county_key": "c_miliez",
-      "name": "Slenschanewart",
-      "c_tarr_direct": "Slenschaneör",
-      "c_tarr_hist": "Slenschanewart",
-      "c_ipa": "[ˈslɛn.ʃa.nɛ.wart]",
-      "c_adj": "Slenschanewarter",
+      "name": "Bartschwart",
+      "c_tarr_direct": "Bartschör",
+      "c_tarr_hist": "Bartschwart",
+      "c_ipa": "[ˈbartʃ.wart]",
+      "c_adj": "Bartschwarter",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_miliez",
@@ -64570,7 +64418,7 @@
     "c_millerovo": {
       "county_key": "c_millerovo",
       "name": "Dschowirdasbühil",
-      "c_tarr_direct": "Jovirdastübe",
+      "c_tarr_direct": "Dschowirdastübe",
       "c_tarr_hist": "Dschowirdasbühil",
       "c_ipa": "[ˈdʒɔ.wɪr.das.byː.hɪl]",
       "c_adj": "Dschowirdasbühiler",
@@ -64786,11 +64634,11 @@
     },
     "c_minsk": {
       "county_key": "c_minsk",
-      "name": "Dryhawitschywerc",
-      "c_tarr_direct": "Dryhawitschyostroch",
-      "c_tarr_hist": "Dryhawitschywerc",
-      "c_ipa": "[ˈdrɪ.ha.wɪ.tʃɪ.wɛrk]",
-      "c_adj": "Dryhawitschywercer",
+      "name": "Dryhawitz",
+      "c_tarr_direct": "Dryhawitz",
+      "c_tarr_hist": "Dryhawitz",
+      "c_ipa": "[ˈdrɪ.ha.wɪts]",
+      "c_adj": "Dryhawitzer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_minsk",
@@ -64973,7 +64821,7 @@
     "c_moeng_laem": {
       "county_key": "c_moeng_laem",
       "name": "Thanlwintempel",
-      "c_tarr_direct": "Thanlwin",
+      "c_tarr_direct": "Wat Thanlwin",
       "c_tarr_hist": "Thanlwintempel",
       "c_ipa": "[thanl.wɪn.tɛm.ˈpəl]",
       "c_adj": "Thanlwintempeler",
@@ -65716,11 +65564,11 @@
     },
     "c_moura": {
       "county_key": "c_moura",
-      "name": "Zeltizistat",
+      "name": "Zelticenstat",
       "c_tarr_direct": "Yâna",
-      "c_tarr_hist": "Zeltizistat",
-      "c_ipa": "[ˈtsɛl.tɪ.tsɪs.tat]",
-      "c_adj": "Zeltizistater",
+      "c_tarr_hist": "Zelticenstat",
+      "c_ipa": "[ˈtsɛl.tɪ.tsən.stat]",
+      "c_adj": "Zelticenstater",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_moura",
@@ -65751,11 +65599,11 @@
     },
     "c_mozhaysk": {
       "county_key": "c_mozhaysk",
-      "name": "Wyatitschimarch",
-      "c_tarr_direct": "Wyatitschimarch",
-      "c_tarr_hist": "Wyatitschimarch",
-      "c_ipa": "[ˈwja.tɪ.tʃɪ.marx]",
-      "c_adj": "Wyatitschimarcher",
+      "name": "Wyatitz",
+      "c_tarr_direct": "Wyatitz",
+      "c_tarr_hist": "Wyatitz",
+      "c_ipa": "[ˈwja.tɪts]",
+      "c_adj": "Wyatitzer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_mozhaysk",
@@ -67673,11 +67521,11 @@
     },
     "c_nan_asia": {
       "county_key": "c_nan_asia",
-      "name": "Yonakawîe",
-      "c_tarr_direct": "That Yonaka",
-      "c_tarr_hist": "Yonakawîe",
-      "c_ipa": "[jɔ.na.ka.ˈwiː.ɛ]",
-      "c_adj": "Yonakawîer",
+      "name": "Phrabangwîe",
+      "c_tarr_direct": "That Phrabang",
+      "c_tarr_hist": "Phrabangwîe",
+      "c_ipa": "[phra.baŋ.ˈwiː.ɛ]",
+      "c_adj": "Phrabangwîer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_nan_asia",
@@ -68173,11 +68021,11 @@
     },
     "c_narim": {
       "county_key": "c_narim",
-      "name": "Selkupburch",
-      "c_tarr_direct": "Selkupkale",
-      "c_tarr_hist": "Selkupburch",
-      "c_ipa": "[ˈsɛl.kʊp.bʊrx]",
-      "c_adj": "Selkupburcher",
+      "name": "Obburch",
+      "c_tarr_direct": "Obkale",
+      "c_tarr_hist": "Obburch",
+      "c_ipa": "[ˈɔ.bʊrx]",
+      "c_adj": "Obburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_narim",
@@ -68886,11 +68734,11 @@
     },
     "c_neramkary": {
       "county_key": "c_neramkary",
-      "name": "Mansi",
-      "c_tarr_direct": "Mânschtschiosch",
-      "c_tarr_hist": "Mansi",
-      "c_ipa": "[ˈman.sɪ]",
-      "c_adj": "Mansier",
+      "name": "Nerburch",
+      "c_tarr_direct": "Nerosch",
+      "c_tarr_hist": "Nerburch",
+      "c_ipa": "[ˈnɛr.bʊrx]",
+      "c_adj": "Nerburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_neramkary",
@@ -68912,11 +68760,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Mânschtschiburch",
-        "collided_with": "c_tabary",
-        "method": "step2_areal_pool:tribe:Mansi"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_neramkary."
     },
     "c_neuchatel": {
@@ -69417,11 +69261,11 @@
     },
     "c_nikki": {
       "county_key": "c_nikki",
-      "name": "Baribaburch",
-      "c_tarr_direct": "Birni Bariba",
-      "c_tarr_hist": "Baribaburch",
-      "c_ipa": "[ˈba.rɪ.ba.bʊrx]",
-      "c_adj": "Baribaburcher",
+      "name": "Aliboriburch",
+      "c_tarr_direct": "Birni Alibori",
+      "c_tarr_hist": "Aliboriburch",
+      "c_ipa": "[ˈa.lɪ.bɔ.rɪ.bʊrx]",
+      "c_adj": "Aliboriburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_nikki",
@@ -70099,11 +69943,11 @@
     },
     "c_novgorod_seversky": {
       "county_key": "c_novgorod_seversky",
-      "name": "Sudostburch",
-      "c_tarr_direct": "Sudost",
-      "c_tarr_hist": "Sudostburch",
-      "c_ipa": "[ˈsʊ.dɔst.bʊrx]",
-      "c_adj": "Sudostburcher",
+      "name": "Desinaburch",
+      "c_tarr_direct": "Desinagrôt",
+      "c_tarr_hist": "Desinaburch",
+      "c_ipa": "[ˈdɛ.zɪ.na.bʊrx]",
+      "c_adj": "Desinaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_novgorod_seversky",
@@ -70130,11 +69974,11 @@
     },
     "c_novogrudok": {
       "county_key": "c_novogrudok",
-      "name": "Dregowitschiburch",
-      "c_tarr_direct": "Dregowitschipilis",
-      "c_tarr_hist": "Dregowitschiburch",
-      "c_ipa": "[ˈdrɛ.ɣɔ.wɪ.tʃɪ.bʊrx]",
-      "c_adj": "Dregowitschiburcher",
+      "name": "Nemanburch",
+      "c_tarr_direct": "Nemanpilis",
+      "c_tarr_hist": "Nemanburch",
+      "c_ipa": "[ˈnɛ.man.bʊrx]",
+      "c_adj": "Nemanburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_novogrudok",
@@ -70409,12 +70253,12 @@
     },
     "c_nyainrong": {
       "county_key": "c_nyainrong",
-      "name": "Trideiöpolhachang",
-      "c_tarr_direct": "Sûpîla",
-      "c_tarr_hist": "Trideiöpolhachang",
-      "c_ipa": "[ˈtrɪ.dɛ.jøː.pɔl.ha.xaŋ]",
-      "c_adj": "Trideiöpolhachanger",
-      "c_hanzi": "蘇毗",
+      "name": "Tânggulâla",
+      "c_tarr_direct": "Tânggulâla",
+      "c_tarr_hist": "Tânggulâla",
+      "c_ipa": "[ˈtaːŋ.ɡʊ.laː.la]",
+      "c_adj": "Tânggulâlaer",
+      "c_hanzi": "唐古拉山",
       "hierarchy": {
         "county": "c_nyainrong",
         "duchy": "d_amdo",
@@ -70435,11 +70279,7 @@
       "is_imperial_frontier_county": true,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Sûpîla",
-        "collided_with": "c_sog",
-        "method": "step1_sub_barony:b_marrong"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_nyainrong."
     },
     "c_nyalam": {
@@ -70661,11 +70501,11 @@
     },
     "c_nyland": {
       "county_key": "c_nyland",
-      "name": "Tafêistvirki",
-      "c_tarr_direct": "Tafêistvirki",
-      "c_tarr_hist": "Tafêistvirki",
-      "c_ipa": "[ˈta.feː.ɪst.vɪr.kɪ]",
-      "c_adj": "Tafêistvirkisch",
+      "name": "Svartsôvirki",
+      "c_tarr_direct": "Svartsôvirki",
+      "c_tarr_hist": "Svartsôvirki",
+      "c_ipa": "[ˈsvar.tsoː.vɪr.kɪ]",
+      "c_adj": "Svartsôvirkisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_nyland",
@@ -70847,11 +70687,11 @@
     },
     "c_odoyev": {
       "county_key": "c_odoyev",
-      "name": "Wyatitschiburch",
-      "c_tarr_direct": "Wyatitschiosch",
-      "c_tarr_hist": "Wyatitschiburch",
-      "c_ipa": "[ˈwja.tɪ.tʃɪ.bʊrx]",
-      "c_adj": "Wyatitschiburcher",
+      "name": "Upaburch",
+      "c_tarr_direct": "Upaosch",
+      "c_tarr_hist": "Upaburch",
+      "c_ipa": "[ˈʊ.pa.bʊrx]",
+      "c_adj": "Upaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_odoyev",
@@ -71064,11 +70904,11 @@
     },
     "c_olavinlinna": {
       "county_key": "c_olavinlinna",
-      "name": "Ecgberhtwerc",
+      "name": "Ecgberhtenwerc",
       "c_tarr_direct": "Ecgberhtvirki",
-      "c_tarr_hist": "Ecgberhtwerc",
-      "c_ipa": "[ˈɛkɡ.bɛrht.wɛrk]",
-      "c_adj": "Ecgberhtwercer",
+      "c_tarr_hist": "Ecgberhtenwerc",
+      "c_ipa": "[ˈɛkɡ.bɛrh.tɛn.wɛrk]",
+      "c_adj": "Ecgberhtenwercer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_olavinlinna",
@@ -71281,11 +71121,11 @@
     },
     "c_omsk": {
       "county_key": "c_omsk",
-      "name": "Kimaks",
-      "c_tarr_direct": "Kimäklärkale",
-      "c_tarr_hist": "Kimaks",
-      "c_ipa": "[ˈkɪ.maks]",
-      "c_adj": "Kimakser",
+      "name": "Irteschburch",
+      "c_tarr_direct": "Irteschkale",
+      "c_tarr_hist": "Irteschburch",
+      "c_ipa": "[ˈɪr.tɛʃ.bʊrx]",
+      "c_adj": "Irteschburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_omsk",
@@ -71307,11 +71147,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Kimäklärburch",
-        "collided_with": "c_pavlodar",
-        "method": "step2_areal_pool:tribe:Kimaks"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_omsk."
     },
     "c_onega": {
@@ -71657,11 +71493,11 @@
     },
     "c_orenburg": {
       "county_key": "c_orenburg",
-      "name": "Baschkorttarburch",
-      "c_tarr_direct": "Baschkorttarkale",
-      "c_tarr_hist": "Baschkorttarburch",
-      "c_ipa": "[ˈbaʃ.kɔr.tar.bʊrx]",
-      "c_adj": "Baschkorttarburcher",
+      "name": "Jayîkburch",
+      "c_tarr_direct": "Jayîkkale",
+      "c_tarr_hist": "Jayîkburch",
+      "c_ipa": "[ˈja.jiːk.bʊrx]",
+      "c_adj": "Jayîkburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_orenburg",
@@ -72122,11 +71958,11 @@
     },
     "c_osterland": {
       "county_key": "c_osterland",
-      "name": "Sorbengrot",
-      "c_tarr_direct": "Sorbengrot",
-      "c_tarr_hist": "Sorbengrot",
-      "c_ipa": "[sɔr.bɛŋ.ˈrɔt]",
-      "c_adj": "Sorbengrotisch",
+      "name": "Muldegrot",
+      "c_tarr_direct": "Muldegrot",
+      "c_tarr_hist": "Muldegrot",
+      "c_ipa": "[mʊl.dɛ.ˈɡrɔt]",
+      "c_adj": "Muldegrotisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_osterland",
@@ -72153,11 +71989,11 @@
     },
     "c_osterode": {
       "county_key": "c_osterode",
-      "name": "Prendotaburch",
-      "c_tarr_direct": "Prendotagrôt",
-      "c_tarr_hist": "Prendotaburch",
-      "c_ipa": "[ˈprɛn.dɔ.ta.bʊrx]",
-      "c_adj": "Prendotaburcher",
+      "name": "Pomezanowieburch",
+      "c_tarr_direct": "Pomezanowie",
+      "c_tarr_hist": "Pomezanowieburch",
+      "c_ipa": "[ˈpɔ.mɛ.tsa.nɔ.wɪ.ɛ.bʊrx]",
+      "c_adj": "Pomezanowieburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_osterode",
@@ -72432,11 +72268,11 @@
     },
     "c_owu": {
       "county_key": "c_owu",
-      "name": "Ogûnstat",
-      "c_tarr_direct": "Tata Yorubâ",
-      "c_tarr_hist": "Ogûnstat",
-      "c_ipa": "[ˈɔ.ɣuːn.stat]",
-      "c_adj": "Ogûnstater",
+      "name": "Tata Ogûn",
+      "c_tarr_direct": "Tata Ogûn",
+      "c_tarr_hist": "Tata Ogûn",
+      "c_ipa": "[ˈta.ta ɔ.ˈɣuːn]",
+      "c_adj": "Tata Ogûner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_owu",
@@ -72458,11 +72294,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Tata Yorubâ",
-        "collided_with": "c_oyo",
-        "method": "step1_sub_barony:b_oshun"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_owu."
     },
     "c_oxfordshire": {
@@ -72498,11 +72330,11 @@
     },
     "c_oyo": {
       "county_key": "c_oyo",
-      "name": "Tata Yorubâ",
-      "c_tarr_direct": "Tata Yorubâ",
-      "c_tarr_hist": "Tata Yorubâ",
-      "c_ipa": "[ˈta.ta jɔ.rʊ.ˈbaː]",
-      "c_adj": "Tata Yorubâer",
+      "name": "Tata Oya",
+      "c_tarr_direct": "Tata Oya",
+      "c_tarr_hist": "Tata Oya",
+      "c_ipa": "[ˈta.ta ˈɔ.ja]",
+      "c_adj": "Tata Oyaer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_oyo",
@@ -73339,11 +73171,11 @@
     },
     "c_pavlodar": {
       "county_key": "c_pavlodar",
-      "name": "Kimäklärburch",
-      "c_tarr_direct": "Kimäklärkerman",
-      "c_tarr_hist": "Kimäklärburch",
-      "c_ipa": "[ˈkɪ.mɛ.klɛr.bʊrx]",
-      "c_adj": "Kimäklärburcher",
+      "name": "Kulundaburch",
+      "c_tarr_direct": "Kulunda",
+      "c_tarr_hist": "Kulundaburch",
+      "c_ipa": "[ˈkʊ.lʊn.da.bʊrx]",
+      "c_adj": "Kulundaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_pavlodar",
@@ -73932,11 +73764,11 @@
     },
     "c_pereyaslavl": {
       "county_key": "c_pereyaslavl",
-      "name": "Poljaneburch",
-      "c_tarr_direct": "Poljanegorot",
-      "c_tarr_hist": "Poljaneburch",
-      "c_ipa": "[ˈpɔ.ʎa.nɛ.bʊrx]",
-      "c_adj": "Poljaneburcher",
+      "name": "Polenburch",
+      "c_tarr_direct": "Polgorot",
+      "c_tarr_hist": "Polenburch",
+      "c_ipa": "[ˈpɔ.lɛn.bʊrx]",
+      "c_adj": "Polenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_pereyaslavl",
@@ -74025,11 +73857,11 @@
     },
     "c_petropavl": {
       "county_key": "c_petropavl",
-      "name": "Kîmaktarburch",
-      "c_tarr_direct": "Kîmaktarkale",
-      "c_tarr_hist": "Kîmaktarburch",
-      "c_ipa": "[ˈkiː.mak.tar.bʊrx]",
-      "c_adj": "Kîmaktarburcher",
+      "name": "Kîmakburch",
+      "c_tarr_direct": "Kîmakkale",
+      "c_tarr_hist": "Kîmakburch",
+      "c_ipa": "[ˈkiː.mak.bʊrx]",
+      "c_adj": "Kîmakburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_petropavl",
@@ -74056,11 +73888,11 @@
     },
     "c_petropavolsk": {
       "county_key": "c_petropavolsk",
-      "name": "Kyptschakiburch",
-      "c_tarr_direct": "Kyptschakikar",
-      "c_tarr_hist": "Kyptschakiburch",
-      "c_ipa": "[ˈkɪp.tʃa.kɪ.bʊrx]",
-      "c_adj": "Kyptschakiburcher",
+      "name": "Ischimburch",
+      "c_tarr_direct": "Ischimkar",
+      "c_tarr_hist": "Ischimburch",
+      "c_ipa": "[ˈɪ.ʃɪm.bʊrx]",
+      "c_adj": "Ischimburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_petropavolsk",
@@ -74087,11 +73919,11 @@
     },
     "c_petrovsk": {
       "county_key": "c_petrovsk",
-      "name": "Sawirybühil",
-      "c_tarr_direct": "Sawirytübe",
-      "c_tarr_hist": "Sawirybühil",
-      "c_ipa": "[ˈsa.wɪ.rɪ.byː.hɪl]",
-      "c_adj": "Sawirybühiler",
+      "name": "Sawirenbühil",
+      "c_tarr_direct": "Sawirtübe",
+      "c_tarr_hist": "Sawirenbühil",
+      "c_ipa": "[ˈsa.wɪ.rən.byː.hɪl]",
+      "c_adj": "Sawirenbühiler",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_petrovsk",
@@ -74649,11 +74481,11 @@
     },
     "c_plocka": {
       "county_key": "c_plocka",
-      "name": "Mazowischanewart",
-      "c_tarr_direct": "Mazowischaneör",
-      "c_tarr_hist": "Mazowischanewart",
-      "c_ipa": "[ˈma.tsɔ.wɪ.ʃa.nɛ.wart]",
-      "c_adj": "Mazowischanewarter",
+      "name": "Weichselwart",
+      "c_tarr_direct": "Weichselör",
+      "c_tarr_hist": "Weichselwart",
+      "c_ipa": "[ˈwɛɪç.sɛl.wart]",
+      "c_adj": "Weichselwarter",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_plocka",
@@ -74711,11 +74543,11 @@
     },
     "c_plzen": {
       "county_key": "c_plzen",
-      "name": "Boierburch",
-      "c_tarr_direct": "Boierburch",
-      "c_tarr_hist": "Boierburch",
-      "c_ipa": "[ˈbɔ.jɛr.bʊrx]",
-      "c_adj": "Boierburcher",
+      "name": "Radbusaburch",
+      "c_tarr_direct": "Radbusaburch",
+      "c_tarr_hist": "Radbusaburch",
+      "c_ipa": "[ˈrad.bʊ.za.bʊrx]",
+      "c_adj": "Radbusaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_plzen",
@@ -75238,11 +75070,11 @@
     },
     "c_praha": {
       "county_key": "c_praha",
-      "name": "Tschechenwart",
-      "c_tarr_direct": "Tschechenwart",
-      "c_tarr_hist": "Tschechenwart",
-      "c_ipa": "[ˈtʃɛ.çən.wart]",
-      "c_adj": "Tschechenwarter",
+      "name": "Moldauwart",
+      "c_tarr_direct": "Moldauwart",
+      "c_tarr_hist": "Moldauwart",
+      "c_ipa": "[ˈmɔl.dɔʊ.wart]",
+      "c_adj": "Moldauwarter",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_praha",
@@ -75366,11 +75198,11 @@
     },
     "c_prenzlau": {
       "county_key": "c_prenzlau",
-      "name": "Ukrjaneburch",
-      "c_tarr_direct": "Ukrjanegrot",
-      "c_tarr_hist": "Ukrjaneburch",
-      "c_ipa": "[ˈʊkr.ja.nɛ.bʊrx]",
-      "c_adj": "Ukrjaneburcher",
+      "name": "Ukranenburch",
+      "c_tarr_direct": "Ukranengrot",
+      "c_tarr_hist": "Ukranenburch",
+      "c_ipa": "[ˈʊ.kra.nən.bʊrx]",
+      "c_adj": "Ukranenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_prenzlau",
@@ -75614,11 +75446,11 @@
     },
     "c_pudozh": {
       "county_key": "c_pudozh",
-      "name": "Vepsläischedburch",
-      "c_tarr_direct": "Vepsläischedburch",
-      "c_tarr_hist": "Vepsläischedburch",
-      "c_ipa": "[ˈvɛps.lɛɪ.ʃɛd.bʊrx]",
-      "c_adj": "Vepsläischedburcher",
+      "name": "Vodlajokiburch",
+      "c_tarr_direct": "Vodlajokiburch",
+      "c_tarr_hist": "Vodlajokiburch",
+      "c_ipa": "[ˈvɔd.la.jɔ.kɪ.bʊrx]",
+      "c_adj": "Vodlajokiburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_pudozh",
@@ -76017,11 +75849,11 @@
     },
     "c_putyvl": {
       "county_key": "c_putyvl",
-      "name": "Sewerjanealtburch",
-      "c_tarr_direct": "Gorodische-Sewerjane",
-      "c_tarr_hist": "Sewerjanealtburch",
-      "c_ipa": "[ˈsɛ.wɛr.ja.nɛ.alt.bʊrx]",
-      "c_adj": "Sewerjanealtburcher",
+      "name": "Semialtburch",
+      "c_tarr_direct": "Gorodische-Semi",
+      "c_tarr_hist": "Semialtburch",
+      "c_ipa": "[ˈsɛ.mɪ.alt.bʊrx]",
+      "c_adj": "Semialtburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_putyvl",
@@ -76641,11 +76473,11 @@
     },
     "c_qimr": {
       "county_key": "c_qimr",
-      "name": "Bêriburch",
-      "c_tarr_direct": "Birni Bêri",
-      "c_tarr_hist": "Bêriburch",
-      "c_ipa": "[ˈbeː.rɪ.bʊrx]",
-      "c_adj": "Bêriburcher",
+      "name": "Marrastein",
+      "c_tarr_direct": "Marra",
+      "c_tarr_hist": "Marrastein",
+      "c_ipa": "[ma.ras.ˈtɛɪn]",
+      "c_adj": "Marrasteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_qimr",
@@ -77323,11 +77155,11 @@
     },
     "c_quriltay": {
       "county_key": "c_quriltay",
-      "name": "Kypschaktarveste",
-      "c_tarr_direct": "Kypschaktarhisar",
-      "c_tarr_hist": "Kypschaktarveste",
-      "c_ipa": "[kɪp.ʃak.tar.ˈvɛs.tə]",
-      "c_adj": "Kypschaktarvester",
+      "name": "Kebtschâkveste",
+      "c_tarr_direct": "Kebtschâchisar",
+      "c_tarr_hist": "Kebtschâkveste",
+      "c_ipa": "[kɛb.tʃaːk.ˈvɛs.tə]",
+      "c_adj": "Kebtschâkvester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_quriltay",
@@ -77695,11 +77527,11 @@
     },
     "c_radomska": {
       "county_key": "c_radomska",
-      "name": "Wisljaneburch",
-      "c_tarr_direct": "Wisljanewâr",
-      "c_tarr_hist": "Wisljaneburch",
-      "c_ipa": "[ˈwɪs.ʎa.nɛ.bʊrx]",
-      "c_adj": "Wisljaneburcher",
+      "name": "Pilitzaburch",
+      "c_tarr_direct": "Pilitzawâr",
+      "c_tarr_hist": "Pilitzaburch",
+      "c_ipa": "[ˈpɪ.lɪ.tsa.bʊrx]",
+      "c_adj": "Pilitzaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_radomska",
@@ -77788,11 +77620,11 @@
     },
     "c_raimskoe": {
       "county_key": "c_raimskoe",
-      "name": "Ogyzdarveste",
-      "c_tarr_direct": "Ogyzdarhisar",
-      "c_tarr_hist": "Ogyzdarveste",
-      "c_ipa": "[ɔ.ɣɪts.dar.ˈvɛs.tə]",
-      "c_adj": "Ogyzdarvester",
+      "name": "Jaxartesveste",
+      "c_tarr_direct": "Jaxarteschisar",
+      "c_tarr_hist": "Jaxartesveste",
+      "c_ipa": "[jak.sar.tɛs.ˈvɛs.tə]",
+      "c_adj": "Jaxartesvester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_raimskoe",
@@ -78439,11 +78271,11 @@
     },
     "c_ratibor": {
       "county_key": "c_ratibor",
-      "name": "Goleschytzyburch",
-      "c_tarr_direct": "Golenschytzygrot",
-      "c_tarr_hist": "Goleschytzyburch",
-      "c_ipa": "[ˈɡɔ.lɛ.ʃɪ.tsɪ.bʊrx]",
-      "c_adj": "Goleschytzyburcher",
+      "name": "Odraburch",
+      "c_tarr_direct": "Odragrot",
+      "c_tarr_hist": "Odraburch",
+      "c_ipa": "[ˈɔ.dra.bʊrx]",
+      "c_adj": "Odraburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_ratibor",
@@ -78842,11 +78674,11 @@
     },
     "c_reval": {
       "county_key": "c_reval",
-      "name": "Turnu Este",
-      "c_tarr_direct": "Turnu Este",
-      "c_tarr_hist": "Turnu Este",
-      "c_ipa": "[ˈtʊr.nʊ ˈɛs.tə]",
-      "c_adj": "Turnu Ester",
+      "name": "Finnbuchttorn",
+      "c_tarr_direct": "Turnu Finnbucht",
+      "c_tarr_hist": "Finnbuchttorn",
+      "c_ipa": "[ˈfɪn.bʊx.tɔrn]",
+      "c_adj": "Finnbuchttorner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_reval",
@@ -79183,11 +79015,11 @@
     },
     "c_roing": {
       "county_key": "c_roing",
-      "name": "Lhopaklûse",
-      "c_tarr_direct": "Lhopala",
-      "c_tarr_hist": "Lhopaklûse",
-      "c_ipa": "[lhɔ.pa.ˈkluː.zə]",
-      "c_adj": "Lhopaklûser",
+      "name": "Lhoriklûse",
+      "c_tarr_direct": "Lhorila",
+      "c_tarr_hist": "Lhoriklûse",
+      "c_ipa": "[lhɔ.rɪ.ˈkluː.zə]",
+      "c_adj": "Lhoriklûser",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_roing",
@@ -79369,11 +79201,11 @@
     },
     "c_roslavl": {
       "county_key": "c_roslavl",
-      "name": "Radimitschistein",
-      "c_tarr_direct": "Radimitschikamen",
-      "c_tarr_hist": "Radimitschistein",
-      "c_ipa": "[ra.dɪ.mɪ.tʃɪs.ˈtɛɪn]",
-      "c_adj": "Radimitschisteiner",
+      "name": "Radimitz",
+      "c_tarr_direct": "Radimitz",
+      "c_tarr_hist": "Radimitz",
+      "c_ipa": "[ˈra.dɪ.mɪts]",
+      "c_adj": "Radimitzer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_roslavl",
@@ -79648,11 +79480,11 @@
     },
     "c_rounala": {
       "county_key": "c_rounala",
-      "name": "Felsamerberch",
-      "c_tarr_direct": "Felsamerfell",
-      "c_tarr_hist": "Felsamerberch",
-      "c_ipa": "[ˈfɛl.sa.mɛr.bɛrx]",
-      "c_adj": "Felsamerbercher",
+      "name": "Felsamenberch",
+      "c_tarr_direct": "Felsamfell",
+      "c_tarr_hist": "Felsamenberch",
+      "c_ipa": "[ˈfɛl.sa.mən.bɛrx]",
+      "c_adj": "Felsamenbercher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_rounala",
@@ -79741,11 +79573,11 @@
     },
     "c_rugen": {
       "county_key": "c_rugen",
-      "name": "Strelaburch",
-      "c_tarr_direct": "Strelagrot",
-      "c_tarr_hist": "Strelaburch",
-      "c_ipa": "[ˈstrɛ.la.bʊrx]",
-      "c_adj": "Strelaburcher",
+      "name": "Strelasundburch",
+      "c_tarr_direct": "Strelasundgrot",
+      "c_tarr_hist": "Strelasundburch",
+      "c_ipa": "[ˈstrɛ.la.zʊnd.bʊrx]",
+      "c_adj": "Strelasundburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_rugen",
@@ -79834,11 +79666,11 @@
     },
     "c_ruppin": {
       "county_key": "c_ruppin",
-      "name": "Habulawerc",
-      "c_tarr_direct": "Habulavirki",
-      "c_tarr_hist": "Habulawerc",
-      "c_ipa": "[ˈha.bʊ.la.wɛrk]",
-      "c_adj": "Habulawercer",
+      "name": "Dossewerc",
+      "c_tarr_direct": "Dossevirki",
+      "c_tarr_hist": "Dossewerc",
+      "c_ipa": "[ˈdɔ.sɛ.wɛrk]",
+      "c_adj": "Dossewercer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_ruppin",
@@ -80020,11 +79852,11 @@
     },
     "c_ryazan": {
       "county_key": "c_ryazan",
-      "name": "Praburch",
-      "c_tarr_direct": "Wyatitschilinna",
-      "c_tarr_hist": "Praburch",
-      "c_ipa": "[ˈpra.bʊrx]",
-      "c_adj": "Praburcher",
+      "name": "Wyatitz",
+      "c_tarr_direct": "Wyatitz",
+      "c_tarr_hist": "Wyatitz",
+      "c_ipa": "[ˈwja.tɪts]",
+      "c_adj": "Wyatitzer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_ryazan",
@@ -80046,11 +79878,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Wyatitschiburch",
-        "collided_with": "c_odoyev",
-        "method": "step1_sub_barony:b_klepiki"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_ryazan."
     },
     "c_ryty": {
@@ -80086,11 +79914,11 @@
     },
     "c_saalum": {
       "county_key": "c_saalum",
-      "name": "Seereerburch",
-      "c_tarr_direct": "Agadir Seereer",
-      "c_tarr_hist": "Seereerburch",
-      "c_ipa": "[ˈsɛ.ɛ.rɛ.ɛr.bʊrx]",
-      "c_adj": "Seereerburcher",
+      "name": "Siinburch",
+      "c_tarr_direct": "Siin",
+      "c_tarr_hist": "Siinburch",
+      "c_ipa": "[ˈsɪ.ɪn.bʊrx]",
+      "c_adj": "Siinburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_saalum",
@@ -80241,11 +80069,11 @@
     },
     "c_sacz": {
       "county_key": "c_sacz",
-      "name": "Wisljanehrat",
-      "c_tarr_direct": "Wisljanehrat",
-      "c_tarr_hist": "Wisljanehrat",
-      "c_ipa": "[wɪs.ʎa.nɛh.ˈrat]",
-      "c_adj": "Wisljanehrater",
+      "name": "Beskydyhrat",
+      "c_tarr_direct": "Beskydyhrat",
+      "c_tarr_hist": "Beskydyhrat",
+      "c_ipa": "[bɛs.kɪ.dɪh.ˈrat]",
+      "c_adj": "Beskydyhrater",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_sacz",
@@ -80706,11 +80534,11 @@
     },
     "c_salavat": {
       "county_key": "c_salavat",
-      "name": "Landesburch",
-      "c_tarr_direct": "Aslankale",
-      "c_tarr_hist": "Landesburch",
-      "c_ipa": "[ˈlan.dɛs.bʊrx]",
-      "c_adj": "Landesburcher",
+      "name": "Agidelburch",
+      "c_tarr_direct": "Agidel",
+      "c_tarr_hist": "Agidelburch",
+      "c_ipa": "[ˈa.ɣɪ.dɛl.bʊrx]",
+      "c_adj": "Agidelburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_salavat",
@@ -81202,11 +81030,11 @@
     },
     "c_samiran": {
       "county_key": "c_samiran",
-      "name": "Châzarîburch",
-      "c_tarr_direct": "Châzarîkerman",
-      "c_tarr_hist": "Châzarîburch",
-      "c_ipa": "[ˈxaː.tsa.riː.bʊrx]",
-      "c_adj": "Châzarîburcher",
+      "name": "Chazarenburch",
+      "c_tarr_direct": "Chazarkerman",
+      "c_tarr_hist": "Chazarenburch",
+      "c_ipa": "[ˈxa.tsa.rən.bʊrx]",
+      "c_adj": "Chazarenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_samiran",
@@ -81420,7 +81248,7 @@
     "c_sandomierska": {
       "county_key": "c_sandomierska",
       "name": "Sâdokstein",
-      "c_tarr_direct": "Sadotzkö",
+      "c_tarr_direct": "Sadockö",
       "c_tarr_hist": "Sâdokstein",
       "c_ipa": "[saː.dɔk.ˈstɛɪn]",
       "c_adj": "Sâdoksteiner",
@@ -81760,11 +81588,11 @@
     },
     "c_saqsin": {
       "county_key": "c_saqsin",
-      "name": "Chazarlarburch",
-      "c_tarr_direct": "Chazarlarkale",
-      "c_tarr_hist": "Chazarlarburch",
-      "c_ipa": "[ˈxa.tsar.lar.bʊrx]",
-      "c_adj": "Chazarlarburcher",
+      "name": "Chazarburch",
+      "c_tarr_direct": "Chazarkale",
+      "c_tarr_hist": "Chazarburch",
+      "c_ipa": "[ˈxa.tsar.bʊrx]",
+      "c_adj": "Chazarburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_saqsin",
@@ -81822,11 +81650,11 @@
     },
     "c_saran": {
       "county_key": "c_saran",
-      "name": "Chazarwerc",
+      "name": "Chazarenwerc",
       "c_tarr_direct": "Chazarvirki",
-      "c_tarr_hist": "Chazarwerc",
-      "c_ipa": "[ˈxa.tsar.wɛrk]",
-      "c_adj": "Chazarwercer",
+      "c_tarr_hist": "Chazarenwerc",
+      "c_ipa": "[ˈxa.tsa.rən.wɛrk]",
+      "c_adj": "Chazarenwercer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_saran",
@@ -82508,11 +82336,11 @@
     },
     "c_say": {
       "county_key": "c_say",
-      "name": "Soninkeveste",
-      "c_tarr_direct": "Tata Soninke",
-      "c_tarr_hist": "Soninkeveste",
-      "c_ipa": "[sɔ.nɪ.ŋkɛ.ˈvɛs.tə]",
-      "c_adj": "Soninkevester",
+      "name": "Dscholibaveste",
+      "c_tarr_direct": "Tata Dscholiba",
+      "c_tarr_hist": "Dscholibaveste",
+      "c_ipa": "[dʒɔ.lɪ.ba.ˈvɛs.tə]",
+      "c_adj": "Dscholibavester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_say",
@@ -82694,11 +82522,11 @@
     },
     "c_schweibus": {
       "county_key": "c_schweibus",
-      "name": "Dschadoschanieburch",
-      "c_tarr_direct": "Dschadoschaniegrot",
-      "c_tarr_hist": "Dschadoschanieburch",
-      "c_ipa": "[ˈdʒa.dɔ.ʃa.nɪ.ɛ.bʊrx]",
-      "c_adj": "Dschadoschanieburcher",
+      "name": "Obraburch",
+      "c_tarr_direct": "Obragrot",
+      "c_tarr_hist": "Obraburch",
+      "c_ipa": "[ˈɔ.bra.bʊrx]",
+      "c_adj": "Obraburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_schweibus",
@@ -83190,11 +83018,11 @@
     },
     "c_serdosk": {
       "county_key": "c_serdosk",
-      "name": "Chazarybühil",
-      "c_tarr_direct": "Chazarytübe",
-      "c_tarr_hist": "Chazarybühil",
-      "c_ipa": "[ˈxa.tsa.rɪ.byː.hɪl]",
-      "c_adj": "Chazarybühiler",
+      "name": "Zenabühil",
+      "c_tarr_direct": "Zenatübe",
+      "c_tarr_hist": "Zenabühil",
+      "c_ipa": "[ˈtsɛ.na.byː.hɪl]",
+      "c_adj": "Zenabühiler",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_serdosk",
@@ -83438,11 +83266,11 @@
     },
     "c_sewa": {
       "county_key": "c_sewa",
-      "name": "Danglatempel",
-      "c_tarr_direct": "Yangpala",
-      "c_tarr_hist": "Danglatempel",
-      "c_ipa": "[daŋ.la.tɛm.ˈpəl]",
-      "c_adj": "Danglatempeler",
+      "name": "Danglaklûse",
+      "c_tarr_direct": "Dangla",
+      "c_tarr_hist": "Danglaklûse",
+      "c_ipa": "[daŋ.la.ˈkluː.zə]",
+      "c_adj": "Danglaklûser",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_sewa",
@@ -83464,11 +83292,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Yangpaklûse",
-        "collided_with": "c_cozhelhoma",
-        "method": "step1_sub_barony:b_dokecoring_qangco"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_sewa."
     },
     "c_sfax": {
@@ -84186,11 +84010,11 @@
     },
     "c_shchuchinsk": {
       "county_key": "c_shchuchinsk",
-      "name": "Kyptschaklarburch",
-      "c_tarr_direct": "Kyptschaklarkerman",
-      "c_tarr_hist": "Kyptschaklarburch",
-      "c_ipa": "[ˈkɪp.tʃa.klar.bʊrx]",
-      "c_adj": "Kyptschaklarburcher",
+      "name": "Kökschetaustein",
+      "c_tarr_direct": "Kökschetaukaya",
+      "c_tarr_hist": "Kökschetaustein",
+      "c_ipa": "[køːk.ʃɛ.tɔʊs.ˈtɛɪn]",
+      "c_adj": "Kökschetausteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_shchuchinsk",
@@ -85213,11 +85037,11 @@
     },
     "c_siauliai": {
       "county_key": "c_siauliai",
-      "name": "Schemaitschiaiburch",
-      "c_tarr_direct": "Schemaitschiaipils",
-      "c_tarr_hist": "Schemaitschiaiburch",
-      "c_ipa": "[ˈʃɛ.maɪ.tʃɪ.aɪ.bʊrx]",
-      "c_adj": "Schemaitschiaiburcher",
+      "name": "Dubysaburch",
+      "c_tarr_direct": "Dubysapils",
+      "c_tarr_hist": "Dubysaburch",
+      "c_ipa": "[ˈdʊ.bɪ.za.bʊrx]",
+      "c_adj": "Dubysaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_siauliai",
@@ -85306,11 +85130,11 @@
     },
     "c_sibir": {
       "county_key": "c_sibir",
-      "name": "Sawiryburch",
-      "c_tarr_direct": "Sawirykar",
-      "c_tarr_hist": "Sawiryburch",
-      "c_ipa": "[ˈsa.wɪ.rɪ.bʊrx]",
-      "c_adj": "Sawiryburcher",
+      "name": "Sawirenburch",
+      "c_tarr_direct": "Sawirkar",
+      "c_tarr_hist": "Sawirenburch",
+      "c_ipa": "[ˈsa.wɪ.rən.bʊrx]",
+      "c_adj": "Sawirenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_sibir",
@@ -85430,11 +85254,11 @@
     },
     "c_sieradzka": {
       "county_key": "c_sieradzka",
-      "name": "Polanieburch",
-      "c_tarr_direct": "Polaniegrôt",
-      "c_tarr_hist": "Polanieburch",
-      "c_ipa": "[ˈpɔ.la.nɪ.ɛ.bʊrx]",
-      "c_adj": "Polanieburcher",
+      "name": "Polenburch",
+      "c_tarr_direct": "Polgrôt",
+      "c_tarr_hist": "Polenburch",
+      "c_ipa": "[ˈpɔ.lɛn.bʊrx]",
+      "c_adj": "Polenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_sieradzka",
@@ -85524,7 +85348,7 @@
     "c_sighnaq": {
       "county_key": "c_sighnaq",
       "name": "Suthoiburch",
-      "c_tarr_direct": "Suthoikale",
+      "c_tarr_direct": "Sutîkale",
       "c_tarr_hist": "Suthoiburch",
       "c_ipa": "[ˈsʊt.hɔɪ.bʊrx]",
       "c_adj": "Suthoiburcher",
@@ -86546,11 +86370,11 @@
     },
     "c_slutsk": {
       "county_key": "c_slutsk",
-      "name": "Prypyatbrücke",
-      "c_tarr_direct": "Dryhawitschygorot",
-      "c_tarr_hist": "Prypyatbrücke",
-      "c_ipa": "[prɪp.jat.ˈbryː.kə]",
-      "c_adj": "Prypyatbrücker",
+      "name": "Prypyatburch",
+      "c_tarr_direct": "Prypyatgorot",
+      "c_tarr_hist": "Prypyatburch",
+      "c_ipa": "[ˈprɪp.jat.bʊrx]",
+      "c_adj": "Prypyatburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_slutsk",
@@ -86572,11 +86396,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Dryhawitschyburch",
-        "collided_with": "c_babruysk",
-        "method": "step1_sub_barony:b_mikashevichy"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_slutsk."
     },
     "c_smolensk": {
@@ -86736,12 +86556,12 @@
     },
     "c_sog": {
       "county_key": "c_sog",
-      "name": "Sûpîla",
-      "c_tarr_direct": "Sûpîla",
-      "c_tarr_hist": "Sûpîla",
-      "c_ipa": "[ˈsuː.piː.la]",
-      "c_adj": "Sûpîlaer",
-      "c_hanzi": "蘇毗",
+      "name": "Nudschiângla",
+      "c_tarr_direct": "Nudschiângla",
+      "c_tarr_hist": "Nudschiângla",
+      "c_ipa": "[ˈnʊ.dʒɪ.aːŋ.la]",
+      "c_adj": "Nudschiânglaer",
+      "c_hanzi": "怒江",
       "hierarchy": {
         "county": "c_sog",
         "duchy": "d_qamdo",
@@ -86829,11 +86649,11 @@
     },
     "c_sokoto": {
       "county_key": "c_sokoto",
-      "name": "Sâwveste",
-      "c_tarr_direct": "Hisn Sâw",
-      "c_tarr_hist": "Sâwveste",
-      "c_ipa": "[saːw.ˈvɛs.tə]",
-      "c_adj": "Sâwvester",
+      "name": "Zamfaraveste",
+      "c_tarr_direct": "Hisn Zamfara",
+      "c_tarr_hist": "Zamfaraveste",
+      "c_ipa": "[tsam.fa.ra.ˈvɛs.tə]",
+      "c_adj": "Zamfaravester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_sokoto",
@@ -86860,11 +86680,11 @@
     },
     "c_soldin": {
       "county_key": "c_soldin",
-      "name": "Katrîneburch",
+      "name": "Katrînenburch",
       "c_tarr_direct": "Catherinewâr",
-      "c_tarr_hist": "Katrîneburch",
-      "c_ipa": "[ˈka.triː.nɛ.bʊrx]",
-      "c_adj": "Katrîneburcher",
+      "c_tarr_hist": "Katrînenburch",
+      "c_ipa": "[ˈka.triː.nən.bʊrx]",
+      "c_adj": "Katrînenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_soldin",
@@ -86953,11 +86773,11 @@
     },
     "c_sombio": {
       "county_key": "c_sombio",
-      "name": "Giemasâmitstein",
-      "c_tarr_direct": "Giemasâmitbâkti",
-      "c_tarr_hist": "Giemasâmitstein",
-      "c_ipa": "[ɡɪ.ɛ.ma.zaː.mɪts.ˈtɛɪn]",
-      "c_adj": "Giemasâmitsteiner",
+      "name": "Giemasâmstein",
+      "c_tarr_direct": "Giemasâmbâkti",
+      "c_tarr_hist": "Giemasâmstein",
+      "c_ipa": "[ɡɪ.ɛ.ma.zaːm.ˈstɛɪn]",
+      "c_adj": "Giemasâmsteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_sombio",
@@ -87294,11 +87114,11 @@
     },
     "c_sortavala": {
       "county_key": "c_sortavala",
-      "name": "Karjalaischetburch",
-      "c_tarr_direct": "Cetatea Karjalaischet",
-      "c_tarr_hist": "Karjalaischetburch",
-      "c_ipa": "[ˈkar.ja.laɪ.ʃɛt.bʊrx]",
-      "c_adj": "Karjalaischetburcher",
+      "name": "Karjaburch",
+      "c_tarr_direct": "Cetatea Karja",
+      "c_tarr_hist": "Karjaburch",
+      "c_ipa": "[ˈkar.ja.bʊrx]",
+      "c_adj": "Karjaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_sortavala",
@@ -87480,12 +87300,12 @@
     },
     "c_soya": {
       "county_key": "c_soya",
-      "name": "Ezoburch",
-      "c_tarr_direct": "Ezohoton",
-      "c_tarr_hist": "Ezoburch",
-      "c_ipa": "[ˈɛ.tsɔ.bʊrx]",
-      "c_adj": "Ezoburcher",
-      "c_hanzi": "蝦夷",
+      "name": "Schokotzuburch",
+      "c_tarr_direct": "Schokotzuhoton",
+      "c_tarr_hist": "Schokotzuburch",
+      "c_ipa": "[ˈʃɔ.kɔ.tsʊ.bʊrx]",
+      "c_adj": "Schokotzuburcher",
+      "c_hanzi": "渚滑川",
       "hierarchy": {
         "county": "c_soya",
         "duchy": "d_menas",
@@ -87635,11 +87455,11 @@
     },
     "c_sprottau": {
       "county_key": "c_sprottau",
-      "name": "Dadosanenburch",
-      "c_tarr_direct": "Dadosanenburch",
-      "c_tarr_hist": "Dadosanenburch",
-      "c_ipa": "[ˈda.dɔ.za.nən.bʊrx]",
-      "c_adj": "Dadosanenburcher",
+      "name": "Boberburch",
+      "c_tarr_direct": "Boberburch",
+      "c_tarr_hist": "Boberburch",
+      "c_ipa": "[ˈbɔ.bɛr.bʊrx]",
+      "c_adj": "Boberburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_sprottau",
@@ -87976,11 +87796,11 @@
     },
     "c_starodub": {
       "county_key": "c_starodub",
-      "name": "Desinazelle",
-      "c_tarr_direct": "Sewerjanegrot",
-      "c_tarr_hist": "Desinazelle",
-      "c_ipa": "[dɛ.zɪ.na.ˈtsɛl.lɛ]",
-      "c_adj": "Desinazeller",
+      "name": "Sudostburch",
+      "c_tarr_direct": "Sudost",
+      "c_tarr_hist": "Sudostburch",
+      "c_ipa": "[ˈsʊ.dɔst.bʊrx]",
+      "c_adj": "Sudostburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_starodub",
@@ -88002,11 +87822,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Sewerjaneburch",
-        "collided_with": "c_chernigov",
-        "method": "step1_sub_barony:b_debryansk"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_starodub."
     },
     "c_stendal": {
@@ -88073,11 +87889,11 @@
     },
     "c_stezycka": {
       "county_key": "c_stezycka",
-      "name": "Lendjaneburch",
-      "c_tarr_direct": "Lendjanewâr",
-      "c_tarr_hist": "Lendjaneburch",
-      "c_ipa": "[ˈlɛnd.ja.nɛ.bʊrx]",
-      "c_adj": "Lendjaneburcher",
+      "name": "Wepriburch",
+      "c_tarr_direct": "Wepriwâr",
+      "c_tarr_hist": "Wepriburch",
+      "c_ipa": "[ˈwɛ.prɪ.bʊrx]",
+      "c_adj": "Wepriburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_stezycka",
@@ -88414,11 +88230,11 @@
     },
     "c_sudurland": {
       "county_key": "c_sudurland",
-      "name": "Paparwerc",
-      "c_tarr_direct": "Paparvirki",
-      "c_tarr_hist": "Paparwerc",
-      "c_ipa": "[ˈpa.par.wɛrk]",
-      "c_adj": "Paparwercisch",
+      "name": "Papenwerc",
+      "c_tarr_direct": "Papvirki",
+      "c_tarr_hist": "Papenwerc",
+      "c_ipa": "[ˈpa.pən.wɛrk]",
+      "c_adj": "Papenwercisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_sudurland",
@@ -88724,10 +88540,10 @@
     },
     "c_sumadija": {
       "county_key": "c_sumadija",
-      "name": "Tribali",
-      "c_tarr_direct": "Tribali",
-      "c_tarr_hist": "Tribali",
-      "c_ipa": "[ˈtrɪ.ba.lɪ]",
+      "name": "Tribal",
+      "c_tarr_direct": "Tribal",
+      "c_tarr_hist": "Tribal",
+      "c_ipa": "[ˈtrɪ.bal]",
       "c_adj": "Tribalisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -89251,11 +89067,11 @@
     },
     "c_suzdal": {
       "county_key": "c_suzdal",
-      "name": "Hilich-Berengâr",
-      "c_tarr_direct": "Merjaosch",
-      "c_tarr_hist": "Hilich-Berengâr",
-      "c_ipa": "[ˈhɪ.lɪç bɛ.rɛ.ˈŋaːr]",
-      "c_adj": "Hilich-Berengârer",
+      "name": "Nerlburch",
+      "c_tarr_direct": "Nerlosch",
+      "c_tarr_hist": "Nerlburch",
+      "c_ipa": "[ˈnɛrl.bʊrx]",
+      "c_adj": "Nerlburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_suzdal",
@@ -89277,11 +89093,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Merjaburch",
-        "collided_with": "c_yaroslavl",
-        "method": "step1_sub_barony:b_gavrilovskoye"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_suzdal."
     },
     "c_suzhou": {
@@ -89503,11 +89315,11 @@
     },
     "c_szabolcs": {
       "county_key": "c_szabolcs",
-      "name": "Wandâlokwart",
-      "c_tarr_direct": "Wandâlokör",
-      "c_tarr_hist": "Wandâlokwart",
-      "c_ipa": "[ˈwan.daː.lɔk.wart]",
-      "c_adj": "Wandâlokwarter",
+      "name": "Wandâlenwart",
+      "c_tarr_direct": "Wandâlör",
+      "c_tarr_hist": "Wandâlenwart",
+      "c_ipa": "[ˈwan.daː.lɛn.wart]",
+      "c_adj": "Wandâlenwarter",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_szabolcs",
@@ -89534,11 +89346,11 @@
     },
     "c_szatmar": {
       "county_key": "c_szatmar",
-      "name": "Dâkokburch",
-      "c_tarr_direct": "Dâkokwâr",
-      "c_tarr_hist": "Dâkokburch",
-      "c_ipa": "[ˈdaː.kɔk.bʊrx]",
-      "c_adj": "Dâkokburcher",
+      "name": "Samoschburch",
+      "c_tarr_direct": "Samoschwâr",
+      "c_tarr_hist": "Samoschburch",
+      "c_ipa": "[ˈsa.mɔʃ.bʊrx]",
+      "c_adj": "Samoschburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_szatmar",
@@ -89565,11 +89377,11 @@
     },
     "c_szekelyfold": {
       "county_key": "c_szekelyfold",
-      "name": "Agatürsökkö",
-      "c_tarr_direct": "Agatürsökkö",
-      "c_tarr_hist": "Agatürsökkö",
-      "c_ipa": "[ˈa.ɣa.tyːr.søː.køː]",
-      "c_adj": "Agatürsökköisch",
+      "name": "Agatürskö",
+      "c_tarr_direct": "Agatürskö",
+      "c_tarr_hist": "Agatürskö",
+      "c_ipa": "[ˈa.ɣa.tyːr.skøː]",
+      "c_adj": "Agatürsköisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_szekelyfold",
@@ -89658,11 +89470,11 @@
     },
     "c_tabary": {
       "county_key": "c_tabary",
-      "name": "Mânschtschiburch",
-      "c_tarr_direct": "Mânschtschikar",
-      "c_tarr_hist": "Mânschtschiburch",
-      "c_ipa": "[ˈmaːnʃ.tʃɪ.bʊrx]",
-      "c_adj": "Mânschtschiburcher",
+      "name": "Polymburch",
+      "c_tarr_direct": "Polym",
+      "c_tarr_hist": "Polymburch",
+      "c_ipa": "[ˈpɔ.lɪm.bʊrx]",
+      "c_adj": "Polymburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_tabary",
@@ -89906,11 +89718,11 @@
     },
     "c_tadmekka": {
       "county_key": "c_tadmekka",
-      "name": "Sanhâdscha",
-      "c_tarr_direct": "Sanhâdscha",
-      "c_tarr_hist": "Sanhâdscha",
-      "c_ipa": "[ˈsan.haː.dʒa]",
-      "c_adj": "Sanhâdschaer",
+      "name": "Iznagen",
+      "c_tarr_direct": "Iznagen",
+      "c_tarr_hist": "Iznagen",
+      "c_ipa": "[ˈɪts.na.ɣən]",
+      "c_adj": "Iznagener",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_tadmekka",
@@ -90155,7 +89967,7 @@
     "c_tahoua": {
       "county_key": "c_tahoua",
       "name": "Âyirburch",
-      "c_tarr_direct": "Âyir",
+      "c_tarr_direct": "Kalat Âyir",
       "c_tarr_hist": "Âyirburch",
       "c_ipa": "[ˈaː.jɪr.bʊrx]",
       "c_adj": "Âyirburcher",
@@ -91394,11 +91206,11 @@
     },
     "c_tarnowska": {
       "county_key": "c_tarnowska",
-      "name": "Vistulekirchen",
-      "c_tarr_direct": "Wisljanewâr",
-      "c_tarr_hist": "Vistulekirchen",
-      "c_ipa": "[ˈvɪs.tʊ.lɛ.kɪr.xən]",
-      "c_adj": "Vistulekirchener",
+      "name": "Beschkidenburch",
+      "c_tarr_direct": "Beschkiden",
+      "c_tarr_hist": "Beschkidenburch",
+      "c_ipa": "[ˈbɛʃ.kɪ.dən.bʊrx]",
+      "c_adj": "Beschkidenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_tarnowska",
@@ -91420,11 +91232,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Wisljaneburch",
-        "collided_with": "c_radomska",
-        "method": "step1_sub_barony:b_baranow"
-      },
+      "disambiguation_applied": null,
       "rationale": "Polish ziemia adjective of post-867 capital b_tarnow."
     },
     "c_tarragona": {
@@ -91832,11 +91640,11 @@
     },
     "c_tekar": {
       "county_key": "c_tekar",
-      "name": "Kîptschakburch",
-      "c_tarr_direct": "Kîptschakkerman",
-      "c_tarr_hist": "Kîptschakburch",
-      "c_ipa": "[ˈkiːp.tʃak.bʊrx]",
-      "c_adj": "Kîptschakburcher",
+      "name": "Ertischburch",
+      "c_tarr_direct": "Ertischkerman",
+      "c_tarr_hist": "Ertischburch",
+      "c_ipa": "[ˈɛr.tɪʃ.bʊrx]",
+      "c_adj": "Ertischburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_tekar",
@@ -91956,11 +91764,11 @@
     },
     "c_temes": {
       "county_key": "c_temes",
-      "name": "Gepidâkwart",
-      "c_tarr_direct": "Gepidâkör",
-      "c_tarr_hist": "Gepidâkwart",
-      "c_ipa": "[ˈɡɛ.pɪ.daːk.wart]",
-      "c_adj": "Gepidâkwarter",
+      "name": "Gepidenwart",
+      "c_tarr_direct": "Gepidör",
+      "c_tarr_hist": "Gepidenwart",
+      "c_ipa": "[ˈɡɛ.pɪ.dən.wart]",
+      "c_adj": "Gepidenwarter",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_temes",
@@ -92239,11 +92047,11 @@
     },
     "c_terebovl": {
       "county_key": "c_terebovl",
-      "name": "Tywertsistein",
-      "c_tarr_direct": "Tywertsikamen",
-      "c_tarr_hist": "Tywertsistein",
-      "c_ipa": "[tɪ.wɛr.tsɪs.ˈtɛɪn]",
-      "c_adj": "Tywertsisteiner",
+      "name": "Tywertsenstein",
+      "c_tarr_direct": "Tywertskamen",
+      "c_tarr_hist": "Tywertsenstein",
+      "c_ipa": "[tɪ.wɛr.tsən.ˈstɛɪn]",
+      "c_adj": "Tywertsensteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_terebovl",
@@ -93828,11 +93636,11 @@
     },
     "c_toksun": {
       "county_key": "c_toksun",
-      "name": "Uygurlartôr",
-      "c_tarr_direct": "Uygurlardarbant",
-      "c_tarr_hist": "Uygurlartôr",
-      "c_ipa": "[ʊ.ɪ.ɣʊr.lar.ˈtoːr]",
-      "c_adj": "Uygurlartôrer",
+      "name": "Uygurtôr",
+      "c_tarr_direct": "Uygurdarbant",
+      "c_tarr_hist": "Uygurtôr",
+      "c_ipa": "[ʊ.ɪ.ɣʊr.ˈtoːr]",
+      "c_adj": "Uygurtôrer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_toksun",
@@ -93984,7 +93792,7 @@
     "c_tomorbulag": {
       "county_key": "c_tomorbulag",
       "name": "Kuntuvdiburch",
-      "c_tarr_direct": "Kuntuwdibalgas",
+      "c_tarr_direct": "Kuntuvdibalgas",
       "c_tarr_hist": "Kuntuvdiburch",
       "c_ipa": "[ˈkʊn.tʊv.dɪ.bʊrx]",
       "c_adj": "Kuntuvdiburcher",
@@ -94014,11 +93822,11 @@
     },
     "c_tomsk": {
       "county_key": "c_tomsk",
-      "name": "Sâvîrî",
-      "c_tarr_direct": "Sâvîrî",
-      "c_tarr_hist": "Sâvîrî",
-      "c_ipa": "[saː.viː.ˈriː]",
-      "c_adj": "Sâvîrîer",
+      "name": "Tom",
+      "c_tarr_direct": "Tom",
+      "c_tarr_hist": "Tom",
+      "c_ipa": "[tɔm]",
+      "c_adj": "Tomer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_tomsk",
@@ -94293,11 +94101,11 @@
     },
     "c_torema": {
       "county_key": "c_torema",
-      "name": "Kîptschakburch",
-      "c_tarr_direct": "Kîptschakkerman",
-      "c_tarr_hist": "Kîptschakburch",
-      "c_ipa": "[ˈkiːp.tʃak.bʊrx]",
-      "c_adj": "Kîptschakburcher",
+      "name": "Biyaburch",
+      "c_tarr_direct": "Biyakerman",
+      "c_tarr_hist": "Biyaburch",
+      "c_ipa": "[ˈbɪ.ja.bʊrx]",
+      "c_adj": "Biyaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_torema",
@@ -94793,12 +94601,12 @@
     },
     "c_trandam": {
       "county_key": "c_trandam",
-      "name": "Schitutempel",
-      "c_tarr_direct": "Tubôla",
-      "c_tarr_hist": "Schitutempel",
-      "c_ipa": "[ʃɪ.tʊ.tɛm.ˈpəl]",
-      "c_adj": "Schitutempeler",
-      "c_hanzi": "吐蕃",
+      "name": "Lâncângla",
+      "c_tarr_direct": "Lâncângla",
+      "c_tarr_hist": "Lâncângla",
+      "c_ipa": "[ˈlaː.ŋkaːŋ.la]",
+      "c_adj": "Lâncânglaer",
+      "c_hanzi": "瀾滄江",
       "hierarchy": {
         "county": "c_trandam",
         "duchy": "d_zadoi",
@@ -94819,11 +94627,7 @@
       "is_imperial_frontier_county": true,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Tubôla",
-        "collided_with": "c_zadoi",
-        "method": "step1_sub_barony:b_damzhung"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_trandam."
     },
     "c_trandheim": {
@@ -95262,11 +95066,11 @@
     },
     "c_trongsa": {
       "county_key": "c_trongsa",
-      "name": "Mangstat",
-      "c_tarr_direct": "Scharphyogspala",
-      "c_tarr_hist": "Mangstat",
-      "c_ipa": "[ˈmaŋ.stat]",
-      "c_adj": "Mangstater",
+      "name": "Mangklûse",
+      "c_tarr_direct": "Mangla",
+      "c_tarr_hist": "Mangklûse",
+      "c_ipa": "[maŋk.ˈluː.zə]",
+      "c_adj": "Mangklûser",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_trongsa",
@@ -95288,11 +95092,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Scharphyogspaklûse",
-        "collided_with": "c_kurmaed",
-        "method": "step1_sub_barony:b_zhemgang"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_trongsa."
     },
     "c_troyes": {
@@ -95390,11 +95190,11 @@
     },
     "c_tseel": {
       "county_key": "c_tseel",
-      "name": "Tölisburch",
-      "c_tarr_direct": "Tölisbalgas",
-      "c_tarr_hist": "Tölisburch",
-      "c_ipa": "[ˈtøː.lɪs.bʊrx]",
-      "c_adj": "Tölisburcher",
+      "name": "Ulânburch",
+      "c_tarr_direct": "Ulânbalgas",
+      "c_tarr_hist": "Ulânburch",
+      "c_ipa": "[ˈʊ.laːn.bʊrx]",
+      "c_adj": "Ulânburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_tseel",
@@ -95421,11 +95221,11 @@
     },
     "c_tselym_dalyn": {
       "county_key": "c_tselym_dalyn",
-      "name": "Mansi",
-      "c_tarr_direct": "Mânschtschiosch",
-      "c_tarr_hist": "Mansi",
-      "c_ipa": "[ˈman.sɪ]",
-      "c_adj": "Mansier",
+      "name": "Asburchveste",
+      "c_tarr_direct": "Asosch",
+      "c_tarr_hist": "Asburchveste",
+      "c_ipa": "[as.bʊrx.ˈvɛs.tə]",
+      "c_adj": "Asburchvester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_tselym_dalyn",
@@ -95447,11 +95247,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Mânschtschiburch",
-        "collided_with": "c_kharam-vosh",
-        "method": "step2_areal_pool:tribe:Mansi"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_tselym_dalyn."
     },
     "c_tsugaru": {
@@ -95673,11 +95469,11 @@
     },
     "c_tulun": {
       "county_key": "c_tulun",
-      "name": "Kurikanburch",
-      "c_tarr_direct": "Kurikanbalgas",
-      "c_tarr_hist": "Kurikanburch",
-      "c_ipa": "[ˈkʊ.rɪ.kan.bʊrx]",
-      "c_adj": "Kurikanburcher",
+      "name": "Iyeburch",
+      "c_tarr_direct": "Iyabalgas",
+      "c_tarr_hist": "Iyeburch",
+      "c_ipa": "[ˈɪ.jɛ.bʊrx]",
+      "c_adj": "Iyeburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_tulun",
@@ -96014,11 +95810,11 @@
     },
     "c_turov": {
       "county_key": "c_turov",
-      "name": "Dryhawitschyburch",
-      "c_tarr_direct": "Dryhawitschyburch",
-      "c_tarr_hist": "Dryhawitschyburch",
-      "c_ipa": "[ˈdrɪ.ha.wɪ.tʃɪ.bʊrx]",
-      "c_adj": "Dryhawitschyburcher",
+      "name": "Prypyatveste",
+      "c_tarr_direct": "Prypyatveste",
+      "c_tarr_hist": "Prypyatveste",
+      "c_ipa": "[prɪp.jat.ˈvɛs.tə]",
+      "c_adj": "Prypyatvester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_turov",
@@ -96235,11 +96031,11 @@
     },
     "c_tyumen": {
       "county_key": "c_tyumen",
-      "name": "Sawiryburch",
-      "c_tarr_direct": "Sawirjosch",
-      "c_tarr_hist": "Sawiryburch",
-      "c_ipa": "[ˈsa.wɪ.rɪ.bʊrx]",
-      "c_adj": "Sawiryburcher",
+      "name": "Sawirenburch",
+      "c_tarr_direct": "Sawirosch",
+      "c_tarr_hist": "Sawirenburch",
+      "c_ipa": "[ˈsa.wɪ.rən.bʊrx]",
+      "c_adj": "Sawirenburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_tyumen",
@@ -96421,11 +96217,11 @@
     },
     "c_uch_katyn": {
       "county_key": "c_uch_katyn",
-      "name": "Kîptschakburch",
-      "c_tarr_direct": "Kîptschakkale",
-      "c_tarr_hist": "Kîptschakburch",
-      "c_ipa": "[ˈkiːp.tʃak.bʊrx]",
-      "c_adj": "Kîptschakburcher",
+      "name": "Karkaralîstein",
+      "c_tarr_direct": "Karkaralîkaya",
+      "c_tarr_hist": "Karkaralîstein",
+      "c_ipa": "[kar.ka.ra.liːs.ˈtɛɪn]",
+      "c_adj": "Karkaralîsteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_uch_katyn",
@@ -96483,11 +96279,11 @@
     },
     "c_uchkul": {
       "county_key": "c_uchkul",
-      "name": "Üysinveste",
-      "c_tarr_direct": "Üysinhisar",
-      "c_tarr_hist": "Üysinveste",
-      "c_ipa": "[yː.ɪ.zɪn.ˈvɛs.tə]",
-      "c_adj": "Üysinvester",
+      "name": "Ilaveste",
+      "c_tarr_direct": "Ilahisar",
+      "c_tarr_hist": "Ilaveste",
+      "c_ipa": "[ɪ.la.ˈvɛs.tə]",
+      "c_adj": "Ilavester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_uchkul",
@@ -96700,11 +96496,11 @@
     },
     "c_ukek": {
       "county_key": "c_ukek",
-      "name": "Sarmattarkale",
-      "c_tarr_direct": "Sarmattarkale",
-      "c_tarr_hist": "Sarmattarkale",
-      "c_ipa": "[sar.ma.tar.ˈka.lɛ]",
-      "c_adj": "Sarmattarkaler",
+      "name": "Edilkale",
+      "c_tarr_direct": "Edilkale",
+      "c_tarr_hist": "Edilkale",
+      "c_ipa": "[ɛ.dɪl.ˈka.lɛ]",
+      "c_adj": "Edilkaler",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_ukek",
@@ -96762,11 +96558,11 @@
     },
     "c_ulaangom": {
       "county_key": "c_ulaangom",
-      "name": "Kîrkîzveste",
-      "c_tarr_direct": "Kîrkîdschisar",
-      "c_tarr_hist": "Kîrkîzveste",
-      "c_ipa": "[kiːr.kiːts.ˈvɛs.tə]",
-      "c_adj": "Kîrkîzvester",
+      "name": "Charchiraestein",
+      "c_tarr_direct": "Charchirâkaye",
+      "c_tarr_hist": "Charchiraestein",
+      "c_ipa": "[xar.xɪ.ra.ɛs.ˈtɛɪn]",
+      "c_adj": "Charchiraesteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_ulaangom",
@@ -96855,11 +96651,11 @@
     },
     "c_ulan_ude": {
       "county_key": "c_ulan_ude",
-      "name": "Kurikanburch",
-      "c_tarr_direct": "Kurikankerman",
-      "c_tarr_hist": "Kurikanburch",
-      "c_ipa": "[ˈkʊ.rɪ.kan.bʊrx]",
-      "c_adj": "Kurikanburcher",
+      "name": "Chamardavaeburch",
+      "c_tarr_direct": "Chamar-Davae",
+      "c_tarr_hist": "Chamardavaeburch",
+      "c_ipa": "[ˈxa.mar.da.va.ɛ.bʊrx]",
+      "c_adj": "Chamardavaeburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_ulan_ude",
@@ -98126,11 +97922,11 @@
     },
     "c_uzgend_KARA": {
       "county_key": "c_uzgend_KARA",
-      "name": "Kypschaktarburch",
-      "c_tarr_direct": "Kypschaktarkerman",
-      "c_tarr_hist": "Kypschaktarburch",
-      "c_ipa": "[ˈkɪp.ʃak.tar.bʊrx]",
-      "c_adj": "Kypschaktarburcher",
+      "name": "Syrdarîyaburch",
+      "c_tarr_direct": "Syrdarîyakerman",
+      "c_tarr_hist": "Syrdarîyaburch",
+      "c_ipa": "[ˈsɪr.da.riː.ja.bʊrx]",
+      "c_adj": "Syrdarîyaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_uzgend_KARA",
@@ -99583,11 +99379,11 @@
     },
     "c_viborg": {
       "county_key": "c_viborg",
-      "name": "Karupômarct",
-      "c_tarr_direct": "Gellonesburch",
-      "c_tarr_hist": "Karupômarct",
-      "c_ipa": "[ˈka.rʊ.poː.markt]",
-      "c_adj": "Karupômarcter",
+      "name": "Sallingburch",
+      "c_tarr_direct": "Salling",
+      "c_tarr_hist": "Sallingburch",
+      "c_ipa": "[ˈsal.lɪŋ.bʊrx]",
+      "c_adj": "Sallingburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_viborg",
@@ -99609,11 +99405,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Gellonesburch",
-        "collided_with": "c_aalborg",
-        "method": "step1_sub_barony:b_ormstrup"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_viborg."
     },
     "c_vidin": {
@@ -100176,11 +99968,11 @@
     },
     "c_vitebsk": {
       "county_key": "c_vitebsk",
-      "name": "Dunevurt",
-      "c_tarr_direct": "Krywitschyostroch",
-      "c_tarr_hist": "Dunevurt",
-      "c_ipa": "[ˈdʊ.nɛ.vʊrt]",
-      "c_adj": "Dunevurter",
+      "name": "Kasplyawerc",
+      "c_tarr_direct": "Kasplyaostroch",
+      "c_tarr_hist": "Kasplyawerc",
+      "c_ipa": "[ˈkasp.ʎa.wɛrk]",
+      "c_adj": "Kasplyawercer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_vitebsk",
@@ -100202,11 +99994,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Kriwitschiwerc",
-        "collided_with": "c_gnezdovo",
-        "method": "step1_sub_barony:b_haradok"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_vitebsk."
     },
     "c_viterbo": {
@@ -100335,11 +100123,11 @@
     },
     "c_vladimir": {
       "county_key": "c_vladimir",
-      "name": "Mêrenkirchen",
-      "c_tarr_direct": "Merjalinna",
-      "c_tarr_hist": "Mêrenkirchen",
-      "c_ipa": "[ˈmeː.rɛ.ŋkɪr.xən]",
-      "c_adj": "Mêrenkirchener",
+      "name": "Klyazmaburch",
+      "c_tarr_direct": "Klyazmalinna",
+      "c_tarr_hist": "Klyazmaburch",
+      "c_ipa": "[ˈkʎats.ma.bʊrx]",
+      "c_adj": "Klyazmaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_vladimir",
@@ -100361,11 +100149,7 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": {
-        "original_name": "Merjaburch",
-        "collided_with": "c_suzdal",
-        "method": "step1_sub_barony:b_starodub-on-the-klyazma"
-      },
+      "disambiguation_applied": null,
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_vladimir."
     },
     "c_vodamayutja": {
@@ -100494,11 +100278,11 @@
     },
     "c_voin": {
       "county_key": "c_voin",
-      "name": "Poljanealtburch",
-      "c_tarr_direct": "Gorodische-Poljane",
-      "c_tarr_hist": "Poljanealtburch",
-      "c_ipa": "[ˈpɔ.ʎa.nɛ.alt.bʊrx]",
-      "c_adj": "Poljanealtburcher",
+      "name": "Sulâltburch",
+      "c_tarr_direct": "Gorodische-Sula",
+      "c_tarr_hist": "Sulâltburch",
+      "c_ipa": "[ˈsʊ.laːlt.bʊrx]",
+      "c_adj": "Sulâltburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_voin",
@@ -100680,11 +100464,11 @@
     },
     "c_votkinsk": {
       "county_key": "c_votkinsk",
-      "name": "Wotjakiburch",
-      "c_tarr_direct": "Wotjakikar",
-      "c_tarr_hist": "Wotjakiburch",
-      "c_ipa": "[ˈwɔt.ja.kɪ.bʊrx]",
-      "c_adj": "Wotjakiburcher",
+      "name": "Udmurtburch",
+      "c_tarr_direct": "Udmurtkar",
+      "c_tarr_hist": "Udmurtburch",
+      "c_ipa": "[ˈʊd.mʊrt.bʊrx]",
+      "c_adj": "Udmurtburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_votkinsk",
@@ -101269,11 +101053,11 @@
     },
     "c_walata": {
       "county_key": "c_walata",
-      "name": "Agadir Massûfa",
-      "c_tarr_direct": "Agadir Massûfa",
-      "c_tarr_hist": "Agadir Massûfa",
-      "c_ipa": "[ˈa.ɣa.dɪr ˈma.suː.fa]",
-      "c_adj": "Agadir Massûfaer",
+      "name": "Tizi Zahrtîschît",
+      "c_tarr_direct": "Tizi Zahrtîschît",
+      "c_tarr_hist": "Tizi Zahrtîschît",
+      "c_ipa": "[ˈtɪ.tsɪ tsahr.tiː.ˈʃiːt]",
+      "c_adj": "Tizi Zahrtîschîter",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_walata",
@@ -101548,11 +101332,11 @@
     },
     "c_wassa": {
       "county_key": "c_wassa",
-      "name": "Birni Akanfo",
-      "c_tarr_direct": "Birni Akanfo",
-      "c_tarr_hist": "Birni Akanfo",
-      "c_ipa": "[ˈbɪr.nɪ ˈa.kan.fɔ]",
-      "c_adj": "Birni Akanfoer",
+      "name": "Birni Ankobra",
+      "c_tarr_direct": "Birni Ankobra",
+      "c_tarr_hist": "Birni Ankobra",
+      "c_ipa": "[ˈbɪr.nɪ ˈa.ŋkɔ.bra]",
+      "c_adj": "Birni Ankobraer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_wassa",
@@ -101889,11 +101673,11 @@
     },
     "c_wenyon": {
       "county_key": "c_wenyon",
-      "name": "Birni Grebo",
-      "c_tarr_direct": "Birni Grebo",
-      "c_tarr_hist": "Birni Grebo",
-      "c_ipa": "[ˈbɪr.nɪ ˈɡrɛ.bɔ]",
-      "c_adj": "Birni Greboer",
+      "name": "Birni Nimba",
+      "c_tarr_direct": "Birni Nimba",
+      "c_tarr_hist": "Birni Nimba",
+      "c_ipa": "[ˈbɪr.nɪ ˈnɪm.ba]",
+      "c_adj": "Birni Nimbaer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_wenyon",
@@ -101982,11 +101766,11 @@
     },
     "c_werle": {
       "county_key": "c_werle",
-      "name": "Chyschaneburch",
-      "c_tarr_direct": "Chyschanegrot",
-      "c_tarr_hist": "Chyschaneburch",
-      "c_ipa": "[ˈxɪ.ʃa.nɛ.bʊrx]",
-      "c_adj": "Chyschaneburcher",
+      "name": "Chizzinburch",
+      "c_tarr_direct": "Chizzingrot",
+      "c_tarr_hist": "Chizzinburch",
+      "c_ipa": "[ˈxɪts.tsɪn.bʊrx]",
+      "c_adj": "Chizzinburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_werle",
@@ -102044,11 +101828,11 @@
     },
     "c_west_kordofan": {
       "county_key": "c_west_kordofan",
-      "name": "Kalat Dâdschû",
-      "c_tarr_direct": "Kalat Dâdschû",
-      "c_tarr_hist": "Kalat Dâdschû",
-      "c_ipa": "[ka.ˈlat daː.ˈdʒuː]",
-      "c_adj": "Kalat Dâdschûer",
+      "name": "Kalat Arap",
+      "c_tarr_direct": "Kalat Arap",
+      "c_tarr_hist": "Kalat Arap",
+      "c_ipa": "[ka.ˈlat ˈa.rap]",
+      "c_adj": "Kalat Araper",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_west_kordofan",
@@ -102417,7 +102201,7 @@
     "c_wolkenstein": {
       "county_key": "c_wolkenstein",
       "name": "Rîtterwart",
-      "c_tarr_direct": "Stradschstrôscha",
+      "c_tarr_direct": "Straschstrôza",
       "c_tarr_hist": "Rîtterwart",
       "c_ipa": "[ˈriː.tɛr.wart]",
       "c_adj": "Rîtterwarter",
@@ -102695,11 +102479,11 @@
     },
     "c_wschowska": {
       "county_key": "c_wschowska",
-      "name": "Poljanewart",
-      "c_tarr_direct": "Poljaneör",
-      "c_tarr_hist": "Poljanewart",
-      "c_ipa": "[ˈpɔ.ʎa.nɛ.wart]",
-      "c_adj": "Poljanewarter",
+      "name": "Bartschburch",
+      "c_tarr_direct": "Bartsch",
+      "c_tarr_hist": "Bartschburch",
+      "c_ipa": "[ˈbartʃ.bʊrx]",
+      "c_adj": "Bartschburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_wschowska",
@@ -103943,11 +103727,11 @@
     },
     "c_yaitsk": {
       "county_key": "c_yaitsk",
-      "name": "Baschkortlarveste",
-      "c_tarr_direct": "Baschkortlarhisar",
-      "c_tarr_hist": "Baschkortlarveste",
-      "c_ipa": "[baʃ.kɔrt.lar.ˈvɛs.tə]",
-      "c_adj": "Baschkortlarvester",
+      "name": "Baschkortveste",
+      "c_tarr_direct": "Baschkorthisar",
+      "c_tarr_hist": "Baschkortveste",
+      "c_ipa": "[baʃ.kɔrt.ˈvɛs.tə]",
+      "c_adj": "Baschkortvester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_yaitsk",
@@ -104470,11 +104254,11 @@
     },
     "c_yanokul": {
       "county_key": "c_yanokul",
-      "name": "Baschkorttarburch",
-      "c_tarr_direct": "Baschkorttarkerman",
-      "c_tarr_hist": "Baschkorttarburch",
-      "c_ipa": "[ˈbaʃ.kɔr.tar.bʊrx]",
-      "c_adj": "Baschkorttarburcher",
+      "name": "Agidelburch",
+      "c_tarr_direct": "Agidelkerman",
+      "c_tarr_hist": "Agidelburch",
+      "c_ipa": "[ˈa.ɣɪ.dɛl.bʊrx]",
+      "c_adj": "Agidelburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_yanokul",
@@ -104656,11 +104440,11 @@
     },
     "c_yaroslavl": {
       "county_key": "c_yaroslavl",
-      "name": "Merjaburch",
-      "c_tarr_direct": "Merjalinna",
-      "c_tarr_hist": "Merjaburch",
-      "c_ipa": "[ˈmɛr.ja.bʊrx]",
-      "c_adj": "Merjaburcher",
+      "name": "Wolgaburch",
+      "c_tarr_direct": "Wolgalinna",
+      "c_tarr_hist": "Wolgaburch",
+      "c_ipa": "[ˈwɔl.ɡa.bʊrx]",
+      "c_adj": "Wolgaburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_yaroslavl",
@@ -104718,11 +104502,11 @@
     },
     "c_yatenga": {
       "county_key": "c_yatenga",
-      "name": "Wakoreveste",
-      "c_tarr_direct": "Tata Wakore",
-      "c_tarr_hist": "Wakoreveste",
-      "c_ipa": "[wa.kɔ.rɛ.ˈvɛs.tə]",
-      "c_adj": "Wakorevestisch",
+      "name": "Sôninkeveste",
+      "c_tarr_direct": "Tata Sôninke",
+      "c_tarr_hist": "Sôninkeveste",
+      "c_ipa": "[soː.nɪ.ŋkɛ.ˈvɛs.tə]",
+      "c_adj": "Sôninkevestisch",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_yatenga",
@@ -104780,11 +104564,11 @@
     },
     "c_yau": {
       "county_key": "c_yau",
-      "name": "Kânimbûveste",
-      "c_tarr_direct": "Hisn Kânimbû",
-      "c_tarr_hist": "Kânimbûveste",
-      "c_ipa": "[kaː.nɪm.buː.ˈvɛs.tə]",
-      "c_adj": "Kânimbûvester",
+      "name": "Yobeveste",
+      "c_tarr_direct": "Hisn Yobe",
+      "c_tarr_hist": "Yobeveste",
+      "c_ipa": "[jɔ.bɛ.ˈvɛs.tə]",
+      "c_adj": "Yobevester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_yau",
@@ -105001,11 +104785,11 @@
     },
     "c_yelimane": {
       "county_key": "c_yelimane",
-      "name": "Marakaveste",
-      "c_tarr_direct": "Igrem Maraka",
-      "c_tarr_hist": "Marakaveste",
-      "c_ipa": "[ma.ra.ka.ˈvɛs.tə]",
-      "c_adj": "Marakavester",
+      "name": "Kolinbinêveste",
+      "c_tarr_direct": "Igrem Kolinbinê",
+      "c_tarr_hist": "Kolinbinêveste",
+      "c_ipa": "[kɔ.lɪn.bɪ.neː.ˈvɛs.tə]",
+      "c_adj": "Kolinbinêvester",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_yelimane",
@@ -106706,11 +106490,11 @@
     },
     "c_zarand": {
       "county_key": "c_zarand",
-      "name": "Dâkokör",
-      "c_tarr_direct": "Dâkokör",
-      "c_tarr_hist": "Dâkokör",
-      "c_ipa": "[ˈdaː.kɔ.køːr]",
-      "c_adj": "Dâkokörer",
+      "name": "Fehêrköröschör",
+      "c_tarr_direct": "Fehêrköröschör",
+      "c_tarr_hist": "Fehêrköröschör",
+      "c_ipa": "[ˈfɛ.heːr.køː.røː.ʃøːr]",
+      "c_adj": "Fehêrköröschörer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_zarand",
@@ -106861,11 +106645,11 @@
     },
     "c_zaslavl": {
       "county_key": "c_zaslavl",
-      "name": "Wolynyanystein",
-      "c_tarr_direct": "Wolynyanykamen",
-      "c_tarr_hist": "Wolynyanystein",
-      "c_ipa": "[wɔ.lɪ.ɲa.nɪs.ˈtɛɪn]",
-      "c_adj": "Wolynyanysteiner",
+      "name": "Wolynstein",
+      "c_tarr_direct": "Wolynkamen",
+      "c_tarr_hist": "Wolynstein",
+      "c_ipa": "[wɔ.lɪn.ˈstɛɪn]",
+      "c_adj": "Wolynsteiner",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_zaslavl",
@@ -107574,12 +107358,12 @@
     },
     "c_zhidoi": {
       "county_key": "c_zhidoi",
-      "name": "Tubôburch",
-      "c_tarr_direct": "Tubô",
-      "c_tarr_hist": "Tubôburch",
-      "c_ipa": "[ˈtʊ.boː.bʊrx]",
-      "c_adj": "Tubôburchisch",
-      "c_hanzi": "吐蕃",
+      "name": "Lâncângburch",
+      "c_tarr_direct": "Lâncângdschiâng",
+      "c_tarr_hist": "Lâncângburch",
+      "c_ipa": "[ˈlaː.ŋkaːŋ.bʊrx]",
+      "c_adj": "Lâncângburchisch",
+      "c_hanzi": "瀾滄江",
       "hierarchy": {
         "county": "c_zhidoi",
         "duchy": "d_zadoi",
@@ -107698,11 +107482,11 @@
     },
     "c_zhytomyr": {
       "county_key": "c_zhytomyr",
-      "name": "Deruwljaneburch",
-      "c_tarr_direct": "Deruwljanegrot",
-      "c_tarr_hist": "Deruwljaneburch",
-      "c_ipa": "[ˈdɛ.rʊw.ʎa.nɛ.bʊrx]",
-      "c_adj": "Deruwljaneburcher",
+      "name": "Teteriwburch",
+      "c_tarr_direct": "Teteriwgrot",
+      "c_tarr_hist": "Teteriwburch",
+      "c_ipa": "[ˈtɛ.tɛ.rɪw.bʊrx]",
+      "c_adj": "Teteriwburcher",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_zhytomyr",
@@ -108194,11 +107978,11 @@
     },
     "c_zutphen": {
       "county_key": "c_zutphen",
-      "name": "Îsalô",
-      "c_tarr_direct": "Îsalô",
-      "c_tarr_hist": "Îsalô",
-      "c_ipa": "[iː.za.ˈloː]",
-      "c_adj": "Îsalôer",
+      "name": "Hadwichsstat",
+      "c_tarr_direct": "Ijssel",
+      "c_tarr_hist": "Hadwichsstat",
+      "c_ipa": "[ˈhad.wɪç.stat]",
+      "c_adj": "Hadwichsstater",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_zutphen",
@@ -108220,7 +108004,11 @@
       "is_imperial_frontier_county": false,
       "is_ecclesiastical_center": false,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": null,
+      "disambiguation_applied": {
+        "original_name": "Ijssel",
+        "collided_with": "c_oversticht",
+        "method": "step1_sub_barony:b_borculo"
+      },
       "rationale": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_zutphen."
     },
     "c_zvyahel": {

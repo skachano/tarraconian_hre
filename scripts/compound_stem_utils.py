@@ -346,3 +346,200 @@ def reduce_stem_for_suffixing(
     return strip_leading_al_prefix(picked), (
         "head_select_last" if is_head_initial else "head_select_first"
     )
+
+
+# ---------------------------------------------------------------------------
+# Tribal Ethnonym Stem Normalization & Germanic Linking (Barony Pipeline)
+# ---------------------------------------------------------------------------
+SLAVIC_ISOS = {
+    "rus", "bel", "ukr", "orv", "pol", "ces", "slk", "hsb", "dsb",
+    "chu", "bul", "srp", "hrv", "slv", "sla-pro",
+}
+TURKIC_ISOS = {
+    "tat", "bak", "kaz", "uzb", "kir", "tuk", "aze", "tur", "otk",
+    "uig", "chv", "sah", "kum", "krc", "nog",
+}
+URALIC_ISOS = {
+    "udm", "krl", "fin", "est", "sme", "smn", "sms", "hun", "mns",
+    "kca", "kpv", "koi", "mhr", "mrj", "myv", "mdf",
+}
+BALTIC_ISOS = {"lit", "lav", "prg"}
+CLASSICAL_ISOS = {"lat", "grc", "ell"}
+GERMANIC_NORDIC_ISOS = {"non", "nor", "swe", "dan", "isl", "deu", "gmh", "goh", "ang", "nld"}
+TIBETAN_ISOS = {"bod", "dzo"}
+AKAN_ISOS = {"aka", "twi", "fat"}
+
+GERMANIC_LINKABLE_GENERICS = {
+    "burch", "veste", "werc", "wart", "kirchen", "stat", "heim", "stein",
+    "march", "hof", "dorf", "vurt", "berch", "tâl", "zelle", "clôster",
+    "marct", "tor", "tôr", "wal", "torn", "tempel", "meschit", "klûse",
+    "ribât", "altburch", "schans", "grot", "bühil", "hêl", "wîe",
+}
+
+
+def normalize_tribal_ethnonym_stem(
+    stem: str,
+    iso_code: str | None,
+    *,
+    is_capital: bool = False,
+) -> tuple[str, str, str]:
+    """
+    Strip language-specific nominative-plural / gentilic inflections from a
+    tribal ethnonym before compounding in Tarraconian.
+
+    Returns `(normalized_stem, linking_mode, rule_applied)` where `linking_mode`
+    is one of:
+      - `"bare"`          : attach generic directly (`Baschkort` + `burch`)
+      - `"weak_en"`       : insert Germanic weak genitive plural `-en-` before bound Germanic generic
+      - `"standalone_itz"`: Slavic patronymic `-itz`/`-witz` standing alone without `-burch`
+    """
+    s = (stem or "").lstrip("*").strip()
+    if not s:
+        return s, "bare", "empty"
+    iso = (iso_code or "").lower().strip()
+
+    # Preserve multi-word stems by normalizing only the final token if needed,
+    # though Stage 2/3 tribal stems are normally single words.
+    if " " in s:
+        return s, "bare", "multi_word_unchanged"
+
+    # 1. Slavic ethnonyms
+    if iso in SLAVIC_ISOS:
+        # Patronymic -ovichi / -evichi / -avichy / -ichi / -ichy / -itji / -utji
+        m_pat = re.search(r"(?:[oae]v)?(?:ich[iy]|ych[iy]|itji|utji)$", s, re.I)
+        if m_pat:
+            # Build Germanized -itz / -witz form for standalone capital settlements
+            if is_capital:
+                stem_itz = re.sub(r"(?:ich[iy]|ych[iy]|itji|utji)$", "itz", s, flags=re.I)
+                if _alpha_len(stem_itz) >= 5:
+                    return stem_itz, "standalone_itz", "slavic_patronymic_itz"
+            root = s[: m_pat.start()]
+            if _alpha_len(root) >= 3:
+                return root, "weak_en", "slavic_patronymic_stripped"
+            root2 = re.sub(r"(?:ich[iy]|ych[iy]|itji|utji)$", "", s, flags=re.I)
+            if _alpha_len(root2) >= 3:
+                return root2, "weak_en", "slavic_patronymic_root"
+
+        # Collective -anie / -jane / -yane / -enjo / -any / -yany
+        m_col = re.search(r"(?:[jy]?an(?:ie|e|y)|enjo)$", s, re.I)
+        if m_col:
+            root = s[: m_col.start()].rstrip("ĭŭ")
+            if _alpha_len(root) >= 3:
+                return root, "weak_en", "slavic_collective_stripped"
+
+        # Trailing Slavic nominative plural -y / -i
+        if re.search(r"[bcdfghjklmnpqrstvwxzžčš][iy]$", s, re.I):
+            root = s[:-1]
+            if _alpha_len(root) >= 3:
+                return root, "weak_en", "slavic_nom_pl_stripped"
+
+    # 2. Turkic plurals (-lar / -ler / -tar / -ter / -dar / -der)
+    if iso in TURKIC_ISOS:
+        m_tk = re.search(r"(?:l[aeä]r|t[aeä]r|d[aeä]r)$", s, re.I)
+        if m_tk:
+            root = s[: m_tk.start()]
+            if _alpha_len(root) >= 3:
+                return root, "bare", "turkic_pl_stripped"
+
+    # 3. Uralic / Finnic / Permic / Hungarian plurals
+    if iso in URALIC_ISOS:
+        if iso == "udm" and s.lower().endswith("jos"):
+            root = s[:-3]
+            if _alpha_len(root) >= 3:
+                return root, "bare", "udmurt_jos_stripped"
+        if iso in {"krl", "fin", "est"}:
+            m_fn = re.search(r"(?:l[aeä]i[žzs]et|i[žzs]et|[žzs]et)$", s, re.I)
+            if m_fn:
+                root = s[: m_fn.start()]
+                if _alpha_len(root) >= 3:
+                    return root, "bare", "finnic_pl_stripped"
+        if iso in {"sme", "smn", "sms"} and s.lower().endswith("it"):
+            root = s[:-2]
+            if _alpha_len(root) >= 3:
+                return root, "bare", "sami_it_stripped"
+        if iso == "hun":
+            m_hu = re.search(r"(?:ák|ek|ok|ök)$", s, re.I)
+            if m_hu:
+                root = s[: m_hu.start()]
+                if _alpha_len(root) >= 3:
+                    return root, "weak_en", "hungarian_pl_stripped"
+
+    # 4. Baltic nominative plurals (-iai / -ai / -ei)
+    if iso in BALTIC_ISOS:
+        m_ba = re.search(r"(?:čiai|iai|ai|ei)$", s, re.I)
+        if m_ba:
+            tail = m_ba.group(0).lower()
+            root = s[: m_ba.start()] + ("t" if tail == "čiai" else "")
+            if _alpha_len(root) >= 3:
+                return root, "weak_en", "baltic_pl_stripped"
+
+    # 5. Classical Latin / Greek plurals (-oi / -ai / -ae / -i)
+    if iso in CLASSICAL_ISOS:
+        m_cl = re.search(r"(?:oi|ai|ae|i)$", s, re.I)
+        if m_cl:
+            root = s[: m_cl.start()]
+            if _alpha_len(root) >= 3:
+                return root, "weak_en", "classical_pl_stripped"
+
+    # 6. Nordic / Germanic nominative plurals (-ar / -er / -ir); preserve already -en forms
+    if iso in GERMANIC_NORDIC_ISOS:
+        if s.lower().endswith("en"):
+            return s, "bare", "germanic_already_en"
+        m_gn = re.search(r"(?:ar|er|ir)$", s, re.I)
+        if m_gn:
+            root = s[: m_gn.start()]
+            if _alpha_len(root) >= 3:
+                return root, "weak_en", "nordic_germanic_pl_stripped"
+
+    # 7. Tibetan gentilic (-pa / -ba)
+    if iso in TIBETAN_ISOS:
+        m_tb = re.search(r"-?(?:pa|ba)$", s, re.I)
+        if m_tb:
+            root = s[: m_tb.start()].rstrip("-")
+            if _alpha_len(root) >= 3:
+                return root, "bare", "tibetan_gentilic_stripped"
+
+    # 8. Akan plural (-fo)
+    if iso in AKAN_ISOS and s.lower().endswith("fo"):
+        root = s[:-2]
+        if _alpha_len(root) >= 3:
+            return root, "bare", "akan_fo_stripped"
+
+    # 9. Persian plural (-hā)
+    if iso == "fas":
+        m_fa = re.search(r"-?h[āa]$", s, re.I)
+        if m_fa:
+            root = s[: m_fa.start()].rstrip("-")
+            if _alpha_len(root) >= 3:
+                return root, "bare", "persian_ha_stripped"
+
+    # 10. Arabic sound masculine plural (-iyyūn / -ūn / -īn)
+    if iso == "ara":
+        m_ar = re.search(r"(?:iyy[ūu]n|[ūu]n|[īi]n)$", s, re.I)
+        if m_ar:
+            root = s[: m_ar.start()]
+            if _alpha_len(root) >= 4:
+                return root, "bare", "arabic_pl_stripped"
+
+    return s, "bare", "unchanged"
+
+
+def apply_ethnonym_linking(stem: str, g_clean: str, linking_mode: str = "bare") -> str:
+    """
+    Join a normalized ethnonym stem to a bound Tarraconian generic `g_clean`,
+    inserting the Germanic weak genitive plural `-en-` when `linking_mode == 'weak_en'`
+    and phonotactically clean.
+    """
+    if linking_mode != "weak_en" or not stem or not g_clean:
+        return f"{stem}{g_clean}"
+    g_low = g_clean.lower().lstrip("-")
+    if g_low not in GERMANIC_LINKABLE_GENERICS:
+        return f"{stem}{g_clean}"
+    s_low = strip_diacritics(stem).lower()
+    if s_low.endswith(("n", "en", "in", "an", "on", "un", "yn")):
+        return f"{stem}{g_clean}"
+    if s_low.endswith("e"):
+        return f"{stem}n{g_clean}"
+    if s_low[-1] in "aiouy":
+        return f"{stem}{g_clean}"
+    return f"{stem}en{g_clean}"

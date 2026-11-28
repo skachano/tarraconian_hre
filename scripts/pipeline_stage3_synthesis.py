@@ -766,8 +766,17 @@ def run_stage3() -> dict[str, Any]:
                     deterministic_pick(valid_tarrs, f"{bk}:{tag}_t"),
                 )
 
+            is_standalone_tribal = (
+                r2.get("stem_category") == "tribe"
+                and r2.get("ethnonym_linking_mode") == "standalone_itz"
+                and bool(r2.get("is_capital_barony"))
+            )
+
             def make_landscape_record() -> tuple[str, dict[str, Any]]:
-                form = assemble_compound(land_stem, gen_obj, compound_order, morphology_family=fam_key)
+                if is_standalone_tribal:
+                    form = land_stem
+                else:
+                    form = assemble_compound(land_stem, gen_obj, compound_order, morphology_family=fam_key)
                 rec = {
                     "text": land_stem,
                     "tarr_equivalent": None,
@@ -905,7 +914,12 @@ def run_stage3() -> dict[str, Any]:
 
             else:
                 # Topographic / Natural Default: Stage 2 NTR stem (or pre-867 stem) + native generic!
-                coined_form = assemble_compound(land_stem, gen_obj, compound_order, morphology_family=fam_key)
+                if is_standalone_tribal:
+                    coined_form = land_stem
+                    stage3_mode = "tribal_standalone_settlement"
+                else:
+                    coined_form = assemble_compound(land_stem, gen_obj, compound_order, morphology_family=fam_key)
+                    stage3_mode = "synthesized_topographic_default"
                 b_hint = building_concept_hint(phys, r2["stem_category"])
                 mod_record = {
                     "text": land_stem,
@@ -917,7 +931,6 @@ def run_stage3() -> dict[str, Any]:
                     "building_hint": b_hint,
                 }
                 synthesis_pattern_counts["topographic_ntr_compound"] += 1
-                stage3_mode = "synthesized_topographic_default"
 
             if coined_form == mod_record["text"]:
                 coined_gen = None

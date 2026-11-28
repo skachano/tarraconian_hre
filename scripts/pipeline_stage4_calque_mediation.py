@@ -32,7 +32,7 @@ import re
 from collections import Counter
 from pathlib import Path
 
-from compound_stem_utils import reduce_stem_for_suffixing
+from compound_stem_utils import apply_ethnonym_linking, reduce_stem_for_suffixing
 from typing import Any
 
 from sino_barony_kanji_ext import SINO_BARONY_KANJI_EXT
@@ -659,6 +659,7 @@ def _attach_tarr_generic(
     *,
     is_ruler: bool = False,
     morph_fam: str = "",
+    ethnonym_linking_mode: str = "bare",
 ) -> str:
     """Attach a Tarraconian generic cleanly, enforcing single-stem compounding for bound suffixes."""
     g_clean = g_calque.strip("-")
@@ -670,11 +671,11 @@ def _attach_tarr_generic(
         stem = mod_tarr
         if " " in stem:
             stem, _ = reduce_stem_for_suffixing(stem, is_ruler_eponym=is_ruler, morphology_family=morph_fam)
-        return f"{stem}burch"
-    stem = mod_tarr
+        return apply_ethnonym_linking(stem, "burch", ethnonym_linking_mode)
+    stem = mod_tarr.replace("·", " ") if "·" in mod_tarr else mod_tarr
     if " " in stem or ("-" in stem and not is_ruler):
         stem, _ = reduce_stem_for_suffixing(stem, is_ruler_eponym=is_ruler, morphology_family=morph_fam)
-    return f"{stem}{g_clean}"
+    return apply_ethnonym_linking(stem, g_clean, ethnonym_linking_mode)
 
 
 def run_stage4() -> dict[str, Any]:
@@ -822,6 +823,8 @@ def run_stage4() -> dict[str, Any]:
                     tarr_direct = f"{g_part}{sep}{mod_lat_dir}"
                 else:
                     g_part = adapt(g_nat_dir.lstrip("-"), eff_trans_prof, rup=is_rupture, force_gallo=g_is_fr).lower()
+                    if " " in mod_lat_dir:
+                        mod_lat_dir, _ = reduce_stem_for_suffixing(mod_lat_dir, morphology_family=coin_fam)
                     tarr_direct = f"{mod_lat_dir}{g_part}"
             else:
                 if coin_fam == "gallo_romance" and gen and r3["stage3_mode"] in {"synthesized_pious_saint", "synthesized_vain_eponym"}:
@@ -1002,7 +1005,8 @@ def run_stage4() -> dict[str, Any]:
                 if not mod_tarr:
                     mod_tarr = adapt_latin_to_tarraconian(mod_text, suppress_geo_head=True) if is_true_latin else adapt(mod_text, eff_trans_prof)
                 is_ruler_mod = bool(r3.get("ruler_eponym"))
-                tarr_hist = _attach_tarr_generic(mod_tarr, g_calque, is_ruler=is_ruler_mod, morph_fam=coin_fam)
+                link_mode = r3.get("ethnonym_linking_mode", "bare") if (not is_ruler_mod and r3.get("stem_category") == "tribe") else "bare"
+                tarr_hist = _attach_tarr_generic(mod_tarr, g_calque, is_ruler=is_ruler_mod, morph_fam=coin_fam, ethnonym_linking_mode=link_mode)
                 calque_mode = "hybrid_generic_calque"
                 pathway = f"{coined_form} -> [Rule 3 Proper Stem + Calqued Generic '{g_calque}'] -> {tarr_hist}"
 

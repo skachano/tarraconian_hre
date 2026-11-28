@@ -34,7 +34,7 @@ from difflib import SequenceMatcher
 import json
 from pathlib import Path
 
-from compound_stem_utils import reduce_stem_for_suffixing
+from compound_stem_utils import apply_ethnonym_linking, normalize_tribal_ethnonym_stem, reduce_stem_for_suffixing
 import re
 import sys
 
@@ -371,6 +371,15 @@ def render_ntr_candidate(
     if not raw or "_" in raw:
         return None
     raw = re.sub(r"\s+(people|tribe|group|dynasty)$", "", raw, flags=re.I)
+    eth_link = "bare"
+    if (cand.get("category") or "").lower() == "tribe":
+        if b_rec.get("tribe_quota_demoted_from"):
+            return None
+        raw, eth_link, _ = normalize_tribal_ethnonym_stem(
+            raw,
+            cand.get("selected_iso"),
+            is_capital=bool(b_rec.get("is_capital_barony")),
+        )
     m_mtn = re.match(r"^(?:Montes|Monts)\s+(?:de|du)\s+(.{3,})$", raw, flags=re.I)
     if m_mtn:
         raw = m_mtn.group(1).strip()
@@ -412,10 +421,12 @@ def render_ntr_candidate(
                 candidate_raw = f"{base_tarr}stein"
         elif ht == "castle" and base_tarr.lower().endswith("bucht"):
             candidate_raw = f"{base_tarr}veste"
+        elif eth_link == "standalone_itz":
+            candidate_raw = base_tarr
         else:
             church_gen = HOLDING_GENERIC_POOLS.get(ckey, ["kirchen"])[0]
             gen = {"castle": "burch", "city": "stat", "church": church_gen}.get(ht, "burch")
-            candidate_raw = f"{base_tarr}{gen}"
+            candidate_raw = apply_ethnonym_linking(base_tarr, gen, eth_link)
 
     return finalize_candidate_name(candidate_raw, b_rec, is_sea_coast=is_sea_coast)
 
@@ -1006,6 +1017,67 @@ def main() -> None:
         if new_name:
             _apply_disambiguation_record(tb, "adjacent_barony", method, tb["tarr_hist"], new_name, ntr_rank, med_ctx)
             stats["adjacent_barony_disambiguated"] += 1
+
+    # 3B. Adjacent-County Duplicate Reduction (resolves cross-county neighbor duplicates on tribal clusters)
+    for ck1 in sorted(by_county.keys()):
+        for ck2 in sorted(c_adj_map.get(ck1, set())):
+            if ck2 <= ck1:
+                continue
+            for b1 in by_county[ck1]:
+                r1 = baronies_s5[b1]
+                if not r1.get("is_occupied"):
+                    continue
+                n1 = normalize_phonetic_stem(r1["tarr_hist"])
+                for b2 in by_county[ck2]:
+                    r2 = baronies_s5[b2]
+                    if not r2.get("is_occupied"):
+                        continue
+                    if n1 != normalize_phonetic_stem(r2["tarr_hist"]):
+                        continue
+                    p1 = PRIORITY_GROUP_BY_TRACK.get(r1.get("stage1_track", ""), 5)
+                    p2 = PRIORITY_GROUP_BY_TRACK.get(r2.get("stage1_track", ""), 5)
+                    t1 = (r1.get("stem_category") == "tribe" or bool(r1.get("tribe_quota_demoted_from")))
+                    t2 = (r2.get("stem_category") == "tribe" or bool(r2.get("tribe_quota_demoted_from")))
+                    if not (t1 or t2):
+                        continue
+                    target_bk = None
+                    if t2 and not t1 and p2 >= 4:
+                        target_bk = b2
+                    elif t1 and not t2 and p1 >= 4:
+                        target_bk = b1
+                    elif p2 >= p1 and p2 >= 4:
+                        target_bk = b2
+                    elif p1 > p2 and p1 >= 4:
+                        target_bk = b1
+                    if not target_bk:
+                        continue
+
+                    tb = baronies_s5[target_bk]
+                    tck = tb["hierarchy"]["county"]
+                    county_others = [baronies_s5[x]["tarr_hist"] for x in by_county[tck] if x != target_bk]
+                    adj_county_names = [
+                        baronies_s5[obk]["tarr_hist"]
+                        for ack in c_adj_map.get(tck, set())
+                        for obk in by_county.get(ack, [])
+                        if baronies_s5[obk].get("is_occupied")
+                    ]
+                    geo_info = geo_all.get(target_bk, {"is_sea_coast": False, "county_direction": "CENTER"})
+                    ruler_info = rulers_all.get(target_bk)
+                    new_name, method, ntr_rank = resolve_barony_collision(
+                        target_bk,
+                        tb,
+                        county_others,
+                        adj_county_names,
+                        geo_info,
+                        ruler_info,
+                        med_ctx,
+                        for_adjacent=True,
+                    )
+                    if new_name:
+                        _apply_disambiguation_record(tb, "adjacent_county", method, tb["tarr_hist"], new_name, ntr_rank, med_ctx)
+                        stats["adjacent_county_disambiguated"] += 1
+                        if target_bk == b1:
+                            n1 = normalize_phonetic_stem(tb["tarr_hist"])
 
     # 4. Recompute IPA, daughter dialects, and verify 0 intra-county collisions & 0 phonotactic issues
     intra_collisions_remaining = 0

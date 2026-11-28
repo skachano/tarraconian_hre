@@ -26,7 +26,7 @@ import re
 from collections import Counter
 from pathlib import Path
 
-from compound_stem_utils import strip_classifiers_diacritic_insensitive
+from compound_stem_utils import normalize_tribal_ethnonym_stem, strip_classifiers_diacritic_insensitive
 from typing import Any
 
 REPO_DIR = Path(__file__).resolve().parent.parent
@@ -334,16 +334,30 @@ def match_language_variant(
                     if lv.get("native_script"):
                         return lv, f"{tier}_native_script", idx
 
-    # Pass 2: standard deterministic ISO cascade
+    def _is_proto_variant(iso_c: str, lv_obj: dict[str, Any]) -> bool:
+        return (
+            iso_c.endswith("-pro")
+            or iso_c == "cel-bry"
+            or (lv_obj.get("form") or "").lstrip().startswith("*")
+        )
+
+    # Pass 2a: standard deterministic ISO cascade preferring attested (non-proto) variants
+    proto_fallback: tuple[dict[str, Any], str, int] | None = None
     for idx, (iso, tier) in enumerate(iso_tiers):
         cands = by_code.get(iso)
         if cands:
-            # Prefer one with native_script if require_native_sino
-            if require_native_sino:
-                for lv in cands:
-                    if lv.get("native_script"):
-                        return lv, tier, idx
-            return cands[0], tier, idx
+            attested = [lv for lv in cands if not _is_proto_variant(iso, lv)]
+            if attested:
+                if require_native_sino:
+                    for lv in attested:
+                        if lv.get("native_script"):
+                            return lv, tier, idx
+                return attested[0], tier, idx
+            elif proto_fallback is None:
+                proto_fallback = (cands[0], f"{tier}_proto_fallback", idx)
+
+    if proto_fallback is not None:
+        return proto_fallback
 
     return None, "localisation_stem_fallback", 999
 
@@ -659,6 +673,7 @@ def run_stage2() -> dict[str, Any]:
             "ordered_iso_search": [code for code, _ in iso_tiers[:10]],
             "selected_source_form": selected_form,
             "clean_source_stem": clean_stem,
+            "ethnonym_linking_mode": "bare",
             "selected_native_script": selected_native,
             "extracted_hanzi": hanzi_str or None,
             "selected_iso": selected_iso,
@@ -672,6 +687,127 @@ def run_stage2() -> dict[str, Any]:
             "audit_eponym": audit_rec.get("eponym"),
             "ranked_ntr_candidates": ranked_ntr,
         }
+
+    # -----------------------------------------------------------------------
+    # Pass 2B: 1-Seat-Per-Kingdom Tribal Quota, Empire Canonicalization,
+    #          and Language-Gated Ethnonym Plural/Inflection Normalization
+    # -----------------------------------------------------------------------
+    tribe_by_kingdom: dict[tuple[str, str], list[str]] = {}
+    for bk, rec in stage2_baronies.items():
+        if not rec.get("is_occupied"):
+            continue
+        if rec.get("stem_source") not in {"natural_tribal_replacements_867", "ntr_sino_variant"}:
+            continue
+        if rec.get("stem_category") != "tribe":
+            continue
+        rntr = rec.get("ranked_ntr_candidates") or []
+        if not rntr:
+            continue
+        canon_tribe = (rntr[0].get("candidate_name") or rec.get("selected_source_form") or "").strip().lower()
+        kingdom = (rec.get("hierarchy") or {}).get("kingdom") or (rec.get("hierarchy") or {}).get("empire") or "unknown"
+        tribe_by_kingdom.setdefault((kingdom, canon_tribe), []).append(bk)
+
+    tribe_quota_demoted = 0
+    for (kingdom, canon_tribe), bks in sorted(tribe_by_kingdom.items()):
+        if len(bks) <= 1:
+            continue
+
+        def _seat_rank(bk_key: str) -> tuple:
+            rec = stage2_baronies[bk_key]
+            hier = rec.get("hierarchy") or {}
+            cty = (hier.get("county") or "").replace("c_", "")
+            dch = (hier.get("duchy") or "").replace("d_", "")
+            is_dch_cap = int(bool(cty and cty == dch))
+            top_sc = (rec.get("ranked_ntr_candidates") or [{}])[0].get("score", 0.0)
+            return (-int(bool(rec.get("is_capital_barony"))), -is_dch_cap, -float(top_sc), bk_key)
+
+        bks_sorted = sorted(bks, key=_seat_rank)
+        for bk_dem in bks_sorted[1:]:
+            rec = stage2_baronies[bk_dem]
+            rntr = rec.get("ranked_ntr_candidates") or []
+            alt_idx = next((i for i, c in enumerate(rntr) if (c.get("category") or "").lower() != "tribe"), None)
+            if alt_idx is None:
+                continue
+            alt = rntr[alt_idx]
+            reordered = [alt] + [c for i, c in enumerate(rntr) if i != alt_idx]
+            for new_r, c_obj in enumerate(reordered, 1):
+                c_obj["rank"] = new_r
+            rec["ranked_ntr_candidates"] = reordered
+            rec["selected_source_form"] = alt["selected_form"]
+            rec["clean_source_stem"] = alt["clean_stem"]
+            rec["selected_native_script"] = alt["native_script"]
+            rec["selected_iso"] = alt["selected_iso"]
+            rec["selected_language"] = alt["selected_language"]
+            rec["match_tier"] = alt["match_tier"]
+            rec["stem_category"] = alt["category"]
+            rec["stem_subtype"] = alt["feature_subtype"]
+            rec["is_opaque_proper_stem"] = bool(rec.get("audit_eponym"))
+            if rec.get("is_sinosphere_scope"):
+                hz = extract_cjk_chars(alt.get("native_script")) or extract_cjk_chars(alt.get("selected_form"))
+                rec["extracted_hanzi"] = hz or None
+            rec["tribe_quota_demoted_from"] = canon_tribe
+            tribe_quota_demoted += 1
+
+    # Empire-level canonicalization for surviving tribal seats
+    tribe_by_empire: dict[tuple[str, str], list[str]] = {}
+    for bk, rec in stage2_baronies.items():
+        if not rec.get("is_occupied") or rec.get("stem_category") != "tribe":
+            continue
+        rntr = rec.get("ranked_ntr_candidates") or []
+        if not rntr:
+            continue
+        canon_tribe = (rntr[0].get("candidate_name") or "").strip().lower()
+        emp = (rec.get("hierarchy") or {}).get("empire") or "unknown"
+        tribe_by_empire.setdefault((emp, canon_tribe), []).append(bk)
+
+    for (emp, canon_tribe), bks in sorted(tribe_by_empire.items()):
+        if len(bks) <= 1:
+            continue
+        form_votes: Counter[tuple[str, str, str]] = Counter()
+        for bk_e in bks:
+            rec = stage2_baronies[bk_e]
+            f_val = rec.get("selected_source_form") or ""
+            iso_val = rec.get("selected_iso") or ""
+            lang_val = rec.get("selected_language") or ""
+            if f_val and not iso_val.endswith("-pro") and not f_val.startswith("*"):
+                form_votes[(f_val, iso_val, lang_val)] += 1
+        if not form_votes:
+            continue
+        best_form, best_iso, best_lang = sorted(form_votes.items(), key=lambda x: (-x[1], x[0]))[0][0]
+        best_clean = clean_ntr_stem_for_compounding(best_form, best_iso, strip_heads=True)
+        for bk_e in bks:
+            rec = stage2_baronies[bk_e]
+            if (rec.get("selected_source_form") or "") != best_form:
+                rec["selected_source_form"] = best_form
+                rec["selected_iso"] = best_iso
+                rec["selected_language"] = best_lang
+                rec["clean_source_stem"] = best_clean
+                if rec.get("ranked_ntr_candidates"):
+                    rec["ranked_ntr_candidates"][0]["selected_form"] = best_form
+                    rec["ranked_ntr_candidates"][0]["selected_iso"] = best_iso
+                    rec["ranked_ntr_candidates"][0]["selected_language"] = best_lang
+                    rec["ranked_ntr_candidates"][0]["clean_stem"] = best_clean
+
+    # Ethnonym plural/gentilic normalization on all surviving tribal baronies
+    ethnonym_normalized_count = 0
+    for bk, rec in stage2_baronies.items():
+        if not rec.get("is_occupied") or rec.get("stem_category") != "tribe":
+            continue
+        cur_stem = rec.get("clean_source_stem") or ""
+        norm_stem, link_mode, rule_app = normalize_tribal_ethnonym_stem(
+            cur_stem,
+            rec.get("selected_iso"),
+            is_capital=bool(rec.get("is_capital_barony")),
+        )
+        rec["clean_source_stem"] = norm_stem
+        rec["ethnonym_linking_mode"] = link_mode
+        if rec.get("ranked_ntr_candidates"):
+            rec["ranked_ntr_candidates"][0]["clean_stem"] = norm_stem
+            rec["ranked_ntr_candidates"][0]["ethnonym_linking_mode"] = link_mode
+        if rule_app != "unchanged":
+            ethnonym_normalized_count += 1
+
+    print(f"  [Pass 2B] Tribe 1-per-kingdom demotions: {tribe_quota_demoted} | Ethnonym stems normalized: {ethnonym_normalized_count}")
 
     payload = {
         "metadata": {

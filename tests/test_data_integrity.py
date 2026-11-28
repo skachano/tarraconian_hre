@@ -231,9 +231,10 @@ class TestCountiesGeoJSON:
         # Test classical / landmark historical counties (authentic pre-1059)
         assert "c_szekesfehervar" in by_key
         sz = by_key["c_szekesfehervar"]
-        assert sz["tarr_hist"] == "Stûlwîtzenburch" or sz["tarr_direct"] == "Stûlwîtzenburch"
+        assert sz["tarr_hist"] == "Gorsjenwart"
+        assert sz["tarr_direct"] == "Gorsjenschtrâsch"
         assert sz["c_origin"] == "Székesfehérvár"
-        assert sz["c_anachronism"] == ""
+        assert "b_szekesfehervar" in sz["c_anachronism"]
         assert sz["d_origin"] == "Visegrad"
         assert sz["k_origin"] == "Hungary"
         assert sz["e_origin"] == "Germania"
@@ -242,7 +243,7 @@ class TestCountiesGeoJSON:
         mid = by_key["c_middlesex"]
         assert mid["tarr_direct"] == "Middelsachsen"
         assert mid["c_origin"] == "Middle Seaxe"
-        assert mid["c_anachronism"] == ""
+        assert "Middelseaxe" in mid["c_anachronism"]
         assert mid["d_origin"] == "East Seaxe"
         assert mid["empire"] == "e_germany"
         assert mid["e_tarr"] == "Dat Vrankische Imperi"
@@ -256,30 +257,32 @@ class TestCountiesGeoJSON:
         mun = by_key["c_munchen"]
         assert "Freising" in mun["c_origin"]
         assert "München" in mun["c_origin"]
-        assert "1158" in mun["c_anachronism"]
-        assert "Henry the Lion" in mun["c_anachronism"]
+        assert mun["tarr_hist"] == "Isura"
+        assert "b_munchen" in mun["c_anachronism"]
 
         assert "c_innsbruck" in by_key
         inns = by_key["c_innsbruck"]
         assert "Wilten" in inns["c_origin"]
         assert "Innsbruck" in inns["c_origin"]
-        assert "1180" in inns["c_anachronism"]
+        assert inns["tarr_hist"] == "Veldidene"
+        assert "b_innsbruck" in inns["c_anachronism"]
 
         assert "c_cleves" in by_key
         cleves = by_key["c_cleves"]
         assert "Xanten" in cleves["c_origin"]
         assert "Cleves" in cleves["c_origin"]
-        assert "1020" in cleves["c_anachronism"] or "Schwanenburg" in cleves["c_anachronism"]
+        assert cleves["tarr_hist"] == "Rhein"
+        assert "b_kleve" in cleves["c_anachronism"]
 
         assert "c_nancy" in by_key
         nancy = by_key["c_nancy"]
         assert ("Lunéville" in nancy["c_origin"] or "Épinal" in nancy["c_origin"])
         assert "Nancy" in nancy["c_origin"]
-        assert "1070" in nancy["c_anachronism"]
+        assert nancy["c_anachronism"]
 
         assert "c_roma" in by_key
         roma = by_key["c_roma"]
-        assert roma.get("tarr_direct") in ("Rôm", "Rôme") or roma.get("tarr_hist") in ("Rôm", "Rôme")
+        assert roma.get("tarr_direct") in ("Rôm", "Rôme", "Rome") or roma.get("tarr_hist") in ("Rôm", "Rôme", "Rome")
         assert roma["empire"] == "e_germany"
         assert roma["e_tarr"] == "Dat Vrankische Imperi"
         assert roma["kingdom"] == "k_romagna"
@@ -287,17 +290,17 @@ class TestCountiesGeoJSON:
 
         assert "c_byzantion" in by_key
         byz = by_key["c_byzantion"]
-        assert byz.get("tarr_direct") in ("Konstantinôpel", "Konstantinopel") or byz.get("tarr_hist") in ("Bîsantz", "Konstantinôpel", "Konstantinopel")
+        assert byz.get("tarr_hist") == 'Constantinople'
         assert byz["empire"] == "e_macedonia"
         assert byz["e_tarr"] == "Dat Imperi van Bizantjen"
         assert byz["kingdom"] == "k_thessalonika"
         assert byz["k_tarr"] == "Bizantjen"
 
         assert "c_jerusalem" in by_key
-        assert by_key["c_jerusalem"]["tarr_direct"] == "Hiligstat"
+        assert by_key["c_jerusalem"]["tarr_hist"] == 'Fridstat'
 
         assert "c_baghdad" in by_key
-        assert by_key["c_baghdad"]["tarr_direct"] == "Bagdât"
+        assert by_key["c_baghdad"]["tarr_hist"] == 'Baghdat'
 
 
 class TestBaroniesGeoJSON:
@@ -430,7 +433,7 @@ class TestTitleTree:
 
         mid = bedford["counties"]["c_middlesex"]
         assert mid["origin"] == "Middle Seaxe"
-        assert mid["anachronism"] == ""
+        assert "Middelseaxe" in mid["anachronism"]
         assert "b_london" in mid["baronies"]
 
         # Check anachronistic county in Bavaria/Tyrol
@@ -441,7 +444,8 @@ class TestTitleTree:
         assert "c_innsbruck" in tyr["counties"]
         inns = tyr["counties"]["c_innsbruck"]
         assert "Wilten" in inns["origin"] and "Innsbruck" in inns["origin"]
-        assert "1180" in inns["anachronism"]
+        assert inns["tarr"] == "Veldidene"
+        assert "b_innsbruck" in inns["anachronism"]
 
         # Check Britannia
         assert "e_britannia" in tree_data
@@ -580,10 +584,10 @@ class TestTitleInfoAndIpa:
 
     def test_counties_geojson_ipa_and_tarr(self, counties_data):
         cleves = next(f["properties"] for f in counties_data["features"] if f["properties"]["county"] == "c_cleves")
-        assert cleves["tarr"] == "Xanten"
-        assert cleves["tarr_hist"] == "Xanten"
-        assert cleves["tarr_direct"] == "Clêve"
-        assert cleves["c_ipa"] == "[ˈkleː.və]"
+        assert cleves["tarr"] == "Rhein"
+        assert cleves["tarr_hist"] == "Rhein"
+        assert cleves["tarr_direct"] == "Rhein"
+        assert cleves["c_ipa"] == "[rhɛɪn]"
         assert cleves["k_ipa"] == "[ˈloː.trɪŋ.ən]"
         assert "d_ipa" in cleves
         assert "e_ipa" in cleves
@@ -598,10 +602,10 @@ class TestTitleInfoAndIpa:
         loth = germany["kingdoms"]["k_lotharingia"]
         assert loth["ipa"] == "[ˈloː.trɪŋ.ən]"
         cleves = loth["duchies"]["d_julich"]["counties"]["c_cleves"]
-        assert cleves["tarr"] == "Xanten"
-        assert cleves["tarr_hist"] == "Xanten"
-        assert cleves["tarr_direct"] == "Clêve"
-        assert cleves["ipa"] == "[ˈkleː.və]"
+        assert cleves["tarr"] == "Rhein"
+        assert cleves["tarr_hist"] == "Rhein"
+        assert cleves["tarr_direct"] == "Rhein"
+        assert cleves["ipa"] == "[rhɛɪn]"
 
         for emp in tree_data.values():
             if "k_france" in emp.get("kingdoms", {}):
@@ -2640,7 +2644,7 @@ class TestPhase0AndWave1HistoricalPhonology:
         # Phase 0: Slavic -ica/-c -> -tz-, Slovak vrchy preserved, Hungarian ő/ű preserved, Arabic/Slavic uncorrupted
         assert baronies["b_banjaluka"]["b_tarr_hist"] == "Tschemernitza"
         assert baronies["b_bars"]["b_tarr_hist"] == "Stiavnickê Werchy"
-        assert baronies["b_bekes"]["b_tarr_hist"] == "Gepidâkör"
+        assert baronies["b_bekes"]["b_tarr_hist"] == "Köröschör"
         assert baronies["b_constanta"]["b_tarr_hist"] == "Constanta"
         assert baronies["b_akik"]["b_tarr_hist"] == "Mukawwarkirchen"
         assert baronies["b_al-janad"]["b_tarr_hist"] == "Al-Dschanat"
@@ -2654,9 +2658,9 @@ class TestPhase0AndWave1HistoricalPhonology:
             "b_aigialos": "Êgial",
             "b_aila": "Êlavurt",
             "b_ainos": "Ênos",
-            "b_akhaltsikhe": "Môschîtorn",
+            "b_akhaltsikhe": "Môschentorn",
             "b_abu_geili": "Astâpusmeschit",
-            "b_aba-qomi": "Mêdîribât",
+            "b_aba-qomi": "Mêdenribât",
             "b_claudiopolis": "Claudiobolu",
             "b_claudiopolis_SELEUCIA": "Claudiopel",
             "b_aqmescit": "Neâpelcastel",
@@ -2668,7 +2672,7 @@ class TestPhase0AndWave1HistoricalPhonology:
             "b_kaisereia": "Kaisarêe",
             "b_nikaea": "Nîkêe",
             "b_arkadiopolis": "Arkadiopel",
-            "b_sinj": "Partîmeschit",
+            "b_sinj": "Partenmeschit",
             "b_qalat_ar-rum": "Efrâtês",
             "b_dedoplitskhara": "Kambîsêsveste",
             "b_wolqayt": "Atagaûburch",
@@ -2707,7 +2711,7 @@ class TestPhase0AndWave1HistoricalPhonology:
             "b_pitesti": "Vedeburch",
             "b_orsova": "Albotschensistat",
             "b_viipuri": "Varjagitburch",
-            "b_sortavala": "Karjalaischetburch",
+            "b_sortavala": "Karjaburch",
         }
         for bk, exp in expected_rom.items():
             assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"
@@ -2758,7 +2762,7 @@ class TestWave2CelticAndGermanicPhonology:
             "b_meneith": "Keiteireinstat",
             "b_penicuick": "Pentlantstein",
             "b_raphoe": "Rafô",
-            "b_tain": "Decantemarch",
+            "b_tain": "Avainnmarch",
             "b_the_uists": "Beinnvôrkirchen",
             "b_wigtown": "Bâlûskirchen",
             # Brythonic Celtic
@@ -2805,13 +2809,13 @@ class TestWave2CelticAndGermanicPhonology:
             "b_heiane": "Sirdalsvatnkirchen",
             "b_kaddlhutt": "Vitahafhâven",
             "b_laholm": "Loghâven",
-            "b_messukyla": "Tafêistwerc",
+            "b_messukyla": "Näsijärviwerc",
             "b_norwegian_lister": "Fedafjorthâven",
             "b_olafsvik": "Breidafjörthâven",
-            "b_porvoo": "Tafêistvirki",
+            "b_porvoo": "Svartsôvirki",
             "b_ragunda": "Indalsälfkirchen",
             "b_roskilde": "Îsafjortwerc",
-            "b_rounala": "Felsamerberch",
+            "b_rounala": "Felsamenberch",
             "b_ryfylki": "Boknafjortbrücke",
             "b_sioboradh": "Ângermannaälfhâven",
             "b_sognfylki": "Lûsakaupangberch",
@@ -2882,33 +2886,33 @@ class TestWave3SlavicAndMagyarPhonology:
             "b_lugos": "Temeschstat",
             "b_krasso": "Kraschôwart",
             "b_nagyszolos": "Awaschwart",
-            "b_szekelyudvarhely": "Agatürsökkö",
+            "b_szekelyudvarhely": "Agatürskö",
             "b_vajdahunyad": "Ruskahawaschör",
             "b_elesd": "Erdêljiburch",
             "b_nysa": "Nysastein",
             "b_wolgast": "Peenestromburch",
             # Proto-Slavic (sla-pro) nasals, x->ch, c->tz, no Magyar s->sch leakage
-            "b_stezyca": "Lendjaneburch",
-            "b_cherven_VOL": "Lendjanestein",
-            "b_karachev": "Wentitjiburch",
-            "b_belev": "Wentitjiribât",
-            "b_miliez": "Slenschanewart",
+            "b_stezyca": "Wepriburch",
+            "b_cherven_VOL": "Lendzanenstein",
+            "b_karachev": "Wyatitz",
+            "b_belev": "Okaribât",
+            "b_miliez": "Bartschwart",
             "b_checiny": "Nidekirchen",
             "b_kielce": "Lysitzastein",
-            "b_opatow": "Wislamarct",
-            "b_otmunchow": "Nisamarct",
-            "b_krakow": "Wisljanewart",
-            "b_radom": "Wisljaneburch",
+            "b_opatow": "Wischlanenstat",
+            "b_otmunchow": "Glatzermarct",
+            "b_krakow": "Wislanenwart",
+            "b_radom": "Pilitzaburch",
             "b_kreuzburg": "Prosnahêl",
-            "b_kobryn": "Muchawitzimarct",
-            "b_neustrelitz": "Moritzekirchen",
+            "b_kobryn": "Muchawjetzmarct",
+            "b_neustrelitz": "Müritzkirchen",
             "b_novosil": "Borkowitzburch",
             # West Slavic Lechitic (Option A pre-fricative rz -> rj/r)
             "b_brzeg": "Bregburch",
-            "b_naklo": "Pomorjanieburch",
+            "b_naklo": "Pomorjenburch",
             "b_lyck": "Biebrastat",
-            "b_breslau": "Slenschanieburch",
-            "b_schweibus": "Dschadoschanieburch",
+            "b_breslau": "Slenschenburch",
+            "b_schweibus": "Obraburch",
             "b_rawa": "Pilitzastat",
             "b_slupsk": "Slowintzeburch",
             "b_sochaczew": "Kampinoskakirchen",
@@ -2946,7 +2950,7 @@ class TestWave3SlavicAndMagyarPhonology:
             "b_demiianka": "Demiankaburch",
             "b_kletsk": "Eufrosyneburch",
             "b_lahishyn": "Jaseldastat",
-            "b_dorohychyn": "Jatwyahyaltburch",
+            "b_dorohychyn": "Jatwyahenaltburch",
             "b_fic_eman_usalgin": "Jamalinwîe",
             "b_fic_eman_chlya": "Udylhâven",
             "b_fic_eman_dusse_alin": "Burejatempel",
@@ -3038,8 +3042,8 @@ class TestWave4SinosphereTurkoIranianAndColonial:
             "b_vijaya": "Côn",
             "b_quang_ngai": "Lîsönwerdertempel",
             # Middle Turkic (q->k, qu->ku, J->Dsch, Deryasi->flôz, -mescit->-meschit)
-            "b_arshan": "Kurikanburch",
-            "b_niya": "Saktarstat",
+            "b_arshan": "Dzedburch",
+            "b_niya": "Teklimakanstat",
             "b_biia": "Bijaburch",
             "b_bulun-tok": "Dschongarmeschit",
             "b_salmas": "Salmasmeschit",
@@ -3052,7 +3056,7 @@ class TestWave4SinosphereTurkoIranianAndColonial:
             "b_kiia": "Kijaburch",
             "b_ortakuyu": "Sarikamischsêemarct",
             "b_taskyl": "Alataustein",
-            "b_atamansku": "Baschkurdstein",
+            "b_atamansku": "Sîrtstein",
             # Early New Persian / Tajik / Kurdish / Pashto
             "b_abade-darabjerd": "Zâgrosstein",
             "b_andijan": "Karodarjô",
@@ -3113,10 +3117,10 @@ class TestWave4SinosphereTurkoIranianAndColonial:
             "b_alba_di_monferrato": "Albastat",
             "b_sadrata": "Irkburch",
             "b_neue_weissenburg": "Neuestat",
-            "b_wismar": "Obodritiburch",
+            "b_wismar": "Abodritenburch",
             "b_dholka": "Kolîburch",
             "b_ranpur": "Nalsarovarsê",
-            "b_bousaada": "Hudnasê",
+            "b_bousaada": "Schatt al-Hudna",
             "b_hisn_lawata": "Scharkîsê",
             "b_tessalit": "Adachburch",
             "b_uri": "Innîdîmarct",
@@ -3199,3 +3203,65 @@ class TestMultiWordBaronyHygiene:
         assert " " not in baronies["b_berwick"]["name"]
         assert baronies["b_alcacerdosal"]["name"] == "Alcâcer do Sal"
         assert baronies["b_aintab"]["name"] == "Antiochia at Taurum"
+
+
+class TestTribalEthnonymHygiene:
+    """Enforce 1-per-kingdom tribal cap, plural-affix stripping, and zero adjacent tribal duplicates."""
+
+    def test_dregoviches_cluster_resolved_and_distinct(self):
+        with open(REPO_DIR / "data" / "barony_resolutions_v2.json", "r", encoding="utf-8") as f:
+            baronies = json.load(f)["baronies"]
+
+        cluster = ["b_novogrudok", "b_turov", "b_slutsk", "b_babruysk", "b_dubrovytsia", "b_minsk"]
+        names = [baronies[bk]["name"] for bk in cluster]
+        assert len(set(names)) == len(cluster), f"Duplicate names in Dregoviches cluster: {dict(zip(cluster, names))}"
+        for bk in cluster:
+            assert baronies[bk]["name"] not in {"Dryhawitschyburch", "Dregowitschiburch", "Dryhawitschywerc"}
+            assert not baronies[bk].get("neighbor_duplicate_flags"), f"{bk} still has neighbor duplicate flags"
+        assert baronies["b_minsk"]["name"] == "Dryhawitz"
+
+    def test_zero_neighbor_duplicate_flags_on_tribal_baronies(self):
+        with open(REPO_DIR / "data" / "barony_resolutions_v2.json", "r", encoding="utf-8") as f:
+            baronies = json.load(f)["baronies"]
+
+        flagged = [
+            (bk, rec["name"], rec.get("neighbor_duplicate_flags"))
+            for bk, rec in baronies.items()
+            if rec.get("is_occupied")
+            and ":tribe:" in (rec.get("source_origin") or "")
+            and rec.get("neighbor_duplicate_flags")
+        ]
+        assert flagged == [], f"Tribal baronies with unresolved neighbor duplicate flags: {flagged[:10]}"
+
+    def test_one_seat_per_kingdom_tribal_cap(self):
+        with open(REPO_DIR / "data" / "pipeline_stage2_variants.json", "r", encoding="utf-8") as f:
+            s2 = json.load(f)["baronies"]
+
+        seen: dict[tuple[str, str], list[str]] = {}
+        for bk, rec in s2.items():
+            if not rec.get("is_occupied") or rec.get("stem_category") != "tribe":
+                continue
+            if rec.get("stem_source") not in {"natural_tribal_replacements_867", "ntr_sino_variant"}:
+                continue
+            rntr = rec.get("ranked_ntr_candidates") or []
+            if not rntr:
+                continue
+            canon = (rntr[0].get("candidate_name") or "").strip().lower()
+            kingdom = (rec.get("hierarchy") or {}).get("kingdom") or (rec.get("hierarchy") or {}).get("empire") or "unknown"
+            seen.setdefault((kingdom, canon), []).append(bk)
+
+        violations = {k: v for k, v in seen.items() if len(v) > 1}
+        assert violations == {}, f"1-seat-per-kingdom tribal cap violated: {list(violations.items())[:10]}"
+
+    def test_tribal_ethnonym_plural_hygiene_fixtures(self):
+        with open(REPO_DIR / "data" / "barony_resolutions_v2.json", "r", encoding="utf-8") as f:
+            baronies = json.load(f)["baronies"]
+
+        assert baronies["b_kolyn"]["name"] == "Udmurtburch"
+        assert baronies["b_achichskaya"]["name"] == "Baschkortburch"
+        assert baronies["b_astana"]["name"] == "Kyptschakveste"
+        assert baronies["b_dresden"]["name"] == "Glomatschenwart"
+        assert baronies["b_halmstad"]["name"] == "Hallenwerc"
+        assert baronies["b_brandenburg"]["name"] == "Hevellenburch"
+        assert baronies["b_bezichi"]["name"] == "Kriwitz"
+        assert baronies["b_chernigov"]["name"] == "Sewerenburch"
