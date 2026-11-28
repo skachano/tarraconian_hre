@@ -1,0 +1,3242 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "batch": "Wave 2 Batch 7B (Korea, Japan & Manchuria)",
+    "empires": [
+      "e_goryeo",
+      "e_japan",
+      "e_andong"
+    ],
+    "total_independent_counties": 117,
+    "classification_counts": {
+      "capital_alias": 29,
+      "post867_anachronism": 18,
+      "pre867_choronym_or_ethnonym": 1,
+      "pre867_sinosphere_prefecture": 69
+    },
+    "recommended_track_counts": {
+      "Track_C_Cap": 50,
+      "Track_C_Choronym": 1,
+      "Track_C_Sino": 66
+    }
+  },
+  "counties": {
+    "c_BAL_anbyeon": {
+      "county": "c_BAL_anbyeon",
+      "empire": "e_andong",
+      "duchy": "d_BAL_yeojintang",
+      "capital_barony": "b_EMan_Anzhou",
+      "capital_v2_name": "Fridgouwe",
+      "capital_hanzi": "安州",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Fridgouwe",
+      "rationale": "Balhae Anbyeon-bu matching pre-867 capital b_EMan_Anzhou (Fridgouwe).",
+      "top_areal_candidates": [
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Tumen",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Changbai",
+          "category": "oronym",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_BAL_central_hoewon": {
+      "county": "c_BAL_central_hoewon",
+      "empire": "e_andong",
+      "duchy": "d_BAL_hoewon",
+      "capital_barony": "b_FIC_EMan_Dacun",
+      "capital_v2_name": "Mohêburch",
+      "capital_hanzi": "靺鞨",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Mohêburch",
+      "rationale": "Mod directional split of Hoewon; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Songhua",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Wanda",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_BAL_changchun": {
+      "county": "c_BAL_changchun",
+      "empire": "e_andong",
+      "duchy": "d_BAL_buyeo",
+      "capital_barony": "b_Liao_Changchun2",
+      "capital_v2_name": "Îdôrgancflôz",
+      "capital_hanzi": "伊通河",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Îdôrgancflôz",
+      "rationale": "Number-stripped alias of capital b_Liao_Changchun2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Buyeo",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Yitong",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Yinma",
+          "category": "hydronym",
+          "score": 5.5
+        }
+      ]
+    },
+    "c_BAL_dongju": {
+      "county": "c_BAL_dongju",
+      "empire": "e_andong",
+      "duchy": "d_BAL_parhae",
+      "capital_barony": "b_Liao_Tongzhou2",
+      "capital_v2_name": "Kopergouwe",
+      "capital_hanzi": "铜州",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Kopergouwe",
+      "rationale": "Korean reading of pre-867 capital b_Liao_Tongzhou2 (Kopergouwe).",
+      "top_areal_candidates": [
+        {
+          "stem": "Parhae",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Hailang",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Muling",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_BAL_dongpyeong_yizhou": {
+      "county": "c_BAL_dongpyeong_yizhou",
+      "empire": "e_andong",
+      "duchy": "d_BAL_dongpyeong",
+      "capital_barony": "b_EMan_Yizhou",
+      "capital_v2_name": "Jidschou",
+      "capital_hanzi": "伊州",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Jidschou",
+      "rationale": "Compound alias of pre-867 capital b_EMan_Yizhou (Jidschou).",
+      "top_areal_candidates": [
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Khanka",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Muling",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_BAL_east_amnok": {
+      "county": "c_BAL_east_amnok",
+      "empire": "e_andong",
+      "duchy": "d_BAL_amnok_jangryeong",
+      "capital_barony": "b_Liao_Xijing",
+      "capital_v2_name": "Westhôfstat",
+      "capital_hanzi": "西京",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Amnok",
+      "rationale": "Pre-867 Balhae Western Capital superior prefecture Amnok-bu (鴨淥府).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yalu",
+          "category": "hydronym",
+          "score": 5.5
+        },
+        {
+          "stem": "Changbai",
+          "category": "oronym",
+          "score": 5.0
+        },
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 5.0
+        }
+      ]
+    },
+    "c_BAL_east_hoewon": {
+      "county": "c_BAL_east_hoewon",
+      "empire": "e_andong",
+      "duchy": "d_BAL_hoewon",
+      "capital_barony": "b_FIC_EMan_Naolijiang",
+      "capital_v2_name": "Saibaoburch",
+      "capital_hanzi": "",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Saibaoburch",
+      "rationale": "Mod directional split of Hoewon; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Heishui Mohe",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Wanda",
+          "category": "oronym",
+          "score": 4.25
+        },
+        {
+          "stem": "Ussuri",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_BAL_east_hyeondeok": {
+      "county": "c_BAL_east_hyeondeok",
+      "empire": "e_andong",
+      "duchy": "d_BAL_parhae",
+      "capital_barony": "b_FIC_Liao_Helong",
+      "capital_v2_name": "Dschangbêksanmêch",
+      "capital_hanzi": "",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Dschangbêksanmêch",
+      "rationale": "Mod directional split of Hyeondeok; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Okjeo",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Tumen",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Changbai",
+          "category": "oronym",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_BAL_east_jangryeong": {
+      "county": "c_BAL_east_jangryeong",
+      "empire": "e_andong",
+      "duchy": "d_BAL_amnok_jangryeong",
+      "capital_barony": "b_Liao_Changling",
+      "capital_v2_name": "Langrücke",
+      "capital_hanzi": "长岭",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Jangryeong",
+      "rationale": "Pre-867 Balhae superior prefecture Jangryeong-bu (長嶺府).",
+      "top_areal_candidates": [
+        {
+          "stem": "Huifa",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Changbai",
+          "category": "oronym",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_BAL_fengzhou": {
+      "county": "c_BAL_fengzhou",
+      "empire": "e_goryeo",
+      "duchy": "d_BAL_southern_balhae",
+      "capital_barony": "b_Liao_Fengzhou4",
+      "capital_v2_name": "Dschangbêksanmêkburch",
+      "capital_hanzi": "",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Dschangbêksanmêkburch",
+      "rationale": "Prefix/number variant of post-867 capital b_Liao_Fengzhou4.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tumen",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Changbai",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_BAL_fuzhou": {
+      "county": "c_BAL_fuzhou",
+      "empire": "e_andong",
+      "duchy": "d_BAL_buyeo",
+      "capital_barony": "b_Liao_Fuzhou2",
+      "capital_v2_name": "Stüttegouwe",
+      "capital_hanzi": "扶州",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Stüttegouwe",
+      "rationale": "Number-stripped alias of pre-867 capital b_Liao_Fuzhou2 (Stüttegouwe).",
+      "top_areal_candidates": [
+        {
+          "stem": "Goguryeo",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Hun",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Wunü",
+          "category": "oronym",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_BAL_heuksu_anwon": {
+      "county": "c_BAL_heuksu_anwon",
+      "empire": "e_andong",
+      "duchy": "d_BAL_anwon",
+      "capital_barony": "b_FIC_EMan_Yozejiang",
+      "capital_v2_name": "Swartzdrachenflôz",
+      "capital_hanzi": "黑龍江",
+      "capital_is_historical_867": false,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Anwon",
+      "rationale": "Pre-867 Balhae Heishui/Anwon superior prefecture (安遠府).",
+      "top_areal_candidates": [
+        {
+          "stem": "Heishui Mohe",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Amur",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Ussuri",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_BAL_jeongni": {
+      "county": "c_BAL_jeongni",
+      "empire": "e_andong",
+      "duchy": "d_BAL_yeojintang",
+      "capital_barony": "b_EMan_Dingzhou",
+      "capital_v2_name": "Festgouwe",
+      "capital_hanzi": "定州",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Festgouwe",
+      "rationale": "Balhae Jeongni-bu matching pre-867 capital b_EMan_Dingzhou (Festgouwe).",
+      "top_areal_candidates": [
+        {
+          "stem": "Parhae",
+          "category": "tribe",
+          "score": 6.5
+        },
+        {
+          "stem": "Razdolnaya",
+          "category": "hydronym",
+          "score": 5.5
+        },
+        {
+          "stem": "Khanka",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_BAL_makhil": {
+      "county": "c_BAL_makhil",
+      "empire": "e_andong",
+      "duchy": "d_BAL_moe_su",
+      "capital_barony": "b_Liao_Mozhou",
+      "capital_v2_name": "Mâkgouwe",
+      "capital_hanzi": "鄚州",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Mâkgouwe",
+      "rationale": "Balhae Makhil-bu matching pre-867 capital b_Liao_Mozhou (Mâkgouwe).",
+      "top_areal_candidates": [
+        {
+          "stem": "Songnen",
+          "category": "choronym",
+          "score": 5.5
+        },
+        {
+          "stem": "Sushen",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Huifa",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_BAL_namhae": {
+      "county": "c_BAL_namhae",
+      "empire": "e_goryeo",
+      "duchy": "d_BAL_southern_balhae",
+      "capital_barony": "b_Liao_Nanjing",
+      "capital_v2_name": "Sûthôfstat",
+      "capital_hanzi": "南京",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Namhae",
+      "rationale": "Pre-867 Balhae Southern Capital superior prefecture Namhae-bu (南海府).",
+      "top_areal_candidates": [
+        {
+          "stem": "Okjeo",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "East Korea Bay",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Hamgyong",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    },
+    "c_BAL_north_anbyeon": {
+      "county": "c_BAL_north_anbyeon",
+      "empire": "e_andong",
+      "duchy": "d_BAL_yeojintang",
+      "capital_barony": "b_FIC_EMan_Beiqiulin",
+      "capital_v2_name": "Anbjônveste",
+      "capital_hanzi": "窩集",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Anbjônveste",
+      "rationale": "Mod directional split of Anbyeon; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Udege",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Bikin",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Sikhote-Alin",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_BAL_north_anwon": {
+      "county": "c_BAL_north_anwon",
+      "empire": "e_andong",
+      "duchy": "d_BAL_anwon",
+      "capital_barony": "b_FIC_EMan_Alimenyang",
+      "capital_v2_name": "Malgalberch",
+      "capital_hanzi": "",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Malgalberch",
+      "rationale": "Mod directional split of Anwon; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Khanka",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Razdolnaya",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_BAL_northyongwon": {
+      "county": "c_BAL_northyongwon",
+      "empire": "e_goryeo",
+      "duchy": "d_BAL_southern_balhae",
+      "capital_barony": "b_Liao_Lungyuanfu",
+      "capital_v2_name": "Drachenveitambet",
+      "capital_hanzi": "龍原府",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Yongwon",
+      "rationale": "Pre-867 Balhae Eastern Capital superior prefecture Yongwon-bu (龍原府).",
+      "top_areal_candidates": [
+        {
+          "stem": "Hailan",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Chilbosan",
+          "category": "oronym",
+          "score": 2.0
+        },
+        {
+          "stem": "Hamgyong",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    },
+    "c_BAL_sokju": {
+      "county": "c_BAL_sokju",
+      "empire": "e_andong",
+      "duchy": "d_BAL_moe_su",
+      "capital_barony": "b_Liao_Suzhou2",
+      "capital_v2_name": "Sûkflôzgouwe",
+      "capital_hanzi": "涑州",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Sûkflôzgouwe",
+      "rationale": "Korean reading of pre-867 capital b_Liao_Suzhou2 (Sûkflôzgouwe).",
+      "top_areal_candidates": [
+        {
+          "stem": "Second Songhua",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Yinma",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_BAL_solbin": {
+      "county": "c_BAL_solbin",
+      "empire": "e_andong",
+      "duchy": "d_BAL_yeojintang",
+      "capital_barony": "b_EMan_Huazhou",
+      "capital_v2_name": "Huadschou",
+      "capital_hanzi": "华州",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Solbin",
+      "rationale": "Pre-867 Balhae superior prefecture Solbin-bu (率賓府).",
+      "top_areal_candidates": [
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Hunchun",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Khanka",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_BAL_south_hoewon": {
+      "county": "c_BAL_south_hoewon",
+      "empire": "e_andong",
+      "duchy": "d_BAL_hoewon",
+      "capital_barony": "b_FIC_EMan_Baihuaicun",
+      "capital_v2_name": "Mohêberch",
+      "capital_hanzi": "靺鞨",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Mohêberch",
+      "rationale": "Mod directional split of Hoewon; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Zhangguangcai",
+          "category": "oronym",
+          "score": 5.75
+        },
+        {
+          "stem": "Songhua",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_BAL_southyongwon": {
+      "county": "c_BAL_southyongwon",
+      "empire": "e_goryeo",
+      "duchy": "d_BAL_southern_balhae",
+      "capital_barony": "b_Liao_Dongjing",
+      "capital_v2_name": "Ôsthôfstat",
+      "capital_hanzi": "東京",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Ôsthôfstat",
+      "rationale": "Directional split of Yongwon; promote pre-867 Balhae capital b_Liao_Dongjing (Ôsthôfstat).",
+      "top_areal_candidates": [
+        {
+          "stem": "Kaema",
+          "category": "oronym",
+          "score": 3.5
+        },
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Okjeo",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_BAL_west_amnok": {
+      "county": "c_BAL_west_amnok",
+      "empire": "e_andong",
+      "duchy": "d_BAL_amnok_jangryeong",
+      "capital_barony": "b_Liao_Zhengzhou",
+      "capital_v2_name": "Rechtgouwe",
+      "capital_hanzi": "正州",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Rechtgouwe",
+      "rationale": "Western Amnok split; promote pre-867 capital b_Liao_Zhengzhou (Rechtgouwe).",
+      "top_areal_candidates": [
+        {
+          "stem": "Goguryeo",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Ai",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Yalu",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_BAL_west_cheolli": {
+      "county": "c_BAL_west_cheolli",
+      "empire": "e_andong",
+      "duchy": "d_BAL_cheolli",
+      "capital_barony": "b_FIC_Amur_Dahedu",
+      "capital_v2_name": "Hêischuiburch",
+      "capital_hanzi": "黑水靺鞨",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Hêischuiburch",
+      "rationale": "Mod directional split of Cheolli; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Heishui Mohe",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Ashi",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Songhua",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_BAL_west_hyeondeok": {
+      "county": "c_BAL_west_hyeondeok",
+      "empire": "e_andong",
+      "duchy": "d_BAL_parhae",
+      "capital_barony": "b_Liao_Zhongjing",
+      "capital_v2_name": "Middenhôfstat",
+      "capital_hanzi": "中京",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Hyeondeok",
+      "rationale": "Pre-867 Balhae Central Capital superior prefecture Hyeondeok-bu (顯德府).",
+      "top_areal_candidates": [
+        {
+          "stem": "Okjeo",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Tumen",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Changbai",
+          "category": "oronym",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_BAL_west_jangryeong": {
+      "county": "c_BAL_west_jangryeong",
+      "empire": "e_andong",
+      "duchy": "d_BAL_amnok_jangryeong",
+      "capital_barony": "b_Liao_Hezhou",
+      "capital_v2_name": "Flôzgouwe",
+      "capital_hanzi": "河州",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Flôzgouwe",
+      "rationale": "Western Jangryeong split; promote pre-867 capital b_Liao_Hezhou (Flôzgouwe).",
+      "top_areal_candidates": [
+        {
+          "stem": "Huifa",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Changbai",
+          "category": "oronym",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_BAL_west_makhil": {
+      "county": "c_BAL_west_makhil",
+      "empire": "e_andong",
+      "duchy": "d_BAL_moe_su",
+      "capital_barony": "b_Liao_Ningjiang",
+      "capital_v2_name": "Sumoschui",
+      "capital_hanzi": "粟末水",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Sumoschui",
+      "rationale": "Mod directional split of Makhil; inherit regenerated capital v2 (Sumoschui).",
+      "top_areal_candidates": [
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Chagan",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Second Songhua",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_BAL_yeongju": {
+      "county": "c_BAL_yeongju",
+      "empire": "e_andong",
+      "duchy": "d_BAL_parhae",
+      "capital_barony": "b_Liao_Yingzhou",
+      "capital_v2_name": "Jînggouwe",
+      "capital_hanzi": "郢州",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Jînggouwe",
+      "rationale": "Korean reading of pre-867 capital b_Liao_Yingzhou (Jînggouwe).",
+      "top_areal_candidates": [
+        {
+          "stem": "Parhae",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Hailang",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Muling",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_BAL_yongcheon": {
+      "county": "c_BAL_yongcheon",
+      "empire": "e_andong",
+      "duchy": "d_BAL_parhae",
+      "capital_barony": "b_Liao_Shangjing",
+      "capital_v2_name": "Ôverhôfstat",
+      "capital_hanzi": "上京",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Yongcheon",
+      "rationale": "Pre-867 Balhae Supreme Capital superior prefecture Yongcheon-bu (龍泉府).",
+      "top_areal_candidates": [
+        {
+          "stem": "Jingpo",
+          "category": "hydronym",
+          "score": 5.5
+        },
+        {
+          "stem": "Yilou",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Parhae",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_LIAO_dalian": {
+      "county": "c_LIAO_dalian",
+      "empire": "e_andong",
+      "duchy": "d_LIAO_linhuang",
+      "capital_barony": "b_FIC_Liao_Dalinuor",
+      "capital_v2_name": "Maoveste",
+      "capital_hanzi": "懋",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Maoveste",
+      "rationale": "Short stem of capital b_FIC_Liao_Dalinuor.",
+      "top_areal_candidates": [
+        {
+          "stem": "Khitan",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Xar Moron",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Greater Khingan",
+          "category": "oronym",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_LIAO_heicaoan": {
+      "county": "c_LIAO_heicaoan",
+      "empire": "e_andong",
+      "duchy": "d_LIAO_linhuang",
+      "capital_barony": "b_FIC_Liao_Matudi",
+      "capital_v2_name": "Suwerc",
+      "capital_hanzi": "蘇",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Suwerc",
+      "rationale": "Mod-coined Liao county slug; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Khitan",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Xar Moron",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Xiliao",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_LIAO_horqinan": {
+      "county": "c_LIAO_horqinan",
+      "empire": "e_andong",
+      "duchy": "d_LIAO_shangjing",
+      "capital_barony": "b_FIC_Liao_Horqin",
+      "capital_v2_name": "Schiwêitôr",
+      "capital_hanzi": "室韋",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Schiwêitôr",
+      "rationale": "Suffix variant of capital b_FIC_Liao_Horqin.",
+      "top_areal_candidates": [
+        {
+          "stem": "Songnen",
+          "category": "choronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Shiwei",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Taoer",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_LIAO_ulagaian": {
+      "county": "c_LIAO_ulagaian",
+      "empire": "e_andong",
+      "duchy": "d_LIAO_linhuang",
+      "capital_barony": "b_FIC_Liao_Ulanulagai",
+      "capital_v2_name": "Dônghûtôr",
+      "capital_hanzi": "東胡",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Dônghûtôr",
+      "rationale": "Variant of capital b_FIC_Liao_Ulanulagai.",
+      "top_areal_candidates": [
+        {
+          "stem": "Donghu",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Xiliao",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Greater Khingan",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_LIAO_wuzhou": {
+      "county": "c_LIAO_wuzhou",
+      "empire": "e_andong",
+      "duchy": "d_LIAO_shangjing",
+      "capital_barony": "b_Liao_Wuzhou2",
+      "capital_v2_name": "Duveste",
+      "capital_hanzi": "",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Duveste",
+      "rationale": "Number-stripped alias of capital b_Liao_Wuzhou2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Han Chinese",
+          "category": "tribe",
+          "score": 10.25
+        },
+        {
+          "stem": "Liao",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Yiwulü",
+          "category": "oronym",
+          "score": 7.25
+        }
+      ]
+    },
+    "c_SW_damoguo": {
+      "county": "c_SW_damoguo",
+      "empire": "e_andong",
+      "duchy": "d_SW_puyudao",
+      "capital_barony": "b_Amur_Mergen",
+      "capital_v2_name": "Schiwêiburch",
+      "capital_hanzi": "室韋",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Damolou",
+      "rationale": "Tang-era Damolou / Buyeo-descended Manchurian polity.",
+      "top_areal_candidates": [
+        {
+          "stem": "Shiwei",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Nen",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Lesser Khingan",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_SW_dongruzhe": {
+      "county": "c_SW_dongruzhe",
+      "empire": "e_andong",
+      "duchy": "d_SW_ruzheguo",
+      "capital_barony": "b_FIC_Amur_Fanlinan",
+      "capital_v2_name": "Mohêhat",
+      "capital_hanzi": "靺鞨",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Mohêhat",
+      "rationale": "Mod-coined Manchurian county slug; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Songnen",
+          "category": "choronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Nemor",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_SW_heilonghean": {
+      "county": "c_SW_heilonghean",
+      "empire": "e_andong",
+      "duchy": "d_SW_puyudao",
+      "capital_barony": "b_FIC_Amur_Heisenlin",
+      "capital_v2_name": "Dschingbeitôr",
+      "capital_hanzi": "索倫",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Dschingbeitôr",
+      "rationale": "Mod-coined Amur county slug; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Evenki",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Amur",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Lesser Khingan",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_SW_huangtouguo": {
+      "county": "c_SW_huangtouguo",
+      "empire": "e_andong",
+      "duchy": "d_SW_qingxingan",
+      "capital_barony": "b_FIC_Amur_Jiahuangtou",
+      "capital_v2_name": "Weidschentôr",
+      "capital_hanzi": "室韋",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Weidschentôr",
+      "rationale": "Mod-prefixed alias of capital b_FIC_Amur_Jiahuangtou.",
+      "top_areal_candidates": [
+        {
+          "stem": "Shiwei",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Gan",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Greater Khingan",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_SW_luotuoguo": {
+      "county": "c_SW_luotuoguo",
+      "empire": "e_andong",
+      "duchy": "d_SW_qingxingan",
+      "capital_barony": "b_FIC_Amur_Jialuotuo",
+      "capital_v2_name": "Schiwêiveste",
+      "capital_hanzi": "室韋",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Schiwêiveste",
+      "rationale": "Mod-prefixed alias of capital b_FIC_Amur_Jialuotuo.",
+      "top_areal_candidates": [
+        {
+          "stem": "Shiwei",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Taoer",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Greater Khingan",
+          "category": "oronym",
+          "score": 5.0
+        }
+      ]
+    },
+    "c_SW_nabeiguo": {
+      "county": "c_SW_nabeiguo",
+      "empire": "e_andong",
+      "duchy": "d_SW_qingxingan",
+      "capital_barony": "b_FIC_Amur_Zhongnenjiang",
+      "capital_v2_name": "Anbiantôr",
+      "capital_hanzi": "室韋",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Anbiantôr",
+      "rationale": "Mod-coined Nenjiang county slug; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Shiwei",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Nen",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Taoer",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_SW_puyuzhou": {
+      "county": "c_SW_puyuzhou",
+      "empire": "e_andong",
+      "duchy": "d_SW_puyudao",
+      "capital_barony": "b_Amur_Puyu",
+      "capital_v2_name": "Schiwêiburch",
+      "capital_hanzi": "室韋",
+      "capital_is_historical_867": false,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Fuyu",
+      "rationale": "Pre-867 Balhae superior prefecture Buyeo-bu / Fuyu (扶餘府).",
+      "top_areal_candidates": [
+        {
+          "stem": "Shiwei",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Nemor",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Lesser Khingan",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_SW_shanbeiguo": {
+      "county": "c_SW_shanbeiguo",
+      "empire": "e_andong",
+      "duchy": "d_SW_puyudao",
+      "capital_barony": "b_FIC_Amur_Jiashanbei",
+      "capital_v2_name": "Schiwêiveste",
+      "capital_hanzi": "室韋",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Schiwêiveste",
+      "rationale": "Mod-prefixed alias of capital b_FIC_Amur_Jiashanbei.",
+      "top_areal_candidates": [
+        {
+          "stem": "Shiwei",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Nen",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Sushen",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_SW_xinghuangtou": {
+      "county": "c_SW_xinghuangtou",
+      "empire": "e_andong",
+      "duchy": "d_SW_qingxingan",
+      "capital_barony": "b_FIC_Amur_Xinener",
+      "capital_v2_name": "Ewênkezûtôr",
+      "capital_hanzi": "鄂溫克族",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Ewênkezûtôr",
+      "rationale": "Mod-coined Shiwei county slug; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Evenki",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Argun",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Greater Khingan",
+          "category": "oronym",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_SW_xingnabei": {
+      "county": "c_SW_xingnabei",
+      "empire": "e_andong",
+      "duchy": "d_SW_qingxingan",
+      "capital_barony": "b_FIC_Amur_Xianbeishan",
+      "capital_v2_name": "Schiânbêiwerc",
+      "capital_hanzi": "鲜卑",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Schiânbêiwerc",
+      "rationale": "Mod-coined Xianbei county slug; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Xianbei",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Hulun",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Greater Khingan",
+          "category": "oronym",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_aki": {
+      "county": "c_aki",
+      "empire": "e_japan",
+      "duchy": "d_west_sanyodo",
+      "capital_barony": "b_kamo",
+      "capital_v2_name": "Gluckwôker",
+      "capital_hanzi": "賀茂",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Aki",
+      "rationale": "Pre-867 Ritsuryo kuni province (Aki, codified 701 CE Taiho Code) distinct from seat gun b_kamo (Gluckwôker).",
+      "top_areal_candidates": []
+    },
+    "c_andong": {
+      "county": "c_andong",
+      "empire": "e_goryeo",
+      "duchy": "d_gyeongju",
+      "capital_barony": "b_Goryeo_Gyeongsang_Andong",
+      "capital_v2_name": "Widschinveste",
+      "capital_hanzi": "古陀耶郡",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Widschinveste",
+      "rationale": "Prefix-stripped alias of capital b_Goryeo_Gyeongsang_Andong (restored Widschinveste).",
+      "top_areal_candidates": [
+        {
+          "stem": "Jinhan",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Nakdong",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Cheongnyangsan",
+          "category": "oronym",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_awa": {
+      "county": "c_awa",
+      "empire": "e_japan",
+      "duchy": "d_nankaido",
+      "capital_barony": "b_nakata",
+      "capital_v2_name": "Nakata",
+      "capital_hanzi": "名方",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Awa",
+      "rationale": "Pre-867 Ritsuryo kuni province (Awa, codified 701 CE Taiho Code) distinct from seat gun b_nakata (Nakata).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Kii Channel",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Yoshino",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_bingo": {
+      "county": "c_bingo",
+      "empire": "e_japan",
+      "duchy": "d_west_sanyodo",
+      "capital_barony": "b_yasuna",
+      "capital_v2_name": "Jasuna",
+      "capital_hanzi": "安那",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Bingo",
+      "rationale": "Pre-867 Ritsuryo kuni province (Bingo, codified 701 CE Taiho Code) distinct from seat gun b_yasuna (Jasuna).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Ashida",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Hiba",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    },
+    "c_bitchu": {
+      "county": "c_bitchu",
+      "empire": "e_japan",
+      "duchy": "d_east_sanyodo",
+      "capital_barony": "b_kuboya",
+      "capital_v2_name": "Dellehûs",
+      "capital_hanzi": "窪屋",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Bitchu",
+      "rationale": "Pre-867 Ritsuryo kuni province (Bitchu, codified 701 CE Taiho Code) distinct from seat gun b_kuboya (Dellehûs).",
+      "top_areal_candidates": []
+    },
+    "c_bizen": {
+      "county": "c_bizen",
+      "empire": "e_japan",
+      "duchy": "d_east_sanyodo",
+      "capital_barony": "b_joto",
+      "capital_v2_name": "Ôverstrâte",
+      "capital_hanzi": "上道",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Bizen",
+      "rationale": "Pre-867 Ritsuryo kuni province (Bizen, codified 701 CE Taiho Code) distinct from seat gun b_joto (Ôverstrâte).",
+      "top_areal_candidates": []
+    },
+    "c_bungo": {
+      "county": "c_bungo",
+      "empire": "e_japan",
+      "duchy": "d_north_saikaido",
+      "capital_barony": "b_oita",
+      "capital_v2_name": "Grôzteil",
+      "capital_hanzi": "大分",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Bungo",
+      "rationale": "Pre-867 Ritsuryo kuni province (Bungo, codified 701 CE Taiho Code) distinct from seat gun b_oita (Grôzteil).",
+      "top_areal_candidates": []
+    },
+    "c_buzen": {
+      "county": "c_buzen",
+      "empire": "e_japan",
+      "duchy": "d_north_saikaido",
+      "capital_barony": "b_usa",
+      "capital_v2_name": "Usa",
+      "capital_hanzi": "宇佐",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Buzen",
+      "rationale": "Pre-867 Ritsuryo kuni province (Buzen, codified 701 CE Taiho Code) distinct from seat gun b_usa (Usa).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Yamakuni",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Kunisaki",
+          "category": "topographic_feature",
+          "score": 1.5
+        }
+      ]
+    },
+    "c_chikugo": {
+      "county": "c_chikugo",
+      "empire": "e_japan",
+      "duchy": "d_north_saikaido",
+      "capital_barony": "b_mii",
+      "capital_v2_name": "Keisersbrunn",
+      "capital_hanzi": "御井",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Chikugo",
+      "rationale": "Pre-867 Ritsuryo kuni province (Chikugo, codified 701 CE Taiho Code) distinct from seat gun b_mii (Keisersbrunn).",
+      "top_areal_candidates": [
+        {
+          "stem": "Kumaso",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Ariake Sea",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Chikugo",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_chikuzen": {
+      "county": "c_chikuzen",
+      "empire": "e_japan",
+      "duchy": "d_north_saikaido",
+      "capital_barony": "b_dazaifu",
+      "capital_v2_name": "Grôzambetambet",
+      "capital_hanzi": "大宰府",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Chikuzen",
+      "rationale": "Pre-867 Ritsuryo kuni province (Chikuzen, codified 701 CE Taiho Code) distinct from seat gun b_dazaifu (Grôzambetambet).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Genkai Sea",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Onga",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_echigo": {
+      "county": "c_echigo",
+      "empire": "e_japan",
+      "duchy": "d_hokurikudo",
+      "capital_barony": "b_kubiki",
+      "capital_v2_name": "Kubiki",
+      "capital_hanzi": "頸城",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Echigo",
+      "rationale": "Pre-867 Ritsuryo kuni province (Echigo, codified 701 CE Taiho Code) distinct from seat gun b_kubiki (Kubiki).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Shinano",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Naeba",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    },
+    "c_echizen": {
+      "county": "c_echizen",
+      "empire": "e_japan",
+      "duchy": "d_hokurikudo",
+      "capital_barony": "b_nyu",
+      "capital_v2_name": "Zinôberlêvende",
+      "capital_hanzi": "丹生",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Echizen",
+      "rationale": "Pre-867 Ritsuryo kuni province (Echizen, codified 701 CE Taiho Code) distinct from seat gun b_nyu (Zinôberlêvende).",
+      "top_areal_candidates": []
+    },
+    "c_eman_vanda": {
+      "county": "c_eman_vanda",
+      "empire": "e_andong",
+      "duchy": "x_script_1250",
+      "capital_barony": "b_fic_eman_vandarin",
+      "capital_v2_name": "Vandaiteberch",
+      "capital_hanzi": "",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Vandaiteberch",
+      "rationale": "Short stem of capital b_fic_eman_vandarin.",
+      "top_areal_candidates": [
+        {
+          "stem": "Heishui Mohe",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Naoli",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Wanda",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_etchu": {
+      "county": "c_etchu",
+      "empire": "e_japan",
+      "duchy": "d_hokurikudo",
+      "capital_barony": "b_imizu",
+      "capital_v2_name": "Imizu",
+      "capital_hanzi": "射水",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Etchu",
+      "rationale": "Pre-867 Ritsuryo kuni province (Etchu, codified 701 CE Taiho Code) distinct from seat gun b_imizu (Imizu).",
+      "top_areal_candidates": []
+    },
+    "c_guemju": {
+      "county": "c_guemju",
+      "empire": "e_goryeo",
+      "duchy": "d_jinju",
+      "capital_barony": "b_Goryeo_Gyeongsang_Guemju",
+      "capital_v2_name": "Garakguch",
+      "capital_hanzi": "",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Garakguch",
+      "rationale": "Prefix-stripped alias of capital b_Goryeo_Gyeongsang_Guemju (Garakguch).",
+      "top_areal_candidates": [
+        {
+          "stem": "Nakdong",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Kaya",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Byeonhan",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_gyeongju": {
+      "county": "c_gyeongju",
+      "empire": "e_goryeo",
+      "duchy": "d_gyeongju",
+      "capital_barony": "b_Goryeo_Gyeongsang_Gyeongju",
+      "capital_v2_name": "Saro-Guch",
+      "capital_hanzi": "斯盧國",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Saro-Guch",
+      "rationale": "Prefix-stripped alias of capital b_Goryeo_Gyeongsang_Gyeongju (Saro-Guch).",
+      "top_areal_candidates": [
+        {
+          "stem": "Silla",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Jinhan",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Hyeongsan",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_hamyang": {
+      "county": "c_hamyang",
+      "empire": "e_goryeo",
+      "duchy": "d_jinju",
+      "capital_barony": "b_Goryeo_Gyeongsang_Hamyang",
+      "capital_v2_name": "Socham-Gun",
+      "capital_hanzi": "",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Socham-Gun",
+      "rationale": "Prefix-stripped alias of capital b_Goryeo_Gyeongsang_Hamyang (Socham-Gun).",
+      "top_areal_candidates": [
+        {
+          "stem": "Kaya",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Silla",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Deogyusan",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_harima": {
+      "county": "c_harima",
+      "empire": "e_japan",
+      "duchy": "d_east_sanyodo",
+      "capital_barony": "b_shikama",
+      "capital_v2_name": "Schikama",
+      "capital_hanzi": "飾磨",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Harima",
+      "rationale": "Pre-867 Ritsuryo kuni province (Harima, codified 701 CE Taiho Code) distinct from seat gun b_shikama (Schikama).",
+      "top_areal_candidates": []
+    },
+    "c_hida": {
+      "county": "c_hida",
+      "empire": "e_japan",
+      "duchy": "d_tosando",
+      "capital_barony": "b_ono_hida",
+      "capital_v2_name": "Wîzberch",
+      "capital_hanzi": "白山",
+      "capital_is_historical_867": false,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Hida",
+      "rationale": "Pre-867 Ritsuryo kuni province (Hida, codified 701 CE Taiho Code) distinct from seat gun b_ono_hida (Wîzberch).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Shō",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Haku",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_higo": {
+      "county": "c_higo",
+      "empire": "e_japan",
+      "duchy": "d_south_saikaido",
+      "capital_barony": "b_mashiki",
+      "capital_v2_name": "Wênburch",
+      "capital_hanzi": "益城",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Higo",
+      "rationale": "Pre-867 Ritsuryo kuni province (Higo, codified 701 CE Taiho Code) distinct from seat gun b_mashiki (Wênburch).",
+      "top_areal_candidates": []
+    },
+    "c_hitachi": {
+      "county": "c_hitachi",
+      "empire": "e_japan",
+      "duchy": "d_east_bando",
+      "capital_barony": "b_ibaraki",
+      "capital_v2_name": "Dornburch",
+      "capital_hanzi": "茨城",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Hitachi",
+      "rationale": "Pre-867 Ritsuryo kuni province (Hitachi, codified 701 CE Taiho Code) distinct from seat gun b_ibaraki (Dornburch).",
+      "top_areal_candidates": []
+    },
+    "c_hizen": {
+      "county": "c_hizen",
+      "empire": "e_japan",
+      "duchy": "d_north_saikaido",
+      "capital_barony": "b_saga",
+      "capital_v2_name": "Saga",
+      "capital_hanzi": "佐賀",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Hizen",
+      "rationale": "Pre-867 Ritsuryo kuni province (Hizen, codified 701 CE Taiho Code) distinct from seat gun b_saga (Saga).",
+      "top_areal_candidates": []
+    },
+    "c_hoki": {
+      "county": "c_hoki",
+      "empire": "e_japan",
+      "duchy": "d_west_sanindo",
+      "capital_barony": "b_kume",
+      "capital_v2_name": "Kume",
+      "capital_hanzi": "久米",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Hoki",
+      "rationale": "Pre-867 Ritsuryo kuni province (Hoki, codified 701 CE Taiho Code) distinct from seat gun b_kume (Kume).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Miho",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Nakaumi",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_hyuga": {
+      "county": "c_hyuga",
+      "empire": "e_japan",
+      "duchy": "d_south_saikaido",
+      "capital_barony": "b_koyu",
+      "capital_v2_name": "Koju",
+      "capital_hanzi": "児湯",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Hyuga",
+      "rationale": "Pre-867 Ritsuryo kuni province (Hyuga, codified 701 CE Taiho Code) distinct from seat gun b_koyu (Koju).",
+      "top_areal_candidates": []
+    },
+    "c_ilseon": {
+      "county": "c_ilseon",
+      "empire": "e_goryeo",
+      "duchy": "d_gyeongju",
+      "capital_barony": "b_Goryeo_Gyeongsang_Ilseon",
+      "capital_v2_name": "Eêngûte",
+      "capital_hanzi": "一善",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Eêngûte",
+      "rationale": "Prefix-stripped alias of pre-867 capital b_Goryeo_Gyeongsang_Ilseon (Eêngûte).",
+      "top_areal_candidates": [
+        {
+          "stem": "Jinhan",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Nakdong",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Geumosan",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    },
+    "c_inaba": {
+      "county": "c_inaba",
+      "empire": "e_japan",
+      "duchy": "d_east_sanindo",
+      "capital_barony": "b_homi",
+      "capital_v2_name": "Hômi",
+      "capital_hanzi": "法美",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Inaba",
+      "rationale": "Pre-867 Ritsuryo kuni province (Inaba, codified 701 CE Taiho Code) distinct from seat gun b_homi (Hômi).",
+      "top_areal_candidates": []
+    },
+    "c_ise": {
+      "county": "c_ise",
+      "empire": "e_japan",
+      "duchy": "d_tokaido",
+      "capital_barony": "b_ano",
+      "capital_v2_name": "Anô",
+      "capital_hanzi": "安濃",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Ise",
+      "rationale": "Pre-867 Ritsuryo kuni province (Ise, codified 701 CE Taiho Code) distinct from seat gun b_ano (Anô).",
+      "top_areal_candidates": []
+    },
+    "c_iwami": {
+      "county": "c_iwami",
+      "empire": "e_japan",
+      "duchy": "d_west_sanindo",
+      "capital_barony": "b_naka_iwami",
+      "capital_v2_name": "Nâgluck",
+      "capital_hanzi": "那賀",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Iwami",
+      "rationale": "Pre-867 Ritsuryo kuni province (Iwami, codified 701 CE Taiho Code) distinct from seat gun b_naka_iwami (Nâgluck).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Gōnokawa",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Sanbe",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    },
+    "c_izu": {
+      "county": "c_izu",
+      "empire": "e_japan",
+      "duchy": "d_west_bando",
+      "capital_barony": "b_tagata",
+      "capital_v2_name": "Ackerkant",
+      "capital_hanzi": "田方",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Izu",
+      "rationale": "Pre-867 Ritsuryo kuni province (Izu, codified 701 CE Taiho Code) distinct from seat gun b_tagata (Ackerkant).",
+      "top_areal_candidates": []
+    },
+    "c_izumo": {
+      "county": "c_izumo",
+      "empire": "e_japan",
+      "duchy": "d_west_sanindo",
+      "capital_barony": "b_ou",
+      "capital_v2_name": "Ou",
+      "capital_hanzi": "意宇",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Izumo",
+      "rationale": "Pre-867 Ritsuryo kuni province (Izumo, codified 701 CE Taiho Code) distinct from seat gun b_ou (Ou).",
+      "top_areal_candidates": []
+    },
+    "c_jinju": {
+      "county": "c_jinju",
+      "empire": "e_goryeo",
+      "duchy": "d_jinju",
+      "capital_barony": "b_Goryeo_Gyeongsang_Jinju",
+      "capital_v2_name": "Tschôngdschu",
+      "capital_hanzi": "",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Tschôngdschu",
+      "rationale": "Prefix-stripped alias of capital b_Goryeo_Gyeongsang_Jinju (Tschôngdschu).",
+      "top_areal_candidates": [
+        {
+          "stem": "Byeonhan",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Nam",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Jirisan",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_kaga": {
+      "county": "c_kaga",
+      "empire": "e_japan",
+      "duchy": "d_hokurikudo",
+      "capital_barony": "b_enuma",
+      "capital_v2_name": "Flôzmôr",
+      "capital_hanzi": "江沼",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Kaga",
+      "rationale": "Pre-867 Ritsuryo kuni province (Kaga, codified 701 CE Taiho Code) distinct from seat gun b_enuma (Flôzmôr).",
+      "top_areal_candidates": []
+    },
+    "c_kai": {
+      "county": "c_kai",
+      "empire": "e_japan",
+      "duchy": "d_tosando",
+      "capital_barony": "b_yatsushiro",
+      "capital_v2_name": "Achtdê",
+      "capital_hanzi": "八代",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Kai",
+      "rationale": "Pre-867 Ritsuryo kuni province (Kai, codified 701 CE Taiho Code) distinct from seat gun b_yatsushiro (Achtdê).",
+      "top_areal_candidates": []
+    },
+    "c_kazusa": {
+      "county": "c_kazusa",
+      "empire": "e_japan",
+      "duchy": "d_east_bando",
+      "capital_barony": "b_ichihara",
+      "capital_v2_name": "Marctveit",
+      "capital_hanzi": "市原",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Kazusa",
+      "rationale": "Pre-867 Ritsuryo kuni province (Kazusa, codified 701 CE Taiho Code) distinct from seat gun b_ichihara (Marctveit).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Isumi",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Kujūkuri Beach",
+          "category": "topographic_feature",
+          "score": 1.5
+        }
+      ]
+    },
+    "c_kii": {
+      "county": "c_kii",
+      "empire": "e_japan",
+      "duchy": "d_nankaido",
+      "capital_barony": "b_nagusa",
+      "capital_v2_name": "Nagusa",
+      "capital_hanzi": "名草",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Kii",
+      "rationale": "Pre-867 Ritsuryo kuni province (Kii, codified 701 CE Taiho Code) distinct from seat gun b_nagusa (Nagusa).",
+      "top_areal_candidates": []
+    },
+    "c_kozuke": {
+      "county": "c_kozuke",
+      "empire": "e_japan",
+      "duchy": "d_west_bando",
+      "capital_barony": "b_gunma",
+      "capital_v2_name": "Gunma",
+      "capital_hanzi": "群馬",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Kozuke",
+      "rationale": "Pre-867 Ritsuryo kuni province (Kozuke, codified 701 CE Taiho Code) distinct from seat gun b_gunma (Gunma).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Asama",
+          "category": "oronym",
+          "score": 2.0
+        },
+        {
+          "stem": "Kusatsu-Shirane",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    },
+    "c_lnj_liaoxi": {
+      "county": "c_lnj_liaoxi",
+      "empire": "e_andong",
+      "duchy": "d_liaoxi",
+      "capital_barony": "b_cirlzj_qinhuangdao",
+      "capital_v2_name": "Bî-dem-Jûflôz",
+      "capital_hanzi": "临渝",
+      "capital_is_historical_867": false,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Liaoxi",
+      "rationale": "Han/Tang commandery & corridor Liaoxi (遼西).",
+      "top_areal_candidates": [
+        {
+          "stem": "Han Chinese",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Bohai Sea",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Yan",
+          "category": "oronym",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_lnj_liaoxibei": {
+      "county": "c_lnj_liaoxibei",
+      "empire": "e_andong",
+      "duchy": "d_liaoxi",
+      "capital_barony": "b_cirlzj_yuhejing",
+      "capital_v2_name": "Dschaowerc",
+      "capital_hanzi": "沼",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Dschaowerc",
+      "rationale": "Mod directional split of Liaoxi; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Han Chinese",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Luan",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Pan",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_lxj_huanzhou": {
+      "county": "c_lxj_huanzhou",
+      "empire": "e_andong",
+      "duchy": "d_yanyun_yuyi",
+      "capital_barony": "b_cirlxj_huanzhou",
+      "capital_v2_name": "Schîburch",
+      "capital_hanzi": "奚",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Schîburch",
+      "rationale": "Prefix-stripped alias of capital b_cirlxj_huanzhou.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kumo Xi",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Sanggan",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Yin",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_lxj_yangchengzhou": {
+      "county": "c_lxj_yangchengzhou",
+      "empire": "e_andong",
+      "duchy": "d_yanyun_yuyi",
+      "capital_barony": "b_cirlxj_yangcheng",
+      "capital_v2_name": "Schîwerc",
+      "capital_hanzi": "奚",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Schîwerc",
+      "rationale": "Suffix variant of capital b_cirlxj_yangcheng.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kumo Xi",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Yongding",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Taihang",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_lxj_yuyidong": {
+      "county": "c_lxj_yuyidong",
+      "empire": "e_andong",
+      "duchy": "d_LIAO_zhongjing",
+      "capital_barony": "b_cirlzj_caodangzhen",
+      "capital_v2_name": "Schîtôr",
+      "capital_hanzi": "奚",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Schîtôr",
+      "rationale": "Mod-coined frontier county slug; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kumo Xi",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Luan",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Yan",
+          "category": "oronym",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_lzj_chengde": {
+      "county": "c_lzj_chengde",
+      "empire": "e_andong",
+      "duchy": "d_LIAO_zhongjing",
+      "capital_barony": "b_cirlzj_luexiating",
+      "capital_v2_name": "Zôuveste",
+      "capital_hanzi": "",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Zôuveste",
+      "rationale": "Qing 1703 CE Chengde (Rehe) imperial summer resort; inherit capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kumo Xi",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Luan",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Wuling",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_lzj_chengdexi": {
+      "county": "c_lzj_chengdexi",
+      "empire": "e_andong",
+      "duchy": "d_LIAO_zhongjing",
+      "capital_barony": "b_cirlzj_liuheting",
+      "capital_v2_name": "Jûndûschânklûse",
+      "capital_hanzi": "軍都山",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Jûndûschânklûse",
+      "rationale": "Qing 1703 CE Chengde directional split; inherit capital v2 (Jûndûschânklûse).",
+      "top_areal_candidates": [
+        {
+          "stem": "Kumo Xi",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Chaobai",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Jundu",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_mikawa": {
+      "county": "c_mikawa",
+      "empire": "e_japan",
+      "duchy": "d_tokaido",
+      "capital_barony": "b_atsumi",
+      "capital_v2_name": "Atzumi",
+      "capital_hanzi": "渥美",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Mikawa",
+      "rationale": "Pre-867 Ritsuryo kuni province (Mikawa, codified 701 CE Taiho Code) distinct from seat gun b_atsumi (Atzumi).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Toyo",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Yahagi",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_mimasaka": {
+      "county": "c_mimasaka",
+      "empire": "e_japan",
+      "duchy": "d_east_sanyodo",
+      "capital_barony": "b_tomata",
+      "capital_v2_name": "Rietdachacker",
+      "capital_hanzi": "苫田",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Mimasaka",
+      "rationale": "Pre-867 Ritsuryo kuni province (Mimasaka, codified 701 CE Taiho Code) distinct from seat gun b_tomata (Rietdachacker).",
+      "top_areal_candidates": []
+    },
+    "c_mino": {
+      "county": "c_mino",
+      "empire": "e_japan",
+      "duchy": "d_tosando",
+      "capital_barony": "b_fuwa",
+      "capital_v2_name": "Fuwa",
+      "capital_hanzi": "不破",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Mino",
+      "rationale": "Pre-867 Ritsuryo kuni province (Mino, codified 701 CE Taiho Code) distinct from seat gun b_fuwa (Fuwa).",
+      "top_areal_candidates": []
+    },
+    "c_musashi": {
+      "county": "c_musashi",
+      "empire": "e_japan",
+      "duchy": "d_west_bando",
+      "capital_barony": "b_tama_musashi",
+      "capital_v2_name": "Tama",
+      "capital_hanzi": "多摩",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Musashi",
+      "rationale": "Pre-867 Ritsuryo kuni province (Musashi, codified 701 CE Taiho Code) distinct from seat gun b_tama_musashi (Tama).",
+      "top_areal_candidates": []
+    },
+    "c_nagato": {
+      "county": "c_nagato",
+      "empire": "e_japan",
+      "duchy": "d_west_sanyodo",
+      "capital_barony": "b_toyora",
+      "capital_v2_name": "Rîchbucht",
+      "capital_hanzi": "豊浦",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Nagato",
+      "rationale": "Pre-867 Ritsuryo kuni province (Nagato, codified 701 CE Taiho Code) distinct from seat gun b_toyora (Rîchbucht).",
+      "top_areal_candidates": []
+    },
+    "c_noto": {
+      "county": "c_noto",
+      "empire": "e_japan",
+      "duchy": "d_hokurikudo",
+      "capital_barony": "b_kashima",
+      "capital_v2_name": "Nôstîggouwe",
+      "capital_hanzi": "能登郡",
+      "capital_is_historical_867": false,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Noto",
+      "rationale": "Pre-867 Ritsuryo kuni province (Noto, codified 701 CE Taiho Code) distinct from seat gun b_kashima (Nôstîggouwe).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Toyama",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Noto",
+          "category": "topographic_feature",
+          "score": 2.25
+        }
+      ]
+    },
+    "c_omi": {
+      "county": "c_omi",
+      "empire": "e_japan",
+      "duchy": "d_tosando",
+      "capital_barony": "b_koka",
+      "capital_v2_name": "Kôka",
+      "capital_hanzi": "甲賀",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Omi",
+      "rationale": "Pre-867 Ritsuryo kuni province (Omi, codified 701 CE Taiho Code) distinct from seat gun b_koka (Kôka).",
+      "top_areal_candidates": []
+    },
+    "c_osumi": {
+      "county": "c_osumi",
+      "empire": "e_japan",
+      "duchy": "d_south_saikaido",
+      "capital_barony": "b_soo",
+      "capital_v2_name": "Sô",
+      "capital_hanzi": "曾於",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Osumi",
+      "rationale": "Pre-867 Ritsuryo kuni province (Osumi, codified 701 CE Taiho Code) distinct from seat gun b_soo (Sô).",
+      "top_areal_candidates": []
+    },
+    "c_owari": {
+      "county": "c_owari",
+      "empire": "e_japan",
+      "duchy": "d_tokaido",
+      "capital_barony": "b_nakashima",
+      "capital_v2_name": "Nakaschima",
+      "capital_hanzi": "中島",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Owari",
+      "rationale": "Pre-867 Ritsuryo kuni province (Owari, codified 701 CE Taiho Code) distinct from seat gun b_nakashima (Nakaschima).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Kiso",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Shōnai",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_sagami": {
+      "county": "c_sagami",
+      "empire": "e_japan",
+      "duchy": "d_west_bando",
+      "capital_barony": "b_kamakura",
+      "capital_v2_name": "Kamakura",
+      "capital_hanzi": "鎌倉",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Sagami",
+      "rationale": "Pre-867 Ritsuryo kuni province (Sagami, codified 701 CE Taiho Code) distinct from seat gun b_kamakura (Kamakura).",
+      "top_areal_candidates": []
+    },
+    "c_sangju": {
+      "county": "c_sangju",
+      "empire": "e_goryeo",
+      "duchy": "d_gyeongju",
+      "capital_barony": "b_Goryeo_Gyeongsang_Sangju",
+      "capital_v2_name": "Sangdschu",
+      "capital_hanzi": "尙州",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Sangdschu",
+      "rationale": "Prefix-stripped alias of pre-867 capital b_Goryeo_Gyeongsang_Sangju (Sangdschu).",
+      "top_areal_candidates": [
+        {
+          "stem": "Silla",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Songnisan",
+          "category": "oronym",
+          "score": 2.0
+        },
+        {
+          "stem": "Mungyeong Saejae",
+          "category": "topographic_feature",
+          "score": 1.5
+        }
+      ]
+    },
+    "c_sanuki": {
+      "county": "c_sanuki",
+      "empire": "e_japan",
+      "duchy": "d_nankaido",
+      "capital_barony": "b_yashima",
+      "capital_v2_name": "Jaschima",
+      "capital_hanzi": "屋島",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Sanuki",
+      "rationale": "Pre-867 Ritsuryo kuni province (Sanuki, codified 701 CE Taiho Code) distinct from seat gun b_yashima (Jaschima).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Doki",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Sanuki",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    },
+    "c_satsuma": {
+      "county": "c_satsuma",
+      "empire": "e_japan",
+      "duchy": "d_south_saikaido",
+      "capital_barony": "b_izumi_satsuma",
+      "capital_v2_name": "Ûzwazzer",
+      "capital_hanzi": "出水",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Satsuma",
+      "rationale": "Pre-867 Ritsuryo kuni province (Satsuma, codified 701 CE Taiho Code) distinct from seat gun b_izumi_satsuma (Ûzwazzer).",
+      "top_areal_candidates": [
+        {
+          "stem": "Hayato",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Sendai",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Kirishima",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    },
+    "c_settsu": {
+      "county": "c_settsu",
+      "empire": "e_japan",
+      "duchy": "d_kinai",
+      "capital_barony": "b_fukuhara",
+      "capital_v2_name": "Ôwada-No-Tomari",
+      "capital_hanzi": "大輪田泊",
+      "capital_is_historical_867": false,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Settsu",
+      "rationale": "Pre-867 Ritsuryo kuni province (Settsu, codified 701 CE Taiho Code) distinct from seat gun b_fukuhara (Ôwada-No-Tomari).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Muko",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Rokkō",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_shimosa": {
+      "county": "c_shimosa",
+      "empire": "e_japan",
+      "duchy": "d_east_bando",
+      "capital_barony": "b_katsushika",
+      "capital_v2_name": "Katzuschika",
+      "capital_hanzi": "葛飾",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Shimosa",
+      "rationale": "Pre-867 Ritsuryo kuni province (Shimosa, codified 701 CE Taiho Code) distinct from seat gun b_katsushika (Katzuschika).",
+      "top_areal_candidates": []
+    },
+    "c_shimotsuke": {
+      "county": "c_shimotsuke",
+      "empire": "e_japan",
+      "duchy": "d_east_bando",
+      "capital_barony": "b_ashikaga",
+      "capital_v2_name": "Aschikaga",
+      "capital_hanzi": "足利",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Shimotsuke",
+      "rationale": "Pre-867 Ritsuryo kuni province (Shimotsuke, codified 701 CE Taiho Code) distinct from seat gun b_ashikaga (Aschikaga).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Hōki",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Kinugawa",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_shinano": {
+      "county": "c_shinano",
+      "empire": "e_japan",
+      "duchy": "d_tosando",
+      "capital_barony": "b_tsukama",
+      "capital_v2_name": "Zukama",
+      "capital_hanzi": "筑摩",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Shinano",
+      "rationale": "Pre-867 Ritsuryo kuni province (Shinano, codified 701 CE Taiho Code) distinct from seat gun b_tsukama (Zukama).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Sai",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Togakushi",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    },
+    "c_suo": {
+      "county": "c_suo",
+      "empire": "e_japan",
+      "duchy": "d_west_sanyodo",
+      "capital_barony": "b_yoshiki",
+      "capital_v2_name": "Sêlichbreit",
+      "capital_hanzi": "吉敷",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Suo",
+      "rationale": "Pre-867 Ritsuryo kuni province (Suo, codified 701 CE Taiho Code) distinct from seat gun b_yoshiki (Sêlichbreit).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Nishiki",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Seto Inland Sea",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_suruga": {
+      "county": "c_suruga",
+      "empire": "e_japan",
+      "duchy": "d_tokaido",
+      "capital_barony": "b_abe",
+      "capital_v2_name": "Abe",
+      "capital_hanzi": "安倍",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Suruga",
+      "rationale": "Pre-867 Ritsuryo kuni province (Suruga, codified 701 CE Taiho Code) distinct from seat gun b_abe (Abe).",
+      "top_areal_candidates": []
+    },
+    "c_tajima": {
+      "county": "c_tajima",
+      "empire": "e_japan",
+      "duchy": "d_east_sanindo",
+      "capital_barony": "b_keta_tajima",
+      "capital_v2_name": "Keta",
+      "capital_hanzi": "気多",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Tajima",
+      "rationale": "Pre-867 Ritsuryo kuni province (Tajima, codified 701 CE Taiho Code) distinct from seat gun b_keta_tajima (Keta).",
+      "top_areal_candidates": []
+    },
+    "c_tanba": {
+      "county": "c_tanba",
+      "empire": "e_japan",
+      "duchy": "d_east_sanindo",
+      "capital_barony": "b_kuwada",
+      "capital_v2_name": "Mûlberieacker",
+      "capital_hanzi": "桑田",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Tanba",
+      "rationale": "Pre-867 Ritsuryo kuni province (Tanba, codified 701 CE Taiho Code) distinct from seat gun b_kuwada (Mûlberieacker).",
+      "top_areal_candidates": []
+    },
+    "c_tango": {
+      "county": "c_tango",
+      "empire": "e_japan",
+      "duchy": "d_east_sanindo",
+      "capital_barony": "b_kumano_tango",
+      "capital_v2_name": "Bêrenfelt",
+      "capital_hanzi": "熊野",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Tango",
+      "rationale": "Pre-867 Ritsuryo kuni province (Tango, codified 701 CE Taiho Code) distinct from seat gun b_kumano_tango (Bêrenfelt).",
+      "top_areal_candidates": []
+    },
+    "c_tosa": {
+      "county": "c_tosa",
+      "empire": "e_japan",
+      "duchy": "d_nankaido",
+      "capital_barony": "b_nagaoka",
+      "capital_v2_name": "Nagaoka",
+      "capital_hanzi": "長岡",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Tosa",
+      "rationale": "Pre-867 Ritsuryo kuni province (Tosa, codified 701 CE Taiho Code) distinct from seat gun b_nagaoka (Nagaoka).",
+      "top_areal_candidates": []
+    },
+    "c_totomi": {
+      "county": "c_totomi",
+      "empire": "e_japan",
+      "duchy": "d_tokaido",
+      "capital_barony": "b_toyoda",
+      "capital_v2_name": "Berchnâmegouwe",
+      "capital_hanzi": "山名郡",
+      "capital_is_historical_867": false,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Totomi",
+      "rationale": "Pre-867 Ritsuryo kuni province (Totomi, codified 701 CE Taiho Code) distinct from seat gun b_toyoda (Berchnâmegouwe).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Hamana",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Tenryū",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_tsushima": {
+      "county": "c_tsushima",
+      "empire": "e_japan",
+      "duchy": "d_north_saikaido",
+      "capital_barony": "b_yora",
+      "capital_v2_name": "Asô-Wan",
+      "capital_hanzi": "浅茅湾",
+      "capital_is_historical_867": false,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Tsushima",
+      "rationale": "Pre-867 Ritsuryo kuni province (Tsushima, codified 701 CE Taiho Code) distinct from seat gun b_yora (Asô-Wan).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Asō",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Tsushima",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_ulju": {
+      "county": "c_ulju",
+      "empire": "e_goryeo",
+      "duchy": "d_jinju",
+      "capital_barony": "b_Goryeo_Gyeongsang_Ulju",
+      "capital_v2_name": "Gulhwa-Hjôn",
+      "capital_hanzi": "",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Gulhwa-Hjôn",
+      "rationale": "Prefix-stripped alias of capital b_Goryeo_Gyeongsang_Ulju (Gulhwa-Hjôn).",
+      "top_areal_candidates": [
+        {
+          "stem": "Silla",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Taehwa",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Gajisan",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_ulleong": {
+      "county": "c_ulleong",
+      "empire": "e_goryeo",
+      "duchy": "x_script_2362",
+      "capital_barony": "b_Goryeo_Donggye_Ulleung",
+      "capital_v2_name": "Usan-Guch",
+      "capital_hanzi": "",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Usan-Guch",
+      "rationale": "Orthographic variant of capital b_Goryeo_Donggye_Ulleung (Usan-Guch).",
+      "top_areal_candidates": [
+        {
+          "stem": "Silla",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Seonginbong",
+          "category": "oronym",
+          "score": 2.75
+        },
+        {
+          "stem": "Dokdo",
+          "category": "topographic_feature",
+          "score": 2.25
+        }
+      ]
+    },
+    "c_woye": {
+      "county": "c_woye",
+      "empire": "e_andong",
+      "duchy": "d_LIAO_zhongjing",
+      "capital_barony": "b_Liao_Wuanzhou",
+      "capital_v2_name": "Vettgouwe",
+      "capital_hanzi": "沃州",
+      "capital_is_historical_867": false,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Wozhou",
+      "rationale": "Ancient/Tang Woye / Wozhou prefecture (沃州).",
+      "top_areal_candidates": [
+        {
+          "stem": "Donghu",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Daling",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Xiliao",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_yamashiro": {
+      "county": "c_yamashiro",
+      "empire": "e_japan",
+      "duchy": "d_kinai",
+      "capital_barony": "b_kyo",
+      "capital_v2_name": "Ebenefridhôfstat",
+      "capital_hanzi": "平安京",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Yamashiro",
+      "rationale": "Pre-867 Ritsuryo kuni province (Yamashiro, codified 701 CE Taiho Code) distinct from seat gun b_kyo (Ebenefridhôfstat).",
+      "top_areal_candidates": []
+    },
+    "c_yamato": {
+      "county": "c_yamato",
+      "empire": "e_japan",
+      "duchy": "d_kinai",
+      "capital_barony": "b_yoshino",
+      "capital_v2_name": "Sêlichfelt",
+      "capital_hanzi": "吉野",
+      "capital_is_historical_867": true,
+      "classification": "pre867_sinosphere_prefecture",
+      "is_historical_at_867": true,
+      "county_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_C_Sino",
+      "canonical_pre867_stem": "Yamato",
+      "rationale": "Pre-867 Ritsuryo kuni province (Yamato, codified 701 CE Taiho Code) distinct from seat gun b_yoshino (Sêlichfelt).",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Kumano",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Kii",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    }
+  }
+}

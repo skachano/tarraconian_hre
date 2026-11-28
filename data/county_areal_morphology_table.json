@@ -1,0 +1,3937 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "description": "Declarative supra-barony areal morphology, point-generic stripping, directional prefix, and Tarraconian adjective derivation table across all 52 CK3 morphology families.",
+    "sources": [
+      "data/ck3_culture_to_iso_and_generics.json",
+      "data/tarraconian_phonotactics.yaml",
+      "tarraconian_linguistics_guide.md",
+      "tarraconian_descriptive_title_calques.md",
+      "tarraconian_titles_1059.md"
+    ],
+    "total_morphology_families": 52,
+    "parity_verified_with_culture_bridge": true
+  },
+  "tarraconian_areal_formants": {
+    "-gouwe": {
+      "ipa": "ˈɡɔʊ.wə",
+      "role": "pagus / Gau / prefecture / administrative district",
+      "allowed_tiers": [
+        "county",
+        "duchy"
+      ],
+      "gates": [
+        "pagus_district",
+        "sinosphere_prefecture",
+        "collision_disambiguation"
+      ],
+      "single_stem_compounding": true
+    },
+    "-lant": {
+      "ipa": "lant",
+      "role": "ethnonymic territory / country / homeland (-yul, -stan, -föld, Tír, Bro, Ard)",
+      "allowed_tiers": [
+        "county",
+        "duchy",
+        "kingdom"
+      ],
+      "gates": [
+        "ethnonym_land",
+        "regional_choronym"
+      ],
+      "single_stem_compounding": true
+    },
+    "-march": {
+      "ipa": "marx",
+      "role": "frontier military district / border march",
+      "allowed_tiers": [
+        "county",
+        "duchy"
+      ],
+      "gates": [
+        "frontier"
+      ],
+      "single_stem_compounding": true
+    },
+    "-wart": {
+      "ipa": "wart",
+      "role": "frontier watch / border ward",
+      "allowed_tiers": [
+        "county"
+      ],
+      "gates": [
+        "frontier"
+      ],
+      "single_stem_compounding": true
+    },
+    "-tal": {
+      "ipa": "taːl",
+      "role": "river or mountain valley district",
+      "allowed_tiers": [
+        "county"
+      ],
+      "gates": [
+        "valley_basin",
+        "oronym"
+      ],
+      "single_stem_compounding": true
+    },
+    "-ouwe": {
+      "ipa": "ˈɔʊ.wə",
+      "role": "river-meadow / waterland / basin",
+      "allowed_tiers": [
+        "county"
+      ],
+      "gates": [
+        "hydronym",
+        "valley_basin"
+      ],
+      "single_stem_compounding": true
+    },
+    "-velt": {
+      "ipa": "fɛlt",
+      "role": "open plain / steppe / field district",
+      "allowed_tiers": [
+        "county",
+        "duchy"
+      ],
+      "gates": [
+        "valley_basin",
+        "topographic_feature"
+      ],
+      "single_stem_compounding": true
+    },
+    "-walt": {
+      "ipa": "walt",
+      "role": "forested upland / woodland district",
+      "allowed_tiers": [
+        "county"
+      ],
+      "gates": [
+        "topographic_feature"
+      ],
+      "single_stem_compounding": true
+    },
+    "-en": {
+      "ipa": "ən",
+      "role": "dative-plural ethnonymic territory (Sachsen, Vranken, Pôlen)",
+      "allowed_tiers": [
+        "county",
+        "duchy",
+        "kingdom"
+      ],
+      "gates": [
+        "ethnonym_land"
+      ],
+      "single_stem_compounding": true
+    },
+    "-ês": {
+      "ipa": "eːs",
+      "role": "Catalan/Occitan -ēnsis territorial derivative (Barcelonès, Penedès)",
+      "allowed_tiers": [
+        "county"
+      ],
+      "gates": [
+        "romance_substrate"
+      ],
+      "single_stem_compounding": true
+    },
+    "-eis": {
+      "ipa": "ɛɪs",
+      "role": "Old French -ois/-ais territorial derivative (Valois, Artois)",
+      "allowed_tiers": [
+        "county"
+      ],
+      "gates": [
+        "romance_substrate"
+      ],
+      "single_stem_compounding": true
+    },
+    "-îe": {
+      "ipa": "ˈiː.ə",
+      "role": "Romance/Greek -ia regional choronym (Lombardîe, Normandîe)",
+      "allowed_tiers": [
+        "county",
+        "duchy",
+        "kingdom"
+      ],
+      "gates": [
+        "romance_substrate",
+        "hellenic_substrate"
+      ],
+      "single_stem_compounding": true
+    },
+    "-jen": {
+      "ipa": "jən",
+      "role": "Latinate -ia provincial choronym (Katalônjen, Persjen, Germânjen)",
+      "allowed_tiers": [
+        "duchy",
+        "kingdom"
+      ],
+      "gates": [
+        "classical_province"
+      ],
+      "single_stem_compounding": true
+    },
+    "-rîch": {
+      "ipa": "riːç",
+      "role": "macro-realm / kingdom formant (Vrancrîch, Ôsterrîch)",
+      "allowed_tiers": [
+        "kingdom",
+        "empire"
+      ],
+      "gates": [
+        "macro_realm"
+      ],
+      "single_stem_compounding": true
+    }
+  },
+  "point_generic_stripping_rules": {
+    "preserved_on_capital_seat_metonyms": [
+      "burch",
+      "stat",
+      "munster",
+      "veste",
+      "stein",
+      "hâven",
+      "port",
+      "marct",
+      "clôster",
+      "stifft",
+      "castel",
+      "hôfstat",
+      "palz"
+    ],
+    "forbidden_on_independent_areal_counties": [
+      "dorf",
+      "hûs",
+      "hûsen",
+      "hof",
+      "hôf",
+      "kirchen",
+      "zelle",
+      "vurt",
+      "furt",
+      "brunn",
+      "bache",
+      "brücke",
+      "meschit",
+      "tempel"
+    ],
+    "strip_before_areal_rederivation": [
+      "burch",
+      "stat",
+      "dorf",
+      "hûs",
+      "hûsen",
+      "kirchen",
+      "munster",
+      "veste",
+      "stein",
+      "marct",
+      "hâven",
+      "port",
+      "zelle",
+      "vurt",
+      "furt",
+      "brunn",
+      "clôster",
+      "meschit",
+      "tempel",
+      "castel"
+    ]
+  },
+  "directional_and_positional_prefixes": {
+    "bearing_to_prefix": {
+      "N": "Nort-",
+      "NE": "Nort-",
+      "NW": "Nort-",
+      "S": "Sût-",
+      "SE": "Sût-",
+      "SW": "Sût-",
+      "E": "Ôst-",
+      "W": "West-"
+    },
+    "prefixes": {
+      "Nort-": {
+        "ipa": "nɔrt",
+        "gloss": "north",
+        "hyphenated_before_proper": false
+      },
+      "Sût-": {
+        "ipa": "zuːt",
+        "gloss": "south",
+        "hyphenated_before_proper": false
+      },
+      "Ôst-": {
+        "ipa": "oːst",
+        "gloss": "east",
+        "hyphenated_before_proper": false
+      },
+      "West-": {
+        "ipa": "wɛst",
+        "gloss": "west",
+        "hyphenated_before_proper": false
+      },
+      "Ober-": {
+        "ipa": "ˈoː.bər",
+        "gloss": "upper (elevation / upriver)",
+        "hyphenated_before_proper": false
+      },
+      "Nider-": {
+        "ipa": "ˈniː.dər",
+        "gloss": "lower (elevation / downriver)",
+        "hyphenated_before_proper": false
+      },
+      "Middel-": {
+        "ipa": "ˈmɪ.dəl",
+        "gloss": "middle / central",
+        "hyphenated_before_proper": false
+      },
+      "Alt-": {
+        "ipa": "alt",
+        "gloss": "old",
+        "hyphenated_before_proper": false
+      },
+      "Nîe-": {
+        "ipa": "niː.ə",
+        "gloss": "new",
+        "hyphenated_before_proper": false
+      }
+    }
+  },
+  "rank_and_chancellery_formulae": {
+    "county": {
+      "primary": "Magistrat",
+      "romance_variant": "Veguerîe",
+      "ecclesiastical": "Fürstbisdom",
+      "prepositional_frame": "Magistrat van {name}",
+      "no_double_marking_on_seat_metonym": true
+    },
+    "duchy": {
+      "primary": "Gubernat",
+      "germanic_variant": "Herzogamt",
+      "frontier_variant": "March",
+      "ecclesiastical": "Erzbisdom",
+      "prepositional_frame": "Gubernat van {name}"
+    },
+    "kingdom": {
+      "primary": "Kûnincrich",
+      "romance_variant": "Regenat",
+      "prepositional_frame": "Kûnincrich van {name}"
+    },
+    "empire": {
+      "primary": "Dat Imperi",
+      "adjectival_frame": "Dat {adj} Imperi",
+      "prepositional_frame": "Dat Imperi van {name}"
+    }
+  },
+  "adjectival_derivation_rules": {
+    "ordered_cascade": [
+      {
+        "priority": 1,
+        "condition": "in canonical_irregulars",
+        "action": "use irregular lookup"
+      },
+      {
+        "priority": 2,
+        "condition": "basis == 'seat' (capital city/castle metonym)",
+        "action": "append -er (drop final -e; keep existing -er)"
+      },
+      {
+        "priority": 3,
+        "condition": "ends with -lant / -velt / -walt",
+        "action": "append -sch (Norderlant -> Norderlantsch)"
+      },
+      {
+        "priority": 4,
+        "condition": "ends with -jen / -îe",
+        "action": "strip -jen/-îe and append -isch (Illîrjen -> Illîrisch)"
+      },
+      {
+        "priority": 5,
+        "condition": "ends with vowel (a/â/o/ô/u/û/i/î)",
+        "action": "append -sch (Gâna -> Gânasch)"
+      },
+      {
+        "priority": 6,
+        "condition": "ends with circumflex + n/w or -ew",
+        "action": "append -sch (Pagân -> Pagânsch, Kîew -> Kîewsch)"
+      },
+      {
+        "priority": 7,
+        "condition": "ends with -ern / -en / -e",
+        "action": "strip -n/-en/-e and append -isch (Beiern -> Beierisch, Pôlen -> Pôlisch)"
+      },
+      {
+        "priority": 8,
+        "condition": "default consonant-final areal stem",
+        "action": "append -isch"
+      }
+    ],
+    "canonical_irregulars": {
+      "Rôm": "Rômisch",
+      "Trîr": "Trîrer",
+      "Köln": "Kölner",
+      "Ungern": "Ungerner",
+      "Engellant": "Englisch",
+      "Vrancrîch": "Vrankisch",
+      "Ôsterrîch": "Ôsterrîchisch",
+      "Bôtlant": "Bôtisch",
+      "Lombardîe": "Lombardisch",
+      "Normandîe": "Normannisch"
+    }
+  },
+  "morphology_families": {
+    "ainu": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "ethnonym_land",
+        "pagus_district",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-mosir",
+            "affix_position": "suffix",
+            "gloss": "land / island / country",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-kotan",
+            "affix_position": "suffix",
+            "gloss": "settlement territory",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-mosir",
+            "affix_position": "suffix",
+            "gloss": "homeland",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-esir",
+            "affix_position": "suffix",
+            "gloss": "headland / border",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-pet",
+            "affix_position": "suffix",
+            "gloss": "river basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          },
+          {
+            "form": "-nai",
+            "affix_position": "suffix",
+            "gloss": "stream valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "albanian": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "pagus_district",
+        "ethnonym_land",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-i",
+            "affix_position": "suffix",
+            "gloss": "regional territory",
+            "tarr_calque": "-îe",
+            "gate": null
+          },
+          {
+            "form": "Krahina ",
+            "affix_position": "prefix",
+            "gloss": "region / district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-ia",
+            "affix_position": "suffix",
+            "gloss": "land of",
+            "tarr_calque": "-îe",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Kufiri ",
+            "affix_position": "prefix",
+            "gloss": "borderland",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Fusha ",
+            "affix_position": "prefix",
+            "gloss": "plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          },
+          {
+            "form": "Lugina ",
+            "affix_position": "prefix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "anglo_saxon": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "pagus_district",
+        "ethnonym_land",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-scir",
+            "affix_position": "suffix",
+            "gloss": "shire / county",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "-sæte",
+            "affix_position": "suffix",
+            "gloss": "settlers / district",
+            "tarr_calque": "-en",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-land",
+            "affix_position": "suffix",
+            "gloss": "land",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-seaxe",
+            "affix_position": "suffix",
+            "gloss": "Saxons",
+            "tarr_calque": "-sachsen",
+            "gate": null
+          },
+          {
+            "form": "-ingas",
+            "affix_position": "suffix",
+            "gloss": "people of",
+            "tarr_calque": "-ingen",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-mearc",
+            "affix_position": "suffix",
+            "gloss": "march / border",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-dæl",
+            "affix_position": "suffix",
+            "gloss": "dale / valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "-feld",
+            "affix_position": "suffix",
+            "gloss": "field / plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          },
+          {
+            "form": "-weald",
+            "affix_position": "suffix",
+            "gloss": "forest",
+            "tarr_calque": "-walt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "arabic": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "Kura ",
+            "affix_position": "prefix",
+            "gloss": "district / county",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "Iqlim ",
+            "affix_position": "prefix",
+            "gloss": "province / district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "Bilad ",
+            "affix_position": "prefix",
+            "gloss": "land / country of",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "Ard ",
+            "affix_position": "prefix",
+            "gloss": "land of",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "Diyar ",
+            "affix_position": "prefix",
+            "gloss": "tribal abode of",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Thaghr ",
+            "affix_position": "prefix",
+            "gloss": "frontier march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          },
+          {
+            "form": "Ribat ",
+            "affix_position": "prefix",
+            "gloss": "frontier garrison",
+            "tarr_calque": "-wart",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Wadi ",
+            "affix_position": "prefix",
+            "gloss": "valley / wadi",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "Sahl ",
+            "affix_position": "prefix",
+            "gloss": "plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          },
+          {
+            "form": "Jabal ",
+            "affix_position": "prefix",
+            "gloss": "mountain district",
+            "tarr_calque": "-berch",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "aramaic_hebrew": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "Beth ",
+            "affix_position": "prefix",
+            "gloss": "house / district of",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "Galil ",
+            "affix_position": "prefix",
+            "gloss": "circuit / district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "Eretz ",
+            "affix_position": "prefix",
+            "gloss": "land of",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "Ar'a ",
+            "affix_position": "prefix",
+            "gloss": "land of",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Gevul ",
+            "affix_position": "prefix",
+            "gloss": "borderland",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Emek ",
+            "affix_position": "prefix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "Sharon ",
+            "affix_position": "prefix",
+            "gloss": "coastal plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "armenian": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "pagus_district",
+        "capital_seat",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-gavar",
+            "affix_position": "suffix",
+            "gloss": "canton / county",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "-ashkharh",
+            "affix_position": "suffix",
+            "gloss": "province / land",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-ik",
+            "affix_position": "suffix",
+            "gloss": "regional/tribal district",
+            "tarr_calque": "-en",
+            "gate": null
+          },
+          {
+            "form": "-k'",
+            "affix_position": "suffix",
+            "gloss": "plural territorial",
+            "tarr_calque": "-en",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-bdeshkhut'yun",
+            "affix_position": "suffix",
+            "gloss": "march / borderland",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-dzor",
+            "affix_position": "suffix",
+            "gloss": "gorge / valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "-dasht",
+            "affix_position": "suffix",
+            "gloss": "plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "austronesian": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "Tanah ",
+            "affix_position": "prefix",
+            "gloss": "land / territory",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "Negeri ",
+            "affix_position": "prefix",
+            "gloss": "polity / district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "Bumi ",
+            "affix_position": "prefix",
+            "gloss": "land / realm",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "Tanah ",
+            "affix_position": "prefix",
+            "gloss": "homeland of",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Rantau ",
+            "affix_position": "prefix",
+            "gloss": "frontier / outer river-reach",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Lembah ",
+            "affix_position": "prefix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "Pulau ",
+            "affix_position": "prefix",
+            "gloss": "island district",
+            "tarr_calque": "-insel",
+            "gate": "sea_coast"
+          }
+        ]
+      }
+    },
+    "baltic": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "ethnonym_land",
+        "pagus_district",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-uva",
+            "affix_position": "suffix",
+            "gloss": "regional territory",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "Žemė ",
+            "affix_position": "prefix",
+            "gloss": "land / district",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-ija",
+            "affix_position": "suffix",
+            "gloss": "tribal land",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-ai",
+            "affix_position": "suffix",
+            "gloss": "plural tribal",
+            "tarr_calque": "-en",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Krašts ",
+            "affix_position": "prefix",
+            "gloss": "borderland",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-laukas",
+            "affix_position": "suffix",
+            "gloss": "field / clearing",
+            "tarr_calque": "-velt",
+            "gate": null
+          },
+          {
+            "form": "-giria",
+            "affix_position": "suffix",
+            "gloss": "forest",
+            "tarr_calque": "-walt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "basque": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "pagus_district",
+        "ethnonym_land",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-herri",
+            "affix_position": "suffix",
+            "gloss": "country / district",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-aldea",
+            "affix_position": "suffix",
+            "gloss": "region / side",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-herri",
+            "affix_position": "suffix",
+            "gloss": "people's land",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-muga",
+            "affix_position": "suffix",
+            "gloss": "border / march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-ibar",
+            "affix_position": "suffix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "-mendi",
+            "affix_position": "suffix",
+            "gloss": "mountain district",
+            "tarr_calque": "-berch",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "berber": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "ethnonym_land",
+        "capital_seat",
+        "pagus_district",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "Tamazirt ",
+            "affix_position": "prefix",
+            "gloss": "country / district",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "Ait ",
+            "affix_position": "prefix",
+            "gloss": "clan / people of",
+            "tarr_calque": "-en",
+            "gate": null
+          },
+          {
+            "form": "Ida ",
+            "affix_position": "prefix",
+            "gloss": "sons / tribe of",
+            "tarr_calque": "-en",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Tizi ",
+            "affix_position": "prefix",
+            "gloss": "mountain pass / march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Asif ",
+            "affix_position": "prefix",
+            "gloss": "river valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "Adrar ",
+            "affix_position": "prefix",
+            "gloss": "mountain range",
+            "tarr_calque": "-berch",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "brythonic": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "ethnonym_land",
+        "pagus_district",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "Bro ",
+            "affix_position": "prefix",
+            "gloss": "country / district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "Cantref ",
+            "affix_position": "prefix",
+            "gloss": "hundred / county",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "Gwlad ",
+            "affix_position": "prefix",
+            "gloss": "land / country",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "Pou ",
+            "affix_position": "prefix",
+            "gloss": "pagus / land",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Goror ",
+            "affix_position": "prefix",
+            "gloss": "border march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Dyffryn ",
+            "affix_position": "prefix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "Glyn ",
+            "affix_position": "prefix",
+            "gloss": "glen",
+            "tarr_calque": "-tal",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "burmese_qiangic": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-pyi",
+            "affix_position": "suffix",
+            "gloss": "country / district",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-myo",
+            "affix_position": "suffix",
+            "gloss": "township / district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-pyi",
+            "affix_position": "suffix",
+            "gloss": "land of",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-ne",
+            "affix_position": "suffix",
+            "gloss": "border territory",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-myit",
+            "affix_position": "suffix",
+            "gloss": "river basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          },
+          {
+            "form": "-taung",
+            "affix_position": "suffix",
+            "gloss": "hill district",
+            "tarr_calque": "-berch",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "dravidian": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "pagus_district",
+        "capital_seat",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-nadu",
+            "affix_position": "suffix",
+            "gloss": "country / county (nāḍu)",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "-mandalam",
+            "affix_position": "suffix",
+            "gloss": "province",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-nadu",
+            "affix_position": "suffix",
+            "gloss": "land of",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-ellai",
+            "affix_position": "suffix",
+            "gloss": "borderland",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-malai",
+            "affix_position": "suffix",
+            "gloss": "hill country",
+            "tarr_calque": "-berch",
+            "gate": null
+          },
+          {
+            "form": "-karai",
+            "affix_position": "suffix",
+            "gloss": "coast / riverbank",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "east_bantu_swahili": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "capital_seat",
+        "ethnonym_land",
+        "pagus_district",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "U-",
+            "affix_position": "prefix",
+            "gloss": "land / territory of",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "Mji ",
+            "affix_position": "prefix",
+            "gloss": "city-state territory",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "U-",
+            "affix_position": "prefix",
+            "gloss": "tribal territory",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Mpaka ",
+            "affix_position": "prefix",
+            "gloss": "borderland",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Pwani ",
+            "affix_position": "prefix",
+            "gloss": "coastland",
+            "tarr_calque": "-lant",
+            "gate": "sea_coast"
+          },
+          {
+            "form": "Bonde ",
+            "affix_position": "prefix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "east_slavic": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "capital_seat",
+        "ethnonym_land",
+        "pagus_district",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "Volost ",
+            "affix_position": "prefix",
+            "gloss": "district / volost",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "Zemlya ",
+            "affix_position": "prefix",
+            "gloss": "land / principality",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-shchina",
+            "affix_position": "suffix",
+            "gloss": "territory of",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-yane",
+            "affix_position": "suffix",
+            "gloss": "tribe / people",
+            "tarr_calque": "-en",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Okraina",
+            "affix_position": "standalone",
+            "gloss": "borderland / march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Pole",
+            "affix_position": "suffix",
+            "gloss": "plain / steppe",
+            "tarr_calque": "-velt",
+            "gate": null
+          },
+          {
+            "form": "Polesye",
+            "affix_position": "standalone",
+            "gloss": "woodland basin",
+            "tarr_calque": "-walt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "eastern_romance": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "pagus_district",
+        "ethnonym_land",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "Țara ",
+            "affix_position": "prefix",
+            "gloss": "land / district (terra)",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "Ținutul ",
+            "affix_position": "prefix",
+            "gloss": "district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "Țara ",
+            "affix_position": "prefix",
+            "gloss": "land of",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Marginea ",
+            "affix_position": "prefix",
+            "gloss": "borderland",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Valea ",
+            "affix_position": "prefix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "Câmpia ",
+            "affix_position": "prefix",
+            "gloss": "plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "egyptian_coptic": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "Tosh ",
+            "affix_position": "prefix",
+            "gloss": "nome / district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "Kah ",
+            "affix_position": "prefix",
+            "gloss": "land / district",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "Kah ",
+            "affix_position": "prefix",
+            "gloss": "land",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Tosh ",
+            "affix_position": "prefix",
+            "gloss": "frontier nome",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Iaro ",
+            "affix_position": "prefix",
+            "gloss": "river / canal basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          },
+          {
+            "form": "Shai ",
+            "affix_position": "prefix",
+            "gloss": "oasis / basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "ethiopic_cushitic": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "pagus_district",
+        "ethnonym_land",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "Medr ",
+            "affix_position": "prefix",
+            "gloss": "land / province",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "Awraja ",
+            "affix_position": "prefix",
+            "gloss": "district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "Bete ",
+            "affix_position": "prefix",
+            "gloss": "house / tribal land",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Dar ",
+            "affix_position": "prefix",
+            "gloss": "borderland",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Amba ",
+            "affix_position": "prefix",
+            "gloss": "highland plateau",
+            "tarr_calque": "-berch",
+            "gate": null
+          },
+          {
+            "form": "Qolla ",
+            "affix_position": "prefix",
+            "gloss": "lowland valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "finnic": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "ethnonym_land",
+        "pagus_district",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-maa",
+            "affix_position": "suffix",
+            "gloss": "land / province",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-kunta",
+            "affix_position": "suffix",
+            "gloss": "district / county",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-maa",
+            "affix_position": "suffix",
+            "gloss": "tribal land",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-raja",
+            "affix_position": "suffix",
+            "gloss": "border",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-järvi",
+            "affix_position": "suffix",
+            "gloss": "lake district",
+            "tarr_calque": "-sê",
+            "gate": null
+          },
+          {
+            "form": "-joki",
+            "affix_position": "suffix",
+            "gloss": "river basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "gallo_romance": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "frontier_march",
+        "ethnonym_land"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-ois",
+            "affix_position": "suffix",
+            "gloss": "Latin -ensis pagus (Valois, Artois)",
+            "tarr_calque": "-eis",
+            "gate": null
+          },
+          {
+            "form": "-ais",
+            "affix_position": "suffix",
+            "gloss": "Latin -ensis pagus (Orléanais)",
+            "tarr_calque": "-eis",
+            "gate": null
+          },
+          {
+            "form": "Pays de ",
+            "affix_position": "prefix",
+            "gloss": "pagus / country of",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-ie",
+            "affix_position": "suffix",
+            "gloss": "regional territory",
+            "tarr_calque": "-îe",
+            "gate": null
+          },
+          {
+            "form": "Terre de ",
+            "affix_position": "prefix",
+            "gloss": "land of",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Marche de ",
+            "affix_position": "prefix",
+            "gloss": "border march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Val de ",
+            "affix_position": "prefix",
+            "gloss": "valley of",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "Champagne",
+            "affix_position": "standalone",
+            "gloss": "open plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "goidelic": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "ethnonym_land",
+        "pagus_district",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "Tír ",
+            "affix_position": "prefix",
+            "gloss": "land / territory",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "Túath ",
+            "affix_position": "prefix",
+            "gloss": "tribal territory",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "Uí ",
+            "affix_position": "prefix",
+            "gloss": "descendants / clan land",
+            "tarr_calque": "-en",
+            "gate": null
+          },
+          {
+            "form": "Dal ",
+            "affix_position": "prefix",
+            "gloss": "portion / tribe",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Mairc ",
+            "affix_position": "prefix",
+            "gloss": "borderland",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Gleann ",
+            "affix_position": "prefix",
+            "gloss": "glen / valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "Magh ",
+            "affix_position": "prefix",
+            "gloss": "plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "hellenic": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-ia",
+            "affix_position": "suffix",
+            "gloss": "region / eparchy",
+            "tarr_calque": "-îe",
+            "gate": null
+          },
+          {
+            "form": "-itis",
+            "affix_position": "suffix",
+            "gloss": "district of",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-ia",
+            "affix_position": "suffix",
+            "gloss": "country / province",
+            "tarr_calque": "-jen",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Kleisoura ",
+            "affix_position": "prefix",
+            "gloss": "frontier pass / march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          },
+          {
+            "form": "Akra ",
+            "affix_position": "prefix",
+            "gloss": "borderland",
+            "tarr_calque": "-wart",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Koilas ",
+            "affix_position": "prefix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "Pedias ",
+            "affix_position": "prefix",
+            "gloss": "plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "high_german": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "frontier_march",
+        "ethnonym_land"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-gau",
+            "affix_position": "suffix",
+            "gloss": "Gau / pagus",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "-grafeschaft",
+            "affix_position": "suffix",
+            "gloss": "county",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-lant",
+            "affix_position": "suffix",
+            "gloss": "land",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-en",
+            "affix_position": "suffix",
+            "gloss": "dative-plural ethnonym",
+            "tarr_calque": "-en",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-mark",
+            "affix_position": "suffix",
+            "gloss": "border march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-tal",
+            "affix_position": "suffix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "-au",
+            "affix_position": "suffix",
+            "gloss": "river-meadow",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          },
+          {
+            "form": "-feld",
+            "affix_position": "suffix",
+            "gloss": "plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          },
+          {
+            "form": "-wald",
+            "affix_position": "suffix",
+            "gloss": "forest",
+            "tarr_calque": "-walt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "ibero_romance": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "frontier_march",
+        "ethnonym_land"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "Tierra de ",
+            "affix_position": "prefix",
+            "gloss": "district / land of",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "Alfoz de ",
+            "affix_position": "prefix",
+            "gloss": "jurisdiction of",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-ia",
+            "affix_position": "suffix",
+            "gloss": "region",
+            "tarr_calque": "-îe",
+            "gate": null
+          },
+          {
+            "form": "-es",
+            "affix_position": "suffix",
+            "gloss": "plural regional",
+            "tarr_calque": "-en",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Marca de ",
+            "affix_position": "prefix",
+            "gloss": "march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          },
+          {
+            "form": "Extremadura",
+            "affix_position": "standalone",
+            "gloss": "frontier land",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Valle de ",
+            "affix_position": "prefix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "Campo de ",
+            "affix_position": "prefix",
+            "gloss": "plain / field",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "indo_aryan": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-desha",
+            "affix_position": "suffix",
+            "gloss": "country / district",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-mandala",
+            "affix_position": "suffix",
+            "gloss": "circle / province",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "-vishaya",
+            "affix_position": "suffix",
+            "gloss": "district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-rashtra",
+            "affix_position": "suffix",
+            "gloss": "realm / country",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-sthana",
+            "affix_position": "suffix",
+            "gloss": "land of",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-anta",
+            "affix_position": "suffix",
+            "gloss": "borderland",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-doab",
+            "affix_position": "suffix",
+            "gloss": "interfluve / riverland",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          },
+          {
+            "form": "-ghat",
+            "affix_position": "suffix",
+            "gloss": "pass / hills",
+            "tarr_calque": "-tal",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "iranian": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-rustaq",
+            "affix_position": "suffix",
+            "gloss": "rural district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "-shahr",
+            "affix_position": "suffix",
+            "gloss": "province / seat",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-stan",
+            "affix_position": "suffix",
+            "gloss": "land / country of",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-an",
+            "affix_position": "suffix",
+            "gloss": "plural territorial",
+            "tarr_calque": "-en",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-marz",
+            "affix_position": "suffix",
+            "gloss": "frontier march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-dasht",
+            "affix_position": "suffix",
+            "gloss": "plain / steppe",
+            "tarr_calque": "-velt",
+            "gate": null
+          },
+          {
+            "form": "-darreh",
+            "affix_position": "suffix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "-rud",
+            "affix_position": "suffix",
+            "gloss": "river basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "italo_romance": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "frontier_march",
+        "ethnonym_land"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-ese",
+            "affix_position": "suffix",
+            "gloss": "Latin -ensis territory",
+            "tarr_calque": "-ês",
+            "gate": null
+          },
+          {
+            "form": "Contado di ",
+            "affix_position": "prefix",
+            "gloss": "county of",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-ia",
+            "affix_position": "suffix",
+            "gloss": "province / land (Lombardia)",
+            "tarr_calque": "-îe",
+            "gate": null
+          },
+          {
+            "form": "Terra di ",
+            "affix_position": "prefix",
+            "gloss": "land of",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Marca di ",
+            "affix_position": "prefix",
+            "gloss": "march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Val di ",
+            "affix_position": "prefix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "Piana di ",
+            "affix_position": "prefix",
+            "gloss": "plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "japonic": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "sinosphere_prefecture",
+        "pagus_district",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "國 (-kuni)",
+            "affix_position": "suffix",
+            "gloss": "province / kuni",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "郡 (-gun / -kōri)",
+            "affix_position": "suffix",
+            "gloss": "district / county",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "國 (-kuni)",
+            "affix_position": "suffix",
+            "gloss": "country / province",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "關 (-seki)",
+            "affix_position": "suffix",
+            "gloss": "barrier / march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "原 (-hara)",
+            "affix_position": "suffix",
+            "gloss": "plain / moor",
+            "tarr_calque": "-velt",
+            "gate": null
+          },
+          {
+            "form": "谷 (-tani)",
+            "affix_position": "suffix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "kartvelian": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "pagus_district",
+        "ethnonym_land",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-eti",
+            "affix_position": "suffix",
+            "gloss": "land / province of",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-khevi",
+            "affix_position": "suffix",
+            "gloss": "valley district",
+            "tarr_calque": "-tal",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-eti",
+            "affix_position": "suffix",
+            "gloss": "tribal land (Kakheti, Imereti)",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-saeristavo",
+            "affix_position": "suffix",
+            "gloss": "border duchy/march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-khevi",
+            "affix_position": "suffix",
+            "gloss": "gorge / valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "-veli",
+            "affix_position": "suffix",
+            "gloss": "plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "khitan": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "pagus_district",
+        "capital_seat",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-zhou",
+            "affix_position": "suffix",
+            "gloss": "prefecture (Liao 州)",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "-ordo",
+            "affix_position": "suffix",
+            "gloss": "camp-district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-bu",
+            "affix_position": "suffix",
+            "gloss": "tribal division",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-bian",
+            "affix_position": "suffix",
+            "gloss": "frontier",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-muren",
+            "affix_position": "suffix",
+            "gloss": "river basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          },
+          {
+            "form": "-tala",
+            "affix_position": "suffix",
+            "gloss": "steppe plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "korean": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "sinosphere_prefecture",
+        "capital_seat",
+        "pagus_district",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "州 (-ju)",
+            "affix_position": "suffix",
+            "gloss": "prefecture / ju",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "郡 (-gun)",
+            "affix_position": "suffix",
+            "gloss": "county / gun",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "府 (-bu)",
+            "affix_position": "suffix",
+            "gloss": "prefecture / bu",
+            "tarr_calque": "-hôfstat",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "道 (-do)",
+            "affix_position": "suffix",
+            "gloss": "circuit / province",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "鎮 (-jin)",
+            "affix_position": "suffix",
+            "gloss": "frontier garrison",
+            "tarr_calque": "-wart",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "川 (-cheon)",
+            "affix_position": "suffix",
+            "gloss": "stream basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          },
+          {
+            "form": "野 (-ya)",
+            "affix_position": "suffix",
+            "gloss": "plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "latin_classical": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-ensis",
+            "affix_position": "suffix",
+            "gloss": "pagus / territory of",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "Pagus ",
+            "affix_position": "prefix",
+            "gloss": "rural district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-ia",
+            "affix_position": "suffix",
+            "gloss": "country / province",
+            "tarr_calque": "-jen",
+            "gate": null
+          },
+          {
+            "form": "Terra ",
+            "affix_position": "prefix",
+            "gloss": "land",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Limes ",
+            "affix_position": "prefix",
+            "gloss": "frontier",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          },
+          {
+            "form": "Marca ",
+            "affix_position": "prefix",
+            "gloss": "march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Vallis ",
+            "affix_position": "prefix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "Campus ",
+            "affix_position": "prefix",
+            "gloss": "plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "low_german_dutch": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-go",
+            "affix_position": "suffix",
+            "gloss": "Gau / district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "-ambacht",
+            "affix_position": "suffix",
+            "gloss": "district / jurisdiction",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-land",
+            "affix_position": "suffix",
+            "gloss": "land",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-en",
+            "affix_position": "suffix",
+            "gloss": "plural ethnonym",
+            "tarr_calque": "-en",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-mark",
+            "affix_position": "suffix",
+            "gloss": "march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-broek",
+            "affix_position": "suffix",
+            "gloss": "marshland",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          },
+          {
+            "form": "-veld",
+            "affix_position": "suffix",
+            "gloss": "plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          },
+          {
+            "form": "-woud",
+            "affix_position": "suffix",
+            "gloss": "forest",
+            "tarr_calque": "-walt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "magyar": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-megye",
+            "affix_position": "suffix",
+            "gloss": "county / comitatus",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "-vidék",
+            "affix_position": "suffix",
+            "gloss": "region / district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-föld",
+            "affix_position": "suffix",
+            "gloss": "land / territory",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-ország",
+            "affix_position": "suffix",
+            "gloss": "country / realm",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Őr-",
+            "affix_position": "prefix",
+            "gloss": "frontier guard",
+            "tarr_calque": "-wart",
+            "gate": "frontier"
+          },
+          {
+            "form": "-gyepű",
+            "affix_position": "suffix",
+            "gloss": "border march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-völgy",
+            "affix_position": "suffix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "-mező",
+            "affix_position": "suffix",
+            "gloss": "plain / field",
+            "tarr_calque": "-velt",
+            "gate": null
+          },
+          {
+            "form": "-erdő",
+            "affix_position": "suffix",
+            "gloss": "forest",
+            "tarr_calque": "-walt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "mon_khmer": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "Srok ",
+            "affix_position": "prefix",
+            "gloss": "district / country",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "Pramana ",
+            "affix_position": "prefix",
+            "gloss": "province",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "Dey ",
+            "affix_position": "prefix",
+            "gloss": "land / territory",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Preah ",
+            "affix_position": "prefix",
+            "gloss": "frontier march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Tonle ",
+            "affix_position": "prefix",
+            "gloss": "great river/lake basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          },
+          {
+            "form": "Veal ",
+            "affix_position": "prefix",
+            "gloss": "plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "mongolic": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "ethnonym_land",
+        "pagus_district",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-aimag",
+            "affix_position": "suffix",
+            "gloss": "tribal district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "-nutug",
+            "affix_position": "suffix",
+            "gloss": "pastureland / homeland",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-ulus",
+            "affix_position": "suffix",
+            "gloss": "people / domain",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-ud",
+            "affix_position": "suffix",
+            "gloss": "tribal plural",
+            "tarr_calque": "-en",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-khyazgaar",
+            "affix_position": "suffix",
+            "gloss": "frontier",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-tala",
+            "affix_position": "suffix",
+            "gloss": "steppe / plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          },
+          {
+            "form": "-gol",
+            "affix_position": "suffix",
+            "gloss": "river basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          },
+          {
+            "form": "-uul",
+            "affix_position": "suffix",
+            "gloss": "mountain district",
+            "tarr_calque": "-berch",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "north_germanic": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "ethnonym_land",
+        "pagus_district",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-fylki",
+            "affix_position": "suffix",
+            "gloss": "folk-district / county",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "-herað",
+            "affix_position": "suffix",
+            "gloss": "hundred / district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "-syssel",
+            "affix_position": "suffix",
+            "gloss": "shire",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-land",
+            "affix_position": "suffix",
+            "gloss": "land",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-ríki",
+            "affix_position": "suffix",
+            "gloss": "realm / district",
+            "tarr_calque": "-rîch",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-mörk",
+            "affix_position": "suffix",
+            "gloss": "borderland / forest march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-dalr",
+            "affix_position": "suffix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "-fjörðr",
+            "affix_position": "suffix",
+            "gloss": "fjord",
+            "tarr_calque": "-vôrt",
+            "gate": "sea_coast"
+          },
+          {
+            "form": "-vík",
+            "affix_position": "suffix",
+            "gloss": "bay",
+            "tarr_calque": "-wîk",
+            "gate": "sea_coast"
+          }
+        ]
+      }
+    },
+    "occitano_catalan": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "frontier_march",
+        "ethnonym_land"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-ès",
+            "affix_position": "suffix",
+            "gloss": "Latin -ensis district (Barcelonès, Penedès)",
+            "tarr_calque": "-ês",
+            "gate": null
+          },
+          {
+            "form": "-à",
+            "affix_position": "suffix",
+            "gloss": "Latin -anus district (Empordà)",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "Vegueria de ",
+            "affix_position": "prefix",
+            "gloss": "vegueria",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "Terra de ",
+            "affix_position": "prefix",
+            "gloss": "land of",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-ia",
+            "affix_position": "suffix",
+            "gloss": "regional territory",
+            "tarr_calque": "-îe",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Marca de ",
+            "affix_position": "prefix",
+            "gloss": "border march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Vall de ",
+            "affix_position": "prefix",
+            "gloss": "valley of",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "Pla de ",
+            "affix_position": "prefix",
+            "gloss": "plain of",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "oghur": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "ethnonym_land",
+        "capital_seat",
+        "pagus_district",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-el",
+            "affix_position": "suffix",
+            "gloss": "district / land",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-el",
+            "affix_position": "suffix",
+            "gloss": "tribal land",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-čik",
+            "affix_position": "suffix",
+            "gloss": "border",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-şyv",
+            "affix_position": "suffix",
+            "gloss": "river basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          },
+          {
+            "form": "-uj",
+            "affix_position": "suffix",
+            "gloss": "plain / steppe",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "sami": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "ethnonym_land",
+        "pagus_district",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-eatnam",
+            "affix_position": "suffix",
+            "gloss": "land / district",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-siida",
+            "affix_position": "suffix",
+            "gloss": "community territory",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-eatnam",
+            "affix_position": "suffix",
+            "gloss": "tribal land",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-rádji",
+            "affix_position": "suffix",
+            "gloss": "borderland",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-vuopmi",
+            "affix_position": "suffix",
+            "gloss": "valley / woodland",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "-duottar",
+            "affix_position": "suffix",
+            "gloss": "fells / tundra",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "sinosphere_chinese": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "sinosphere_prefecture",
+        "capital_seat",
+        "pagus_district",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "州 (-zhou)",
+            "affix_position": "suffix",
+            "gloss": "prefecture / zhou",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "郡 (-jun)",
+            "affix_position": "suffix",
+            "gloss": "commandery / jun",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "府 (-fu)",
+            "affix_position": "suffix",
+            "gloss": "superior prefecture / fu",
+            "tarr_calque": "-hôfstat",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "國 (-guo)",
+            "affix_position": "suffix",
+            "gloss": "state / land",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "關 (-guan)",
+            "affix_position": "suffix",
+            "gloss": "frontier pass",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          },
+          {
+            "form": "鎮 (-zhen)",
+            "affix_position": "suffix",
+            "gloss": "garrison command",
+            "tarr_calque": "-wart",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "川 (-chuan)",
+            "affix_position": "suffix",
+            "gloss": "river-plain / basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          },
+          {
+            "form": "原 (-yuan)",
+            "affix_position": "suffix",
+            "gloss": "plain / plateau",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "south_slavic": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "Župa ",
+            "affix_position": "prefix",
+            "gloss": "county / župa",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "-ina",
+            "affix_position": "suffix",
+            "gloss": "territory / land",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "Zemlja ",
+            "affix_position": "prefix",
+            "gloss": "land of",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-ska",
+            "affix_position": "suffix",
+            "gloss": "land of",
+            "tarr_calque": "-en",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Krajina",
+            "affix_position": "standalone",
+            "gloss": "frontier march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Polje",
+            "affix_position": "suffix",
+            "gloss": "field / karst plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          },
+          {
+            "form": "Dolina ",
+            "affix_position": "prefix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "tai_hmong": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "Mueang ",
+            "affix_position": "prefix",
+            "gloss": "polity / valley principality",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "Mueang ",
+            "affix_position": "prefix",
+            "gloss": "land / polity of",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Dan ",
+            "affix_position": "prefix",
+            "gloss": "border post",
+            "tarr_calque": "-wart",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Thung ",
+            "affix_position": "prefix",
+            "gloss": "plain / basin",
+            "tarr_calque": "-velt",
+            "gate": null
+          },
+          {
+            "form": "Nam ",
+            "affix_position": "prefix",
+            "gloss": "river basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "tarraconian_imperial": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "frontier_march",
+        "ethnonym_land"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-gouwe",
+            "affix_position": "suffix",
+            "gloss": "district / Gau / pagus",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "-vegaria",
+            "affix_position": "suffix",
+            "gloss": "vegueria (Catalan courtly)",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-lant",
+            "affix_position": "suffix",
+            "gloss": "land / territory",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-en",
+            "affix_position": "suffix",
+            "gloss": "dative-plural ethnonym",
+            "tarr_calque": "-en",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-march",
+            "affix_position": "suffix",
+            "gloss": "border march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          },
+          {
+            "form": "-wart",
+            "affix_position": "suffix",
+            "gloss": "frontier ward",
+            "tarr_calque": "-wart",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-tal",
+            "affix_position": "suffix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "-ouwe",
+            "affix_position": "suffix",
+            "gloss": "river-meadow / basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          },
+          {
+            "form": "-velt",
+            "affix_position": "suffix",
+            "gloss": "plain / field",
+            "tarr_calque": "-velt",
+            "gate": null
+          },
+          {
+            "form": "-walt",
+            "affix_position": "suffix",
+            "gloss": "forest district",
+            "tarr_calque": "-walt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "tibetic": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "pagus_district",
+        "ethnonym_land",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-yul",
+            "affix_position": "suffix",
+            "gloss": "land / district (ཡུལ)",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-ru",
+            "affix_position": "suffix",
+            "gloss": "horn / wing district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-yul",
+            "affix_position": "suffix",
+            "gloss": "homeland of",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-mtha'",
+            "affix_position": "suffix",
+            "gloss": "frontier / borderland",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-lung",
+            "affix_position": "suffix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "-thang",
+            "affix_position": "suffix",
+            "gloss": "plain / plateau",
+            "tarr_calque": "-velt",
+            "gate": null
+          },
+          {
+            "form": "-chu",
+            "affix_position": "suffix",
+            "gloss": "river basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "tungusic": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "ethnonym_land",
+        "pagus_district",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-golo",
+            "affix_position": "suffix",
+            "gloss": "circuit / province",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "-ba",
+            "affix_position": "suffix",
+            "gloss": "territory / place",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-aimak",
+            "affix_position": "suffix",
+            "gloss": "tribe / clan land",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-jase",
+            "affix_position": "suffix",
+            "gloss": "frontier border",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-bira",
+            "affix_position": "suffix",
+            "gloss": "river basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          },
+          {
+            "form": "-alin",
+            "affix_position": "suffix",
+            "gloss": "mountain range",
+            "tarr_calque": "-berch",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "turkic": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "ethnonym_land",
+        "capital_seat",
+        "pagus_district",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-el",
+            "affix_position": "suffix",
+            "gloss": "realm / district",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-yurt",
+            "affix_position": "suffix",
+            "gloss": "homeland / appanage",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-eli",
+            "affix_position": "suffix",
+            "gloss": "land of (people)",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-lar",
+            "affix_position": "suffix",
+            "gloss": "tribal plural",
+            "tarr_calque": "-en",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-uç",
+            "affix_position": "suffix",
+            "gloss": "frontier march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-yazı",
+            "affix_position": "suffix",
+            "gloss": "plain / steppe",
+            "tarr_calque": "-velt",
+            "gate": null
+          },
+          {
+            "form": "-dere",
+            "affix_position": "suffix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "-su",
+            "affix_position": "suffix",
+            "gloss": "river basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "viet": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "sinosphere_prefecture",
+        "capital_seat",
+        "pagus_district",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "Châu ",
+            "affix_position": "prefix",
+            "gloss": "prefecture (州)",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "Phủ ",
+            "affix_position": "prefix",
+            "gloss": "superior prefecture (府)",
+            "tarr_calque": "-hôfstat",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "Đất ",
+            "affix_position": "prefix",
+            "gloss": "land of",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Trấn ",
+            "affix_position": "prefix",
+            "gloss": "frontier command (鎮)",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Đồng ",
+            "affix_position": "prefix",
+            "gloss": "plain / delta",
+            "tarr_calque": "-velt",
+            "gate": null
+          },
+          {
+            "form": "Sông ",
+            "affix_position": "prefix",
+            "gloss": "river basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "volga_permian": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "ethnonym_land",
+        "pagus_district",
+        "capital_seat",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-mu",
+            "affix_position": "suffix",
+            "gloss": "land / territory",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-el",
+            "affix_position": "suffix",
+            "gloss": "country / district",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-mu",
+            "affix_position": "suffix",
+            "gloss": "tribal land",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-dor",
+            "affix_position": "suffix",
+            "gloss": "edge / border",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-va",
+            "affix_position": "suffix",
+            "gloss": "water / river basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          },
+          {
+            "form": "-yur",
+            "affix_position": "suffix",
+            "gloss": "forest highland",
+            "tarr_calque": "-walt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "west_central_african": {
+      "compound_order": "head_initial",
+      "county_basis_preference": [
+        "ethnonym_land",
+        "capital_seat",
+        "pagus_district",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "-dugu",
+            "affix_position": "suffix",
+            "gloss": "land / territory",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-kafu",
+            "affix_position": "suffix",
+            "gloss": "district / chiefdom",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "Kasar ",
+            "affix_position": "prefix",
+            "gloss": "land of (Hausa)",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-dugu",
+            "affix_position": "suffix",
+            "gloss": "clan land",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-koro",
+            "affix_position": "suffix",
+            "gloss": "old homeland",
+            "tarr_calque": "-lant",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "-danka",
+            "affix_position": "suffix",
+            "gloss": "frontier",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "-ba",
+            "affix_position": "suffix",
+            "gloss": "great river basin",
+            "tarr_calque": "-ouwe",
+            "gate": null
+          },
+          {
+            "form": "-kuru",
+            "affix_position": "suffix",
+            "gloss": "hill country",
+            "tarr_calque": "-berch",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "west_slavic_czech_slovak": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "capital_seat",
+        "pagus_district",
+        "ethnonym_land",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "Kraj ",
+            "affix_position": "prefix",
+            "gloss": "region / county",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          },
+          {
+            "form": "-sko",
+            "affix_position": "suffix",
+            "gloss": "territory of",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "Země ",
+            "affix_position": "prefix",
+            "gloss": "land of",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-any",
+            "affix_position": "suffix",
+            "gloss": "people / dwellers",
+            "tarr_calque": "-en",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Stráž ",
+            "affix_position": "prefix",
+            "gloss": "frontier watch",
+            "tarr_calque": "-wart",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Údolí ",
+            "affix_position": "prefix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "Pole ",
+            "affix_position": "prefix",
+            "gloss": "plain",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    },
+    "west_slavic_lechitic": {
+      "compound_order": "head_final",
+      "county_basis_preference": [
+        "capital_seat",
+        "ethnonym_land",
+        "pagus_district",
+        "frontier_march"
+      ],
+      "areal_generics": {
+        "district_pagus": [
+          {
+            "form": "Ziemia ",
+            "affix_position": "prefix",
+            "gloss": "land / county",
+            "tarr_calque": "-lant",
+            "gate": null
+          },
+          {
+            "form": "-sko",
+            "affix_position": "suffix",
+            "gloss": "district of",
+            "tarr_calque": "-gouwe",
+            "gate": null
+          }
+        ],
+        "ethnonym_land": [
+          {
+            "form": "-anie",
+            "affix_position": "suffix",
+            "gloss": "people / tribe",
+            "tarr_calque": "-en",
+            "gate": null
+          },
+          {
+            "form": "-ia",
+            "affix_position": "suffix",
+            "gloss": "regional land",
+            "tarr_calque": "-en",
+            "gate": null
+          }
+        ],
+        "frontier_march": [
+          {
+            "form": "Krajna",
+            "affix_position": "standalone",
+            "gloss": "borderland / march",
+            "tarr_calque": "-march",
+            "gate": "frontier"
+          }
+        ],
+        "valley_basin": [
+          {
+            "form": "Dolina ",
+            "affix_position": "prefix",
+            "gloss": "valley",
+            "tarr_calque": "-tal",
+            "gate": null
+          },
+          {
+            "form": "Pole ",
+            "affix_position": "prefix",
+            "gloss": "plain / field",
+            "tarr_calque": "-velt",
+            "gate": null
+          }
+        ]
+      }
+    }
+  }
+}

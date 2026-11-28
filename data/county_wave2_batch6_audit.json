@@ -1,0 +1,4958 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "batch": "Wave 2 Batch 6 (South Asia, Tibet & Southeast Asia)",
+    "empires": [
+      "e_tibet",
+      "e_rajastan",
+      "e_srivijaya",
+      "e_deccan",
+      "e_bengal",
+      "e_nusantara",
+      "e_suvarnabhumi",
+      "e_kambuja"
+    ],
+    "total_independent_counties": 160,
+    "classification_counts": {
+      "capital_alias": 16,
+      "post867_anachronism": 54,
+      "pre867_choronym_or_ethnonym": 89,
+      "subbarony_alias": 1
+    },
+    "recommended_track_counts": {
+      "Track_C_Anchor": 6,
+      "Track_C_Cap": 63,
+      "Track_C_Choronym": 91
+    }
+  },
+  "counties": {
+    "c_BOR_berau": {
+      "county": "c_BOR_berau",
+      "empire": "e_srivijaya",
+      "duchy": "d_BOR_kutai",
+      "capital_barony": "b_BOR_Tapean",
+      "capital_v2_name": "Unatempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Unatempel",
+      "rationale": "14th-c. Berau Sultanate; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kenyah",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Berau",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Celebes Sea",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_BOR_iban": {
+      "county": "c_BOR_iban",
+      "empire": "e_srivijaya",
+      "duchy": "d_BOR_santubong",
+      "capital_barony": "b_BOR_Sibu",
+      "capital_v2_name": "Mullertempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Iban",
+      "rationale": "Indigenous Bornean Iban/Dayak territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Melanau",
+          "category": "tribe",
+          "score": 6.5
+        },
+        {
+          "stem": "Iban",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Rajang",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_BOR_kutai_jauh": {
+      "county": "c_BOR_kutai_jauh",
+      "empire": "e_srivijaya",
+      "duchy": "d_BOR_kutai",
+      "capital_barony": "b_BOR_Badak",
+      "capital_v2_name": "Bugistempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Bugistempel",
+      "rationale": "Mod directional split of Kutai; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mahakam",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Bugis",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Kayan",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_BOR_kutai_utara": {
+      "county": "c_BOR_kutai_utara",
+      "empire": "e_srivijaya",
+      "duchy": "d_BOR_kutai",
+      "capital_barony": "b_BOR_Sangkulirang",
+      "capital_v2_name": "Sangkulirangtempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Sangkulirangtempel",
+      "rationale": "Mod directional split of Kutai; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Makassar",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Bugis",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Dayak",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_BOR_martapura": {
+      "county": "c_BOR_martapura",
+      "empire": "e_srivijaya",
+      "duchy": "d_BOR_kutai",
+      "capital_barony": "b_BOR_Muara_Kaman",
+      "capital_v2_name": "Vaprakesvaratempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Vaprakesvaratempel",
+      "rationale": "17th-c. Banjar capital Martapura; inherit capital v2 (Vaprakesvaratempel).",
+      "top_areal_candidates": [
+        {
+          "stem": "Mahakam",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Dayak",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Makassar",
+          "category": "hydronym",
+          "score": 5.5
+        }
+      ]
+    },
+    "c_BOR_menjelutung": {
+      "county": "c_BOR_menjelutung",
+      "empire": "e_srivijaya",
+      "duchy": "d_BOR_barune",
+      "capital_barony": "b_BOR_Tarakan",
+      "capital_v2_name": "Tarakantempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Tarakantempel",
+      "rationale": "Later North Borneo district; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Dayak",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Murut",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Celebes Sea",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_BOR_nabawan": {
+      "county": "c_BOR_nabawan",
+      "empire": "e_srivijaya",
+      "duchy": "d_BOR_barune",
+      "capital_barony": "b_BOR_Dusun",
+      "capital_v2_name": "Trusmaditempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Trusmaditempel",
+      "rationale": "Modern Sabah district Nabawan; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Murut",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Trusmadi",
+          "category": "oronym",
+          "score": 4.25
+        },
+        {
+          "stem": "Padas",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_BOR_rajang": {
+      "county": "c_BOR_rajang",
+      "empire": "e_srivijaya",
+      "duchy": "d_BOR_santubong",
+      "capital_barony": "b_BOR_Long",
+      "capital_v2_name": "Murudtempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Rajang",
+      "rationale": "Pre-867 Rajang River basin (Sarawak).",
+      "top_areal_candidates": [
+        {
+          "stem": "Kayan",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Iban",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Baram",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_BOR_tabalung": {
+      "county": "c_BOR_tabalung",
+      "empire": "e_srivijaya",
+      "duchy": "d_BOR_nan_sarunai",
+      "capital_barony": "b_BOR_Pasir",
+      "capital_v2_name": "Pasirtempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Pasirtempel",
+      "rationale": "Later South Kalimantan regency; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Meratus",
+          "category": "oronym",
+          "score": 5.75
+        },
+        {
+          "stem": "Banjar",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Dayak",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_IDO_bali": {
+      "county": "c_IDO_bali",
+      "empire": "e_srivijaya",
+      "duchy": "d_IDO_bali",
+      "capital_barony": "b_IDO_Bedulu",
+      "capital_v2_name": "Agung",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Bali",
+      "rationale": "Pre-867 island & Hindu-Buddhist kingdom Bali.",
+      "top_areal_candidates": [
+        {
+          "stem": "Balinese",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Batur",
+          "category": "oronym",
+          "score": 4.25
+        },
+        {
+          "stem": "Agung",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_IDO_humba": {
+      "county": "c_IDO_humba",
+      "empire": "e_nusantara",
+      "duchy": "d_IDO_lesser_sunda",
+      "capital_barony": "b_IDO_Kodi",
+      "capital_v2_name": "Sumbatempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Humba",
+      "rationale": "Indigenous name of Sumba Island (Humba).",
+      "top_areal_candidates": [
+        {
+          "stem": "Savu Sea",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Sumba",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Sumba Strait",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_IDO_lombok_and_sumbawa": {
+      "county": "c_IDO_lombok_and_sumbawa",
+      "empire": "e_srivijaya",
+      "duchy": "d_IDO_bali",
+      "capital_barony": "b_IDO_Bima",
+      "capital_v2_name": "Tambora",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Lombok",
+      "rationale": "Pre-867 Lesser Sunda islands Lombok & Sumbawa.",
+      "top_areal_candidates": [
+        {
+          "stem": "Sasak",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Bimanese",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Alas",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_IDO_nusa_nipa": {
+      "county": "c_IDO_nusa_nipa",
+      "empire": "e_nusantara",
+      "duchy": "d_IDO_lesser_sunda",
+      "capital_barony": "b_IDO_Larantuka",
+      "capital_v2_name": "Lewotobitempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Nusa Nipa",
+      "rationale": "Indigenous name of Flores Island ('Serpent Island').",
+      "top_areal_candidates": [
+        {
+          "stem": "Flores Sea",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Manggarai",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Lamaholot",
+          "category": "tribe",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_IDO_sonba_i": {
+      "county": "c_IDO_sonba_i",
+      "empire": "e_nusantara",
+      "duchy": "d_IDO_timor",
+      "capital_barony": "b_IDO_Kupang",
+      "capital_v2_name": "Mutistempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Mutistempel",
+      "rationale": "17th-c. Timorese kingdom Sonba'i; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Atoni",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Mutis",
+          "category": "oronym",
+          "score": 7.25
+        },
+        {
+          "stem": "Savu Sea",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_IDO_wehale": {
+      "county": "c_IDO_wehale",
+      "empire": "e_nusantara",
+      "duchy": "d_IDO_timor",
+      "capital_barony": "b_IDO_Dili",
+      "capital_v2_name": "Tatamailautempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Tatamailautempel",
+      "rationale": "Late medieval/early modern Timorese kingdom Wehali; inherit capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tetun",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Ramelau",
+          "category": "oronym",
+          "score": 7.25
+        },
+        {
+          "stem": "Laclo",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_JAV_galuh": {
+      "county": "c_JAV_galuh",
+      "empire": "e_srivijaya",
+      "duchy": "d_JAV_taruma",
+      "capital_barony": "b_JAV_Kawali",
+      "capital_v2_name": "Ceremai",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Galuh",
+      "rationale": "Pre-867 Sundanese kingdom of Galuh (founded c. 669 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Sundanese",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Ci Tanduy",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Ciremai",
+          "category": "oronym",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_JAV_janggala": {
+      "county": "c_JAV_janggala",
+      "empire": "e_srivijaya",
+      "duchy": "d_JAV_mataram",
+      "capital_barony": "b_JAV_Kahuripan",
+      "capital_v2_name": "Penanggungan",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Penanggungan",
+      "rationale": "Created in 1045 CE by Airlangga's partition; inherit capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Javanese",
+          "category": "tribe",
+          "score": 11.75
+        },
+        {
+          "stem": "Brantas",
+          "category": "hydronym",
+          "score": 9.25
+        },
+        {
+          "stem": "Penanggungan",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_JAV_kalingga": {
+      "county": "c_JAV_kalingga",
+      "empire": "e_srivijaya",
+      "duchy": "d_JAV_mataram",
+      "capital_barony": "b_JAV_Dieng",
+      "capital_v2_name": "Dieng",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Kalingga",
+      "rationale": "Pre-867 Javanese kingdom of Kalingga (6th–7th c., Tang annals).",
+      "top_areal_candidates": [
+        {
+          "stem": "Javanese",
+          "category": "tribe",
+          "score": 6.5
+        },
+        {
+          "stem": "Serang",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Bengawan Solo",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_JAV_lumajang": {
+      "county": "c_JAV_lumajang",
+      "empire": "e_srivijaya",
+      "duchy": "d_JAV_mataram",
+      "capital_barony": "b_JAV_Blambangan",
+      "capital_v2_name": "Idschen",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Idschen",
+      "rationale": "13th-c. Singhasari/Majapahit principality; inherit capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Javanese",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Osing",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Madura",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_JAV_madura": {
+      "county": "c_JAV_madura",
+      "empire": "e_srivijaya",
+      "duchy": "d_IDO_bali",
+      "capital_barony": "b_JAV_Sampang",
+      "capital_v2_name": "Sapudi",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Madura",
+      "rationale": "Pre-867 island of Madura off East Java.",
+      "top_areal_candidates": [
+        {
+          "stem": "Madurese",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Madura",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Bali Sea",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_JAV_sunda": {
+      "county": "c_JAV_sunda",
+      "empire": "e_srivijaya",
+      "duchy": "d_JAV_taruma",
+      "capital_barony": "b_JAV_Pakuan_Pajajaran",
+      "capital_v2_name": "Salach",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Sunda",
+      "rationale": "Pre-867 Sunda Kingdom (founded 669 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Sundanese",
+          "category": "tribe",
+          "score": 10.25
+        },
+        {
+          "stem": "Sunda",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Baduy",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_MAL_gangganegara": {
+      "county": "c_MAL_gangganegara",
+      "empire": "e_srivijaya",
+      "duchy": "d_MAL_pahang",
+      "capital_barony": "b_MAL_Beruas",
+      "capital_v2_name": "Malayutempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Gangga Negara",
+      "rationale": "Pre-867 Perak Malay kingdom Gangga Negara.",
+      "top_areal_candidates": [
+        {
+          "stem": "Strait of Malacca",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Malays",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Jakun",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_MAL_pahang": {
+      "county": "c_MAL_pahang",
+      "empire": "e_srivijaya",
+      "duchy": "d_MAL_pahang",
+      "capital_barony": "b_MAL_Pekan",
+      "capital_v2_name": "Pohuangtempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Pahang",
+      "rationale": "Pre-867 Malay polity Pahang (Tang/Song Pengfeng).",
+      "top_areal_candidates": [
+        {
+          "stem": "Malays",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Pahang",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Jakun",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_PHI_bool_and_cebu": {
+      "county": "c_PHI_bool_and_cebu",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_visayas",
+      "capital_barony": "b_PHI_Bool",
+      "capital_v2_name": "Waltempel",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Waltempel",
+      "rationale": "Compound alias of capital b_PHI_Bool.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bohol Sea",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Cebuano",
+          "category": "tribe",
+          "score": 6.5
+        },
+        {
+          "stem": "Cebu",
+          "category": "hydronym",
+          "score": 5.5
+        }
+      ]
+    },
+    "c_PHI_buglas": {
+      "county": "c_PHI_buglas",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_visayas",
+      "capital_barony": "b_PHI_Binalbagan",
+      "capital_v2_name": "Kanlaontempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Buglas",
+      "rationale": "Pre-colonial indigenous name of Negros Island (Buglas).",
+      "top_areal_candidates": [
+        {
+          "stem": "Hiligaynon",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Kanlaon",
+          "category": "oronym",
+          "score": 7.25
+        },
+        {
+          "stem": "Bago",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_PHI_cagayan_valley": {
+      "county": "c_PHI_cagayan_valley",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_cagayan",
+      "capital_barony": "b_PHI_Cagayan",
+      "capital_v2_name": "Sêgetempel",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Cagayan",
+      "rationale": "Pre-867 Cagayan River valley (capital b_PHI_Cagayan).",
+      "top_areal_candidates": [
+        {
+          "stem": "Ibanag",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Magat",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Chico",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_PHI_calagan": {
+      "county": "c_PHI_calagan",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_butuan",
+      "capital_barony": "b_PHI_Surigao",
+      "capital_v2_name": "Madalûmtempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Calagan",
+      "rationale": "Pre-colonial northeastern Mindanao (Caraga / Calagan).",
+      "top_areal_candidates": [
+        {
+          "stem": "Visayans",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Mainit",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Agusan",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_PHI_cotabato": {
+      "county": "c_PHI_cotabato",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_maguindanao",
+      "capital_barony": "b_PHI_Bagua_Inged",
+      "capital_v2_name": "Magindanawtempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Magindanawtempel",
+      "rationale": "Later Maguindanao stone-fort name (Kuta Wato); inherit capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Maguindanao",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Buluan",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Pulangi",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_PHI_ibalong": {
+      "county": "c_PHI_ibalong",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_tondo",
+      "capital_barony": "b_PHI_Ibat",
+      "capital_v2_name": "Mayontempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Ibalong",
+      "rationale": "Pre-colonial Bicol Peninsula region Ibalong.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bicolano",
+          "category": "tribe",
+          "score": 10.25
+        },
+        {
+          "stem": "Bicol",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Mayon",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_PHI_igorot": {
+      "county": "c_PHI_igorot",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_ilocana",
+      "capital_barony": "b_PHI_Apayo",
+      "capital_v2_name": "Bagaoisântempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Igorot",
+      "rationale": "Indigenous Cordillera highland peoples Igorot.",
+      "top_areal_candidates": [
+        {
+          "stem": "Igorot",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Chico",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Pulag",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_PHI_ivatan": {
+      "county": "c_PHI_ivatan",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_ilocana",
+      "capital_barony": "b_PHI_Babuyan",
+      "capital_v2_name": "Balintangtempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Ivatan",
+      "rationale": "Indigenous Batanes/Babuyan islanders Ivatan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Ivatan",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Balintang Channel",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Bashi Channel",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_PHI_kalilayan": {
+      "county": "c_PHI_kalilayan",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_tondo",
+      "capital_barony": "b_PHI_Pilila",
+      "capital_v2_name": "Banahawtempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Banahawtempel",
+      "rationale": "16th-c. Tagalog province (Tayabas/Quezon); inherit capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tagalog",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Lamon",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Marikina",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_PHI_kasiguranin": {
+      "county": "c_PHI_kasiguranin",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_cagayan",
+      "capital_barony": "b_PHI_Tagalao",
+      "capital_v2_name": "Ibanagtempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Ibanagtempel",
+      "rationale": "Minor colonial-era coastal ethnonym; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Ibanag",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Cagayan",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Magat",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_PHI_lanao": {
+      "county": "c_PHI_lanao",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_maguindanao",
+      "capital_barony": "b_PHI_Tubok",
+      "capital_v2_name": "Meranawtempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Lanao",
+      "rationale": "Indigenous Lake Lanao / Maranao homeland.",
+      "top_areal_candidates": [
+        {
+          "stem": "Maranao",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Lanao",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Agus",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_PHI_ma-i": {
+      "county": "c_PHI_ma-i",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_tondo",
+      "capital_barony": "b_PHI_Pinamalayan",
+      "capital_v2_name": "Tablastempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Ma-i",
+      "rationale": "Early medieval Philippine polity Ma-i (Mindoro, Song annals).",
+      "top_areal_candidates": [
+        {
+          "stem": "Mangyan",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Tablas",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Naujan",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_PHI_maguindanao": {
+      "county": "c_PHI_maguindanao",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_maguindanao",
+      "capital_barony": "b_PHI_Tamontaka",
+      "capital_v2_name": "Illanatempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Maguindanao",
+      "rationale": "Indigenous Maguindanao floodplain homeland.",
+      "top_areal_candidates": [
+        {
+          "stem": "Maguindanao",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Pulangi",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Illana",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_PHI_mandaya": {
+      "county": "c_PHI_mandaya",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_butuan",
+      "capital_barony": "b_PHI_Magugpo",
+      "capital_v2_name": "Hamiguitantempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Mandaya",
+      "rationale": "Indigenous eastern Mindanao Mandaya territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Lumad",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Davao",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Hamiguitan",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_PHI_panay": {
+      "county": "c_PHI_panay",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_visayas",
+      "capital_barony": "b_PHI_Irong_Irong",
+      "capital_v2_name": "Laputempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Panay",
+      "rationale": "Pre-colonial Visayan island Panay.",
+      "top_areal_candidates": [
+        {
+          "stem": "Hiligaynon",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Panay",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Madja-as",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_PHI_pangasinan": {
+      "county": "c_PHI_pangasinan",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_ilocana",
+      "capital_barony": "b_PHI_Binalatongan",
+      "capital_v2_name": "Lingayentempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Pangasinan",
+      "rationale": "Pre-colonial Lingayen salt-making coast Pangasinan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Pangasinan",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Lingayen",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Agno",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_PHI_samar": {
+      "county": "c_PHI_samar",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_visayas",
+      "capital_barony": "b_PHI_Catarman",
+      "capital_v2_name": "Waraytempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Samar",
+      "rationale": "Pre-colonial Visayan island Samar.",
+      "top_areal_candidates": [
+        {
+          "stem": "Waray",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Leyte",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Samar Sea",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_PHI_samtoy": {
+      "county": "c_PHI_samtoy",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_ilocana",
+      "capital_barony": "b_PHI_Bigan",
+      "capital_v2_name": "Ilokanotempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Samtoy",
+      "rationale": "Pre-colonial Ilocano coastland Samtoy.",
+      "top_areal_candidates": [
+        {
+          "stem": "Ilocano",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Abra",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Laoag",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_PHI_south_palawan": {
+      "county": "c_PHI_south_palawan",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_sandao",
+      "capital_barony": "b_PHI_Tagbanwa",
+      "capital_v2_name": "Kuyonontempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Kuyonontempel",
+      "rationale": "Modern directional label; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mantalingajan",
+          "category": "oronym",
+          "score": 5.75
+        },
+        {
+          "stem": "Sulu Sea",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Cuyunon",
+          "category": "tribe",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_PHI_sulu": {
+      "county": "c_PHI_sulu",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_maguindanao",
+      "capital_barony": "b_PHI_Matangal",
+      "capital_v2_name": "Matangaltempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Sulu",
+      "rationale": "Pre-colonial Sulu Archipelago.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tausug",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Sulu Sea",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Basilan",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_PHI_tandaya": {
+      "county": "c_PHI_tandaya",
+      "empire": "e_nusantara",
+      "duchy": "d_PHI_visayas",
+      "capital_barony": "b_PHI_Baybay",
+      "capital_v2_name": "Leytetempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Tandaya",
+      "rationale": "Pre-colonial indigenous name for Leyte/Samar (Tandaya).",
+      "top_areal_candidates": [
+        {
+          "stem": "Waray",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Camotes Sea",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Leyte",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_PHI_zamboanga": {
+      "county": "c_PHI_zamboanga",
+      "empire": "e_nusantara",
+      "duchy": "x_script_2623",
+      "capital_barony": "b_PHI_Tukuran",
+      "capital_v2_name": "Zamboangatempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Zamboangatempel",
+      "rationale": "Later Spanish-era peninsula name; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Subanon",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Sibuguey",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Zamboanga",
+          "category": "topographic_feature",
+          "score": 5.25
+        }
+      ]
+    },
+    "c_SUM_bangka-belitung": {
+      "county": "c_SUM_bangka-belitung",
+      "empire": "e_srivijaya",
+      "duchy": "d_SUM_palembang",
+      "capital_barony": "b_SUM_Kota_Kapur",
+      "capital_v2_name": "Schrîvidschaya",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Bangka",
+      "rationale": "Pre-867 Bangka Island (686 CE Kota Kapur Srivijaya inscription).",
+      "top_areal_candidates": [
+        {
+          "stem": "Orang Laut",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Karimata",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Malays",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_SUM_east_sumatra": {
+      "county": "c_SUM_east_sumatra",
+      "empire": "e_srivijaya",
+      "duchy": "d_SUM_palembang",
+      "capital_barony": "b_SUM_Mesuji",
+      "capital_v2_name": "Mesudschi",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Mesudschi",
+      "rationale": "Modern geographic label; inherit regenerated capital v2 (Mesudschi).",
+      "top_areal_candidates": [
+        {
+          "stem": "Lampung",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Malays",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Seputih",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_SUM_lambri": {
+      "county": "c_SUM_lambri",
+      "empire": "e_srivijaya",
+      "duchy": "d_SUM_aceh",
+      "capital_barony": "b_SUM_Lamuri",
+      "capital_v2_name": "Binnenstat",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Binnenstat",
+      "rationale": "Arabic/Western spelling of pre-867 Sumatran capital b_SUM_Lamuri.",
+      "top_areal_candidates": [
+        {
+          "stem": "Acehnese",
+          "category": "tribe",
+          "score": 6.5
+        },
+        {
+          "stem": "Peusangan",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Aceh",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_SUM_lampung": {
+      "county": "c_SUM_lampung",
+      "empire": "e_srivijaya",
+      "duchy": "d_SUM_palembang",
+      "capital_barony": "b_SUM_Tulangbawang",
+      "capital_v2_name": "Tulangbawang",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Lampung",
+      "rationale": "Pre-867 southern Sumatran Lampung / Tulangbawang territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Lampung",
+          "category": "tribe",
+          "score": 8.0
+        },
+        {
+          "stem": "Sunda",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Mesuji",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_SUM_meranti": {
+      "county": "c_SUM_meranti",
+      "empire": "e_srivijaya",
+      "duchy": "d_SUM_riau",
+      "capital_barony": "b_SUM_Suir",
+      "capital_v2_name": "Suir",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Suir",
+      "rationale": "Modern Indonesian regency (2009); inherit regenerated capital v2 (Suir).",
+      "top_areal_candidates": [
+        {
+          "stem": "Strait of Malacca",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Orang Laut",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Malays",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_SUM_minangkabau": {
+      "county": "c_SUM_minangkabau",
+      "empire": "e_srivijaya",
+      "duchy": "d_SUM_minangkabau",
+      "capital_barony": "b_SUM_Padang",
+      "capital_v2_name": "Talang",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Minangkabau",
+      "rationale": "Indigenous West Sumatran highland Minangkabau territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Minangkabau",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Mentawai Strait",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Talang",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_SUM_pasemah": {
+      "county": "c_SUM_pasemah",
+      "empire": "e_srivijaya",
+      "duchy": "d_SUM_palembang",
+      "capital_barony": "b_SUM_Batu_Brak",
+      "capital_v2_name": "Barisangrat",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Pasemah",
+      "rationale": "Pre-867 South Sumatran highland megalithic region Pasemah.",
+      "top_areal_candidates": [
+        {
+          "stem": "Malays",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Lampung",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Ranau",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_SUM_riak_nan_berbedur": {
+      "county": "c_SUM_riak_nan_berbedur",
+      "empire": "e_srivijaya",
+      "duchy": "d_SUM_minangkabau",
+      "capital_barony": "b_SUM_Inderajati",
+      "capital_v2_name": "Kerinci",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Kerinci",
+      "rationale": "Later Minangkabau chronicle phrase; inherit capital v2 (Kerinci).",
+      "top_areal_candidates": [
+        {
+          "stem": "Minangkabau",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Rejang",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Lake Kerinci",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_SuMa_ajatappareng": {
+      "county": "c_SuMa_ajatappareng",
+      "empire": "e_nusantara",
+      "duchy": "d_SuMa_luwu",
+      "capital_barony": "b_SUL_Amparita",
+      "capital_v2_name": "Bugistempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Bugistempel",
+      "rationale": "16th-c. Bugis confederation Ajatappareng; inherit capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bugis",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Sidenreng",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Tempe",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_SuMa_banawa": {
+      "county": "c_SuMa_banawa",
+      "empire": "e_nusantara",
+      "duchy": "d_SuMa_minahasa",
+      "capital_barony": "b_SUL_Donggala",
+      "capital_v2_name": "Makasartempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Makasartempel",
+      "rationale": "16th-c. Kaili kingdom Banawa; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kaili",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Makassar",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Palu",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_SuMa_banggai_utara": {
+      "county": "c_SuMa_banggai_utara",
+      "empire": "e_nusantara",
+      "duchy": "d_SuMa_tompotika",
+      "capital_barony": "b_SUL_Tojo",
+      "capital_v2_name": "Malukutempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Malukutempel",
+      "rationale": "Modern directional split; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Banggai",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Gulf of Tomini",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Molucca Sea",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_SuMa_buru-sula": {
+      "county": "c_SuMa_buru-sula",
+      "empire": "e_nusantara",
+      "duchy": "d_SuMa_maluku",
+      "capital_barony": "b_MAL_Buru",
+      "capital_v2_name": "Burutempel",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Buru",
+      "rationale": "Pre-867 Maluku island Buru (capital b_MAL_Buru).",
+      "top_areal_candidates": [
+        {
+          "stem": "Ceram Sea",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Kapalatmada",
+          "category": "oronym",
+          "score": 4.25
+        },
+        {
+          "stem": "Alifuru",
+          "category": "tribe",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_SuMa_butun": {
+      "county": "c_SuMa_butun",
+      "empire": "e_nusantara",
+      "duchy": "d_SuMa_konawe",
+      "capital_barony": "b_SUL_Bhauu",
+      "capital_v2_name": "Bandatempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Butun",
+      "rationale": "Pre-colonial Buton Island polity (Butun).",
+      "top_areal_candidates": [
+        {
+          "stem": "Butonese",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Banda Sea",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Tolo",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_SuMa_konawe": {
+      "county": "c_SuMa_konawe",
+      "empire": "e_nusantara",
+      "duchy": "d_SuMa_konawe",
+      "capital_barony": "b_SUL_Rahambuu",
+      "capital_v2_name": "Mekonggatempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Konawe",
+      "rationale": "Indigenous Tolaki/Konawe Southeast Sulawesi territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bugis",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Mekongga",
+          "category": "oronym",
+          "score": 7.25
+        },
+        {
+          "stem": "Tolo",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_SuMa_luwu": {
+      "county": "c_SuMa_luwu",
+      "empire": "e_nusantara",
+      "duchy": "x_script_3987",
+      "capital_barony": "b_SUL_Malangke",
+      "capital_v2_name": "Wugitempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Luwu",
+      "rationale": "Oldest Bugis highland-coastal kingdom Luwu (La Galigo).",
+      "top_areal_candidates": [
+        {
+          "stem": "Gulf of Bone",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Latimojong",
+          "category": "oronym",
+          "score": 7.25
+        },
+        {
+          "stem": "Bugis",
+          "category": "tribe",
+          "score": 7.25
+        }
+      ]
+    },
+    "c_SuMa_mori": {
+      "county": "c_SuMa_mori",
+      "empire": "e_nusantara",
+      "duchy": "d_SuMa_tompotika",
+      "capital_barony": "b_SUL_Poso",
+      "capital_v2_name": "Posotempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Mori",
+      "rationale": "Indigenous Mori Central Sulawesi territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Toraja",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Gulf of Tomini",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Tolo",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_SuMa_moronene": {
+      "county": "c_SuMa_moronene",
+      "empire": "e_nusantara",
+      "duchy": "d_SuMa_konawe",
+      "capital_barony": "b_SUL_Polean",
+      "capital_v2_name": "Cinaveste",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Moronene",
+      "rationale": "Indigenous Moronene Southeast Sulawesi territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Butonese",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Flores Sea",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Gulf of Bone",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_SuMa_raja_ampat": {
+      "county": "c_SuMa_raja_ampat",
+      "empire": "e_nusantara",
+      "duchy": "d_SuMa_maluku",
+      "capital_barony": "b_MAL_Waisai",
+      "capital_v2_name": "Halmaheratempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Halmaheratempel",
+      "rationale": "16th-c. Tidore-era 'Four Kings' archipelago name; inherit capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Biak",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Ceram Sea",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Halmahera Sea",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_SuMa_sampaga": {
+      "county": "c_SuMa_sampaga",
+      "empire": "e_nusantara",
+      "duchy": "d_SuMa_luwu",
+      "capital_barony": "b_SUL_Tamala",
+      "capital_v2_name": "Sêgetempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Sêgetempel",
+      "rationale": "Later West Sulawesi district; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mandarese",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Karama",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Makassar",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_SuMa_seram": {
+      "county": "c_SuMa_seram",
+      "empire": "e_nusantara",
+      "duchy": "d_SuMa_maluku",
+      "capital_barony": "b_MAL_Ambwan",
+      "capital_v2_name": "Ambwantempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Seram",
+      "rationale": "Pre-colonial Maluku island Seram (Nusa Ina).",
+      "top_areal_candidates": [
+        {
+          "stem": "Alifuru",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Ceram Sea",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Binaiya",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_SuMa_siang": {
+      "county": "c_SuMa_siang",
+      "empire": "e_nusantara",
+      "duchy": "d_SuMa_luwu",
+      "capital_barony": "b_SUL_Makassar",
+      "capital_v2_name": "Florestempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Florestempel",
+      "rationale": "15th/16th-c. Makassar kingdom Siang; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Flores Sea",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Walanae",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Bugis",
+          "category": "tribe",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_SuMa_tamboeko": {
+      "county": "c_SuMa_tamboeko",
+      "empire": "e_nusantara",
+      "duchy": "d_SuMa_konawe",
+      "capital_barony": "b_SUL_Tamboa",
+      "capital_v2_name": "Bugistempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Bugistempel",
+      "rationale": "16th-c. Bungku/Tombuku polity; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bugis",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Matano",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Larona",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_THAI_tambralinga": {
+      "county": "c_THAI_tambralinga",
+      "empire": "e_srivijaya",
+      "duchy": "d_MAL_langkasuka",
+      "capital_barony": "b_THAI_Ligor",
+      "capital_v2_name": "Tambralinga",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Tambralinga",
+      "rationale": "Pre-867 Malay-Thai kingdom Tambralinga (capital also Tambralinga).",
+      "top_areal_candidates": [
+        {
+          "stem": "Thai Malays",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Nakhon Si Thammarat",
+          "category": "oronym",
+          "score": 5.75
+        },
+        {
+          "stem": "Semang",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_aksay": {
+      "county": "c_aksay",
+      "empire": "e_tibet",
+      "duchy": "d_aksay",
+      "capital_barony": "b_gonghe",
+      "capital_v2_name": "Tschîliânschân",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Tschîliânschân",
+      "rationale": "1954 PRC Kazakh autonomous county; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tuyuhun",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Shule",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Qilian",
+          "category": "oronym",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_alupa": {
+      "county": "c_alupa",
+      "empire": "e_deccan",
+      "duchy": "d_chera_nadu",
+      "capital_barony": "b_kannanur",
+      "capital_v2_name": "Naure",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Alupa",
+      "rationale": "Pre-867 Tuluva dynasty/kingdom Alupa (Alvakheda, 5th–9th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Tuluvas",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Netravati",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Swarna",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_amis": {
+      "county": "c_amis",
+      "empire": "e_nusantara",
+      "duchy": "d_liuqiu",
+      "capital_barony": "b_taiwan_new_1",
+      "capital_v2_name": "Huadongtempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Amis",
+      "rationale": "Indigenous eastern Taiwanese Austronesian people Amis.",
+      "top_areal_candidates": [
+        {
+          "stem": "Amis",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Xiuguluan",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Huadong",
+          "category": "topographic_feature",
+          "score": 3.75
+        }
+      ]
+    },
+    "c_andamans": {
+      "county": "c_andamans",
+      "empire": "e_srivijaya",
+      "duchy": "d_handumans",
+      "capital_barony": "b_marakele",
+      "capital_v2_name": "Angademantempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Andaman",
+      "rationale": "Pre-867 Andaman Islands (Tang/Arab accounts, Angaman).",
+      "top_areal_candidates": [
+        {
+          "stem": "Andamanese",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Duncan Passage",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Jarawa",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_aru": {
+      "county": "c_aru",
+      "empire": "e_nusantara",
+      "duchy": "d_papua",
+      "capital_barony": "b_wokam",
+      "capital_v2_name": "Kubu Wokam",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Aru",
+      "rationale": "Pre-colonial Aru Islands (Arafura Sea).",
+      "top_areal_candidates": [
+        {
+          "stem": "Papuans",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Arafura Sea",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Banda Sea",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_ashmaka": {
+      "county": "c_ashmaka",
+      "empire": "e_deccan",
+      "duchy": "d_rattapadi",
+      "capital_barony": "b_lattalura",
+      "capital_v2_name": "Lattalureburch",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Ashmaka",
+      "rationale": "Classical Mahajanapada Asmaka / Assaka (Godavari).",
+      "top_areal_candidates": [
+        {
+          "stem": "Marathas",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Manjira",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Balaghat",
+          "category": "oronym",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_baima": {
+      "county": "c_baima",
+      "empire": "e_tibet",
+      "duchy": "d_golog",
+      "capital_barony": "b_seretang",
+      "capital_v2_name": "Ânîmatschîngschân",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Ânîmatschîngschân",
+      "rationale": "Modern PRC county name (Banma, 1955); inherit capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Golok",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Yellow River",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Amne Machin",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_baingoin": {
+      "county": "c_baingoin",
+      "empire": "e_tibet",
+      "duchy": "d_nagchu",
+      "capital_barony": "b_pukpa",
+      "capital_v2_name": "Yangpaveste",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Yangpaveste",
+      "rationale": "Modern PRC county name (Baingoin); inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Changpa",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Namtso",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Siling Co",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_banavasi": {
+      "county": "c_banavasi",
+      "empire": "e_deccan",
+      "duchy": "d_nulambavadi",
+      "capital_barony": "b_masur",
+      "capital_v2_name": "Tunge",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Banavasi",
+      "rationale": "Classical/pre-867 Kadamba province Banavasi-12000.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kannadigas",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Tunga",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Bhadra",
+          "category": "hydronym",
+          "score": 5.5
+        }
+      ]
+    },
+    "c_canasha": {
+      "county": "c_canasha",
+      "empire": "e_kambuja",
+      "duchy": "d_mukdahan",
+      "capital_barony": "b_canasapura",
+      "capital_v2_name": "Canasapura",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Canasapura",
+      "rationale": "Short stem of pre-867 capital b_canasapura (Canasapura).",
+      "top_areal_candidates": [
+        {
+          "stem": "Khmer",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Nyah Kur",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Chi",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_candragiri": {
+      "county": "c_candragiri",
+      "empire": "e_deccan",
+      "duchy": "d_tondai_nadu",
+      "capital_barony": "b_padaividu",
+      "capital_v2_name": "Seschatschalam",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Seschatschalam",
+      "rationale": "11th-c. Yadava/Vijayanagara fort Chandragiri; inherit capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tamils",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Swarnamukhi",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Seshachalam",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_chakla": {
+      "county": "c_chakla",
+      "empire": "e_tibet",
+      "duchy": "d_chakla",
+      "capital_barony": "b_darzedo",
+      "capital_v2_name": "Gonggâschân",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Chakla",
+      "rationale": "Traditional Gyalrong/Kham highland polity Chakla.",
+      "top_areal_candidates": [
+        {
+          "stem": "Gyalrong",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Dadu",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Gongga",
+          "category": "oronym",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_chindu": {
+      "county": "c_chindu",
+      "empire": "e_tibet",
+      "duchy": "d_qumarleb",
+      "capital_barony": "b_triwang",
+      "capital_v2_name": "Bâyânkâlâschân",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Bâyânkâlâschân",
+      "rationale": "Modern PRC county name (Chindu); inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tangut",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Yellow River",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Bayan Har",
+          "category": "oronym",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_cholamandalam": {
+      "county": "c_cholamandalam",
+      "empire": "e_deccan",
+      "duchy": "d_chola_nadu",
+      "capital_barony": "b_tanjavur",
+      "capital_v2_name": "Tandschavur",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Cholamandalam",
+      "rationale": "Classical/pre-867 Chola heartland Cholamandalam (Kaveri delta).",
+      "top_areal_candidates": [
+        {
+          "stem": "Tamils",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Kaveri",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Kollidam",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_cona": {
+      "county": "c_cona",
+      "empire": "e_bengal",
+      "duchy": "d_monyul",
+      "capital_barony": "b_cona_tibet",
+      "capital_v2_name": "Himâlayaklûse",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Himâlayaklûse",
+      "rationale": "Suffix-trimmed alias of capital b_cona_tibet.",
+      "top_areal_candidates": [
+        {
+          "stem": "Monpa",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Eastern Himalayas",
+          "category": "oronym",
+          "score": 4.25
+        },
+        {
+          "stem": "Monyul",
+          "category": "choronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_cumbum": {
+      "county": "c_cumbum",
+      "empire": "e_deccan",
+      "duchy": "d_udayagiri",
+      "capital_barony": "b_ittagi",
+      "capital_v2_name": "Krischnagiristein",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Anchor",
+      "canonical_pre867_stem": "Schriparvate",
+      "rationale": "Late medieval tank/town Cumbum; promote pre-867 sub-barony b_sriparvata.",
+      "top_areal_candidates": [
+        {
+          "stem": "Telugus",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Gundlakamma",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Nallamala",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_dakhina_desa": {
+      "county": "c_dakhina_desa",
+      "empire": "e_deccan",
+      "duchy": "d_dakhina_desa",
+      "capital_barony": "b_gimhathiththa",
+      "capital_v2_name": "Kalugangetempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Dakkhinadesa",
+      "rationale": "Pre-867 Sri Lankan province Dakkhinadesa (Mahavamsa).",
+      "top_areal_candidates": [
+        {
+          "stem": "Sinhalese",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Kalu Ganga",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Kelani",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_damin_i_koh": {
+      "county": "c_damin_i_koh",
+      "empire": "e_bengal",
+      "duchy": "d_jharkand",
+      "capital_barony": "b_deogarh2",
+      "capital_v2_name": "Râdschamahale",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Anchor",
+      "canonical_pre867_stem": "Schikardschi",
+      "rationale": "1832 British colonial district; promote pre-867 sub-barony b_shikarji.",
+      "top_areal_candidates": [
+        {
+          "stem": "Santal",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Ajay",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Rajmahal",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_damxung": {
+      "county": "c_damxung",
+      "empire": "e_tibet",
+      "duchy": "d_lhasa",
+      "capital_barony": "b_damquka",
+      "capital_v2_name": "Njan-Tschen Thang-Lha",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Damxung",
+      "rationale": "Pre-867 Tibetan pastoral valley Damxung north of Lhasa.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tibetans",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Namtso",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Nyenchen Tanglha",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_delhi": {
+      "county": "c_delhi",
+      "empire": "e_rajastan",
+      "duchy": "d_kuru",
+      "capital_barony": "b_indraprastha",
+      "capital_v2_name": "Indraprasthe",
+      "capital_is_historical_867": true,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Indraprasthe",
+      "rationale": "Delhi/Dhillika rose post-867; promote pre-867 capital Indraprasthe.",
+      "top_areal_candidates": [
+        {
+          "stem": "Gurjars",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Yamuna",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Delhi",
+          "category": "oronym",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_eranad": {
+      "county": "c_eranad",
+      "empire": "e_deccan",
+      "duchy": "d_chera_nadu",
+      "capital_barony": "b_calicut",
+      "capital_v2_name": "Perar",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Eranad",
+      "rationale": "Pre-867 Chera nadu division Eranad (Malabar).",
+      "top_areal_candidates": [
+        {
+          "stem": "Malayalis",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Bharathappuzha",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Chaliyar",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_garwhal": {
+      "county": "c_garwhal",
+      "empire": "e_rajastan",
+      "duchy": "d_kurmanchal",
+      "capital_barony": "b_devalgarh",
+      "capital_v2_name": "Alakanandâ",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Alakanandâ",
+      "rationale": "14th-c. Garhwal kingdom name; inherit regenerated capital v2 (Alakanandâ).",
+      "top_areal_candidates": [
+        {
+          "stem": "Khasas",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Bhagirathi",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Alaknanda",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_gauda": {
+      "county": "c_gauda",
+      "empire": "e_bengal",
+      "duchy": "d_gauda",
+      "capital_barony": "b_karnasubarna",
+      "capital_v2_name": "Karnasubarne",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Gauda",
+      "rationale": "Pre-867 Bengali kingdom of Gauda (Shashanka, 7th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Santal",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Ganges",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Rajmahal",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    },
+    "c_gerqen": {
+      "county": "c_gerqen",
+      "empire": "e_tibet",
+      "duchy": "d_tuyuhun",
+      "capital_barony": "b_qabqa",
+      "capital_v2_name": "Dafeitschuan",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Dafeitschuan",
+      "rationale": "Modern PRC county name; inherit regenerated capital v2 (Dafeitschuan).",
+      "top_areal_candidates": [
+        {
+          "stem": "Tuyuhun",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Qinghai",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Qilian",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_godwad": {
+      "county": "c_godwad",
+      "empire": "e_rajastan",
+      "duchy": "d_maru",
+      "capital_barony": "b_candravati",
+      "capital_v2_name": "Âbû",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Anchor",
+      "canonical_pre867_stem": "Billamale",
+      "rationale": "Late medieval Rajput region; promote pre-867 sub-barony b_bhillamala.",
+      "top_areal_candidates": [
+        {
+          "stem": "Rajputs",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Abu",
+          "category": "oronym",
+          "score": 4.25
+        },
+        {
+          "stem": "Aravalli",
+          "category": "oronym",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_gonjo": {
+      "county": "c_gonjo",
+      "empire": "e_tibet",
+      "duchy": "d_lhatok",
+      "capital_barony": "b_bolo",
+      "capital_v2_name": "Lâncângdschiâng",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Gonjo",
+      "rationale": "Traditional Kham highland district Gonjo.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tibetans",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Mekong",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Salween",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_haltang": {
+      "county": "c_haltang",
+      "empire": "e_tibet",
+      "duchy": "d_aksay",
+      "capital_barony": "b_dahaleteng",
+      "capital_v2_name": "Schûlêihêburch",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Schûlêihêburch",
+      "rationale": "Modern PRC/Mongol county name matching b_dahaleteng; inherit capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tuyuhun",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Shule",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Qilian",
+          "category": "oronym",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_harikela": {
+      "county": "c_harikela",
+      "empire": "e_bengal",
+      "duchy": "d_vanga",
+      "capital_barony": "b_unakoti",
+      "capital_v2_name": "Manu",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Harikela",
+      "rationale": "Pre-867 eastern Bengal kingdom Harikela (7th c., Yijing).",
+      "top_areal_candidates": [
+        {
+          "stem": "Manu",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Harikela",
+          "category": "choronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Tripuri",
+          "category": "tribe",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_hisar": {
+      "county": "c_hisar",
+      "empire": "e_rajastan",
+      "duchy": "d_haritanaka",
+      "capital_barony": "b_asigarh",
+      "capital_v2_name": "Toschâm",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Toschâm",
+      "rationale": "Founded 1354 by Firuz Shah Tughlaq; inherit capital v2 (Toschâm).",
+      "top_areal_candidates": [
+        {
+          "stem": "Jats",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Ghaggar-Hakra",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Tosham Hill Range",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_hoanya": {
+      "county": "c_hoanya",
+      "empire": "e_nusantara",
+      "duchy": "d_liuqiu",
+      "capital_barony": "b_taiwan_changhua",
+      "capital_v2_name": "Hoanjatempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Hoanya",
+      "rationale": "Indigenous central Taiwanese plains people Hoanya.",
+      "top_areal_candidates": [
+        {
+          "stem": "Atayal",
+          "category": "tribe",
+          "score": 6.5
+        },
+        {
+          "stem": "Tamsui",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Xueshan",
+          "category": "oronym",
+          "score": 5.0
+        }
+      ]
+    },
+    "c_idatarainadu": {
+      "county": "c_idatarainadu",
+      "empire": "e_deccan",
+      "duchy": "d_raichur_doab",
+      "capital_barony": "b_mudgal",
+      "capital_v2_name": "Krischne",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Idatarainadu",
+      "rationale": "Early medieval Raichur Doab province Ededore-2000 / Idatarainadu.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kannadigas",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Krishna",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Tungabhadra",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_indrapura": {
+      "county": "c_indrapura",
+      "empire": "e_kambuja",
+      "duchy": "d_indrapura",
+      "capital_barony": "b_dong_duong",
+      "capital_v2_name": "Ba na",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Indrapura",
+      "rationale": "Pre-867 Champa northern province & capital Indrapura (875 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Chams",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Thu Bồn",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Bà Nà",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_jharkand": {
+      "county": "c_jharkand",
+      "empire": "e_bengal",
+      "duchy": "d_jharkand",
+      "capital_barony": "b_koriya",
+      "capital_v2_name": "Hasadêve",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Hasadêve",
+      "rationale": "13th-c. forest-belt name (Jharkhand); inherit capital v2 (Hasadêve).",
+      "top_areal_candidates": [
+        {
+          "stem": "Gond",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Chedis",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Gopad",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_kalanjara": {
+      "county": "c_kalanjara",
+      "empire": "e_rajastan",
+      "duchy": "d_jejakabhukti",
+      "capital_barony": "b_kalinjar",
+      "capital_v2_name": "Kalindschar",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Kalindschar",
+      "rationale": "Sanskrit spelling of pre-867 fortress capital b_kalinjar (Kalindschar).",
+      "top_areal_candidates": [
+        {
+          "stem": "Chandelas",
+          "category": "tribe",
+          "score": 6.5
+        },
+        {
+          "stem": "Ken",
+          "category": "hydronym",
+          "score": 5.5
+        },
+        {
+          "stem": "Kaimur",
+          "category": "oronym",
+          "score": 5.0
+        }
+      ]
+    },
+    "c_kalat": {
+      "county": "c_kalat",
+      "empire": "e_rajastan",
+      "duchy": "d_multan",
+      "capital_barony": "b_loralai",
+      "capital_v2_name": "Kale-Keigobadît",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Kale-Keigobadît",
+      "rationale": "Late medieval/early modern Brahui khanate; inherit capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Toba Kakar",
+          "category": "oronym",
+          "score": 7.25
+        },
+        {
+          "stem": "Sulaiman",
+          "category": "oronym",
+          "score": 5.75
+        },
+        {
+          "stem": "Paratarajas",
+          "category": "tribe",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_kali_kumaon": {
+      "county": "c_kali_kumaon",
+      "empire": "e_rajastan",
+      "duchy": "d_kurmanchal",
+      "capital_barony": "b_champawat",
+      "capital_v2_name": "Gaulâ",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Gaulâ",
+      "rationale": "Late medieval Chand sub-division; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kumaonis",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Gaula",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Mahakali",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_kalinganagar": {
+      "county": "c_kalinganagar",
+      "empire": "e_bengal",
+      "duchy": "d_kalinga",
+      "capital_barony": "b_mandasa",
+      "capital_v2_name": "Mahêndragiri",
+      "capital_is_historical_867": false,
+      "classification": "subbarony_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Anchor",
+      "canonical_pre867_stem": "Kalinganagare",
+      "rationale": "Spelling variant of pre-867 Eastern Ganga capital b_kalinganagara.",
+      "top_areal_candidates": [
+        {
+          "stem": "Vamsadhara",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Odia",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Telugus",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_kanara": {
+      "county": "c_kanara",
+      "empire": "e_deccan",
+      "duchy": "d_konkana",
+      "capital_barony": "b_hinawr",
+      "capital_v2_name": "Gomati",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Kanara",
+      "rationale": "Pre-867 coastal Kannada/Karavali region Kanara.",
+      "top_areal_candidates": [
+        {
+          "stem": "Konkanis",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Mandovi",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Zuari",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_kandy": {
+      "county": "c_kandy",
+      "empire": "e_deccan",
+      "duchy": "d_dakhina_desa",
+      "capital_barony": "b_malaya_rata",
+      "capital_v2_name": "Samantakute",
+      "capital_is_historical_867": true,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Samantakute",
+      "rationale": "14th/15th-c. Kingdom of Kandy; promote pre-867 capital b_malaya_rata.",
+      "top_areal_candidates": [
+        {
+          "stem": "Sinhalese",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Mahaweli",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Pidurutalagala",
+          "category": "oronym",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_kasmira": {
+      "county": "c_kasmira",
+      "empire": "e_rajastan",
+      "duchy": "d_kasmira",
+      "capital_barony": "b_srinagara",
+      "capital_v2_name": "Schrinagara",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Kasmira",
+      "rationale": "Classical/pre-867 Kashmir Valley (Karkota/Utpala kingdom).",
+      "top_areal_candidates": [
+        {
+          "stem": "Kashmiris",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Jhelum",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Wular",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_kataka": {
+      "county": "c_kataka",
+      "empire": "e_bengal",
+      "duchy": "d_tosali",
+      "capital_barony": "b_katak",
+      "capital_v2_name": "Mahânadî",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Mahânadî",
+      "rationale": "Sanskrit spelling of post-867 capital b_katak (founded 989 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Odia",
+          "category": "tribe",
+          "score": 11.75
+        },
+        {
+          "stem": "Tosali",
+          "category": "choronym",
+          "score": 7.0
+        },
+        {
+          "stem": "Daya",
+          "category": "hydronym",
+          "score": 5.5
+        }
+      ]
+    },
+    "c_katehar": {
+      "county": "c_katehar",
+      "empire": "e_rajastan",
+      "duchy": "d_vodamayutja",
+      "capital_barony": "b_mandawar",
+      "capital_v2_name": "Matipure",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Anchor",
+      "canonical_pre867_stem": "Gangadvare",
+      "rationale": "13th-c. Sultanate region name; promote pre-867 sub-barony b_gangadvara.",
+      "top_areal_candidates": [
+        {
+          "stem": "Panchalas",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Ganges",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Ramganga",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_katukuru": {
+      "county": "c_katukuru",
+      "empire": "e_deccan",
+      "duchy": "d_warangal",
+      "capital_barony": "b_palwancha",
+      "capital_v2_name": "Godavari",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Godavari",
+      "rationale": "Post-867 Telugu sub-district; inherit regenerated capital v2 (Godavari).",
+      "top_areal_candidates": [
+        {
+          "stem": "Gonds",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Godavari",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Sabari",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_kepala_burung": {
+      "county": "c_kepala_burung",
+      "empire": "e_nusantara",
+      "duchy": "x_script_7781",
+      "capital_barony": "b_soren",
+      "capital_v2_name": "Tamrautempel",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Tamrautempel",
+      "rationale": "Modern Indonesian/Dutch 'Bird's Head' geographic name; inherit capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Papuans",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Arfak",
+          "category": "oronym",
+          "score": 5.75
+        },
+        {
+          "stem": "Tamrau",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_kerala": {
+      "county": "c_kerala",
+      "empire": "e_deccan",
+      "duchy": "d_chera_nadu",
+      "capital_barony": "b_mahoyadapuram",
+      "capital_v2_name": "Grôzbühilstat",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Kerala",
+      "rationale": "Classical/pre-867 Keralaputra / Chera country (Ashokan edicts).",
+      "top_areal_candidates": [
+        {
+          "stem": "Malayalis",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Periyar",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Vembanad",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_khijjingakota": {
+      "county": "c_khijjingakota",
+      "empire": "e_bengal",
+      "duchy": "d_tosali",
+      "capital_barony": "b_khijjinga",
+      "capital_v2_name": "Baitaranî",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Baitaranî",
+      "rationale": "Compound form of capital b_khijjinga.",
+      "top_areal_candidates": [
+        {
+          "stem": "Baitarani",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Juang",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Budhabalanga",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_khinjali_mandala": {
+      "county": "c_khinjali_mandala",
+      "empire": "e_bengal",
+      "duchy": "d_tosali",
+      "capital_barony": "b_khinjali",
+      "capital_v2_name": "Chindschali",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Chindschali",
+      "rationale": "Mandala of pre-867 capital b_khinjali (Chindschali).",
+      "top_areal_candidates": [
+        {
+          "stem": "Eastern Ghats",
+          "category": "oronym",
+          "score": 3.5
+        },
+        {
+          "stem": "Khond",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Odia",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_kodalaka_mandala": {
+      "county": "c_kodalaka_mandala",
+      "empire": "e_bengal",
+      "duchy": "x_script_2626",
+      "capital_barony": "b_kodalaka",
+      "capital_v2_name": "Kodalake",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Kodalake",
+      "rationale": "Mandala of pre-867 capital b_kodalaka (Kodalake).",
+      "top_areal_candidates": [
+        {
+          "stem": "Odia",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Brahmani",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Malayagiri",
+          "category": "oronym",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_kongu": {
+      "county": "c_kongu",
+      "empire": "e_deccan",
+      "duchy": "d_pandya_nadu",
+      "capital_barony": "b_karavur",
+      "capital_v2_name": "Binnenstat",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Kongu",
+      "rationale": "Classical/pre-867 Sangam region Kongu Nadu.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tamils",
+          "category": "tribe",
+          "score": 6.5
+        },
+        {
+          "stem": "Bhavani",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Noyyal",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_kotte": {
+      "county": "c_kotte",
+      "empire": "e_deccan",
+      "duchy": "d_sinhala",
+      "capital_barony": "b_puttalam",
+      "capital_v2_name": "Malwathu Oye",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Anchor",
+      "canonical_pre867_stem": "Grôzhâven",
+      "rationale": "14th-c. Kingdom of Kotte; promote pre-867 sub-barony b_kurunagala.",
+      "top_areal_candidates": [
+        {
+          "stem": "Sinhalese",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Kala Oya",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Malwathu Oya",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_kumaon": {
+      "county": "c_kumaon",
+      "empire": "e_rajastan",
+      "duchy": "d_kurmanchal",
+      "capital_barony": "b_kartikeyapura",
+      "capital_v2_name": "Kartikeyapure",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Kumaon",
+      "rationale": "Pre-867 Katyuri Himalayan kingdom Kurmanchal / Kumaon.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kumaonis",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Gori Ganga",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Kosi",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_kumkol": {
+      "county": "c_kumkol",
+      "empire": "e_tibet",
+      "duchy": "d_nagormo",
+      "capital_barony": "b_ayakkum",
+      "capital_v2_name": "Bochtergoltberch",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Kumkol",
+      "rationale": "Pre-867 Kunlun/Ayakkum basin Kumkol.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tuyuhun",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Altyn-Tagh",
+          "category": "oronym",
+          "score": 5.75
+        },
+        {
+          "stem": "Kunlun",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_kutch": {
+      "county": "c_kutch",
+      "empire": "e_rajastan",
+      "duchy": "d_anartta",
+      "capital_barony": "b_kanthakota",
+      "capital_v2_name": "Kactschano Achât",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Kutch",
+      "rationale": "Classical/pre-867 Kaccha coastal peninsula (Xuanzang).",
+      "top_areal_candidates": [
+        {
+          "stem": "Abhiras",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Gulf of Kutch",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Great Rann of Kutch",
+          "category": "topographic_feature",
+          "score": 3.0
+        }
+      ]
+    },
+    "c_magadha": {
+      "county": "c_magadha",
+      "empire": "e_bengal",
+      "duchy": "d_magadha",
+      "capital_barony": "b_pataliputra",
+      "capital_v2_name": "Pataliputre",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Magadha",
+      "rationale": "Classical Mahajanapada & Pala heartland Magadha.",
+      "top_areal_candidates": [
+        {
+          "stem": "Magahi",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Ganges",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Punpun",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_mahishaka": {
+      "county": "c_mahishaka",
+      "empire": "e_deccan",
+      "duchy": "d_gangavadi",
+      "capital_barony": "b_dwarasamudra",
+      "capital_v2_name": "Hemavati",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Mahishaka",
+      "rationale": "Classical/pre-867 Mysore/Gangavadi region Mahishaka.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kannadigas",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Hemavati",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Yagachi",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_maldives": {
+      "county": "c_maldives",
+      "empire": "e_deccan",
+      "duchy": "d_chera_nadu",
+      "capital_barony": "b_mahal",
+      "capital_v2_name": "Divi",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Maldives",
+      "rationale": "Classical/pre-867 Indian Ocean archipelago Maladwipa / Divi.",
+      "top_areal_candidates": [
+        {
+          "stem": "Maldivians",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Laccadive Sea",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Kardiva Channel",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_mallabhum": {
+      "county": "c_mallabhum",
+      "empire": "e_bengal",
+      "duchy": "d_suhma",
+      "capital_barony": "b_bishnupur",
+      "capital_v2_name": "Dâmôdare",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Dâmôdare",
+      "rationale": "Late medieval Malla kingdom of Bishnupur; inherit capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bhumij",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Rarh region",
+          "category": "choronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Damodar",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_medapata": {
+      "county": "c_medapata",
+      "empire": "e_rajastan",
+      "duchy": "d_medapata",
+      "capital_barony": "b_aghata",
+      "capital_v2_name": "Âdâvale",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Medapata",
+      "rationale": "Pre-867 Guhila kingdom Medapata / Mewar (7th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Bhils",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Aravalli",
+          "category": "oronym",
+          "score": 7.25
+        },
+        {
+          "stem": "Mewar",
+          "category": "choronym",
+          "score": 7.0
+        }
+      ]
+    },
+    "c_mentawai": {
+      "county": "c_mentawai",
+      "empire": "e_srivijaya",
+      "duchy": "x_script_2260",
+      "capital_barony": "b_siberut",
+      "capital_v2_name": "Siberuttempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Mentawai",
+      "rationale": "Pre-867 Mentawai Archipelago off West Sumatra.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mentawai",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Mentawai Strait",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Nias",
+          "category": "choronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_mosala": {
+      "county": "c_mosala",
+      "empire": "e_deccan",
+      "duchy": "d_vengi",
+      "capital_barony": "b_pithapuram",
+      "capital_v2_name": "Pithapuram",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Mosala",
+      "rationale": "Classical/pre-867 coastal Andhra / Maisolia region.",
+      "top_areal_candidates": [
+        {
+          "stem": "Vengi",
+          "category": "choronym",
+          "score": 5.5
+        },
+        {
+          "stem": "Telugus",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Godavari",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_mulaka": {
+      "county": "c_mulaka",
+      "empire": "e_deccan",
+      "duchy": "d_devagiri",
+      "capital_barony": "b_pratishthana",
+      "capital_v2_name": "Pratischtana",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Mulaka",
+      "rationale": "Classical Satavahana/Deccan region Mulaka (Pratishthana).",
+      "top_areal_candidates": [
+        {
+          "stem": "Marathas",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Godavari",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Penganga",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_munda": {
+      "county": "c_munda",
+      "empire": "e_bengal",
+      "duchy": "x_script_1218",
+      "capital_barony": "b_chutia",
+      "capital_v2_name": "Subarnarêchâ",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Munda",
+      "rationale": "Indigenous Austroasiatic Munda Chota Nagpur territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Munda",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Chota Nagpur",
+          "category": "oronym",
+          "score": 4.25
+        },
+        {
+          "stem": "Subarnarekha",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_nallamala": {
+      "county": "c_nallamala",
+      "empire": "e_deccan",
+      "duchy": "d_udayagiri",
+      "capital_barony": "b_amaravati",
+      "capital_v2_name": "Danyakatake",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Nallamala",
+      "rationale": "Eastern Ghats mountain range Nallamala.",
+      "top_areal_candidates": [
+        {
+          "stem": "Palnadu",
+          "category": "choronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Telugus",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Krishna",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_nan_asia": {
+      "county": "c_nan_asia",
+      "empire": "e_suvarnabhumi",
+      "duchy": "d_muang_sua",
+      "capital_barony": "b_nan",
+      "capital_v2_name": "Yonakawîe",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Yonakawîe",
+      "rationale": "Suffix-qualified alias of capital b_nan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Lanna",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Luang Prabang",
+          "category": "oronym",
+          "score": 5.75
+        },
+        {
+          "stem": "Phi Pan Nam",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_ngoenyang": {
+      "county": "c_ngoenyang",
+      "empire": "e_suvarnabhumi",
+      "duchy": "d_muang_sua",
+      "capital_barony": "b_chiang_saen",
+      "capital_v2_name": "Yonakawîe",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Ngoenyang",
+      "rationale": "Early Tai Chiang Saen kingdom Ngoenyang (founded c. 638 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Lanna",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Kok",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Doi Tung",
+          "category": "oronym",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_nyalam": {
+      "county": "c_nyalam",
+      "empire": "e_tibet",
+      "duchy": "d_sagya",
+      "capital_barony": "b_tsongdu",
+      "capital_v2_name": "Dscho-Mo Tsche-Ring-Ma",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Nyalam",
+      "rationale": "Traditional Himalayan pass district Nyalam (Tibet-Nepal route).",
+      "top_areal_candidates": [
+        {
+          "stem": "Kiratas",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Sun Kosi",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Arun",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_orangallu": {
+      "county": "c_orangallu",
+      "empire": "e_deccan",
+      "duchy": "d_warangal",
+      "capital_barony": "b_warangal",
+      "capital_v2_name": "Mandschire",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Mandschire",
+      "rationale": "Telugu form of post-867 Kakatiya capital b_warangal; inherit capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Telugus",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Manjira",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Deccan",
+          "category": "oronym",
+          "score": 5.0
+        }
+      ]
+    },
+    "c_palakka": {
+      "county": "c_palakka",
+      "empire": "e_deccan",
+      "duchy": "d_udayagiri",
+      "capital_barony": "b_udayagiri",
+      "capital_v2_name": "Velikonde",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Palakka",
+      "rationale": "Pre-867 Pallava/Samudragupta inscription kingdom Palakka (4th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Telugus",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Penna",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Velikonda",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_papua_selatan": {
+      "county": "c_papua_selatan",
+      "empire": "e_nusantara",
+      "duchy": "x_script_7455",
+      "capital_barony": "b_asmat",
+      "capital_v2_name": "Papuwaveste",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Papuwaveste",
+      "rationale": "2022 Indonesian province name (South Papua); inherit capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Marind",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Papuans",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Arafura Sea",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_pemako": {
+      "county": "c_pemako",
+      "empire": "e_tibet",
+      "duchy": "d_lhoyul",
+      "capital_barony": "b_medog",
+      "capital_v2_name": "Luobâ",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Pemako",
+      "rationale": "Traditional Yarlung Tsangpo gorge hidden-land Pemakö.",
+      "top_areal_candidates": [
+        {
+          "stem": "Pemako",
+          "category": "choronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Lhoba",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Adi",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_phiti": {
+      "county": "c_phiti",
+      "empire": "e_deccan",
+      "duchy": "d_sinhala",
+      "capital_barony": "b_anuradhapura",
+      "capital_v2_name": "Anuradhapure",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Pihiti",
+      "rationale": "Pre-867 northern Sri Lankan province Pihiti Rata (Rajarata).",
+      "top_areal_candidates": [
+        {
+          "stem": "Rajarata",
+          "category": "choronym",
+          "score": 5.5
+        },
+        {
+          "stem": "Sinhalese",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Malwathu Oya",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_purang": {
+      "county": "c_purang",
+      "empire": "e_tibet",
+      "duchy": "d_purang",
+      "capital_barony": "b_teglakar",
+      "capital_v2_name": "Gangs-Rin-Po-Tsche",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Purang",
+      "rationale": "Pre-867 Zhangzhung/Western Tibetan kingdom Purang.",
+      "top_areal_candidates": [
+        {
+          "stem": "Khasas",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Manasarovar",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Kailash",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "c_radha": {
+      "county": "c_radha",
+      "empire": "e_bengal",
+      "duchy": "d_gauda",
+      "capital_barony": "b_lakhnor",
+      "capital_v2_name": "Majûrâkschî",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Radha",
+      "rationale": "Classical/pre-867 West Bengal region Rarh / Radha.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bengalis",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Damodar",
+          "category": "hydronym",
+          "score": 5.5
+        },
+        {
+          "stem": "Rarh region",
+          "category": "choronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_renandu": {
+      "county": "c_renandu",
+      "empire": "e_deccan",
+      "duchy": "d_tondai_nadu",
+      "capital_barony": "b_togarakunta",
+      "capital_v2_name": "Pinakini",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Renandu",
+      "rationale": "Pre-867 Telugu Choda kingdom Renadu-7000 (6th–9th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Telugus",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Papagni",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Penna",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_rohana": {
+      "county": "c_rohana",
+      "empire": "e_deccan",
+      "duchy": "d_ruhunu",
+      "capital_barony": "b_magampura",
+      "capital_v2_name": "Grôzdorfstat",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Rohana",
+      "rationale": "Classical/pre-867 southern Sri Lankan kingdom Ruhuna / Rohana.",
+      "top_areal_candidates": []
+    },
+    "c_rothas": {
+      "county": "c_rothas",
+      "empire": "e_bengal",
+      "duchy": "d_jharkand",
+      "capital_barony": "b_rohtas",
+      "capital_v2_name": "Kaimûradurch",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Kaimûradurch",
+      "rationale": "Typo variant of post-867 capital b_rohtas.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kurukh",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "North Koel",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Chota Nagpur",
+          "category": "oronym",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_samatata": {
+      "county": "c_samatata",
+      "empire": "e_bengal",
+      "duchy": "d_vanga",
+      "capital_barony": "b_devaparvata",
+      "capital_v2_name": "Devaparvate",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Samatata",
+      "rationale": "Classical/pre-867 southeastern Bengal kingdom Samatata (Samudragupta).",
+      "top_areal_candidates": [
+        {
+          "stem": "Bengalis",
+          "category": "tribe",
+          "score": 6.5
+        },
+        {
+          "stem": "Samatata",
+          "category": "choronym",
+          "score": 5.5
+        },
+        {
+          "stem": "Chakma",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_sarasvata_mandala": {
+      "county": "c_sarasvata_mandala",
+      "empire": "e_rajastan",
+      "duchy": "d_gurjara_mandala",
+      "capital_barony": "b_anahilapataka",
+      "capital_v2_name": "Anahilapatake",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Sarasvata",
+      "rationale": "Pre-867 Gujarati Chavda province Sarasvata Mandala.",
+      "top_areal_candidates": [
+        {
+          "stem": "Gurjars",
+          "category": "tribe",
+          "score": 6.5
+        },
+        {
+          "stem": "Saraswati",
+          "category": "hydronym",
+          "score": 5.5
+        },
+        {
+          "stem": "Rupen",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_siraya": {
+      "county": "c_siraya",
+      "empire": "e_nusantara",
+      "duchy": "d_liuqiu",
+      "capital_barony": "b_taiwan_chiayi",
+      "capital_v2_name": "Yuschantempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Siraya",
+      "rationale": "Indigenous southwestern Taiwanese plains people Siraya.",
+      "top_areal_candidates": [
+        {
+          "stem": "Paiwan",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Hoanya",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Gaoping",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_sran": {
+      "county": "c_sran",
+      "empire": "e_nusantara",
+      "duchy": "x_script_6299",
+      "capital_barony": "b_kaimana",
+      "capital_v2_name": "Candi Bomberai",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Candi Bomberai",
+      "rationale": "Later Bomberai trading polity Sran; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Papuans",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Puncak Jaya",
+          "category": "oronym",
+          "score": 7.25
+        },
+        {
+          "stem": "Bomberai",
+          "category": "topographic_feature",
+          "score": 5.25
+        }
+      ]
+    },
+    "c_surparaka": {
+      "county": "c_surparaka",
+      "empire": "e_deccan",
+      "duchy": "d_konkana",
+      "capital_barony": "b_thana",
+      "capital_v2_name": "Thane",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Surparaka",
+      "rationale": "Classical Konkan port-region Sopara / Surparaka (Ashokan edicts).",
+      "top_areal_candidates": [
+        {
+          "stem": "Konkanis",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Ulhas",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Vaitarna",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_swetaka_mandala": {
+      "county": "c_swetaka_mandala",
+      "empire": "e_bengal",
+      "duchy": "d_kalinga",
+      "capital_barony": "b_swetakapura",
+      "capital_v2_name": "Wîzstat",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Wîzstat",
+      "rationale": "Mandala of pre-867 capital b_swetakapura (Wîzstat).",
+      "top_areal_candidates": [
+        {
+          "stem": "Khond",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Sora",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Nagavali",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_trigarta": {
+      "county": "c_trigarta",
+      "empire": "e_rajastan",
+      "duchy": "d_lahore",
+      "capital_barony": "b_jalandhar",
+      "capital_v2_name": "Dschalandhartôr",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Trigarta",
+      "rationale": "Classical/pre-867 Kangra-Jalandhar kingdom Trigarta.",
+      "top_areal_candidates": [
+        {
+          "stem": "Dogras",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Sutlej",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Sivalik",
+          "category": "oronym",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_trikuta": {
+      "county": "c_trikuta",
+      "empire": "e_deccan",
+      "duchy": "d_nasikya",
+      "capital_barony": "b_nasikya",
+      "capital_v2_name": "Nasikye",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Trikuta",
+      "rationale": "Classical Traikutaka/Nasikya highland region Trikuta (5th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Marathas",
+          "category": "tribe",
+          "score": 6.5
+        },
+        {
+          "stem": "Godavari",
+          "category": "hydronym",
+          "score": 5.5
+        },
+        {
+          "stem": "Pravara",
+          "category": "hydronym",
+          "score": 5.5
+        }
+      ]
+    },
+    "c_ucinaa": {
+      "county": "c_ucinaa",
+      "empire": "e_nusantara",
+      "duchy": "d_ruucuu",
+      "capital_barony": "b_simajiri",
+      "capital_v2_name": "Akinahatempel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Ucinaa",
+      "rationale": "Indigenous Ryukyuan name for Okinawa Island (Uchinaa).",
+      "top_areal_candidates": [
+        {
+          "stem": "Ryukyuans",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Yonaha",
+          "category": "oronym",
+          "score": 5.75
+        },
+        {
+          "stem": "Nakagusuku",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_venadu": {
+      "county": "c_venadu",
+      "empire": "e_deccan",
+      "duchy": "d_chera_nadu",
+      "capital_barony": "b_kollam",
+      "capital_v2_name": "Kollam",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Venadu",
+      "rationale": "Pre-867 Chera southern province Venad (Quilon/Kollam, 849 CE).",
+      "top_areal_candidates": []
+    },
+    "c_xaitongmoin": {
+      "county": "c_xaitongmoin",
+      "empire": "e_tibet",
+      "duchy": "d_ngamring",
+      "capital_barony": "b_tongmoin",
+      "capital_v2_name": "Yar-Lung Zang-Po",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Yar-Lung Zang-Po",
+      "rationale": "Modern Tibetan-pinyin county matching capital b_tongmoin.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tsang",
+          "category": "choronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Tibetans",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Yarlung Tsangpo",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_yongchang_jingmadian": {
+      "county": "c_yongchang_jingmadian",
+      "empire": "e_suvarnabhumi",
+      "duchy": "d_yongchang",
+      "capital_barony": "b_asian_wa",
+      "capital_v2_name": "Zêgeburch",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Yongchang",
+      "rationale": "Han/Tang/Nanzhao frontier commandery Yongchang (69 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Salween",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Gaoligong",
+          "category": "oronym",
+          "score": 5.75
+        },
+        {
+          "stem": "Shan",
+          "category": "tribe",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_zadoi": {
+      "county": "c_zadoi",
+      "empire": "e_tibet",
+      "duchy": "d_zadoi",
+      "capital_barony": "b_qapugtang",
+      "capital_v2_name": "Tubôla",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Tubôla",
+      "rationale": "Modern PRC county name (Zadoi, 1953); inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tibetans",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Mekong",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Tongtian",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_zhagyab": {
+      "county": "c_zhagyab",
+      "empire": "e_tibet",
+      "duchy": "d_lhatok",
+      "capital_barony": "b_yendum",
+      "capital_v2_name": "Nudschiângburch",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Nudschiângburch",
+      "rationale": "Modern PRC county name (Zhag'yab); inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tibetans",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Mekong",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Salween",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_zhidoi": {
+      "county": "c_zhidoi",
+      "empire": "e_tibet",
+      "duchy": "d_zadoi",
+      "capital_barony": "b_gyaijepozhangge",
+      "capital_v2_name": "Tubôburch",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Tubôburch",
+      "rationale": "Modern PRC county name (Zhidoi, 1953); inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tibetans",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Mekong",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Tongtian",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_zhongba": {
+      "county": "c_zhongba",
+      "empire": "e_tibet",
+      "duchy": "d_purang",
+      "capital_barony": "b_labrang",
+      "capital_v2_name": "Yar-Lung Zang-Po",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Yar-Lung Zang-Po",
+      "rationale": "Modern PRC county name (Zhongba); inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tibetans",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Yarlung Tsangpo",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Manasarovar",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    }
+  }
+}

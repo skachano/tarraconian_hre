@@ -1,0 +1,3518 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "batch": "Wave 2 Batch 2 (Central, Eastern & Byzantine Europe)",
+    "empires": [
+      "e_russia",
+      "e_byzantium",
+      "e_west_slavia",
+      "e_illyria",
+      "e_carpathia",
+      "e_wendish_empire",
+      "e_anatolia",
+      "e_macedonia"
+    ],
+    "total_independent_counties": 127,
+    "classification_counts": {
+      "capital_alias": 38,
+      "post867_anachronism": 10,
+      "pre867_choronym_or_ethnonym": 79
+    },
+    "recommended_track_counts": {
+      "Track_C_Anchor": 1,
+      "Track_C_Cap": 47,
+      "Track_C_Choronym": 79
+    }
+  },
+  "counties": {
+    "c_abkhazia": {
+      "county": "c_abkhazia",
+      "empire": "e_anatolia",
+      "duchy": "d_abkhazia",
+      "capital_barony": "b_tskhumi",
+      "capital_v2_name": "Zechumi",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Abkhazia",
+      "rationale": "Pre-867 Kingdom of Abkhazia (Abasgia, 8th c.).",
+      "top_areal_candidates": []
+    },
+    "c_acampse": {
+      "county": "c_acampse",
+      "empire": "e_anatolia",
+      "duchy": "d_tao-klarjeti",
+      "capital_barony": "b_archabis",
+      "capital_v2_name": "Archaviscastel",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Acampsis",
+      "rationale": "Classical/Byzantine river & coastal district Acampsis (Çoruh).",
+      "top_areal_candidates": []
+    },
+    "c_achaia": {
+      "county": "c_achaia",
+      "empire": "e_macedonia",
+      "duchy": "d_achaia",
+      "capital_barony": "b_patras",
+      "capital_v2_name": "Patras",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Achaia",
+      "rationale": "Classical Roman & Byzantine province Achaia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Achaeans",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Dorians",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Ezeritai",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_aeolis": {
+      "county": "c_aeolis",
+      "empire": "e_macedonia",
+      "duchy": "d_ephese",
+      "capital_barony": "b_phocaea",
+      "capital_v2_name": "Fokêe",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Aeolis",
+      "rationale": "Classical Greek & Byzantine coastal region Aeolis.",
+      "top_areal_candidates": []
+    },
+    "c_aetolia": {
+      "county": "c_aetolia",
+      "empire": "e_illyria",
+      "duchy": "d_epirus",
+      "capital_barony": "b_naupaktos",
+      "capital_v2_name": "Nafpakt",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Aetolia",
+      "rationale": "Classical & Byzantine region Aetolia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Belegezites",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Melingoi",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Achelous",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_apulia": {
+      "county": "c_apulia",
+      "empire": "e_byzantium",
+      "duchy": "d_apulia",
+      "capital_barony": "b_trani",
+      "capital_v2_name": "Trani",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Apulia",
+      "rationale": "Classical Roman & Byzantine province Apulia.",
+      "top_areal_candidates": []
+    },
+    "c_arbanon": {
+      "county": "c_arbanon",
+      "empire": "e_illyria",
+      "duchy": "d_dyrrachion",
+      "capital_barony": "b_kruje",
+      "capital_v2_name": "Albanopel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Arbanon",
+      "rationale": "Classical Albani / medieval Arbanon (capital also Albanopel).",
+      "top_areal_candidates": [
+        {
+          "stem": "Albani",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Ishëm",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Dajti",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_attica": {
+      "county": "c_attica",
+      "empire": "e_macedonia",
+      "duchy": "d_athens",
+      "capital_barony": "b_athens",
+      "capital_v2_name": "Atên",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Attica",
+      "rationale": "Classical & Byzantine region Attica.",
+      "top_areal_candidates": []
+    },
+    "c_azysia": {
+      "county": "c_azysia",
+      "empire": "e_byzantium",
+      "duchy": "d_sebasteia",
+      "capital_barony": "b_karnalis",
+      "capital_v2_name": "Karnalis",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Azysia",
+      "rationale": "Classical/Byzantine Cappadocian district Azysia.",
+      "top_areal_candidates": []
+    },
+    "c_barcasag": {
+      "county": "c_barcasag",
+      "empire": "e_carpathia",
+      "duchy": "d_transylvania",
+      "capital_barony": "b_brasso",
+      "capital_v2_name": "Bêleburch",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Bêleburch",
+      "rationale": "13th-c. Burzenland/Barcaság (Teutonic 1211); inherit capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Țara Bârsei",
+          "category": "choronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Dacians",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Olt",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_bithynia": {
+      "county": "c_bithynia",
+      "empire": "e_byzantium",
+      "duchy": "d_optimatoi",
+      "capital_barony": "b_chalcedon",
+      "capital_v2_name": "Chalket",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Bithynia",
+      "rationale": "Classical Roman & Byzantine province Bithynia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bithyni",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "İznik",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Uludağ",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    },
+    "c_boeotia": {
+      "county": "c_boeotia",
+      "empire": "e_macedonia",
+      "duchy": "d_athens",
+      "capital_barony": "b_levadia",
+      "capital_v2_name": "Levadia",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Boeotia",
+      "rationale": "Classical & Byzantine region Boeotia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Locrians",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Spercheios",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Kallidromo",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    },
+    "c_byzantion": {
+      "county": "c_byzantion",
+      "empire": "e_macedonia",
+      "duchy": "d_thrace",
+      "capital_barony": "b_constantinople",
+      "capital_v2_name": "Constantinople",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Constantinople",
+      "rationale": "Classical name of pre-867 imperial capital b_constantinople.",
+      "top_areal_candidates": []
+    },
+    "c_cappadocia": {
+      "county": "c_cappadocia",
+      "empire": "e_anatolia",
+      "duchy": "d_cappadocia",
+      "capital_barony": "b_tyana",
+      "capital_v2_name": "Tyana",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Cappadocia",
+      "rationale": "Classical Roman & Byzantine province/theme Cappadocia.",
+      "top_areal_candidates": []
+    },
+    "c_caria": {
+      "county": "c_caria",
+      "empire": "e_anatolia",
+      "duchy": "d_cibyrrhaeot",
+      "capital_barony": "b_telmessos",
+      "capital_v2_name": "Telmess",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Caria",
+      "rationale": "Classical Roman & Byzantine province Caria.",
+      "top_areal_candidates": []
+    },
+    "c_cetina": {
+      "county": "c_cetina",
+      "empire": "e_illyria",
+      "duchy": "d_dalmatia",
+      "capital_barony": "b_sinjcroat",
+      "capital_v2_name": "Êkwe",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Cetina",
+      "rationale": "Early medieval Croatian župa Cetina (DAI).",
+      "top_areal_candidates": [
+        {
+          "stem": "Dalmatae",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Cetina",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Kamešnica",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_chalkidike": {
+      "county": "c_chalkidike",
+      "empire": "e_byzantium",
+      "duchy": "d_thessalonika",
+      "capital_barony": "b_polygyros",
+      "capital_v2_name": "Cholomôn",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Chalkidike",
+      "rationale": "Classical/Byzantine peninsula Chalkidike.",
+      "top_areal_candidates": [
+        {
+          "stem": "Chalkidiki",
+          "category": "choronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Bottiaeans",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Bisaltae",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_chandax": {
+      "county": "c_chandax",
+      "empire": "e_byzantium",
+      "duchy": "d_krete",
+      "capital_barony": "b_iraklio",
+      "capital_v2_name": "Iraklio",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Iraklio",
+      "rationale": "Arab/Byzantine name of pre-867 capital b_iraklio (Heraklion / Chandax).",
+      "top_areal_candidates": [
+        {
+          "stem": "Eteocretans",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Mirabello",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Dikti",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    },
+    "c_cherso": {
+      "county": "c_cherso",
+      "empire": "e_illyria",
+      "duchy": "d_croatia",
+      "capital_barony": "b_cres",
+      "capital_v2_name": "Cres",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Cres",
+      "rationale": "Italian exonym of pre-867 Adriatic island capital b_cres.",
+      "top_areal_candidates": []
+    },
+    "c_cherven": {
+      "county": "c_cherven",
+      "empire": "e_west_slavia",
+      "duchy": "d_cherven_cities",
+      "capital_barony": "b_cherven_VOL",
+      "capital_v2_name": "Lendjanestein",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Lendjanestein",
+      "rationale": "Suffix-trimmed alias of capital b_cherven_VOL.",
+      "top_areal_candidates": [
+        {
+          "stem": "Western Bug",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Lendians",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Volhynia",
+          "category": "choronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_cilicia": {
+      "county": "c_cilicia",
+      "empire": "e_anatolia",
+      "duchy": "d_cilicia",
+      "capital_barony": "b_tarsus",
+      "capital_v2_name": "Tarsus",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Cilicia",
+      "rationale": "Classical Roman & Byzantine province Cilicia.",
+      "top_areal_candidates": []
+    },
+    "c_czerska": {
+      "county": "c_czerska",
+      "empire": "e_west_slavia",
+      "duchy": "d_mazovia",
+      "capital_barony": "b_czersk",
+      "capital_v2_name": "Mazowischanewart",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Mazowischanewart",
+      "rationale": "Polish ziemia adjective of post-867 capital b_czersk.",
+      "top_areal_candidates": [
+        {
+          "stem": "Masovians",
+          "category": "tribe",
+          "score": 10.25
+        },
+        {
+          "stem": "Vistula",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Masovia",
+          "category": "choronym",
+          "score": 5.5
+        }
+      ]
+    },
+    "c_dobrzynska": {
+      "county": "c_dobrzynska",
+      "empire": "e_west_slavia",
+      "duchy": "d_kuyavia",
+      "capital_barony": "b_dobrzyn",
+      "capital_v2_name": "Prendotaburch",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Prendotaburch",
+      "rationale": "Polish ziemia adjective of post-867 capital b_dobrzyn.",
+      "top_areal_candidates": [
+        {
+          "stem": "Drwęca",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Vistula",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Masovians",
+          "category": "tribe",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_donjikraji": {
+      "county": "c_donjikraji",
+      "empire": "e_illyria",
+      "duchy": "d_bosna",
+      "capital_barony": "b_jajce",
+      "capital_v2_name": "Pliwa",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Pliwa",
+      "rationale": "13th-c. Bosnian land name (Donji Kraji, 1244); inherit capital v2 (Pliwa).",
+      "top_areal_candidates": [
+        {
+          "stem": "Vrbas",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Autariatae",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Daesitiates",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_dorpat": {
+      "county": "c_dorpat",
+      "empire": "e_wendish_empire",
+      "duchy": "d_livonia",
+      "capital_barony": "b_tartu",
+      "capital_v2_name": "Eestlasedburch",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Eestlasedburch",
+      "rationale": "German exonym of capital b_tartu.",
+      "top_areal_candidates": [
+        {
+          "stem": "Estonians",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Emajõgi",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Peipus",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_duklja": {
+      "county": "c_duklja",
+      "empire": "e_byzantium",
+      "duchy": "d_duklja",
+      "capital_barony": "b_ribnicapodgorica",
+      "capital_v2_name": "Doclêe",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Duklja",
+      "rationale": "Classical Doclea / early medieval Slavic principality Duklja.",
+      "top_areal_candidates": [
+        {
+          "stem": "Docleatae",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Scutari",
+          "category": "hydronym",
+          "score": 5.5
+        },
+        {
+          "stem": "Labeatae",
+          "category": "tribe",
+          "score": 5.0
+        }
+      ]
+    },
+    "c_dyrrachion": {
+      "county": "c_dyrrachion",
+      "empire": "e_illyria",
+      "duchy": "d_dyrrachion",
+      "capital_barony": "b_dyracchion",
+      "capital_v2_name": "Dirrachi",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Dirrachi",
+      "rationale": "Spelling variant of pre-867 capital b_dyracchion (Dirrachi).",
+      "top_areal_candidates": [
+        {
+          "stem": "Myzeqe",
+          "category": "choronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Taulantii",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Seman",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_epeiros": {
+      "county": "c_epeiros",
+      "empire": "e_illyria",
+      "duchy": "d_epirus",
+      "capital_barony": "b_ioaninna",
+      "capital_v2_name": "Mitzikêli",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Epeiros",
+      "rationale": "Classical Roman & Byzantine province Epirus.",
+      "top_areal_candidates": [
+        {
+          "stem": "Molossians",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Souli",
+          "category": "choronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Cassopaei",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_euboea": {
+      "county": "c_euboea",
+      "empire": "e_macedonia",
+      "duchy": "d_athens",
+      "capital_barony": "b_chalkis",
+      "capital_v2_name": "Chalkis",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Euboea",
+      "rationale": "Classical & Byzantine island Euboea (Negroponte is post-1204).",
+      "top_areal_candidates": []
+    },
+    "c_foggia": {
+      "county": "c_foggia",
+      "empire": "e_illyria",
+      "duchy": "d_benevento",
+      "capital_barony": "b_lucera",
+      "capital_v2_name": "Lutschere",
+      "capital_is_historical_867": true,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Lutschere",
+      "rationale": "11th-c. Norman town Foggia; promote pre-867 Roman capital b_lucera (Lutschere).",
+      "top_areal_candidates": [
+        {
+          "stem": "Daunians",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Gargano",
+          "category": "oronym",
+          "score": 2.0
+        },
+        {
+          "stem": "Tremiti",
+          "category": "topographic_feature",
+          "score": 1.5
+        }
+      ]
+    },
+    "c_gacka": {
+      "county": "c_gacka",
+      "empire": "e_illyria",
+      "duchy": "d_croatia",
+      "capital_barony": "b_senj",
+      "capital_v2_name": "Senj",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Gacka",
+      "rationale": "Early medieval Croatian župa Gacka (attested 819 CE, Guduscani).",
+      "top_areal_candidates": [
+        {
+          "stem": "Histri",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Liburnians",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Gacka",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_galatia": {
+      "county": "c_galatia",
+      "empire": "e_byzantium",
+      "duchy": "d_bucellaria",
+      "capital_barony": "b_ankyra",
+      "capital_v2_name": "Ankira",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Galatia",
+      "rationale": "Classical Roman & Byzantine province Galatia.",
+      "top_areal_candidates": []
+    },
+    "c_galatia_salutaris": {
+      "county": "c_galatia_salutaris",
+      "empire": "e_anatolia",
+      "duchy": "d_anatolia",
+      "capital_barony": "b_polybotus",
+      "capital_v2_name": "Grôzveit",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Galatia Salutaris",
+      "rationale": "Late Roman & Byzantine province Galatia Salutaris (4th c.).",
+      "top_areal_candidates": []
+    },
+    "c_gnieznienska": {
+      "county": "c_gnieznienska",
+      "empire": "e_west_slavia",
+      "duchy": "d_wielkopolska",
+      "capital_barony": "b_gniezno",
+      "capital_v2_name": "Polanieburch",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Polanieburch",
+      "rationale": "Polish ziemia adjective of capital b_gniezno.",
+      "top_areal_candidates": [
+        {
+          "stem": "Polans",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Greater Poland",
+          "category": "choronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Warta",
+          "category": "hydronym",
+          "score": 5.5
+        }
+      ]
+    },
+    "c_gostyninska": {
+      "county": "c_gostyninska",
+      "empire": "e_west_slavia",
+      "duchy": "d_mazovia",
+      "capital_barony": "b_gostynin",
+      "capital_v2_name": "Landeswerc",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Landeswerc",
+      "rationale": "Polish ziemia adjective of post-867 capital b_gostynin.",
+      "top_areal_candidates": [
+        {
+          "stem": "Masovians",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Bzura",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Masovia",
+          "category": "choronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_guria": {
+      "county": "c_guria",
+      "empire": "e_anatolia",
+      "duchy": "d_abkhazia",
+      "capital_barony": "b_batumi",
+      "capital_v2_name": "Batumi",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Guria",
+      "rationale": "Pre-867 Georgian province Guria (attested c. 800 CE).",
+      "top_areal_candidates": []
+    },
+    "c_helenopontus": {
+      "county": "c_helenopontus",
+      "empire": "e_byzantium",
+      "duchy": "d_armeniac",
+      "capital_barony": "b_amaseia",
+      "capital_v2_name": "Amasêe",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Helenopontus",
+      "rationale": "Late Roman & Byzantine province Helenopontus (4th c.).",
+      "top_areal_candidates": []
+    },
+    "c_hereti": {
+      "county": "c_hereti",
+      "empire": "e_anatolia",
+      "duchy": "d_georgia",
+      "capital_barony": "b_zaqatala",
+      "capital_v2_name": "Kafkasveste",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Hereti",
+      "rationale": "Pre-867 Caucasian Albanian / Georgian kingdom of Hereti (8th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Legae",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Kakhetians",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Udi",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_honorias": {
+      "county": "c_honorias",
+      "empire": "e_byzantium",
+      "duchy": "d_bucellaria",
+      "capital_barony": "b_herakleia",
+      "capital_v2_name": "Heraklêe",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Honorias",
+      "rationale": "Late Roman & Byzantine province Honorias (4th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Mariandyni",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Filyos",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Köroğlu",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    },
+    "c_hunyad": {
+      "county": "c_hunyad",
+      "empire": "e_carpathia",
+      "duchy": "d_transylvania",
+      "capital_barony": "b_vajdahunyad",
+      "capital_v2_name": "Ruskahawaschör",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Ruskahawaschör",
+      "rationale": "Short stem of post-867 capital b_vajdahunyad.",
+      "top_areal_candidates": [
+        {
+          "stem": "Dacians",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Poiana Ruscă",
+          "category": "oronym",
+          "score": 5.75
+        },
+        {
+          "stem": "Mureș",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_hvosno": {
+      "county": "c_hvosno",
+      "empire": "e_byzantium",
+      "duchy": "d_rashka",
+      "capital_barony": "b_pristina",
+      "capital_v2_name": "Sitnitza",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Sitnitza",
+      "rationale": "11th-c. Byzantine/Serbian župa name (1018); inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Dardani",
+          "category": "tribe",
+          "score": 10.25
+        },
+        {
+          "stem": "Dardania",
+          "category": "choronym",
+          "score": 4.75
+        },
+        {
+          "stem": "White Drin",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_ionia": {
+      "county": "c_ionia",
+      "empire": "e_macedonia",
+      "duchy": "d_ephese",
+      "capital_barony": "b_smyrna",
+      "capital_v2_name": "Smirna",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Ionia",
+      "rationale": "Classical & Byzantine Anatolian coastal region Ionia.",
+      "top_areal_candidates": []
+    },
+    "c_isauria": {
+      "county": "c_isauria",
+      "empire": "e_anatolia",
+      "duchy": "d_anatolia",
+      "capital_barony": "b_isaura",
+      "capital_v2_name": "Isavra",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Isauria",
+      "rationale": "Classical Roman & Byzantine province Isauria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Luwians",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Göksu",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Taurus",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    },
+    "c_kakheti": {
+      "county": "c_kakheti",
+      "empire": "e_anatolia",
+      "duchy": "d_georgia",
+      "capital_barony": "b_telavi",
+      "capital_v2_name": "Telaviburch",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Kakheti",
+      "rationale": "Pre-867 Georgian principality of Kakheti (8th c.).",
+      "top_areal_candidates": []
+    },
+    "c_kaliska": {
+      "county": "c_kaliska",
+      "empire": "e_west_slavia",
+      "duchy": "d_wielkopolska",
+      "capital_barony": "b_kalisz",
+      "capital_v2_name": "Kalisch",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Kalisch",
+      "rationale": "Polish ziemia adjective of pre-867 capital b_kalisz (Kalisch).",
+      "top_areal_candidates": [
+        {
+          "stem": "Polans",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Prosna",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Greater Poland",
+          "category": "choronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_kartli": {
+      "county": "c_kartli",
+      "empire": "e_anatolia",
+      "duchy": "d_tao-klarjeti",
+      "capital_barony": "b_uplistsikhe",
+      "capital_v2_name": "Kallinikôsburch",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Kartli",
+      "rationale": "Classical/pre-867 Iberian/Georgian core kingdom Kartli.",
+      "top_areal_candidates": [
+        {
+          "stem": "Alans",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Georgians",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Great Liakhvi",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_klarjeti": {
+      "county": "c_klarjeti",
+      "empire": "e_anatolia",
+      "duchy": "d_tao-klarjeti",
+      "capital_barony": "b_arthanuji",
+      "capital_v2_name": "Artanujiburch",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Klarjeti",
+      "rationale": "Pre-867 Georgian Bagratid province Klarjeti (8th–9th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Meskhetians",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Mushki",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Paravani",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_korinthos": {
+      "county": "c_korinthos",
+      "empire": "e_macedonia",
+      "duchy": "d_achaia",
+      "capital_barony": "b_corinth",
+      "capital_v2_name": "Corint",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Corint",
+      "rationale": "Greek spelling of pre-867 capital b_corinth (Corint).",
+      "top_areal_candidates": [
+        {
+          "stem": "Dryopes",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Pelasgians",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Alfeios",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_krajna": {
+      "county": "c_krajna",
+      "empire": "e_west_slavia",
+      "duchy": "d_wielkopolska",
+      "capital_barony": "b_naklo",
+      "capital_v2_name": "Pomorjanieburch",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "frontier_march",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Krajna",
+      "rationale": "Early medieval Pomeranian-Polan borderland Krajna.",
+      "top_areal_candidates": [
+        {
+          "stem": "Krajna",
+          "category": "choronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Pomeranians",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Pałuki",
+          "category": "choronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_krakowska": {
+      "county": "c_krakowska",
+      "empire": "e_west_slavia",
+      "duchy": "d_lesser_poland",
+      "capital_barony": "b_krakow",
+      "capital_v2_name": "Wisljanewart",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Wisljanewart",
+      "rationale": "Polish ziemia adjective of capital b_krakow.",
+      "top_areal_candidates": [
+        {
+          "stem": "Vistulans",
+          "category": "tribe",
+          "score": 11.75
+        },
+        {
+          "stem": "Lesser Poland",
+          "category": "choronym",
+          "score": 10.75
+        },
+        {
+          "stem": "Nida",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_kujawy": {
+      "county": "c_kujawy",
+      "empire": "e_west_slavia",
+      "duchy": "d_kuyavia",
+      "capital_barony": "b_kruszwica",
+      "capital_v2_name": "Prendotaburch",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Kujawy",
+      "rationale": "Early medieval West Slavic region Kuyavia (Goplans).",
+      "top_areal_candidates": [
+        {
+          "stem": "Goplans",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Cuiavia",
+          "category": "choronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Vistula",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_laconia": {
+      "county": "c_laconia",
+      "empire": "e_macedonia",
+      "duchy": "d_achaia",
+      "capital_barony": "b_mistra",
+      "capital_v2_name": "Taüget",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Laconia",
+      "rationale": "Classical & Byzantine Peloponnesian region Laconia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Melingoi",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Evrotas",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Taygetus",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_leczycka": {
+      "county": "c_leczycka",
+      "empire": "e_west_slavia",
+      "duchy": "d_kuyavia",
+      "capital_barony": "b_leczyca",
+      "capital_v2_name": "Polanieburch",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Polanieburch",
+      "rationale": "Polish ziemia adjective of post-867 capital b_leczyca.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bzura",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Polans",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Warta",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_lesbos": {
+      "county": "c_lesbos",
+      "empire": "e_macedonia",
+      "duchy": "d_aegean_islands",
+      "capital_barony": "b_mytilene",
+      "capital_v2_name": "Mitilene",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Lesbos",
+      "rationale": "Classical & Byzantine Aegean island Lesbos.",
+      "top_areal_candidates": []
+    },
+    "c_lika": {
+      "county": "c_lika",
+      "empire": "e_illyria",
+      "duchy": "d_croatia",
+      "capital_barony": "b_kaseg",
+      "capital_v2_name": "Lika",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Lika",
+      "rationale": "Early medieval Croatian župa Lika (DAI; capital also resolved Lika).",
+      "top_areal_candidates": [
+        {
+          "stem": "Iapodes",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Catari",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Dalmatae",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_lipto": {
+      "county": "c_lipto",
+      "empire": "e_west_slavia",
+      "duchy": "d_nyitra",
+      "capital_barony": "b_liptoujvar",
+      "capital_v2_name": "Tatry",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Tatry",
+      "rationale": "Hungarian county stem matching capital b_liptoujvar.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tatra",
+          "category": "oronym",
+          "score": 4.25
+        },
+        {
+          "stem": "Slovaks",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "White Croats",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_livs": {
+      "county": "c_livs",
+      "empire": "e_wendish_empire",
+      "duchy": "d_livonia",
+      "capital_barony": "b_parnu",
+      "capital_v2_name": "Parnuburch",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Livland",
+      "rationale": "Pre-867 Finnic tribe Livonians / Livs.",
+      "top_areal_candidates": [
+        {
+          "stem": "Estonians",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Livonians",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Sakala",
+          "category": "choronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_lomzynska": {
+      "county": "c_lomzynska",
+      "empire": "e_west_slavia",
+      "duchy": "d_mazovia",
+      "capital_barony": "b_lomza",
+      "capital_v2_name": "Sêgeburch",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Sêgeburch",
+      "rationale": "Polish ziemia adjective of post-867 capital b_lomza.",
+      "top_areal_candidates": [
+        {
+          "stem": "Narew",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Masovians",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Biebrza",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_lower_galatia": {
+      "county": "c_lower_galatia",
+      "empire": "e_anatolia",
+      "duchy": "d_cappadocia",
+      "capital_barony": "b_parnassos",
+      "capital_v2_name": "Parnass",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Lower Galatia",
+      "rationale": "Classical/Byzantine eastern Galatian district.",
+      "top_areal_candidates": []
+    },
+    "c_lubelska": {
+      "county": "c_lubelska",
+      "empire": "e_west_slavia",
+      "duchy": "d_lesser_poland",
+      "capital_barony": "b_lublin",
+      "capital_v2_name": "Âgostonsburch",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Âgostonsburch",
+      "rationale": "Polish ziemia adjective of post-867 capital b_lublin.",
+      "top_areal_candidates": [
+        {
+          "stem": "Lendians",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Wieprz",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Lesser Poland",
+          "category": "choronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_lubusz": {
+      "county": "c_lubusz",
+      "empire": "e_west_slavia",
+      "duchy": "d_wielkopolska",
+      "capital_barony": "b_lebus",
+      "capital_v2_name": "Landeswart",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Landeswart",
+      "rationale": "Polish spelling variant of capital b_lebus.",
+      "top_areal_candidates": [
+        {
+          "stem": "Polabian Slavs",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Lubusz Land",
+          "category": "choronym",
+          "score": 7.0
+        },
+        {
+          "stem": "Oder",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_lycandus": {
+      "county": "c_lycandus",
+      "empire": "e_anatolia",
+      "duchy": "d_cilicia",
+      "capital_barony": "b_lykandos",
+      "capital_v2_name": "Antîtaver",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Antîtaver",
+      "rationale": "Latin spelling variant of post-867 capital b_lykandos (908 CE theme).",
+      "top_areal_candidates": [
+        {
+          "stem": "Hittites",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Ceyhan",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Anti-Taurus",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_lycaonia": {
+      "county": "c_lycaonia",
+      "empire": "e_anatolia",
+      "duchy": "d_anatolia",
+      "capital_barony": "b_ikonion",
+      "capital_v2_name": "Ikoni",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Lycaonia",
+      "rationale": "Classical Roman & Byzantine province Lycaonia.",
+      "top_areal_candidates": []
+    },
+    "c_lycia": {
+      "county": "c_lycia",
+      "empire": "e_anatolia",
+      "duchy": "d_cibyrrhaeot",
+      "capital_barony": "b_cremna",
+      "capital_v2_name": "Steinstat",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Lycia",
+      "rationale": "Classical Roman & Byzantine province Lycia.",
+      "top_areal_candidates": []
+    },
+    "c_lydia": {
+      "county": "c_lydia",
+      "empire": "e_byzantium",
+      "duchy": "d_thracesia",
+      "capital_barony": "b_philadelphia",
+      "capital_v2_name": "Filadelfia",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Lydia",
+      "rationale": "Classical Roman & Byzantine province Lydia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Lydians",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Bakırçay",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Gediz",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_malbork": {
+      "county": "c_malbork",
+      "empire": "e_wendish_empire",
+      "duchy": "d_prussia",
+      "capital_barony": "b_elblag",
+      "capital_v2_name": "Trusopilis",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Trusopilis",
+      "rationale": "1274 Teutonic Marienburg/Malbork; inherit capital v2 (Trusopilis).",
+      "top_areal_candidates": [
+        {
+          "stem": "Pomesanians",
+          "category": "tribe",
+          "score": 6.5
+        },
+        {
+          "stem": "Vistula",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Druzno",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_messenia": {
+      "county": "c_messenia",
+      "empire": "e_macedonia",
+      "duchy": "d_achaia",
+      "capital_barony": "b_karytaina",
+      "capital_v2_name": "Brente",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Messenia",
+      "rationale": "Classical & Byzantine Peloponnesian region Messenia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Ionians",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Caucones",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Leleges",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_mysia": {
+      "county": "c_mysia",
+      "empire": "e_byzantium",
+      "duchy": "d_opsikion",
+      "capital_barony": "b_miletopolis",
+      "capital_v2_name": "Miletopel",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Mysia",
+      "rationale": "Classical Roman & Byzantine province Mysia.",
+      "top_areal_candidates": []
+    },
+    "c_naissus": {
+      "county": "c_naissus",
+      "empire": "e_byzantium",
+      "duchy": "d_bulgaria",
+      "capital_barony": "b_naissos",
+      "capital_v2_name": "Naissos",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Naissos",
+      "rationale": "Latin spelling variant of pre-867 capital b_naissos.",
+      "top_areal_candidates": [
+        {
+          "stem": "Triballi",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Nišava",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Timočani",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_natangia": {
+      "county": "c_natangia",
+      "empire": "e_wendish_empire",
+      "duchy": "d_prussia",
+      "capital_barony": "b_laukitten",
+      "capital_v2_name": "Straschburch",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Natangia",
+      "rationale": "Pre-867 Old Prussian tribal land Natangia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Natangians",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Pregolya",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Vistula",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_neamnt": {
+      "county": "c_neamnt",
+      "empire": "e_carpathia",
+      "duchy": "d_bukovina",
+      "capital_barony": "b_piatra_neamnt",
+      "capital_v2_name": "Petrodavaburch",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Petrodavaburch",
+      "rationale": "Short stem of post-867 capital b_piatra_neamnt.",
+      "top_areal_candidates": [
+        {
+          "stem": "Carpi",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Moldova",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Costoboci",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_nicopolis": {
+      "county": "c_nicopolis",
+      "empire": "e_illyria",
+      "duchy": "d_epirus",
+      "capital_barony": "b_arta",
+      "capital_v2_name": "Ambrakia",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Nicopolis",
+      "rationale": "Roman city & Byzantine theme of Nikopolis (founded 29 BCE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Amfilochia",
+          "category": "choronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Bylliones",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Ezeritai",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_odishi": {
+      "county": "c_odishi",
+      "empire": "e_anatolia",
+      "duchy": "d_abkhazia",
+      "capital_barony": "b_kutaisi",
+      "capital_v2_name": "Kutaisi",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Odishi",
+      "rationale": "Pre-867 Western Georgian / Mingrelian province Odishi.",
+      "top_areal_candidates": [
+        {
+          "stem": "Colchis",
+          "category": "choronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Heniochi",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Mingrelians",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_onega_BJA": {
+      "county": "c_onega_BJA",
+      "empire": "e_russia",
+      "duchy": "d_biarmia",
+      "capital_barony": "b_onega",
+      "capital_v2_name": "Burchartsburch",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Burchartsburch",
+      "rationale": "Regional-suffix alias of capital b_onega.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bjarmians",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "White Sea",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Kozhozero",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_orava": {
+      "county": "c_orava",
+      "empire": "e_west_slavia",
+      "duchy": "d_nyitra",
+      "capital_barony": "b_arva",
+      "capital_v2_name": "Orawa",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Orawa",
+      "rationale": "Slovak spelling variant of capital b_arva (resolved Orawa).",
+      "top_areal_candidates": [
+        {
+          "stem": "Slovaks",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Tatra",
+          "category": "oronym",
+          "score": 4.25
+        },
+        {
+          "stem": "Váh",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_osel": {
+      "county": "c_osel",
+      "empire": "e_wendish_empire",
+      "duchy": "d_esthonia",
+      "capital_barony": "b_kuressare",
+      "capital_v2_name": "Turnu Ôsiljân",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Osel",
+      "rationale": "Pre-867 Baltic island Saaremaa / Ösel (Eysysla).",
+      "top_areal_candidates": [
+        {
+          "stem": "Oeselians",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Saaremaa",
+          "category": "choronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Gulf of Riga",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_pacatiana": {
+      "county": "c_pacatiana",
+      "empire": "e_anatolia",
+      "duchy": "d_anatolia",
+      "capital_barony": "b_aezani",
+      "capital_v2_name": "Êzani",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Pacatiana",
+      "rationale": "Late Roman & Byzantine province Phrygia Pacatiana (4th c.).",
+      "top_areal_candidates": []
+    },
+    "c_pagania": {
+      "county": "c_pagania",
+      "empire": "e_illyria",
+      "duchy": "d_usora",
+      "capital_barony": "b_mokro",
+      "capital_v2_name": "Mokro",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Pagania",
+      "rationale": "Early medieval Narentine principality Pagania (DAI).",
+      "top_areal_candidates": []
+    },
+    "c_pamphylia": {
+      "county": "c_pamphylia",
+      "empire": "e_anatolia",
+      "duchy": "d_cibyrrhaeot",
+      "capital_barony": "b_adrassos",
+      "capital_v2_name": "Adrass",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Pamphylia",
+      "rationale": "Classical Roman & Byzantine province Pamphylia.",
+      "top_areal_candidates": []
+    },
+    "c_phrygia": {
+      "county": "c_phrygia",
+      "empire": "e_byzantium",
+      "duchy": "d_opsikion",
+      "capital_barony": "b_gordium",
+      "capital_v2_name": "Gordium",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Phrygia",
+      "rationale": "Classical Roman & Byzantine province Phrygia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Phrygians",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Sakarya",
+          "category": "hydronym",
+          "score": 2.5
+        },
+        {
+          "stem": "Sündiken",
+          "category": "oronym",
+          "score": 2.0
+        }
+      ]
+    },
+    "c_pirin": {
+      "county": "c_pirin",
+      "empire": "e_byzantium",
+      "duchy": "d_bulgaria",
+      "capital_barony": "b_melnikpirin",
+      "capital_v2_name": "Belasitza",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Pirin",
+      "rationale": "Pre-867 Slavic oronym Pirin (Perun mountain massif).",
+      "top_areal_candidates": [
+        {
+          "stem": "Agrianes",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Struma",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Belasica",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_pisidia": {
+      "county": "c_pisidia",
+      "empire": "e_anatolia",
+      "duchy": "d_anatolia",
+      "capital_barony": "b_sozopolis",
+      "capital_v2_name": "Sozopel",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Pisidia",
+      "rationale": "Classical Roman & Byzantine province Pisidia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Paroreios Phrygia",
+          "category": "choronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Solymoi",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Burdur",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_plocka": {
+      "county": "c_plocka",
+      "empire": "e_west_slavia",
+      "duchy": "d_mazovia",
+      "capital_barony": "b_plock",
+      "capital_v2_name": "Mazowischanewart",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Mazowischanewart",
+      "rationale": "Polish ziemia adjective of post-867 capital b_plock.",
+      "top_areal_candidates": [
+        {
+          "stem": "Masovians",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Masovia",
+          "category": "choronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Vistula",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_podrinje": {
+      "county": "c_podrinje",
+      "empire": "e_byzantium",
+      "duchy": "d_rashka",
+      "capital_barony": "b_hotca",
+      "capital_v2_name": "Drina",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Podrinje",
+      "rationale": "Early medieval Slavic Drina river-basin region Podrinje.",
+      "top_areal_candidates": [
+        {
+          "stem": "Autariatae",
+          "category": "tribe",
+          "score": 11.75
+        },
+        {
+          "stem": "Drina",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Tara",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_polesine": {
+      "county": "c_polesine",
+      "empire": "e_illyria",
+      "duchy": "d_verona",
+      "capital_barony": "b_rovigo",
+      "capital_v2_name": "Rovich",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Polesine",
+      "rationale": "Early medieval Po-Adige delta district Polesine.",
+      "top_areal_candidates": []
+    },
+    "c_pomoravlje": {
+      "county": "c_pomoravlje",
+      "empire": "e_byzantium",
+      "duchy": "d_bulgaria",
+      "capital_barony": "b_vranje",
+      "capital_v2_name": "Petschinja",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Pomoravlje",
+      "rationale": "Early medieval Slavic Morava river-basin region Pomoravlje.",
+      "top_areal_candidates": [
+        {
+          "stem": "Dardani",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "South Morava",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Braničevci",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_pomorje": {
+      "county": "c_pomorje",
+      "empire": "e_byzantium",
+      "duchy": "d_duklja",
+      "capital_barony": "b_antivari",
+      "capital_v2_name": "Symmachôscastel",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Pomorje",
+      "rationale": "Early medieval Adriatic coastland Pomorje (Maritima).",
+      "top_areal_candidates": [
+        {
+          "stem": "Ardiaei",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Adriatic Sea",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Rumija",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_poznanska": {
+      "county": "c_poznanska",
+      "empire": "e_west_slavia",
+      "duchy": "d_wielkopolska",
+      "capital_barony": "b_poznan",
+      "capital_v2_name": "Îsenwart",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Îsenwart",
+      "rationale": "Polish ziemia adjective of capital b_poznan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Polans",
+          "category": "tribe",
+          "score": 10.25
+        },
+        {
+          "stem": "Greater Poland",
+          "category": "choronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Warta",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_radomska": {
+      "county": "c_radomska",
+      "empire": "e_west_slavia",
+      "duchy": "d_lesser_poland",
+      "capital_barony": "b_radom",
+      "capital_v2_name": "Wisljaneburch",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Wisljaneburch",
+      "rationale": "Polish ziemia adjective of post-867 capital b_radom.",
+      "top_areal_candidates": [
+        {
+          "stem": "Vistulans",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Pilica",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Kamienna",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_rama": {
+      "county": "c_rama",
+      "empire": "e_illyria",
+      "duchy": "d_bosna",
+      "capital_barony": "b_visoki",
+      "capital_v2_name": "Fojnitza",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Rama",
+      "rationale": "Early medieval Bosnian river-basin župa Rama.",
+      "top_areal_candidates": [
+        {
+          "stem": "Sclaveni",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Ardiaei",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Croats",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_rashka": {
+      "county": "c_rashka",
+      "empire": "e_byzantium",
+      "duchy": "d_rashka",
+      "capital_barony": "b_novotrgoviste",
+      "capital_v2_name": "Arsaveste",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Raska",
+      "rationale": "Early medieval Serbian core župa Raška (Arsa / Ras).",
+      "top_areal_candidates": [
+        {
+          "stem": "Ibar",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Autariatae",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Dardani",
+          "category": "tribe",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_rhodopes": {
+      "county": "c_rhodopes",
+      "empire": "e_byzantium",
+      "duchy": "d_philippopolis",
+      "capital_barony": "b_nevropkop",
+      "capital_v2_name": "Nicopel at Nestum",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Rhodope",
+      "rationale": "Classical Roman province & mountain range Rhodope.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bessi",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Mesta",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Vacha",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_sandomierska": {
+      "county": "c_sandomierska",
+      "empire": "e_west_slavia",
+      "duchy": "d_lesser_poland",
+      "capital_barony": "b_sandomierz",
+      "capital_v2_name": "Sâdokstein",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Sâdokstein",
+      "rationale": "Polish ziemia adjective of post-867 capital b_sandomierz.",
+      "top_areal_candidates": [
+        {
+          "stem": "Vistulans",
+          "category": "tribe",
+          "score": 8.0
+        },
+        {
+          "stem": "Vistula",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Łysogóry",
+          "category": "oronym",
+          "score": 5.0
+        }
+      ]
+    },
+    "c_scalovia": {
+      "county": "c_scalovia",
+      "empire": "e_wendish_empire",
+      "duchy": "d_samogitia",
+      "capital_barony": "b_ragnit",
+      "capital_v2_name": "Ragnitburch",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Scalovia",
+      "rationale": "Pre-867 Baltic tribal land Scalovia (Skalvians).",
+      "top_areal_candidates": [
+        {
+          "stem": "Skalvians",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Neman",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Scalovia",
+          "category": "choronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_seleucia": {
+      "county": "c_seleucia",
+      "empire": "e_anatolia",
+      "duchy": "d_cilicia",
+      "capital_barony": "b_seleukia",
+      "capital_v2_name": "Selefkia",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Selefkia",
+      "rationale": "Latin spelling variant of pre-867 capital b_seleukia (Selefkia).",
+      "top_areal_candidates": []
+    },
+    "c_sieradzka": {
+      "county": "c_sieradzka",
+      "empire": "e_west_slavia",
+      "duchy": "d_kuyavia",
+      "capital_barony": "b_sieradz",
+      "capital_v2_name": "Polanieburch",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Polanieburch",
+      "rationale": "Polish ziemia adjective of post-867 capital b_sieradz.",
+      "top_areal_candidates": [
+        {
+          "stem": "Warta",
+          "category": "hydronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Polans",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Pilica",
+          "category": "hydronym",
+          "score": 5.5
+        }
+      ]
+    },
+    "c_stezycka": {
+      "county": "c_stezycka",
+      "empire": "e_west_slavia",
+      "duchy": "d_lesser_poland",
+      "capital_barony": "b_stezyca",
+      "capital_v2_name": "Lendjaneburch",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Lendjaneburch",
+      "rationale": "Polish ziemia adjective of post-867 capital b_stezyca.",
+      "top_areal_candidates": [
+        {
+          "stem": "Lendians",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Wieprz",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Vistula",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_sumadija": {
+      "county": "c_sumadija",
+      "empire": "e_byzantium",
+      "duchy": "d_rashka",
+      "capital_barony": "b_krusevac",
+      "capital_v2_name": "Tribali",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Tribali",
+      "rationale": "Early modern 18th-c. regional name (Šumadija); inherit capital v2 (Tribali).",
+      "top_areal_candidates": [
+        {
+          "stem": "Dardani",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Rasina",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Triballi",
+          "category": "tribe",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_svaneti": {
+      "county": "c_svaneti",
+      "empire": "e_anatolia",
+      "duchy": "d_abkhazia",
+      "capital_barony": "b_kasriskari",
+      "capital_v2_name": "Kasriskari",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Svaneti",
+      "rationale": "Classical Suania / pre-867 highland Georgian province Svaneti.",
+      "top_areal_candidates": [
+        {
+          "stem": "Abkhazians",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Apsilae",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Kodori",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_szekelyfold": {
+      "county": "c_szekelyfold",
+      "empire": "e_carpathia",
+      "duchy": "d_transylvania",
+      "capital_barony": "b_szekelyudvarhely",
+      "capital_v2_name": "Agatürsökkö",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Agatürsökkö",
+      "rationale": "12th/13th-c. Székely settlement term; inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Harghita",
+          "category": "oronym",
+          "score": 4.25
+        },
+        {
+          "stem": "Agathyrsi",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Târnava Mare",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_talava": {
+      "county": "c_talava",
+      "empire": "e_wendish_empire",
+      "duchy": "d_latgalians",
+      "capital_barony": "b_valmiera",
+      "capital_v2_name": "Latgaliaiburch",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Talava",
+      "rationale": "Pre-867 Latgalian tribal land Tālava.",
+      "top_areal_candidates": [
+        {
+          "stem": "Latgalians",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Tālava",
+          "category": "choronym",
+          "score": 5.5
+        },
+        {
+          "stem": "Gauja",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_tao": {
+      "county": "c_tao",
+      "empire": "e_anatolia",
+      "duchy": "d_tao-klarjeti",
+      "capital_barony": "b_tortomi",
+      "capital_v2_name": "Kajkartorn",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Tao",
+      "rationale": "Classical Taochi / pre-867 Georgian-Armenian province Tao/Tayk.",
+      "top_areal_candidates": [
+        {
+          "stem": "Taochi",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Chalybes",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Çoruh",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_tarnowska": {
+      "county": "c_tarnowska",
+      "empire": "e_west_slavia",
+      "duchy": "d_lesser_poland",
+      "capital_barony": "b_tarnow",
+      "capital_v2_name": "Wisljaneburch",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Wisljaneburch",
+      "rationale": "Polish ziemia adjective of post-867 capital b_tarnow.",
+      "top_areal_candidates": [
+        {
+          "stem": "Vistulans",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Wisłoka",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Dunajec",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_thessalia": {
+      "county": "c_thessalia",
+      "empire": "e_byzantium",
+      "duchy": "d_thessaly",
+      "capital_barony": "b_larissa",
+      "capital_v2_name": "Larissa",
+      "capital_is_historical_867": true,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Thessalia",
+      "rationale": "Classical & Byzantine province Thessalia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Perrhaebi",
+          "category": "tribe",
+          "score": 6.5
+        },
+        {
+          "stem": "Olympus",
+          "category": "oronym",
+          "score": 5.0
+        },
+        {
+          "stem": "Haliacmon",
+          "category": "hydronym",
+          "score": 2.5
+        }
+      ]
+    },
+    "c_thessaliotis": {
+      "county": "c_thessaliotis",
+      "empire": "e_byzantium",
+      "duchy": "d_thessaly",
+      "capital_barony": "b_trikala",
+      "capital_v2_name": "Trikka",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Thessaliotis",
+      "rationale": "Classical Thessalian tetrad Thessaliotis.",
+      "top_areal_candidates": [
+        {
+          "stem": "Dolopes",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Pineios",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Thessalian",
+          "category": "choronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_thessalonika": {
+      "county": "c_thessalonika",
+      "empire": "e_byzantium",
+      "duchy": "d_thessalonika",
+      "capital_barony": "b_thessaloniki",
+      "capital_v2_name": "Sâlonîch",
+      "capital_is_historical_867": true,
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Sâlonîch",
+      "rationale": "Spelling variant of pre-867 capital b_thessaloniki (Sâlonîch).",
+      "top_areal_candidates": [
+        {
+          "stem": "Drougoubitai",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Volvi",
+          "category": "hydronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Bisaltae",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_travunia": {
+      "county": "c_travunia",
+      "empire": "e_byzantium",
+      "duchy": "d_duklja",
+      "capital_barony": "b_trebinje",
+      "capital_v2_name": "Orjen",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Travunia",
+      "rationale": "Early medieval Slavic principality Travunia (DAI).",
+      "top_areal_candidates": [
+        {
+          "stem": "Daorsi",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Trebišnjica",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Orjen",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    },
+    "c_ustyug": {
+      "county": "c_ustyug",
+      "empire": "e_russia",
+      "duchy": "d_ustyug",
+      "capital_barony": "b_veliky_ustyug",
+      "capital_v2_name": "Komiburch",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Komiburch",
+      "rationale": "Short stem of post-867 capital b_veliky_ustyug.",
+      "top_areal_candidates": [
+        {
+          "stem": "Komi",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Sukhona",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Yug",
+          "category": "hydronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_valdai": {
+      "county": "c_valdai",
+      "empire": "e_russia",
+      "duchy": "d_luki",
+      "capital_barony": "b_torzhok",
+      "capital_v2_name": "Landesburch",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Valdai",
+      "rationale": "Pre-867 Finnic/East Slavic upland & lake region Valdai.",
+      "top_areal_candidates": [
+        {
+          "stem": "Krivichs",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Tvertsa",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Valdai",
+          "category": "oronym",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_vanemane": {
+      "county": "c_vanemane",
+      "empire": "e_wendish_empire",
+      "duchy": "d_courland",
+      "capital_barony": "b_piltene",
+      "capital_v2_name": "Wilitôiwsburch",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Vanemane",
+      "rationale": "Pre-867 Curonian tribal land Vanema.",
+      "top_areal_candidates": [
+        {
+          "stem": "Curonians",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Courland",
+          "category": "choronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Livonians",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_veneto": {
+      "county": "c_veneto",
+      "empire": "e_illyria",
+      "duchy": "d_venice",
+      "capital_barony": "b_mestre",
+      "capital_v2_name": "Bî-Nûn",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Venetia",
+      "rationale": "Classical Roman & Byzantine province Venetia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Adriatic Veneti",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Brenta",
+          "category": "hydronym",
+          "score": 3.25
+        },
+        {
+          "stem": "Venetian",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_vidzeme": {
+      "county": "c_vidzeme",
+      "empire": "e_wendish_empire",
+      "duchy": "d_livonia",
+      "capital_barony": "b_riga",
+      "capital_v2_name": "Lîvlasedborch",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Vidzeme",
+      "rationale": "Traditional Latvian/Livonian central land Vidzeme.",
+      "top_areal_candidates": [
+        {
+          "stem": "Livonians",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Metsepole",
+          "category": "choronym",
+          "score": 5.5
+        },
+        {
+          "stem": "Daugava",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_vodi": {
+      "county": "c_vodi",
+      "empire": "e_russia",
+      "duchy": "d_novgorod",
+      "capital_barony": "b_nyen",
+      "capital_v2_name": "Kremenwerc",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Vod",
+      "rationale": "Pre-867 Finnic tribe Vod / Votians (Vodskaya pyatina).",
+      "top_areal_candidates": [
+        {
+          "stem": "Votians",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Neva",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Luga",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_vodica": {
+      "county": "c_vodica",
+      "empire": "e_illyria",
+      "duchy": "d_lower_bosna",
+      "capital_barony": "b_vodicevo",
+      "capital_v2_name": "Kozara",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Kozara",
+      "rationale": "Stem variant of post-867 capital b_vodicevo.",
+      "top_areal_candidates": [
+        {
+          "stem": "Banovina",
+          "category": "choronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Colapiani",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Sana",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_vrbas": {
+      "county": "c_vrbas",
+      "empire": "e_illyria",
+      "duchy": "d_lower_bosna",
+      "capital_barony": "b_banjaluka",
+      "capital_v2_name": "Tschemernitza",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Vrbas",
+      "rationale": "Classical Urpanus / Slavic Vrbas river basin.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bosanska Krajina",
+          "category": "choronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Daesitiates",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Breuci",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_vukovar": {
+      "county": "c_vukovar",
+      "empire": "e_illyria",
+      "duchy": "d_slavonia",
+      "capital_barony": "b_vakovo",
+      "capital_v2_name": "Flôzburch",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Flôzburch",
+      "rationale": "Variant of post-867 capital b_vakovo.",
+      "top_areal_candidates": [
+        {
+          "stem": "Andizetes",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Syrmia",
+          "category": "choronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Scordisci",
+          "category": "tribe",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_wiek": {
+      "county": "c_wiek",
+      "empire": "e_wendish_empire",
+      "duchy": "d_esthonia",
+      "capital_barony": "b_hapsal",
+      "capital_v2_name": "Turnu Garde",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Wiek",
+      "rationale": "Pre-867 Estonian coastal county Läänemaa / Wiek.",
+      "top_areal_candidates": [
+        {
+          "stem": "Estonians",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Matsalu",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Väinameri",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_wielunska": {
+      "county": "c_wielunska",
+      "empire": "e_west_slavia",
+      "duchy": "d_kuyavia",
+      "capital_barony": "b_wielun",
+      "capital_v2_name": "Prosnaburch",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Prosnaburch",
+      "rationale": "Polish ziemia adjective of post-867 capital b_wielun.",
+      "top_areal_candidates": [
+        {
+          "stem": "Polans",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Prosna",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Warta",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_wschowska": {
+      "county": "c_wschowska",
+      "empire": "e_west_slavia",
+      "duchy": "d_wielkopolska",
+      "capital_barony": "b_wschowa",
+      "capital_v2_name": "Poljanewart",
+      "capital_is_historical_867": false,
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "county_basis": "capital_seat",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Poljanewart",
+      "rationale": "Polish ziemia adjective of post-867 capital b_wschowa.",
+      "top_areal_candidates": [
+        {
+          "stem": "Polans",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Greater Poland",
+          "category": "choronym",
+          "score": 5.5
+        },
+        {
+          "stem": "Barycz",
+          "category": "hydronym",
+          "score": 3.25
+        }
+      ]
+    },
+    "c_yatvyagi": {
+      "county": "c_yatvyagi",
+      "empire": "e_wendish_empire",
+      "duchy": "d_lithuanians",
+      "capital_barony": "b_panemune",
+      "capital_v2_name": "Jotwingiaiburch",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Yatvyagi",
+      "rationale": "Pre-867 West Baltic tribe Yotvingians / Sudovians.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yotvingians",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Šešupė",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Neman",
+          "category": "hydronym",
+          "score": 4.0
+        }
+      ]
+    },
+    "c_zachlumia": {
+      "county": "c_zachlumia",
+      "empire": "e_illyria",
+      "duchy": "d_usora",
+      "capital_barony": "b_blagaj",
+      "capital_v2_name": "Weleschburch",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Zachlumia",
+      "rationale": "Early medieval Slavic principality Zahumlje / Zachlumia (DAI).",
+      "top_areal_candidates": [
+        {
+          "stem": "Zachlumians",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Herzegovina",
+          "category": "choronym",
+          "score": 4.0
+        },
+        {
+          "stem": "Goths",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_zagorje": {
+      "county": "c_zagorje",
+      "empire": "e_illyria",
+      "duchy": "d_slavonia",
+      "capital_barony": "b_krapina",
+      "capital_v2_name": "Krapina",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "pagus_district",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Zagorje",
+      "rationale": "Early medieval Croatian highland region Zagorje.",
+      "top_areal_candidates": [
+        {
+          "stem": "Taurisci",
+          "category": "tribe",
+          "score": 5.75
+        },
+        {
+          "stem": "Croats",
+          "category": "tribe",
+          "score": 5.0
+        },
+        {
+          "stem": "Hrvatsko Zagorje",
+          "category": "choronym",
+          "score": 4.75
+        }
+      ]
+    },
+    "c_zakroczymska": {
+      "county": "c_zakroczymska",
+      "empire": "e_west_slavia",
+      "duchy": "d_mazovia",
+      "capital_barony": "b_rozan",
+      "capital_v2_name": "Hilarymunster",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Hilarymunster",
+      "rationale": "11th-c. Polish ziemia (1065); inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Masovians",
+          "category": "tribe",
+          "score": 8.75
+        },
+        {
+          "stem": "Narew",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Masovia",
+          "category": "choronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "c_zavrsje": {
+      "county": "c_zavrsje",
+      "empire": "e_illyria",
+      "duchy": "d_usora",
+      "capital_barony": "b_hlivno",
+      "capital_v2_name": "Pelve",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Anchor",
+      "canonical_pre867_stem": "Duwno",
+      "rationale": "Late medieval Bosnian region (14th c.); promote pre-867 sub-barony b_duvno.",
+      "top_areal_candidates": [
+        {
+          "stem": "Celts",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Dalmatae",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Slavs",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_zelengora": {
+      "county": "c_zelengora",
+      "empire": "e_illyria",
+      "duchy": "d_usora",
+      "capital_barony": "b_gacko",
+      "capital_v2_name": "Zelengora",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "island_or_physiographic",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Zelengora",
+      "rationale": "Slavic mountain massif Zelengora (capital b_gacko also resolved Zelengora).",
+      "top_areal_candidates": [
+        {
+          "stem": "Autariatae",
+          "category": "tribe",
+          "score": 4.25
+        },
+        {
+          "stem": "Ardiaei",
+          "category": "tribe",
+          "score": 3.5
+        },
+        {
+          "stem": "Daesitiates",
+          "category": "tribe",
+          "score": 3.5
+        }
+      ]
+    },
+    "c_zemigalians": {
+      "county": "c_zemigalians",
+      "empire": "e_wendish_empire",
+      "duchy": "d_courland",
+      "capital_barony": "b_uxkull",
+      "capital_v2_name": "Lîvlasedburch",
+      "capital_is_historical_867": false,
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "county_basis": "ethnonym_land",
+      "recommended_track": "Track_C_Choronym",
+      "canonical_pre867_stem": "Semigallia",
+      "rationale": "Pre-867 Baltic tribal land Semigallia (Zemgale).",
+      "top_areal_candidates": [
+        {
+          "stem": "Semigallians",
+          "category": "tribe",
+          "score": 8.0
+        },
+        {
+          "stem": "Lielupe",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Livonians",
+          "category": "tribe",
+          "score": 4.25
+        }
+      ]
+    },
+    "c_zlatibor": {
+      "county": "c_zlatibor",
+      "empire": "e_byzantium",
+      "duchy": "d_rashka",
+      "capital_barony": "b_sjenica",
+      "capital_v2_name": "Peschter",
+      "capital_is_historical_867": false,
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "county_basis": "anachronistic_post867",
+      "recommended_track": "Track_C_Cap",
+      "canonical_pre867_stem": "Peschter",
+      "rationale": "Early modern 18th-c. oronym (Zlatibor); inherit regenerated capital v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Autariatae",
+          "category": "tribe",
+          "score": 7.25
+        },
+        {
+          "stem": "Uvac",
+          "category": "hydronym",
+          "score": 4.75
+        },
+        {
+          "stem": "Pešter",
+          "category": "oronym",
+          "score": 2.75
+        }
+      ]
+    }
+  }
+}
