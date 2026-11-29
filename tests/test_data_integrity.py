@@ -3316,3 +3316,82 @@ class TestTribalEthnonymHygiene:
         assert baronies["b_brandenburg"]["name"] == "Hevellenburch"
         assert baronies["b_bezichi"]["name"] == "Kriwitz"
         assert baronies["b_chernigov"]["name"] == "Sewerenburch"
+
+
+class TestLatinizedGreekAndAeumAdaptation:
+    """Verify Latin -aeum -> -êe rule ordering and Latinized-Greek delegation (Panticapaeum & siblings)."""
+
+    def test_latin_and_byzantine_greek_token_adapters(self):
+        import sys
+        sys.path.insert(0, str(REPO_DIR / "scripts"))
+        from historical_phonology import (
+            adapt_byzantine_greek_token,
+            adapt_latin_word,
+            adapt_latinized_classical_phrase,
+        )
+
+        # Latin -aeum / -eum rule ordering (ae -> ê must still match [eê]um -> -êe)
+        assert adapt_latin_word("Panticapaeum") == "Panticapêe"
+        assert adapt_latin_word("Panticapaeum", greek_velar_k=True) == "Pantikapêe"
+        assert adapt_latin_word("Midaeum") == "Midêe"
+        assert adapt_latin_word("Cotyaeum") == "Cotyêe"
+        assert adapt_latin_word("Hammeum") == "Hammêe"
+
+        # Byzantine Greek delegation for Latinized -aeum / -ium / -um / -us
+        assert adapt_byzantine_greek_token("Panticapaeum") == "Pantikapêe"
+        assert adapt_byzantine_greek_token("Midaeum") == "Midêe"
+        assert adapt_byzantine_greek_token("Catyaeum") == "Kotyêe"
+        assert adapt_byzantine_greek_token("Adramyttium") == "Adramytzjen"
+        assert adapt_byzantine_greek_token("Polemonium") == "Polemonjen"
+        assert adapt_byzantine_greek_token("Gordium") == "Gordjen"
+        assert adapt_byzantine_greek_token("Ammonium") == "Ammonjen"
+        assert adapt_byzantine_greek_token("Buthrotum") == "Butrînt"
+        assert adapt_byzantine_greek_token("Miletus") == "Milêt"
+        assert adapt_byzantine_greek_token("Cerasus") == "Kerâs"
+
+        # Non-Latin / Greek -ous guards must remain untouched
+        assert adapt_byzantine_greek_token("Kaisum") is None
+        assert adapt_byzantine_greek_token("Qulzum") is None
+        assert adapt_byzantine_greek_token("Astápous") == "Astâpus"
+
+        # Preposition `ad` in Classical phrases -> `bî`
+        assert adapt_latinized_classical_phrase("Prusias ad Hypium", greek_velar_k=True) == "Prusias bî Hypjen"
+
+    def test_latinized_greek_barony_and_county_resolutions(self):
+        with open(REPO_DIR / "data" / "barony_resolutions_v2.json", "r", encoding="utf-8") as f:
+            baronies = json.load(f)["baronies"]
+        with open(REPO_DIR / "data" / "county_resolutions_v2.json", "r", encoding="utf-8") as f:
+            counties = json.load(f)["counties"]
+
+        expected_baronies = {
+            "b_kerch": "Pantikapêe",
+            "b_midaeum": "Midêeburch",
+            "b_midaeum_OPSI": "Midêe",
+            "b_catyaeum": "Kotyêe",
+            "b_adramyttium": "Adramytzjen",
+            "b_anemurium": "Anemurjenkirchen",
+            "b_docimium": "Dokîmjentorn",
+            "b_polemonium": "Polemonjen",
+            "b_gordium": "Gordjen",
+            "b_siwa": "Ammonjen",
+            "b_buthrotum": "Butrînt",
+            "b_miletus": "Milêt",
+            "b_nazianzus": "Nazianz",
+            "b_cerasus": "Kerâs",
+            "b_ierrisos": "Akant",
+            "b_kaisum": "Kaisum",
+            "b_abu_geili": "Astâpusmeschit",
+        }
+        for bk, exp in expected_baronies.items():
+            assert baronies[bk]["name"] == exp, f"{bk}: got {baronies[bk]['name']} != {exp}"
+
+        expected_counties = {
+            "c_kerch": "Pantikapêe",
+            "c_buthrotum": "Butrînt",
+            "c_cerasus": "Kerâs",
+            "c_siwa": "Ammonjen",
+            "c_abruzzi": "Abruzzen",
+            "c_aetolia": "Êtôlîe",
+        }
+        for ck, exp in expected_counties.items():
+            assert counties[ck]["name"] == exp, f"{ck}: got {counties[ck]['name']} != {exp}"

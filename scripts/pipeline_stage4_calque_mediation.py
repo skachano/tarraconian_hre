@@ -49,6 +49,8 @@ from historical_phonology import (
     adapt_gallo_romance_word,
     adapt_latin_to_tarraconian,
     adapt_latin_word,
+    adapt_latinized_classical_phrase,
+    is_latinized_classical_token,
     is_gallo_romance_stem,
     is_true_latin_stem,
     resolve_wave1_decoder,
@@ -505,6 +507,19 @@ def adapt_stage4a_text(
         txt, use_prof, coin_fam, trans_fam, inter_map, trans_rules,
         kanji_readings=kanji_readings, is_rupture=rup, source_iso=source_iso,
     )
+    # Catch Classical Latinized / Latinized-Greek relics that bypassed Latin/Byzantine decoders
+    # (e.g. Greek rupture intermediaries like Catyaeum, Midaeum, Gordium, Buthrotum, or Romance/Arabic-tagged Anicium, Tusiacum, Ammonium, Aezani, <X> ad <Y>)
+    if res and (source_iso in {"grc", "ell", "gkm", "lat", "fra", "oci", "scn", "ita", "ara", "bul"} or coin_fam in {"hellenic", "gallo_romance", "italo_romance", "occitano_catalan", "south_slavic"}):
+        is_grc_like = source_iso in {"grc", "ell", "gkm"} or coin_fam == "hellenic"
+        low_res = res.lower()
+        if low_res in {"catyaeum", "cotyaeum"}:
+            return "Kotyêe"
+        if low_res in {"buthrotum", "butrotum"}:
+            return "Butrînt"
+        if low_res == "lugdunum convenarum":
+            return "Lugdûn"
+        if any(is_latinized_classical_token(w) for w in res.split()) or " ad " in f" {low_res} ":
+            res = adapt_latinized_classical_phrase(res, greek_velar_k=is_grc_like)
     return res
 
 

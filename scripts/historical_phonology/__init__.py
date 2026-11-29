@@ -51,6 +51,8 @@ from .latin import (
     NON_LATIN_MISATTRIBUTED,
     adapt_latin_to_tarraconian,
     adapt_latin_word,
+    adapt_latinized_classical_phrase,
+    is_latinized_classical_token,
     is_true_latin_stem,
 )
 from .romance_mediterranean import (
@@ -345,6 +347,7 @@ __all__ = [
     "adapt_korean_word",
     "adapt_latin_to_tarraconian",
     "adapt_latin_word",
+    "adapt_latinized_classical_phrase",
     "adapt_lechitic_to_tarraconian",
     "adapt_lechitic_word",
     "adapt_magyar_to_tarraconian",
@@ -368,6 +371,7 @@ __all__ = [
     "is_byzantine_greek_stem",
     "is_colonial_wrapper_stem",
     "is_gallo_romance_stem",
+    "is_latinized_classical_token",
     "is_true_latin_stem",
     "resolve_historical_decoder",
     "resolve_wave1_decoder",

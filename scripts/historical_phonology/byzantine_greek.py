@@ -5,6 +5,8 @@ from __future__ import annotations
 import re
 from typing import Any
 
+from .latin import adapt_latin_word
+
 BYZANTINE_ISOS: set[str] = {"grc", "ell", "gkm"}
 
 # Curated Imperial/Tarraconian canonical exonyms & non-Greek stems tagged grc
@@ -47,8 +49,13 @@ BYZANTINE_CURATED_TOKENS: dict[str, str] = {
     "euboia": "Evîe",
     "thaumaci": "Tavmaki",
     "mousaios": "Musêos",
-    "docimium": "Dokimium",
-    "buthrotum": "Butrotum",
+    "docimium": "Dokîmjen",
+    "buthrotum": "Butrînt",
+    "catyaeum": "Kotyêe",
+    "cotyaeum": "Kotyêe",
+    "miletus": "Milêt",
+    "nazianzus": "Nazianz",
+    "cerasus": "Kerâs",
     "scythian": "Skitian",
     "euphrátēs": "Efrâtês",
     "euphrates": "Efrât",
@@ -72,7 +79,7 @@ BYZANTINE_NON_GREEK_TOKENS: set[str] = {
     # Non-Greek substrate stems sometimes tagged grc by colonial/medieval holders
     "arrajan", "tawwaj", "firuzabad", "taburshiq", "zubala",
     "catabathmus", "maior", "lezhë", "lezhe",
-    "fornacis", "lecce", "terracina",
+    "fornacis", "lecce", "terracina", "kaisum", "qulzum", "quzlum",
     # Compound generics (keep until generic stripping/calquing)
     "burch", "stat", "kirchen", "kapelle", "wart", "munster", "meschit",
     "tempel", "marct", "hâven", "werc", "palz", "clôster", "stein", "berch",
@@ -105,14 +112,29 @@ def adapt_byzantine_greek_token(tok: str) -> str | None:
     low = tok.lower()
     if low in BYZANTINE_CURATED_TOKENS:
         return BYZANTINE_CURATED_TOKENS[low]
+    if low == "ad":
+        return "bî"
     if low in {"de", "des", "el", "al", "pros"}:
         return tok
-    # Guard Classical Latin -um / -aeum / -ium stems, apostrophe-heavy Caucasian/Arabic tokens, and non-Greek loans
-    if "'" in tok or "’" in tok or low in BYZANTINE_NON_GREEK_TOKENS or low.endswith(("um", "aeum", "ium")):
+    # Guard apostrophe-heavy Caucasian/Arabic tokens, non-Greek loans, and Latin-root imperial compounds
+    if "'" in tok or "’" in tok or low in BYZANTINE_NON_GREEK_TOKENS:
         return None
-    for non_gr in ("claudio", "alexandr", "panticap", "adramytt", "catyae"):
+    for non_gr in ("claudio", "alexandr"):
         if non_gr in low:
             return None
+    # Delegate Latinized Greek -aeum / -eum / -ium / -um / polysyllabic -us forms to Latin adapter with Greek velar k
+    if low.endswith(("aeum", "eum", "ium")):
+        return adapt_latin_word(tok, greek_velar_k=True)
+    if low.endswith("um") and len(low) >= 6 and low not in {"kaisum", "fayyum", "hassum"}:
+        return adapt_latin_word(tok, greek_velar_k=True)
+    if (
+        low.endswith("us")
+        and not low.endswith("ous")
+        and len(low) >= 6
+        and low not in {"ignatius", "vitus", "thaddeus", "rhizus", "barus"}
+        and len(re.findall(r"[aeiouyâêîôûäöü]+", low[:-2])) >= 2
+    ):
+        return adapt_latin_word(tok, greek_velar_k=True)
 
     # Split glued Greek/foreign compound suffix (e.g. Agranaiekklesia -> Agranai + ekklesia)
     for suf in _GREEK_SUFFIX_SPLITS:

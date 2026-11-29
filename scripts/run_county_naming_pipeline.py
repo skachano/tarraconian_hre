@@ -97,6 +97,8 @@ CANONICAL_CHORONYM_MAP = {
     "Frisia": "Vrîslant",
     "Zeeland": "Sêlant",
     "Lombardia": "Lombardîe",
+    "Aprutium": "Abruzzen",
+    "Aetolia": "Êtôlîe",
     "Provence": "Provenze",
     "Savoie": "Savôje",
     "Karnten": "Kärnten",

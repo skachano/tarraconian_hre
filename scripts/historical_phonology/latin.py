@@ -190,18 +190,51 @@ _LATIN_HEAD_WORDS: set[str] = {
 }
 
 
-def adapt_latin_word(w: str) -> str:
+# Non-Latin words ending in -um / -us / -ae / -ium that must NEVER be treated as Classical Latin
+_NON_CLASSICAL_LATIN_TOKENS: set[str] = {
+    "barus", "kaisum", "fayyum", "al-fayyum", "hassum", "qulzum", "quzlum", "brum", "dokkum",
+    "bistum", "sum", "karakum", "aralkarakum", "jahrum", "dschahrum",
+    "ignatius", "vitus", "thaddeus", "thaddêus", "hilarius", "gregorius",
+    "augustinus", "benedictus", "martin", "paulus", "petrus", "stephanus",
+    "cius", "kius", "rhizus", "kos", "chios", "gaeta", "saen", "mae",
+    "caer", "kaer", "chwae", "khwae", "sankamphaeng", "maesyfed", "maesyvet",
+    "wilsaete",
+}
+
+
+def is_latinized_classical_token(tok: str) -> bool:
+    """Return True when `tok` looks like an unadapted Classical Latin / Latinized-Greek form."""
+    low = (tok or "").strip().lower()
+    if not low or len(low) < 5 or low in _NON_CLASSICAL_LATIN_TOKENS:
+        return False
+    if low.endswith(("aeum", "eum", "ium", "acum", "iacum")):
+        return True
+    if low.endswith("um") and not low.endswith(("boum", "baum", "tum", "rum", "kum", "sum", "hum")):
+        return True
+    if low.startswith("ae") and len(low) >= 6:
+        return True
+    return False
+
+
+def adapt_latin_word(w: str, *, greek_velar_k: bool = False) -> str:
     """Adapt a single Classical/Medieval Latin word to Tarraconian Chancellery phonology."""
     low = w.lower()
     if low in LATIN_SINGLE_CURATED:
         return LATIN_SINGLE_CURATED[low]
-    if low in {"ad", "et", "de"}:
+    if low == "ad":
+        return "bî"
+    if low in {"et", "de"}:
         return low
 
     s = w
-    # Map front-vowel c -> z BEFORE final -a / -ae reduces to -e
-    s = re.sub(r"\b[Cc](?=[eiy])", "Z", s)
-    s = re.sub(r"(?<=[A-Za-zÀ-ɏ])[Cc](?=[eiy])", "z", s)
+    if greek_velar_k:
+        # Latinized Greek κ spelled <c> -> k (preserving ch/sch digraphs)
+        s = re.sub(r"\b[Cc](?!h)", "K", s)
+        s = re.sub(r"(?<![Ss])[Cc](?!h)", "k", s)
+    else:
+        # Map front-vowel c -> z BEFORE final -a / -ae reduces to -e
+        s = re.sub(r"\b[Cc](?=[eiy])", "Z", s)
+        s = re.sub(r"(?<=[A-Za-zÀ-ɏ])[Cc](?=[eiy])", "z", s)
     s = re.sub(r"ae", lambda m: "Ê" if m.group(0)[0].isupper() else "ê", s, flags=re.I)
     s = re.sub(r"oe", lambda m: "Ö" if m.group(0)[0].isupper() else "ö", s, flags=re.I)
     s = re.sub(r"ph", lambda m: "F" if m.group(0)[0].isupper() else "f", s, flags=re.I)
@@ -232,10 +265,12 @@ def adapt_latin_word(w: str) -> str:
         s = s[:-3] + "jen"
     elif re.match(r"^([A-Za-zÀ-ɏ]{3,})ion$", s, flags=re.I):
         s = s[:-3] + "jen"
-    elif re.match(r"^([A-Za-zÀ-ɏ]{3,})eum$", s, flags=re.I):
+    elif re.match(r"^([A-Za-zÀ-ɏ]{2,})[eê]um$", s, flags=re.I):
         s = s[:-3] + "êe"
     elif re.match(r"^([A-Za-zÀ-ɏ]{3,})icum$", s, flags=re.I):
         s = s[:-4] + "îch"
+    elif re.match(r"^([A-Za-zÀ-ɏ]{3,})acum$", s, flags=re.I):
+        s = s[:-4] + "ach"
     elif re.match(r"^([A-Za-zÀ-ɏ]{3,})um$", s, flags=re.I):
         stem = s[:-2]
         if stem.lower().endswith(("pr", "tr", "dr", "br", "cr", "kr")):
@@ -306,7 +341,12 @@ def adapt_latin_word(w: str) -> str:
     return s
 
 
-def adapt_latin_to_tarraconian(stem: str, *, suppress_geo_head: bool = False) -> str:
+def adapt_latin_to_tarraconian(
+    stem: str,
+    *,
+    suppress_geo_head: bool = False,
+    greek_velar_k: bool = False,
+) -> str:
     """Translate/adapt a Latin toponym or phrase into canonical Tarraconian orthography."""
     s = stem.strip()
     if not s:
@@ -323,10 +363,31 @@ def adapt_latin_to_tarraconian(stem: str, *, suppress_geo_head: bool = False) ->
             words = words[1:]
         elif words[-1].lower() in _LATIN_HEAD_WORDS:
             words = words[:-1]
-    res = " ".join(adapt_latin_word(w) for w in words)
+    res = " ".join(adapt_latin_word(w, greek_velar_k=greek_velar_k) for w in words)
     if res and res[0].islower():
         res = res[0].upper() + res[1:]
     return res
+
+
+def adapt_latinized_classical_phrase(text: str, *, greek_velar_k: bool = False) -> str:
+    """Adapt residual Classical Latin / Latinized-Greek tokens inside a phrase."""
+    s = (text or "").strip()
+    if not s:
+        return s
+    # Handle `<Place> ad <Place>` (e.g. Prusias ad Hypium, Antiochia ad Taurum, Nicopolis ad Nestum)
+    words = s.split()
+    has_latin_ad = len(words) >= 3 and any(w.lower() == "ad" for w in words[1:-1])
+    out: list[str] = []
+    for idx, tok in enumerate(words):
+        low = tok.lower()
+        if has_latin_ad and low == "ad" and 0 < idx < len(words) - 1:
+            out.append("bî")
+        elif is_latinized_classical_token(tok) or (has_latin_ad and idx > 0 and words[idx - 1].lower() == "ad" and low.endswith("um")):
+            out.append(adapt_latin_word(tok, greek_velar_k=greek_velar_k))
+        else:
+            out.append(tok)
+    res = " ".join(out)
+    return res[:1].upper() + res[1:] if res and res[0].islower() else res
 
 
 def is_true_latin_stem(rec: dict[str, Any]) -> bool:
