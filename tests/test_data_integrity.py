@@ -3395,3 +3395,49 @@ class TestLatinizedGreekAndAeumAdaptation:
         }
         for ck, exp in expected_counties.items():
             assert counties[ck]["name"] == exp, f"{ck}: got {counties[ck]['name']} != {exp}"
+class TestCountyChoronymMediationAndEthnonymHygiene:
+    """Verify Stage 4A decoder wiring, areal pool native-variant resolution, and areal morphology on Track_C_Choronym / Track_C_Sino."""
+
+    def test_county_choronym_and_ethnonym_resolutions(self):
+        with open(REPO_DIR / "data" / "county_resolutions_v2.json", "r", encoding="utf-8") as f:
+            counties = json.load(f)["counties"]
+
+        expected = {
+            "c_yatvyagi": "Jotwingen",
+            "c_natangia": "Notangen",
+            "c_scalovia": "Skalwen",
+            "c_zemigalians": "Zemgalen",
+            "c_vodi": "Waddjen",
+            "c_vrbas": "Werbas",
+            "c_valois": "Waleis",
+            "c_vermandois": "Wermandeis",
+            "c_bithynia": "Bitinîe",
+            "c_cappadocia": "Kappadokîe",
+            "c_apulia": "Apulîe",
+            "c_veneto": "Venetîe",
+            "c_yamato": "Jamato",
+            "c_al-gharbiya": "Garbija",
+            "c_suenik": "Sjunich",
+        }
+        for ck, exp in expected.items():
+            assert counties[ck]["name"] == exp, f"{ck}: got {counties[ck]['name']} != {exp}"
+
+    def test_stage4a_decoders_active_and_no_raw_russian_glide_y(self):
+        with open(REPO_DIR / "data" / "county_resolutions_v2.json", "r", encoding="utf-8") as f:
+            counties = json.load(f)["counties"]
+
+        # Stage 4A historical phonology decoders must actively run on Track_C_Choronym & Track_C_Sino
+        s4a_chor = [
+            ck for ck, rec in counties.items()
+            if rec["county_track"] == "Track_C_Choronym"
+            and rec["decoder_tag"].endswith("_12c")
+        ]
+        assert len(s4a_chor) >= 150, f"Expected >=150 Stage 4A choronyms, got {len(s4a_chor)}"
+
+        # No unadapted initial Y+vowel Russian/English glides on Track_C_Choronym
+        bad_glide_y = [
+            (ck, rec["name"]) for ck, rec in counties.items()
+            if rec["county_track"] == "Track_C_Choronym"
+            and re.match(r"^Y[aeiou]", rec["name"])
+        ]
+        assert not bad_glide_y, f"Unadapted initial Y+vowel glides on Track_C_Choronym: {bad_glide_y}"

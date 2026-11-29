@@ -13,6 +13,7 @@ Outputs:
     collision/phonotactic audit metrics)
 """
 
+import difflib
 import json
 import os
 import re
@@ -29,6 +30,7 @@ if SCRIPTS_DIR not in sys.path:
 from compound_stem_utils import reduce_stem_for_suffixing
 from generate_county_areal_morphology import derive_tarraconian_adjective
 from historical_phonology import resolve_historical_decoder
+from pipeline_stage4_calque_mediation import transliterate_stem_to_tarr
 from pipeline_stage5_sound_laws import (
     apply_full_stage5_sound_laws,
     build_daughter_dialect_variant,
@@ -180,7 +182,187 @@ def strip_diacritics_ascii(s):
     return "".join(ch for ch in unicodedata.normalize("NFD", s) if unicodedata.category(ch) != "Mn")
 
 
-def clean_county_form(raw_stem, *, trans_family="", is_sino=False, empire="", county_basis="", is_frontier=False):
+BALTIC_SLAVIC_FINNIC_FAMILIES = {
+    "baltic",
+    "east_slavic",
+    "west_slavic_lechitic",
+    "west_slavic_czech_slovak",
+    "south_slavic",
+    "finnic",
+}
+
+ROMANCE_HELLENIC_IA_FAMILIES = {
+    "hellenic",
+    "italo_romance",
+    "gallo_romance",
+    "occitano_catalan",
+    "ibero_romance",
+    "eastern_romance",
+    "kartvelian",
+    "south_slavic",
+}
+
+VOCALIC_Y_FAMILIES = {"hellenic", "brythonic", "goidelic", "anglo_saxon"}
+
+
+def _phonetic_skeleton(s):
+    s = strip_diacritics_ascii(s or "").lower()
+    s = re.sub(r"[^a-z]", "", s)
+    return s.replace("y", "j").replace("w", "v").replace("c", "k")
+
+
+def resolve_ethnonym_pool_stem(raw_stem, county_pool, trans_info):
+    """
+    For Wave 2 `ethnonym_land` counties whose audit stem is an unadapted
+    Latin/Russian/English exonym (e.g. `Yatvyagi`, `Natangia`, `Scalovia`,
+    `Semigallia`, `Vod`), look up the matching `tribe` candidate in
+    `county_areal_candidate_pools.json` and return its native-ISO variant.
+    """
+    if not raw_stem or not county_pool:
+        return raw_stem, "", ""
+    fam = (trans_info or {}).get("morphology_family", "")
+    p_iso = (trans_info or {}).get("primary_iso", "")
+    isos = (trans_info or {}).get("iso_codes", []) or []
+
+    # Only override raw stems that are unadapted exonyms / Russian transliterations
+    is_russian_glide = bool(re.match(r"^Y[aeiou]", raw_stem))
+    is_baltic_slavic_finnic_exonym = (
+        fam in BALTIC_SLAVIC_FINNIC_FAMILIES
+        and (raw_stem.endswith(("ia", "i", "s")) or len(raw_stem) <= 4)
+    )
+    if not (is_russian_glide or is_baltic_slavic_finnic_exonym):
+        return raw_stem, "", ""
+
+    raw_sk = _phonetic_skeleton(raw_stem)
+    best_cand = None
+    best_score = 0.0
+    for cand in county_pool.get("candidates", []):
+        if cand.get("category") != "tribe":
+            continue
+        forms = [cand.get("localisation_stem", ""), cand.get("name", "")] + [
+            lv.get("form", "") for lv in cand.get("language_variants", [])
+        ]
+        for fm in forms:
+            f_sk = _phonetic_skeleton(fm)
+            if not f_sk:
+                continue
+            ratio = difflib.SequenceMatcher(None, raw_sk, f_sk).ratio()
+            if len(raw_sk) >= 4 and raw_sk[:4] == f_sk[:4]:
+                ratio = max(ratio, 0.75)
+            if ratio > best_score:
+                best_score = ratio
+                best_cand = cand
+
+    if not best_cand or best_score < 0.62:
+        return raw_stem, "", ""
+
+    lvs = best_cand.get("language_variants", [])
+    # Prefer culture's primary_iso (excluding rus/eng), then local Baltic/Germanic/Finnic variants
+    priority_isos = []
+    fallback_isos = ["lav", "lit", "prg", "vot", "deu"] if p_iso in ("est", "lav") else ["lit", "lav", "prg", "vot", "deu"]
+    for iso_cand in [p_iso] + [i for i in isos if i not in ("rus", "eng")] + fallback_isos:
+        if iso_cand and iso_cand not in ("rus", "eng") and iso_cand not in priority_isos:
+            priority_isos.append(iso_cand)
+
+    for target_iso in priority_isos:
+        for lv in lvs:
+            if lv.get("iso") == target_iso and lv.get("form"):
+                form = lv["form"].strip()
+                # Skip multi-word descriptive phrases when a clean single-word ethnonym exists
+                if " " in form:
+                    continue
+                return form, target_iso, f"pool_variant:{target_iso}:{form}"
+
+    return raw_stem, "", ""
+
+
+def normalize_glide_y(stem, trans_family=""):
+    """
+    Convert English/Russian-style glide `y` before vowels (`Ya-`, `-ya-`, `-yu-`, `-yo-`, `-ye-`)
+    into Tarraconian `j`/`J`, while preserving vocalic `y` in Greek/Celtic/English stems.
+    """
+    if not stem:
+        return stem
+    fam = (trans_family or "").lower()
+    out = stem
+    if fam not in VOCALIC_Y_FAMILIES:
+        out = re.sub(r"^Y(?=[aeiouâêîôûäöü])", "J", out)
+        out = re.sub(r"(?<=[A-Za-zÀ-ɏ])y(?=[aeiouâêîôûäöü])", "j", out)
+    return out
+
+
+def apply_areal_morphology_rules(stem, *, county_basis="", trans_family="", source_iso="", areal_table=None):
+    """
+    Apply declarative county-tier areal formants from `county_areal_morphology_table.json`:
+      - Baltic/Slavic/Finnic `ethnonym_land` plurals (`-iai`, `-ai`, `-owie`, `-ani`, `-i`)
+        and Latinized `-ia` -> dative-plural territory `-en` (Sachsen, Vranken, Pôlen, Jotwingen).
+      - Bare Finnic/Slavic `ethnonym_land` (`Vaddjalain` -> `Waddjen`, `Vod` -> `Wôtlant`).
+      - Romance / Hellenic / Kartvelian / South Slavic `-ia` -> `-îe` (Lombardîe, Apulîe, Bitinîe).
+      - Old French (`gallo_romance`) `-ois` / `-ais` -> `-eis` (Waleis, Wermandeis).
+    """
+    s = (stem or "").strip()
+    if not s:
+        return s
+    fam = (trans_family or "").lower()
+    iso = (source_iso or "").lower()
+
+    if county_basis == "ethnonym_land":
+        # Finnic/Votic -alain / -lain ethnonym (e.g. Vaddjalain -> Waddjen)
+        if re.search(r"a?lain$", s, re.I) and len(s) > 5:
+            base = re.sub(r"a?lain$", "", s, flags=re.I)
+            if base.startswith("V"):
+                base = "W" + base[1:]
+            return f"{base}en"
+        # Baltic/Slavic plural ethnonym endings (-iai, -ai, -owie, -ani, -i) -> -en
+        if fam in BALTIC_SLAVIC_FINNIC_FAMILIES or iso in {"lit", "lav", "prg", "bat", "pol", "orv"}:
+            if re.search(r"(?:iai|ai|owie|ani)$", s, re.I) and len(s) > 4:
+                base = re.sub(r"(?:iai|ai|owie|ani)$", "", s, flags=re.I)
+                return f"{base}en" if not base.lower().endswith("en") else base
+            if re.search(r"ia$", s, re.I) and len(s) > 4 and fam not in {"south_slavic"}:
+                base = re.sub(r"ia$", "", s, flags=re.I)
+                return f"{base}en" if not base.lower().endswith("en") else base
+            if re.search(r"i$", s, re.I) and len(s) > 4 and not s.lower().endswith(("ei", "ai", "oi", "ui")):
+                base = s[:-1]
+                return f"{base}en" if not base.lower().endswith("en") else base
+        # Bare monosyllabic Slavic/Finnic ethnonym (e.g. Vod -> Vodlant)
+        if fam in {"finnic", "east_slavic"} and len(s) <= 3 and s.lower() not in {"ter"}:
+            return f"{s}lant"
+
+    # Old French -ois / -ais territorial derivatives -> -eis (tarraconian_areal_formants["-eis"])
+    if fam == "gallo_romance" and re.search(r"(?:ois|ais)$", s, re.I) and len(s) > 4:
+        s = re.sub(r"(?:ois|ais)$", "eis", s, flags=re.I)
+        if s.startswith("V"):
+            s = "W" + s[1:]
+        return s
+
+    # Romance / Hellenic / Kartvelian / South Slavic -ia regional choronyms -> -îe
+    if (
+        fam in ROMANCE_HELLENIC_IA_FAMILIES
+        and re.search(r"ia$", s, re.I)
+        and len(s) > 4
+        and not re.search(r"[aeiouâêîôû]ia$", s, re.I)
+    ):
+        s = re.sub(r"ia$", "îe", s, flags=re.I)
+        return s
+
+    return s
+
+
+def clean_county_form(
+    raw_stem,
+    *,
+    trans_family="",
+    trans_culture="",
+    trans_info=None,
+    is_sino=False,
+    empire="",
+    county_basis="",
+    is_frontier=False,
+    county_pool=None,
+    areal_table=None,
+    trans_rules=None,
+    intermediaries_map=None,
+):
     """
     Stage C2 + C3 mediator for independent county stems (Track_C_Choronym / Track_C_Sino)
     and areal fallback stems. Returns (tarr_direct, tarr_hist, decoder_tag).
@@ -201,27 +383,37 @@ def clean_county_form(raw_stem, *, trans_family="", is_sino=False, empire="", co
         is_zhou = s_low.endswith("zhou") and len(stem) > 4
         core = stem[:-4] if is_zhou else stem
 
-        # Determine exact Sinosphere decoder family
+        # Determine exact Sinosphere decoder family & ISO
         if empire == "e_japan" or trans_family == "japonic":
-            fam = "japonic"
+            fam, sino_iso = "japonic", "ojp"
         elif empire == "e_goryeo" or trans_family == "korean":
-            fam = "korean"
+            fam, sino_iso = "korean", "kor"
         else:
-            fam = "sinosphere_chinese"
+            fam, sino_iso = "sinosphere_chinese", "ltc"
 
         dec_rec = {
-            "source_language_code": "jpn" if fam == "japonic" else ("kor" if fam == "korean" else "lzh"),
-            "coinage_culture": fam,
-            "transmission_culture": fam,
+            "selected_iso": sino_iso,
+            "coinage_morphology_family": fam,
+            "coinage_culture": trans_culture or fam,
+            "transmission_culture": trans_culture or fam,
+            "coined_source_form": stem,
         }
-        res = resolve_historical_decoder(dec_rec, fam); fn, dec_tag = res if res else (None, '')
-        direct_raw = fn(stem) if fn else stem
+        res = resolve_historical_decoder(dec_rec, fam)
+        if res:
+            dec_tag, phrase_fn, _ = res
+            direct_raw, _ = phrase_fn(stem)
+        else:
+            dec_tag, direct_raw = fam, stem
         tarr_direct = apply_full_stage5_sound_laws(direct_raw, is_sinosphere=True, macro_family=fam)
 
         if is_zhou:
-            core_dec = fn(core) if fn else core
+            if res:
+                core_dec, _ = phrase_fn(core)
+            else:
+                core_dec = core
             core_clean = apply_full_stage5_sound_laws(core_dec, is_sinosphere=True, macro_family=fam)
-            core_red = reduce_stem_for_suffixing(core_clean, morphology_family=fam); core_red = core_red[0] if isinstance(core_red, tuple) else core_red
+            core_red = reduce_stem_for_suffixing(core_clean, morphology_family=fam)
+            core_red = core_red[0] if isinstance(core_red, tuple) else core_red
             tarr_hist = apply_full_stage5_sound_laws(f"{core_red}gouwe", is_sinosphere=True, macro_family=fam)
         else:
             tarr_hist = tarr_direct
@@ -229,6 +421,11 @@ def clean_county_form(raw_stem, *, trans_family="", is_sino=False, empire="", co
 
     # 3. Non-Sinosphere regional / ethnonymic / physiographic mediation
     s = stem
+    pool_iso = ""
+    pool_tag = ""
+    if county_basis == "ethnonym_land" and county_pool:
+        s, pool_iso, pool_tag = resolve_ethnonym_pool_stem(s, county_pool, trans_info)
+
     # Normalize directional English prefixes cleanly into Tarraconian
     s_low = s.lower()
     for eng_pref, tarr_pref in DIRECTION_PREFIX_MAP.items():
@@ -249,10 +446,60 @@ def clean_county_form(raw_stem, *, trans_family="", is_sino=False, empire="", co
     if " " in s:
         s = re.sub(r"\s+", "", s)
 
+    # Apply declarative county areal morphology (ethnonym_land -ai/-ia -> -en, -ois -> -eis, -ia -> -îe)
+    s_pre_morph = s
+    s = apply_areal_morphology_rules(
+        s,
+        county_basis=county_basis,
+        trans_family=trans_family,
+        source_iso=pool_iso or (trans_info or {}).get("primary_iso", ""),
+        areal_table=areal_table,
+    )
+
     # Run Stage 4A historical phonology decoder for transmission family
-    dec_rec = {"coinage_culture": trans_family, "transmission_culture": trans_family}
-    res = resolve_historical_decoder(dec_rec, trans_family); fn, dec_tag = res if res else (None, '')
-    decoded = fn(s) if fn else s
+    selected_iso = pool_iso or (trans_info or {}).get("primary_iso", "")
+    dec_rec = {
+        "selected_iso": selected_iso,
+        "coinage_morphology_family": trans_family,
+        "coinage_culture": trans_culture or trans_family,
+        "transmission_culture": trans_culture or trans_family,
+        "coined_source_form": s,
+    }
+    res = resolve_historical_decoder(dec_rec, trans_family)
+    if res:
+        dec_tag, phrase_fn, _ = res
+        decoded, _ = phrase_fn(s)
+        # Re-apply -ia -> -îe if decoder converted -ia -> -ie or kept -ia (e.g. Bitinia -> Bitinîe, Cappadokia -> Kappadokîe)
+        if trans_family in ROMANCE_HELLENIC_IA_FAMILIES and re.search(r"ia$", decoded, re.I) and len(decoded) > 4:
+            decoded = re.sub(r"ia$", "îe", decoded, flags=re.I)
+    else:
+        # Fallback to Stage 4 family-aware orthographic mediation (handles Baltic/Slavic v->w, š->sch, etc.)
+        eff_fam = "baltic" if pool_iso in {"lit", "lav", "prg", "bat"} else trans_family
+        t_prof = (trans_info or {}).get("transmission_profile", "")
+        if trans_rules is not None and eff_fam and eff_fam != "finnic":
+            decoded, _ = transliterate_stem_to_tarr(
+                s,
+                transmission_profile=t_prof,
+                coinage_family=eff_fam,
+                transmission_family=eff_fam,
+                intermediaries_map=intermediaries_map or {},
+                trans_rules=trans_rules,
+                source_iso=selected_iso,
+            )
+            dec_tag = f"stage4_translit:{eff_fam}"
+        else:
+            decoded = s
+            dec_tag = "stage5_direct"
+
+    # Normalize English/Russian-style glide `y` before vowels (Ya- -> Ja-, -ya- -> -ja-)
+    decoded = normalize_glide_y(decoded, trans_family=trans_family)
+
+    # For Hellenic/Romance stems with Latinized C- before a/o/u (e.g. Cappadokîe -> Kappadokîe)
+    if trans_family == "hellenic" and re.match(r"^C(?=[aouâôû])", decoded):
+        decoded = "K" + decoded[1:]
+
+    if pool_tag:
+        dec_tag = f"{dec_tag}+{pool_tag}" if dec_tag else pool_tag
 
     tarr_direct = apply_full_stage5_sound_laws(decoded, is_sinosphere=False, macro_family=trans_family)
     tarr_hist = tarr_direct
@@ -278,6 +525,7 @@ def repair_if_needed(name, ck, is_sino=False, macro_family=""):
         return fixed
     # Targeted cleanup for residual double-word / forbidden cluster / final voiced stop
     fixed2 = re.sub(r"\s+", "", fixed)
+    fixed2 = re.sub(r"^Wr(?=[bcdfghjklmnpqrstvwxz])", "Wer", fixed2)
     fixed2 = apply_full_stage5_sound_laws(fixed2, is_sinosphere=is_sino, macro_family=macro_family)
     if not validate_clean(fixed2, ck):
         return fixed2
@@ -293,6 +541,14 @@ def main():
     bv2 = load_json("data/barony_resolutions_v2.json")["baronies"]
     cb = load_json("data/ck3_culture_to_iso_and_generics.json")["cultures"]
     adj_pairs = load_json("data/ck3_adjacencies.json")["counties"]
+    areal_table = load_json("data/county_areal_morphology_table.json")
+    ono = load_json("data/global_onomasticon_adaptation.json")
+    trans_rules = ono.get("transmission_rules", {})
+    intermediaries_map = {
+        (item["from_family"], item["to_family"]): item
+        for item in ono.get("multi_hop_intermediaries", [])
+        if "from_family" in item and "to_family" in item
+    }
 
     wave1_audit = master_audit["wave1_subbarony_counties"]
     wave2_audit = master_audit["wave2_independent_counties"]
@@ -359,8 +615,11 @@ def main():
                 raw_stem = w1["recommended_name_preview"]
                 source_ref = w1["recommended_source"]
                 tarr_direct, tarr_hist, decoder_tag = clean_county_form(
-                    raw_stem, trans_family=trans_fam, is_sino=False, empire=h["empire"],
+                    raw_stem, trans_family=trans_fam, trans_culture=trans_cult,
+                    trans_info=cb.get(trans_cult), is_sino=False, empire=h["empire"],
                     county_basis=basis, is_frontier=g["is_imperial_frontier_county"],
+                    county_pool=pools.get(ck), areal_table=areal_table,
+                    trans_rules=trans_rules, intermediaries_map=intermediaries_map,
                 )
                 c_ipa = ""
                 c_hanzi = ""
@@ -403,8 +662,11 @@ def main():
                 raw_stem = w2["canonical_pre867_stem"]
                 source_ref = f"wave2_sino_prefecture:{raw_stem}"
                 tarr_direct, tarr_hist, decoder_tag = clean_county_form(
-                    raw_stem, trans_family=trans_fam, is_sino=True, empire=h["empire"],
+                    raw_stem, trans_family=trans_fam, trans_culture=trans_cult,
+                    trans_info=cb.get(trans_cult), is_sino=True, empire=h["empire"],
                     county_basis=basis, is_frontier=g["is_imperial_frontier_county"],
+                    county_pool=pools.get(ck), areal_table=areal_table,
+                    trans_rules=trans_rules, intermediaries_map=intermediaries_map,
                 )
                 c_ipa = ""
                 c_hanzi = ""
@@ -413,8 +675,11 @@ def main():
                 raw_stem = w2["canonical_pre867_stem"]
                 source_ref = f"wave2_choronym:{raw_stem}"
                 tarr_direct, tarr_hist, decoder_tag = clean_county_form(
-                    raw_stem, trans_family=trans_fam, is_sino=False, empire=h["empire"],
+                    raw_stem, trans_family=trans_fam, trans_culture=trans_cult,
+                    trans_info=cb.get(trans_cult), is_sino=False, empire=h["empire"],
                     county_basis=basis, is_frontier=g["is_imperial_frontier_county"],
+                    county_pool=pools.get(ck), areal_table=areal_table,
+                    trans_rules=trans_rules, intermediaries_map=intermediaries_map,
                 )
                 c_ipa = ""
                 c_hanzi = ""
@@ -525,13 +790,20 @@ def main():
 
         # Step 2: Top valid-867 areal candidate from county_areal_candidate_pools.json
         for ac in pools[loser_ck]["candidates"]:
+            trans_c = rec["transmission_culture"] or rec["coinage_culture"] or ""
             _, cand, _ = clean_county_form(
                 ac["localisation_stem"],
                 trans_family=trans_fam,
+                trans_culture=trans_c,
+                trans_info=cb.get(trans_c),
                 is_sino=False,
                 empire=rec["hierarchy"]["empire"],
                 county_basis="pagus_district",
                 is_frontier=g["is_imperial_frontier_county"],
+                county_pool=pools.get(loser_ck),
+                areal_table=areal_table,
+                trans_rules=trans_rules,
+                intermediaries_map=intermediaries_map,
             )
             cand = repair_if_needed(cand, loser_ck, is_sino=False, macro_family=trans_fam)
             if cand and is_free_for(loser_ck, cand):
