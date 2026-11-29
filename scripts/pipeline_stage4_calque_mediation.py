@@ -1101,6 +1101,7 @@ def run_stage4() -> dict[str, Any]:
                 is_direct_trans
                 and not r3["is_opaque_proper_stem"]
                 and not has_ethnonym_morpheme
+                and r3.get("stage3_mode") != "pre867_attested_standalone"
                 and r3["stem_source"] in {"pre867_attested_vanilla", "existing_natural_proper_name"}
             )
             desc_calque, matched_cids = (

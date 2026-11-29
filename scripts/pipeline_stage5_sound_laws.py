@@ -380,6 +380,7 @@ def apply_full_stage5_sound_laws(
     # Initial Ts- -> Z-, and medial post-vocalic/n/l -ts- -> -tz- (protected -t+s- seams exempt via \uE002)
     s = re.sub(r"\b[Tt]s(?!ch)", lambda m: "Z" if m.group(0)[0].isupper() else "z", s)
     s = re.sub(r"(?<=[aeiouâêîôûäöünl])ts(?!ch|\b)", "tz", s, flags=re.I)
+    s = re.sub(r"ttz", "tz", s)
     s = re.sub(r"schwarz", "swartz", s, flags=re.I)
 
     # Restore protected compound seams before segment-level onset/coda hygiene

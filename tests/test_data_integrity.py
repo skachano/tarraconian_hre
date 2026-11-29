@@ -3441,3 +3441,34 @@ class TestCountyChoronymMediationAndEthnonymHygiene:
             and re.match(r"^Y[aeiou]", rec["name"])
         ]
         assert not bad_glide_y, f"Unadapted initial Y+vowel glides on Track_C_Choronym: {bad_glide_y}"
+class TestPre867DoubleMarkingPrevention:
+    """Verify pre-867 attested settlements with explicit settlement suffixes are not double-marked in Stage 3."""
+
+    def test_pre867_settlement_suffix_no_double_marking(self):
+        with open(REPO_DIR / "data" / "barony_resolutions_v2.json", "r", encoding="utf-8") as f:
+            baronies = json.load(f)["baronies"]
+        with open(REPO_DIR / "data" / "county_resolutions_v2.json", "r", encoding="utf-8") as f:
+            counties = json.load(f)["counties"]
+
+        expected_baronies = {
+            "b_polotsk": "Polotzich",
+            "b_novgorod": "Novgorot",
+            "b_doncaster": "Doncaster",
+            "b_ilchester": "Iltschester",
+            "b_rochester": "Rotschester",
+            "b_ionopolis": "Ionopel",
+            "b_magnopolis": "Magnopel",
+            "b_martyropolis": "Martirpel",
+            "b_neapolis": "Neapel",
+            "b_didymoteichon": "Didimotîch",
+            "b_firuzabad": "Firuzâbât",
+            "b_baibalik": "Baibalich",
+            "b_purushapura": "Puruschapura",
+            "b_acalapura": "Acalapure",
+            "b_Goryeo_Jeolla_Boseong": "Bosông",
+        }
+        for bk, exp in expected_baronies.items():
+            assert baronies[bk]["name"] == exp, f"{bk}: got {baronies[bk]['name']} != {exp}"
+
+        assert counties["c_polotsk"]["name"] == "Polotzich"
+        assert counties["c_novgorod"]["name"] == "Novgorot"

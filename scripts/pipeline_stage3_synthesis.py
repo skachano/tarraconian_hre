@@ -771,9 +771,40 @@ def run_stage3() -> dict[str, Any]:
                 and r2.get("ethnonym_linking_mode") == "standalone_itz"
                 and bool(r2.get("is_capital_barony"))
             )
+            # Prevent semantic double-marking on pre-867 attested settlements whose stem already
+            # ends in an explicit settlement/fort/city suffix (e.g. Polotsk -sk, Novgorod -gorod,
+            # Doncaster -caster, Magnopolis -polis, Didymoteichon -teichon, Purushapura -pura,
+            # Baibalik -balik, Firuzabad -abad, Aparshahr -shahr, Korean Boseong -seong).
+            _has_explicit_settlement_suffix = bool(
+                re.search(
+                    r"(?:tsk|sk|gorod|grad|caster|chester|cester|burg|burgh|burch|polis|teichon|kand|kent|kerman|qala|kala|pur|pura|nagar|garh|kot|kotla|abad|shahr|balik|linna|pilis|stouwe|stow)$",
+                    land_stem,
+                    re.I,
+                )
+            )
+            _gen_bare = re.sub(r"^[-\s]+|[-\s]+$", "", (gen_obj.get("form") or "")).lower()
+            _is_tautological_sino_suffix = (
+                r2.get("stage1_track") == "Track_S_pre867_overruled"
+                and bool(_gen_bare)
+                and len(_gen_bare) >= 3
+                and land_stem.lower().endswith(_gen_bare)
+            )
+            is_standalone_pre867_settlement = (
+                bool(r2.get("is_historical_867"))
+                and r2.get("stem_category") == "attested_historical"
+                and r2.get("stem_source") == "pre867_attested_vanilla"
+                and r2.get("stage1_track") in {
+                    "Track_A_coinage_overrule",
+                    "Track_C1_pre867_feudalized",
+                    "Track_D1_pre867_chartered",
+                }
+                and bool(land_stem)
+                and " " not in land_stem
+                and _has_explicit_settlement_suffix
+            ) or _is_tautological_sino_suffix
 
             def make_landscape_record() -> tuple[str, dict[str, Any]]:
-                if is_standalone_tribal:
+                if is_standalone_tribal or is_standalone_pre867_settlement:
                     form = land_stem
                 else:
                     form = assemble_compound(land_stem, gen_obj, compound_order, morphology_family=fam_key)
@@ -917,6 +948,9 @@ def run_stage3() -> dict[str, Any]:
                 if is_standalone_tribal:
                     coined_form = land_stem
                     stage3_mode = "tribal_standalone_settlement"
+                elif is_standalone_pre867_settlement:
+                    coined_form = land_stem
+                    stage3_mode = "pre867_attested_standalone"
                 else:
                     coined_form = assemble_compound(land_stem, gen_obj, compound_order, morphology_family=fam_key)
                     stage3_mode = "synthesized_topographic_default"
