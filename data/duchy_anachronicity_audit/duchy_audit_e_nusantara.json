@@ -1,0 +1,439 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_nusantara",
+    "batch": "Wave D2 Batch 3 (Iran, Steppe, South & Southeast Asia)",
+    "total_independent_duchies": 14,
+    "classification_counts": {
+      "capital_alias": 1,
+      "post867_anachronism": 3,
+      "pre867_choronym_or_ethnonym": 10
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 4,
+      "Track_D_Choronym": 10
+    }
+  },
+  "duchies": {
+    "d_IDO_lesser_sunda": {
+      "duchy": "d_IDO_lesser_sunda",
+      "kingdom": "k_maluku",
+      "empire": "e_nusantara",
+      "capital_county": "c_IDO_humba",
+      "capital_county_v2_name": "Humba",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Humba",
+      "rationale": "Modern Dutch/English geographic group; inherit pre-867 capital Humba.",
+      "top_areal_candidates": [
+        {
+          "stem": "Lamaholot",
+          "category": "tribe",
+          "score": 7.4
+        },
+        {
+          "stem": "Sumba",
+          "category": "tribe",
+          "score": 5.45
+        },
+        {
+          "stem": "Savu",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_IDO_timor": {
+      "duchy": "d_IDO_timor",
+      "kingdom": "k_maluku",
+      "empire": "e_nusantara",
+      "capital_county": "c_IDO_sonba_i",
+      "capital_county_v2_name": "Mutistempel",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Timor",
+      "rationale": "Pre-colonial sandalwood island Timor.",
+      "top_areal_candidates": [
+        {
+          "stem": "Atoni",
+          "category": "tribe",
+          "score": 6.15
+        },
+        {
+          "stem": "Tetun",
+          "category": "tribe",
+          "score": 5.4
+        },
+        {
+          "stem": "Moluccans",
+          "category": "tribe",
+          "score": 5.05
+        }
+      ]
+    },
+    "d_PHI_cagayan": {
+      "duchy": "d_PHI_cagayan",
+      "kingdom": "k_lusung",
+      "empire": "e_nusantara",
+      "capital_county": "c_PHI_cagayan_valley",
+      "capital_county_v2_name": "Cagayan",
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Cagayan",
+      "rationale": "Short stem of pre-867 capital county c_PHI_cagayan_valley (Cagayan).",
+      "top_areal_candidates": [
+        {
+          "stem": "Ibanag",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Magat",
+          "category": "hydronym",
+          "score": 7.35
+        },
+        {
+          "stem": "Chico",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    },
+    "d_PHI_ilocana": {
+      "duchy": "d_PHI_ilocana",
+      "kingdom": "k_lusung",
+      "empire": "e_nusantara",
+      "capital_county": "c_PHI_pangasinan",
+      "capital_county_v2_name": "Pangasinan",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Ilocos",
+      "rationale": "Indigenous Ilocano coastland.",
+      "top_areal_candidates": [
+        {
+          "stem": "Pangasinan",
+          "category": "tribe",
+          "score": 6.15
+        },
+        {
+          "stem": "Igorot",
+          "category": "tribe",
+          "score": 5.05
+        },
+        {
+          "stem": "Ilocano",
+          "category": "tribe",
+          "score": 5.05
+        }
+      ]
+    },
+    "d_PHI_sandao": {
+      "duchy": "d_PHI_sandao",
+      "kingdom": "k_lusung",
+      "empire": "e_nusantara",
+      "capital_county": "c_PHI_taytay",
+      "capital_county_v2_name": "Kuyonontempel",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Kuyonontempel",
+      "rationale": "Song/Yuan-era 'Three Islands' label; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Cuyunon",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Sulu Sea",
+          "category": "hydronym",
+          "score": 7.0
+        },
+        {
+          "stem": "Batak",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_PHI_visayas": {
+      "duchy": "d_PHI_visayas",
+      "kingdom": "k_kabisay-an",
+      "empire": "e_nusantara",
+      "capital_county": "c_PHI_bool_and_cebu",
+      "capital_county_v2_name": "Waltempel",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Visayas",
+      "rationale": "Pre-colonial Visayan archipelago.",
+      "top_areal_candidates": [
+        {
+          "stem": "Hiligaynon",
+          "category": "tribe",
+          "score": 8.8
+        },
+        {
+          "stem": "Waray",
+          "category": "tribe",
+          "score": 8.1
+        },
+        {
+          "stem": "Leyte",
+          "category": "hydronym",
+          "score": 6.6
+        }
+      ]
+    },
+    "d_SuMa_halmahera": {
+      "duchy": "d_SuMa_halmahera",
+      "kingdom": "k_maluku",
+      "empire": "e_nusantara",
+      "capital_county": "c_SuMa_ternate",
+      "capital_county_v2_name": "Ternatetempel",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Halmahera",
+      "rationale": "Pre-colonial North Maluku island Halmahera (Jailolo).",
+      "top_areal_candidates": [
+        {
+          "stem": "Moluccans",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Halmahera Sea",
+          "category": "hydronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Tobelo",
+          "category": "tribe",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_SuMa_luwu": {
+      "duchy": "d_SuMa_luwu",
+      "kingdom": "k_sulawesi",
+      "empire": "e_nusantara",
+      "capital_county": "c_SuMa_siang",
+      "capital_county_v2_name": "Florestempel",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Luwu",
+      "rationale": "Oldest Bugis kingdom Luwu (South Sulawesi).",
+      "top_areal_candidates": [
+        {
+          "stem": "Bugis",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Tempe",
+          "category": "hydronym",
+          "score": 6.65
+        },
+        {
+          "stem": "Konjo",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_SuMa_maluku": {
+      "duchy": "d_SuMa_maluku",
+      "kingdom": "k_maluku",
+      "empire": "e_nusantara",
+      "capital_county": "c_SuMa_seram",
+      "capital_county_v2_name": "Seram",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Maluku",
+      "rationale": "Pre-colonial Spice Islands Maluku (Tang Mi-li-ju).",
+      "top_areal_candidates": [
+        {
+          "stem": "Ceram Sea",
+          "category": "hydronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Alifuru",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Biak",
+          "category": "tribe",
+          "score": 4.7
+        }
+      ]
+    },
+    "d_SuMa_minahasa": {
+      "duchy": "d_SuMa_minahasa",
+      "kingdom": "k_sulawesi",
+      "empire": "e_nusantara",
+      "capital_county": "c_SuMa_gorontalo",
+      "capital_county_v2_name": "Tominitempel",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Minahasa",
+      "rationale": "Indigenous Minahasa North Sulawesi highland territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kaili",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Minahasan",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Sangir",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_SuMa_tompotika": {
+      "duchy": "d_SuMa_tompotika",
+      "kingdom": "k_sulawesi",
+      "empire": "e_nusantara",
+      "capital_county": "c_SuMa_banggai",
+      "capital_county_v2_name": "Tolotempel",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Tolotempel",
+      "rationale": "Later Banggai peninsula name; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Molucca Sea",
+          "category": "hydronym",
+          "score": 7.35
+        },
+        {
+          "stem": "Tolo",
+          "category": "hydronym",
+          "score": 6.65
+        },
+        {
+          "stem": "Gulf of Tomini",
+          "category": "hydronym",
+          "score": 5.9
+        }
+      ]
+    },
+    "d_liuqiu": {
+      "duchy": "d_liuqiu",
+      "kingdom": "k_liuqiu",
+      "empire": "e_nusantara",
+      "capital_county": "c_amis",
+      "capital_county_v2_name": "Amis",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Liuqiu",
+      "rationale": "Pre-867 historical province/region Liuqiu across e_nusantara.",
+      "top_areal_candidates": [
+        {
+          "stem": "Atayal",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Hoanya",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Xueshan",
+          "category": "oronym",
+          "score": 6.15
+        }
+      ]
+    },
+    "d_papua": {
+      "duchy": "d_papua",
+      "kingdom": "k_maluku",
+      "empire": "e_nusantara",
+      "capital_county": "c_aru",
+      "capital_county_v2_name": "Aru",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Papua",
+      "rationale": "Pre-867 historical province/region Papua across e_nusantara.",
+      "top_areal_candidates": [
+        {
+          "stem": "Papuans",
+          "category": "tribe",
+          "score": 5.45
+        },
+        {
+          "stem": "Arafura Sea",
+          "category": "hydronym",
+          "score": 3.95
+        },
+        {
+          "stem": "Banda Sea",
+          "category": "hydronym",
+          "score": 3.95
+        }
+      ]
+    },
+    "d_ruucuu": {
+      "duchy": "d_ruucuu",
+      "kingdom": "k_ruucuu",
+      "empire": "e_nusantara",
+      "capital_county": "c_ucinaa",
+      "capital_county_v2_name": "Ucinâ",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Ruucuu",
+      "rationale": "Pre-867 historical province/region Ruucuu across e_nusantara.",
+      "top_areal_candidates": [
+        {
+          "stem": "Ryukyuans",
+          "category": "tribe",
+          "score": 5.8
+        },
+        {
+          "stem": "Yonaha",
+          "category": "oronym",
+          "score": 3.8
+        },
+        {
+          "stem": "Nakagusuku",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    }
+  }
+}

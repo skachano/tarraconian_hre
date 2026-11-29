@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_turan",
+    "batch": "Wave D2 Batch 3 (Iran, Steppe, South & Southeast Asia)",
+    "total_independent_duchies": 9,
+    "classification_counts": {
+      "capital_alias": 1,
+      "pre867_choronym_or_ethnonym": 8
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 1,
+      "Track_D_Choronym": 8
+    }
+  },
+  "duchies": {
+    "d_alania": {
+      "duchy": "d_alania",
+      "kingdom": "k_oghuz_il",
+      "empire": "e_turan",
+      "capital_county": "c_besinada",
+      "capital_county_v2_name": "Alanîstein",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Alania",
+      "rationale": "Pre-867 historical province/region Alania across e_turan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Alans",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Elbrus",
+          "category": "oronym",
+          "score": 5.4
+        },
+        {
+          "stem": "Greater Caucasus",
+          "category": "oronym",
+          "score": 5.05
+        }
+      ]
+    },
+    "d_aral_il": {
+      "duchy": "d_aral_il",
+      "kingdom": "k_oghuz_il",
+      "empire": "e_turan",
+      "capital_county": "c_yangikent",
+      "capital_county_v2_name": "Tschelgilsveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Aral Il",
+      "rationale": "Pre-867 historical province/region Aral Il across e_turan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Syr Darya",
+          "category": "hydronym",
+          "score": 12.4
+        },
+        {
+          "stem": "Oghuz Turks",
+          "category": "tribe",
+          "score": 11.9
+        },
+        {
+          "stem": "Aral Karakum",
+          "category": "choronym",
+          "score": 11.0
+        }
+      ]
+    },
+    "d_jemba": {
+      "duchy": "d_jemba",
+      "kingdom": "k_oghuz_il",
+      "empire": "e_turan",
+      "capital_county": "c_namastau",
+      "capital_county_v2_name": "Namastaustein",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Jemba",
+      "rationale": "Pre-867 historical province/region Jemba across e_turan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Ustyurt",
+          "category": "oronym",
+          "score": 11.9
+        },
+        {
+          "stem": "Caspian",
+          "category": "choronym",
+          "score": 9.0
+        },
+        {
+          "stem": "Oghuz Turks",
+          "category": "tribe",
+          "score": 7.4
+        }
+      ]
+    },
+    "d_khorezm": {
+      "duchy": "d_khorezm",
+      "kingdom": "k_transoxiana",
+      "empire": "e_turan",
+      "capital_county": "c_gurganj",
+      "capital_county_v2_name": "Chamdschirt",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Khorezm",
+      "rationale": "Pre-867 historical province/region Khorezm across e_turan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Khwarazmians",
+          "category": "tribe",
+          "score": 20.25
+        },
+        {
+          "stem": "Amu Darya",
+          "category": "hydronym",
+          "score": 18.75
+        },
+        {
+          "stem": "Karakum",
+          "category": "choronym",
+          "score": 16.75
+        }
+      ]
+    },
+    "d_muyunkum": {
+      "duchy": "d_muyunkum",
+      "kingdom": "k_syr_darya",
+      "empire": "e_turan",
+      "capital_county": "c_mushun",
+      "capital_county_v2_name": "Schûveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Muyunkum",
+      "rationale": "Pre-867 historical province/region Muyunkum across e_turan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Moiynkum",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Karluks",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Saka",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_osrushana": {
+      "duchy": "d_osrushana",
+      "kingdom": "k_transoxiana",
+      "empire": "e_turan",
+      "capital_county": "c_oshrusana",
+      "capital_county_v2_name": "Osruschana",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Osruschana",
+      "rationale": "Spelling variant of pre-867 capital county c_oshrusana (Osruschana).",
+      "top_areal_candidates": [
+        {
+          "stem": "Sogdians",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Syr Darya",
+          "category": "hydronym",
+          "score": 3.95
+        },
+        {
+          "stem": "Turkestan",
+          "category": "oronym",
+          "score": 3.45
+        }
+      ]
+    },
+    "d_soghd": {
+      "duchy": "d_soghd",
+      "kingdom": "k_transoxiana",
+      "empire": "e_turan",
+      "capital_county": "c_bukhara",
+      "capital_county_v2_name": "Bucharaburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Soghd",
+      "rationale": "Pre-867 historical province/region Soghd across e_turan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Sogdians",
+          "category": "tribe",
+          "score": 15.5
+        },
+        {
+          "stem": "Kyzylkum",
+          "category": "choronym",
+          "score": 12.6
+        },
+        {
+          "stem": "Zarafshon",
+          "category": "hydronym",
+          "score": 7.9
+        }
+      ]
+    },
+    "d_syr_darya": {
+      "duchy": "d_syr_darya",
+      "kingdom": "k_syr_darya",
+      "empire": "e_turan",
+      "capital_county": "c_jend",
+      "capital_county_v2_name": "Guzzburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Syr Darya",
+      "rationale": "Pre-867 historical province/region Syr Darya across e_turan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Syr Darya",
+          "category": "hydronym",
+          "score": 10.75
+        },
+        {
+          "stem": "Kyzylkum",
+          "category": "choronym",
+          "score": 10.65
+        },
+        {
+          "stem": "Kipchaks",
+          "category": "tribe",
+          "score": 10.5
+        }
+      ]
+    },
+    "d_transcaspiana": {
+      "duchy": "d_transcaspiana",
+      "kingdom": "k_oghuz_il",
+      "empire": "e_turan",
+      "capital_county": "c_buzachi",
+      "capital_county_v2_name": "Buzachi",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Transcaspiana",
+      "rationale": "Pre-867 historical province/region Transcaspiana across e_turan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Oghuz Turks",
+          "category": "tribe",
+          "score": 12.5
+        },
+        {
+          "stem": "Ustyurt",
+          "category": "oronym",
+          "score": 8.5
+        },
+        {
+          "stem": "Dead Kultuk",
+          "category": "hydronym",
+          "score": 8.3
+        }
+      ]
+    }
+  }
+}

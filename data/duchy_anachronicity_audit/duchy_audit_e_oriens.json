@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_oriens",
+    "batch": "Wave D2 Batch 2 (MENA & Africa)",
+    "total_independent_duchies": 2,
+    "classification_counts": {
+      "capital_alias": 1,
+      "pre867_choronym_or_ethnonym": 1
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 1,
+      "Track_D_Choronym": 1
+    }
+  },
+  "duchies": {
+    "d_antioch": {
+      "duchy": "d_antioch",
+      "kingdom": "k_syria",
+      "empire": "e_oriens",
+      "capital_county": "c_antiocheia",
+      "capital_county_v2_name": "Zakarecastel",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Zakarecastel",
+      "rationale": "English form of pre-867 capital county c_antiocheia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Arameans",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Orontes",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Jebel Aqra",
+          "category": "oronym",
+          "score": 3.1
+        }
+      ]
+    },
+    "d_lebanon": {
+      "duchy": "d_lebanon",
+      "kingdom": "k_syria",
+      "empire": "e_oriens",
+      "capital_county": "c_beirut",
+      "capital_county_v2_name": "Beirutstein",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Libanon",
+      "rationale": "Classical Phoenicia / Mount Lebanon province.",
+      "top_areal_candidates": [
+        {
+          "stem": "Phoenicians",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Levantine Sea",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Lebanon",
+          "category": "oronym",
+          "score": 2.35
+        }
+      ]
+    }
+  }
+}

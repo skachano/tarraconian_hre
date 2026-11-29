@@ -1,0 +1,528 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_tibet",
+    "batch": "Wave D2 Batch 3 (Iran, Steppe, South & Southeast Asia)",
+    "total_independent_duchies": 17,
+    "classification_counts": {
+      "post867_anachronism": 5,
+      "pre867_choronym_or_ethnonym": 12
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 5,
+      "Track_D_Choronym": 12
+    }
+  },
+  "duchies": {
+    "d_aksai_chin": {
+      "duchy": "d_aksai_chin",
+      "kingdom": "k_maryul",
+      "empire": "e_tibet",
+      "capital_county": "c_thaldat",
+      "capital_county_v2_name": "Lhanangsdurch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Lhanangsdurch",
+      "rationale": "Modern 19th/20th-c. geographic name; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Changpa",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Aksai Chin",
+          "category": "choronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Aksai Chin Lake",
+          "category": "hydronym",
+          "score": 3.95
+        }
+      ]
+    },
+    "d_baltiyul": {
+      "duchy": "d_baltiyul",
+      "kingdom": "k_maryul",
+      "empire": "e_tibet",
+      "capital_county": "c_skardu",
+      "capital_county_v2_name": "Greatbolordurch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Baltiland",
+      "rationale": "Pre-867 Tibetan Baltiyul (calqued -yul -> -lant).",
+      "top_areal_candidates": [
+        {
+          "stem": "Balti",
+          "category": "tribe",
+          "score": 11.2
+        },
+        {
+          "stem": "Baltistan",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Brokpa",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_boyul": {
+      "duchy": "d_boyul",
+      "kingdom": "k_kham",
+      "empire": "e_tibet",
+      "capital_county": "c_bome",
+      "capital_county_v2_name": "Powo",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Powoland",
+      "rationale": "Pre-867 Tibetan Powo/Boyul valley (calqued -yul -> -lant).",
+      "top_areal_candidates": [
+        {
+          "stem": "Nu",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Parlung Tsangpo",
+          "category": "hydronym",
+          "score": 10.05
+        },
+        {
+          "stem": "Ranwu",
+          "category": "hydronym",
+          "score": 9.35
+        }
+      ]
+    },
+    "d_conyi": {
+      "duchy": "d_conyi",
+      "kingdom": "k_u",
+      "empire": "e_tibet",
+      "capital_county": "c_cozhelhoma",
+      "capital_county_v2_name": "Yangpaklûse",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Yangpaklûse",
+      "rationale": "Modern PRC county/prefecture name; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Changpa",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Changtang",
+          "category": "choronym",
+          "score": 12.4
+        },
+        {
+          "stem": "Siling Co",
+          "category": "hydronym",
+          "score": 7.7
+        }
+      ]
+    },
+    "d_dzayul": {
+      "duchy": "d_dzayul",
+      "kingdom": "k_lhomon",
+      "empire": "e_tibet",
+      "capital_county": "c_rima",
+      "capital_county_v2_name": "Dengrênla",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Dzaland",
+      "rationale": "Pre-867 Tibetan Dzayul valley (calqued -yul -> -lant).",
+      "top_areal_candidates": [
+        {
+          "stem": "Mishmi",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Mishmi Hills",
+          "category": "oronym",
+          "score": 9.55
+        },
+        {
+          "stem": "Lohit",
+          "category": "hydronym",
+          "score": 7.35
+        }
+      ]
+    },
+    "d_gainlho": {
+      "duchy": "d_gainlho",
+      "kingdom": "k_gyalrong",
+      "empire": "e_tibet",
+      "capital_county": "c_jone",
+      "capital_county_v2_name": "Tâohê",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Tâohê",
+      "rationale": "Modern PRC Tibetan autonomous prefecture (Gannan); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Qiang",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Bailong",
+          "category": "hydronym",
+          "score": 6.65
+        },
+        {
+          "stem": "Tao",
+          "category": "hydronym",
+          "score": 6.65
+        }
+      ]
+    },
+    "d_golog": {
+      "duchy": "d_golog",
+      "kingdom": "k_gyalrong",
+      "empire": "e_tibet",
+      "capital_county": "c_maqen",
+      "capital_county_v2_name": "Ânîmatschîngschân",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Golog",
+      "rationale": "Pre-867 historical province/region Golog across e_tibet.",
+      "top_areal_candidates": [
+        {
+          "stem": "Golok",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Yellow River",
+          "category": "hydronym",
+          "score": 10.05
+        },
+        {
+          "stem": "Amne Machin",
+          "category": "oronym",
+          "score": 9.55
+        }
+      ]
+    },
+    "d_gyalrong": {
+      "duchy": "d_gyalrong",
+      "kingdom": "k_gyalrong",
+      "empire": "e_tibet",
+      "capital_county": "c_barkam",
+      "capital_county_v2_name": "Wenschanla",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Gyalrong",
+      "rationale": "Pre-867 historical province/region Gyalrong across e_tibet.",
+      "top_areal_candidates": [
+        {
+          "stem": "Min",
+          "category": "hydronym",
+          "score": 12.75
+        },
+        {
+          "stem": "Gyalrong",
+          "category": "tribe",
+          "score": 12.25
+        },
+        {
+          "stem": "Dadu",
+          "category": "hydronym",
+          "score": 10.75
+        }
+      ]
+    },
+    "d_kinnaur": {
+      "duchy": "d_kinnaur",
+      "kingdom": "k_maryul",
+      "empire": "e_tibet",
+      "capital_county": "c_dhankar",
+      "capital_county_v2_name": "Pyitistein",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Kinnaur",
+      "rationale": "Pre-867 historical province/region Kinnaur across e_tibet.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bhotiya",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Spiti",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Lahaul",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_ladakh": {
+      "duchy": "d_ladakh",
+      "kingdom": "k_maryul",
+      "empire": "e_tibet",
+      "capital_county": "c_leh",
+      "capital_county_v2_name": "Ri-Gyut",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Ladakh",
+      "rationale": "Pre-867 historical province/region Ladakh across e_tibet.",
+      "top_areal_candidates": [
+        {
+          "stem": "Changpa",
+          "category": "tribe",
+          "score": 10.45
+        },
+        {
+          "stem": "Ladakhis",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Indus",
+          "category": "hydronym",
+          "score": 7.0
+        }
+      ]
+    },
+    "d_lhoyul": {
+      "duchy": "d_lhoyul",
+      "kingdom": "k_lhomon",
+      "empire": "e_tibet",
+      "capital_county": "c_itanagar",
+      "capital_county_v2_name": "Lhopaklûse",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Southland",
+      "rationale": "Pre-867 Tibetan Lhoyul 'Southland' (calqued -yul -> -lant).",
+      "top_areal_candidates": [
+        {
+          "stem": "Adi",
+          "category": "tribe",
+          "score": 7.4
+        },
+        {
+          "stem": "Lhoba",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Kameng",
+          "category": "hydronym",
+          "score": 6.65
+        }
+      ]
+    },
+    "d_malho": {
+      "duchy": "d_malho",
+      "kingdom": "k_gyalrong",
+      "empire": "e_tibet",
+      "capital_county": "c_rebgong",
+      "capital_county_v2_name": "Ânîmatschîngschân",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Ânîmatschîngschân",
+      "rationale": "Modern PRC Tibetan autonomous prefecture (Huangnan); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tuyuhun",
+          "category": "tribe",
+          "score": 11.2
+        },
+        {
+          "stem": "Yellow River",
+          "category": "hydronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Amne Machin",
+          "category": "oronym",
+          "score": 9.2
+        }
+      ]
+    },
+    "d_ngamring": {
+      "duchy": "d_ngamring",
+      "kingdom": "k_tsang",
+      "empire": "e_tibet",
+      "capital_county": "c_xaitongmoin",
+      "capital_county_v2_name": "Yar-Lung Zang-Po",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Yar-Lung Zang-Po",
+      "rationale": "Later Tsang district name; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tibetans",
+          "category": "tribe",
+          "score": 9.2
+        },
+        {
+          "stem": "Yarlung Tsangpo",
+          "category": "hydronym",
+          "score": 7.7
+        },
+        {
+          "stem": "Tsang",
+          "category": "choronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_ngari": {
+      "duchy": "d_ngari",
+      "kingdom": "k_guge",
+      "empire": "e_tibet",
+      "capital_county": "c_tsaparang",
+      "capital_county_v2_name": "Ka-Met",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Ngari",
+      "rationale": "Pre-867 historical province/region Ngari across e_tibet.",
+      "top_areal_candidates": [
+        {
+          "stem": "Zhangzhung",
+          "category": "tribe",
+          "score": 16.25
+        },
+        {
+          "stem": "Sutlej",
+          "category": "hydronym",
+          "score": 12.75
+        },
+        {
+          "stem": "Indus",
+          "category": "hydronym",
+          "score": 8.6
+        }
+      ]
+    },
+    "d_tuyuhun": {
+      "duchy": "d_tuyuhun",
+      "kingdom": "k_amdo",
+      "empire": "e_tibet",
+      "capital_county": "c_ulam",
+      "capital_county_v2_name": "Tschâkayânhû",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Tuyuhun",
+      "rationale": "Pre-867 historical province/region Tuyuhun across e_tibet.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tuyuhun",
+          "category": "tribe",
+          "score": 18.25
+        },
+        {
+          "stem": "Qinghai",
+          "category": "hydronym",
+          "score": 14.75
+        },
+        {
+          "stem": "Qilian",
+          "category": "oronym",
+          "score": 13.5
+        }
+      ]
+    },
+    "d_yarlung": {
+      "duchy": "d_yarlung",
+      "kingdom": "k_u",
+      "empire": "e_tibet",
+      "capital_county": "c_zetang",
+      "capital_county_v2_name": "Nedong",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Yarlung",
+      "rationale": "Pre-867 historical province/region Yarlung across e_tibet.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tibetans",
+          "category": "tribe",
+          "score": 16.25
+        },
+        {
+          "stem": "Yarlung Tsangpo",
+          "category": "hydronym",
+          "score": 10.05
+        },
+        {
+          "stem": "Lhamo La-tso",
+          "category": "hydronym",
+          "score": 3.55
+        }
+      ]
+    },
+    "d_zanskar": {
+      "duchy": "d_zanskar",
+      "kingdom": "k_maryul",
+      "empire": "e_tibet",
+      "capital_county": "c_padum",
+      "capital_county_v2_name": "Zangs-Kar-Tschu",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Zanskar",
+      "rationale": "Pre-867 historical province/region Zanskar across e_tibet.",
+      "top_areal_candidates": [
+        {
+          "stem": "Ladakhis",
+          "category": "tribe",
+          "score": 5.8
+        },
+        {
+          "stem": "Zanskar",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Zanskar Range",
+          "category": "oronym",
+          "score": 5.45
+        }
+      ]
+    }
+  }
+}

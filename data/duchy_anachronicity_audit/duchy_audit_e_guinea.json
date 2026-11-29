@@ -1,0 +1,258 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_guinea",
+    "batch": "Wave D2 Batch 2 (MENA & Africa)",
+    "total_independent_duchies": 8,
+    "classification_counts": {
+      "post867_anachronism": 3,
+      "pre867_choronym_or_ethnonym": 5
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 3,
+      "Track_D_Choronym": 5
+    }
+  },
+  "duchies": {
+    "d_adiukru": {
+      "duchy": "d_adiukru",
+      "kingdom": "k_akan",
+      "empire": "e_guinea",
+      "capital_county": "c_aowin",
+      "capital_county_v2_name": "Akanfoveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Adiukru",
+      "rationale": "Indigenous coastal Akan/Lagoon people Adjukru.",
+      "top_areal_candidates": [
+        {
+          "stem": "Akan",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Bandama",
+          "category": "hydronym",
+          "score": 5.55
+        },
+        {
+          "stem": "Anyi",
+          "category": "tribe",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_ashanti": {
+      "duchy": "d_ashanti",
+      "kingdom": "k_akan",
+      "empire": "e_guinea",
+      "capital_county": "c_adanse",
+      "capital_county_v2_name": "Ofinstat",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Ofinstat",
+      "rationale": "17th-c. Ashanti Empire (1670); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Akan",
+          "category": "tribe",
+          "score": 13.2
+        },
+        {
+          "stem": "Pra",
+          "category": "hydronym",
+          "score": 11.35
+        },
+        {
+          "stem": "Guan",
+          "category": "tribe",
+          "score": 11.2
+        }
+      ]
+    },
+    "d_borgu": {
+      "duchy": "d_borgu",
+      "kingdom": "k_borgu",
+      "empire": "e_guinea",
+      "capital_county": "c_nikki",
+      "capital_county_v2_name": "Baribaburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Borgu",
+      "rationale": "Traditional Bariba/Borgu middle-Niger region.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bariba",
+          "category": "tribe",
+          "score": 16.25
+        },
+        {
+          "stem": "Oli",
+          "category": "hydronym",
+          "score": 11.7
+        },
+        {
+          "stem": "Okpara",
+          "category": "hydronym",
+          "score": 9.0
+        }
+      ]
+    },
+    "d_brong": {
+      "duchy": "d_brong",
+      "kingdom": "k_akan",
+      "empire": "e_guinea",
+      "capital_county": "c_begho",
+      "capital_county_v2_name": "Soninkeburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Soninkeburch",
+      "rationale": "15th-c. Bono/Brong state; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Guan",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Black Volta",
+          "category": "hydronym",
+          "score": 12.05
+        },
+        {
+          "stem": "Pru",
+          "category": "hydronym",
+          "score": 8.95
+        }
+      ]
+    },
+    "d_eweland": {
+      "duchy": "d_eweland",
+      "kingdom": "k_akan",
+      "empire": "e_guinea",
+      "capital_county": "c_ewe",
+      "capital_county_v2_name": "Ewe",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Eweland",
+      "rationale": "Indigenous Ewe coastal-inland territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Volta",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Guan",
+          "category": "tribe",
+          "score": 7.4
+        },
+        {
+          "stem": "Ewe",
+          "category": "tribe",
+          "score": 6.15
+        }
+      ]
+    },
+    "d_gyaman": {
+      "duchy": "d_gyaman",
+      "kingdom": "k_akan",
+      "empire": "e_guinea",
+      "capital_county": "c_ndenye",
+      "capital_county_v2_name": "Bouraveste",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Bouraveste",
+      "rationale": "15th-c. Abron kingdom Gyaman; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Komoé",
+          "category": "hydronym",
+          "score": 7.35
+        },
+        {
+          "stem": "Anyi",
+          "category": "tribe",
+          "score": 5.45
+        },
+        {
+          "stem": "Baoulé",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_igboland": {
+      "duchy": "d_igboland",
+      "kingdom": "k_igbo-benue",
+      "empire": "e_guinea",
+      "capital_county": "c_ibibo",
+      "capital_county_v2_name": "Ibibio",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Igboland",
+      "rationale": "Pre-867 Igbo-Ukwu / Igbo ethnonymic region.",
+      "top_areal_candidates": [
+        {
+          "stem": "Igbo",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Cross River",
+          "category": "hydronym",
+          "score": 7.35
+        },
+        {
+          "stem": "Igala",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_sapi": {
+      "duchy": "d_sapi",
+      "kingdom": "k_guinea",
+      "empire": "e_guinea",
+      "capital_county": "c_sanda",
+      "capital_county_v2_name": "Sanda",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Sapi",
+      "rationale": "Indigenous Upper Guinea coastal peoples Sapi.",
+      "top_areal_candidates": [
+        {
+          "stem": "Susu",
+          "category": "tribe",
+          "score": 9.75
+        },
+        {
+          "stem": "Temne",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Little Scarcies",
+          "category": "hydronym",
+          "score": 7.35
+        }
+      ]
+    }
+  }
+}

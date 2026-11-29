@@ -1,0 +1,257 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_carpathia",
+    "batch": "Wave D2 Batch 1 (Europe)",
+    "total_independent_duchies": 8,
+    "classification_counts": {
+      "post867_anachronism": 8
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 6,
+      "Track_D_Choronym": 2
+    }
+  },
+  "duchies": {
+    "d_bugeac": {
+      "duchy": "d_bugeac",
+      "kingdom": "k_moldavia",
+      "empire": "e_carpathia",
+      "capital_county": "c_tigheci",
+      "capital_county_v2_name": "Tigetschi",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Tigetschi",
+      "rationale": "16th-c. Ottoman Turkic name (Bucak); inherit capital county v2 (Tigetschi).",
+      "top_areal_candidates": [
+        {
+          "stem": "Getae",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Antes",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Prut",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_bukovina": {
+      "duchy": "d_bukovina",
+      "kingdom": "k_moldavia",
+      "empire": "e_carpathia",
+      "capital_county": "c_suceava",
+      "capital_county_v2_name": "Ampelasburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Ampelasburch",
+      "rationale": "14th/18th-c. beech-forest name (Bukovina); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Costoboci",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Carpi",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Bukovina",
+          "category": "choronym",
+          "score": 9.35
+        }
+      ]
+    },
+    "d_dobrudja": {
+      "duchy": "d_dobrudja",
+      "kingdom": "k_moldavia",
+      "empire": "e_carpathia",
+      "capital_county": "c_mesembria",
+      "capital_county_v2_name": "Mesembria",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Scythia Minor",
+      "rationale": "14th-c. eponym of Despot Dobrotitsa; restore pre-867 Roman Scythia Minor.",
+      "top_areal_candidates": [
+        {
+          "stem": "Terizi",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Scythia Minor",
+          "category": "choronym",
+          "score": 4.85
+        },
+        {
+          "stem": "Bastarnae",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_moldova": {
+      "duchy": "d_moldova",
+      "kingdom": "k_moldavia",
+      "empire": "e_carpathia",
+      "capital_county": "c_galati",
+      "capital_county_v2_name": "Barboschi",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Barboschi",
+      "rationale": "14th-c. Principality of Moldavia (1359); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Moldavia",
+          "category": "choronym",
+          "score": 10.25
+        },
+        {
+          "stem": "Siret",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Răut",
+          "category": "hydronym",
+          "score": 7.9
+        }
+      ]
+    },
+    "d_muntenia": {
+      "duchy": "d_muntenia",
+      "kingdom": "k_moldavia",
+      "empire": "e_carpathia",
+      "capital_county": "c_giurgiu",
+      "capital_county_v2_name": "Dafne",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Dafne",
+      "rationale": "14th-c. Wallachian regional name; inherit capital county v2 (Dafne).",
+      "top_areal_candidates": [
+        {
+          "stem": "Sclaveni",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Danube",
+          "category": "hydronym",
+          "score": 9.0
+        },
+        {
+          "stem": "Călmățui",
+          "category": "hydronym",
+          "score": 8.3
+        }
+      ]
+    },
+    "d_oltenia": {
+      "duchy": "d_oltenia",
+      "kingdom": "k_dacia",
+      "empire": "e_carpathia",
+      "capital_county": "c_targu_jiu",
+      "capital_county_v2_name": "Parângburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Parângburch",
+      "rationale": "18th-c. Habsburg term (Oltenia); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Dacians",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Oltenia",
+          "category": "choronym",
+          "score": 8.6
+        },
+        {
+          "stem": "Danube",
+          "category": "hydronym",
+          "score": 7.9
+        }
+      ]
+    },
+    "d_transylvania": {
+      "duchy": "d_transylvania",
+      "kingdom": "k_dacia",
+      "empire": "e_carpathia",
+      "capital_county": "c_feher",
+      "capital_county_v2_name": "Apûlvâr",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Dacia",
+      "rationale": "11th-c. Hungarian Latin term (Ultrasilvana, 1075); restore classical Dacia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mureș",
+          "category": "hydronym",
+          "score": 12.05
+        },
+        {
+          "stem": "Dacians",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Transylvania",
+          "category": "choronym",
+          "score": 10.3
+        }
+      ]
+    },
+    "d_transylvanian_alps": {
+      "duchy": "d_transylvanian_alps",
+      "kingdom": "k_dacia",
+      "empire": "e_carpathia",
+      "capital_county": "c_campulung",
+      "capital_county_v2_name": "Ialomitze",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Ialomitze",
+      "rationale": "Modern geographic label; inherit capital county v2 (Ialomitze).",
+      "top_areal_candidates": [
+        {
+          "stem": "Dacians",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Muntenia",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Sclaveni",
+          "category": "tribe",
+          "score": 5.45
+        }
+      ]
+    }
+  }
+}

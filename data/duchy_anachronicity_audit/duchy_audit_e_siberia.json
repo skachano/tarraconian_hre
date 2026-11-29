@@ -1,0 +1,228 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_siberia",
+    "batch": "Wave D2 Batch 3 (Iran, Steppe, South & Southeast Asia)",
+    "total_independent_duchies": 7,
+    "classification_counts": {
+      "post867_anachronism": 2,
+      "pre867_choronym_or_ethnonym": 5
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 2,
+      "Track_D_Choronym": 5
+    }
+  },
+  "duchies": {
+    "d_ala_tau": {
+      "duchy": "d_ala_tau",
+      "kingdom": "k_ob",
+      "empire": "e_siberia",
+      "capital_county": "c_chulym",
+      "capital_county_v2_name": "Chulym",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Ala Tau",
+      "rationale": "Pre-867 historical province/region Ala Tau across e_siberia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Ob",
+          "category": "hydronym",
+          "score": 14.75
+        },
+        {
+          "stem": "Tom",
+          "category": "hydronym",
+          "score": 14.05
+        },
+        {
+          "stem": "Samoyeds",
+          "category": "tribe",
+          "score": 13.55
+        }
+      ]
+    },
+    "d_baraba_steppe": {
+      "duchy": "d_baraba_steppe",
+      "kingdom": "k_ob",
+      "empire": "e_siberia",
+      "capital_county": "c_igaran",
+      "capital_county_v2_name": "Böneksveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Baraba Steppe",
+      "rationale": "Pre-867 historical province/region Baraba Steppe across e_siberia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Chany",
+          "category": "hydronym",
+          "score": 14.05
+        },
+        {
+          "stem": "Kimaks",
+          "category": "tribe",
+          "score": 13.5
+        },
+        {
+          "stem": "Om",
+          "category": "hydronym",
+          "score": 12.05
+        }
+      ]
+    },
+    "d_kazakh": {
+      "duchy": "d_kazakh",
+      "kingdom": "k_sibir",
+      "empire": "e_siberia",
+      "capital_county": "c_astana",
+      "capital_county_v2_name": "Kyptschaklarveste",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Kyptschaklarveste",
+      "rationale": "15th-c. Kazakh Khanate (1465); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kipchaks",
+          "category": "tribe",
+          "score": 13.9
+        },
+        {
+          "stem": "Irtysh",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Kazakh",
+          "category": "oronym",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_konda": {
+      "duchy": "d_konda",
+      "kingdom": "k_yugra",
+      "empire": "e_siberia",
+      "capital_county": "c_kartauzh",
+      "capital_county_v2_name": "Irtyschhêl",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Konda",
+      "rationale": "Pre-867 historical province/region Konda across e_siberia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mansi",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Konda",
+          "category": "hydronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Irtysh",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_lanikaz": {
+      "duchy": "d_lanikaz",
+      "kingdom": "k_sibir",
+      "empire": "e_siberia",
+      "capital_county": "c_kainsk",
+      "capital_county_v2_name": "Kotyânsburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Kotyânsburch",
+      "rationale": "Post-867 Siberian duchy; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kimaks",
+          "category": "tribe",
+          "score": 12.25
+        },
+        {
+          "stem": "Baraba",
+          "category": "choronym",
+          "score": 7.95
+        },
+        {
+          "stem": "Irtysh",
+          "category": "hydronym",
+          "score": 6.6
+        }
+      ]
+    },
+    "d_ostyaki": {
+      "duchy": "d_ostyaki",
+      "kingdom": "k_yugra",
+      "empire": "e_siberia",
+      "capital_county": "c_laia",
+      "capital_county_v2_name": "Laiaburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Ostyaki",
+      "rationale": "Pre-867 historical province/region Ostyaki across e_siberia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mansi",
+          "category": "tribe",
+          "score": 13.55
+        },
+        {
+          "stem": "Tura",
+          "category": "hydronym",
+          "score": 11.7
+        },
+        {
+          "stem": "Nitsa",
+          "category": "hydronym",
+          "score": 8.65
+        }
+      ]
+    },
+    "d_vasyugan_mire": {
+      "duchy": "d_vasyugan_mire",
+      "kingdom": "k_ob",
+      "empire": "e_siberia",
+      "capital_county": "c_tartas_SIB",
+      "capital_county_v2_name": "Tartasburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Vasyugan Mire",
+      "rationale": "Pre-867 historical province/region Vasyugan Mire across e_siberia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Vasyugan Swamp",
+          "category": "topographic_feature",
+          "score": 8.0
+        },
+        {
+          "stem": "Khanty",
+          "category": "tribe",
+          "score": 7.4
+        },
+        {
+          "stem": "Ob",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    }
+  }
+}

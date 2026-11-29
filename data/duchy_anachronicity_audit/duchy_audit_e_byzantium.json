@@ -1,0 +1,362 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_byzantium",
+    "batch": "Wave D2 Batch 1 (Europe)",
+    "total_independent_duchies": 12,
+    "classification_counts": {
+      "capital_alias": 2,
+      "pre867_choronym_or_ethnonym": 10
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 2,
+      "Track_D_Choronym": 10
+    }
+  },
+  "duchies": {
+    "d_armeniac": {
+      "duchy": "d_armeniac",
+      "kingdom": "x_script_4774",
+      "empire": "e_byzantium",
+      "capital_county": "c_helenopontus",
+      "capital_county_v2_name": "Helenopontus",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Armeniakon",
+      "rationale": "Pre-867 Byzantine Theme Armeniakon (7th c.).",
+      "top_areal_candidates": []
+    },
+    "d_bucellaria": {
+      "duchy": "d_bucellaria",
+      "kingdom": "k_nikaea",
+      "empire": "e_byzantium",
+      "capital_county": "c_honorias",
+      "capital_county_v2_name": "Honorias",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Bucellaria",
+      "rationale": "Pre-867 Byzantine Theme Boukellarion (8th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Mariandyni",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Filyos",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Köroğlu",
+          "category": "oronym",
+          "score": 3.1
+        }
+      ]
+    },
+    "d_bulgaria": {
+      "duchy": "d_bulgaria",
+      "kingdom": "k_bulgaria",
+      "empire": "e_byzantium",
+      "capital_county": "c_ohrid",
+      "capital_county_v2_name": "Lichnidcastel",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Bulgaria",
+      "rationale": "Pre-867 First Bulgarian Empire (681 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Agrianes",
+          "category": "tribe",
+          "score": 9.75
+        },
+        {
+          "stem": "Paeonians",
+          "category": "tribe",
+          "score": 9.4
+        },
+        {
+          "stem": "Struma",
+          "category": "hydronym",
+          "score": 7.9
+        }
+      ]
+    },
+    "d_chaldia": {
+      "duchy": "d_chaldia",
+      "kingdom": "x_script_6373",
+      "empire": "e_byzantium",
+      "capital_county": "c_trebizond",
+      "capital_county_v2_name": "Trevizont",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Chaldia",
+      "rationale": "Pre-867 Byzantine Theme Chaldia (840 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Chalybes",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Kelkit",
+          "category": "hydronym",
+          "score": 5.2
+        },
+        {
+          "stem": "Pontic Alps",
+          "category": "oronym",
+          "score": 4.7
+        }
+      ]
+    },
+    "d_cyprus": {
+      "duchy": "d_cyprus",
+      "kingdom": "k_cyprus",
+      "empire": "e_byzantium",
+      "capital_county": "c_nicosia",
+      "capital_county_v2_name": "Nicosia",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Cyprus",
+      "rationale": "Classical Roman & Byzantine island Cyprus.",
+      "top_areal_candidates": [
+        {
+          "stem": "Eteocypriots",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Akrotiri",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Troodos",
+          "category": "oronym",
+          "score": 3.1
+        }
+      ]
+    },
+    "d_krete": {
+      "duchy": "d_krete",
+      "kingdom": "k_krete",
+      "empire": "e_byzantium",
+      "capital_county": "c_chandax",
+      "capital_county_v2_name": "Iraklio",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Krete",
+      "rationale": "Classical Roman & Byzantine island Crete.",
+      "top_areal_candidates": [
+        {
+          "stem": "Eteocretans",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Cydonians",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Mirabello",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    },
+    "d_opsikion": {
+      "duchy": "d_opsikion",
+      "kingdom": "k_nikaea",
+      "empire": "e_byzantium",
+      "capital_county": "c_nikaea",
+      "capital_county_v2_name": "Nîkêe",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Opsikion",
+      "rationale": "Pre-867 Byzantine Theme Opsikion (7th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Mysians",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Phrygians",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Mustafakemalpaşa",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    },
+    "d_optimatoi": {
+      "duchy": "d_optimatoi",
+      "kingdom": "k_nikaea",
+      "empire": "e_byzantium",
+      "capital_county": "c_bithynia",
+      "capital_county_v2_name": "Bithynia",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Optimatoi",
+      "rationale": "Pre-867 Byzantine Theme Optimatoi (8th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Bithyni",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "İznik",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Uludağ",
+          "category": "oronym",
+          "score": 3.1
+        }
+      ]
+    },
+    "d_strymon": {
+      "duchy": "d_strymon",
+      "kingdom": "x_script_7238",
+      "empire": "e_byzantium",
+      "capital_county": "c_mosynopolis",
+      "capital_county_v2_name": "Maximianôpel",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Strymon",
+      "rationale": "Pre-867 Byzantine kleisoura/theme Strymon (9th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Cicones",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Edones",
+          "category": "tribe",
+          "score": 4.7
+        },
+        {
+          "stem": "Bisaltae",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_syrmia": {
+      "duchy": "d_syrmia",
+      "kingdom": "k_bulgaria",
+      "empire": "e_byzantium",
+      "capital_county": "c_szerem",
+      "capital_county_v2_name": "Serem",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Serem",
+      "rationale": "Classical Sirmium / Syrmia matching capital county c_szerem (Serem).",
+      "top_areal_candidates": [
+        {
+          "stem": "Scordisci",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Danube",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Fruška Gora",
+          "category": "oronym",
+          "score": 3.1
+        }
+      ]
+    },
+    "d_thessaly": {
+      "duchy": "d_thessaly",
+      "kingdom": "x_script_4359",
+      "empire": "e_byzantium",
+      "capital_county": "c_thessalia",
+      "capital_county_v2_name": "Thessalia",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Thessalia",
+      "rationale": "English form of pre-867 capital county c_thessalia (Thessalia).",
+      "top_areal_candidates": [
+        {
+          "stem": "Pineios",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Haliacmon",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Perrhaebi",
+          "category": "tribe",
+          "score": 5.8
+        }
+      ]
+    },
+    "d_thracesia": {
+      "duchy": "d_thracesia",
+      "kingdom": "k_nikaea",
+      "empire": "e_byzantium",
+      "capital_county": "c_lydia",
+      "capital_county_v2_name": "Lydia",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Thracesia",
+      "rationale": "Pre-867 Byzantine Theme Thrakesion (7th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Lydians",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Bakırçay",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Gediz",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    }
+  }
+}

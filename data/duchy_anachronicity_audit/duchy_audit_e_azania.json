@@ -1,0 +1,169 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_azania",
+    "batch": "Wave D2 Batch 2 (MENA & Africa)",
+    "total_independent_duchies": 5,
+    "classification_counts": {
+      "capital_alias": 1,
+      "post867_anachronism": 1,
+      "pre867_choronym_or_ethnonym": 3
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 2,
+      "Track_D_Choronym": 3
+    }
+  },
+  "duchies": {
+    "d_bonde_la_ufa": {
+      "duchy": "d_bonde_la_ufa",
+      "kingdom": "k_zanj",
+      "empire": "e_azania",
+      "capital_county": "c_taveta",
+      "capital_county_v2_name": "Wataitaveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Ufa",
+      "rationale": "Swahili Rift Valley region (Bonde la Ufa).",
+      "top_areal_candidates": [
+        {
+          "stem": "Taita",
+          "category": "tribe",
+          "score": 5.8
+        },
+        {
+          "stem": "Pokomo",
+          "category": "tribe",
+          "score": 4.7
+        },
+        {
+          "stem": "Chala",
+          "category": "hydronym",
+          "score": 4.3
+        }
+      ]
+    },
+    "d_hafun": {
+      "duchy": "d_hafun",
+      "kingdom": "k_ajuraan",
+      "empire": "e_azania",
+      "capital_county": "c_ras_hafun",
+      "capital_county_v2_name": "Oponeburch",
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Oponeburch",
+      "rationale": "Short stem of capital county c_ras_hafun (Oponeburch).",
+      "top_areal_candidates": [
+        {
+          "stem": "Berberoi",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Karkaar",
+          "category": "oronym",
+          "score": 5.75
+        },
+        {
+          "stem": "Haud",
+          "category": "choronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_samalo": {
+      "duchy": "d_samalo",
+      "kingdom": "k_bale",
+      "empire": "e_azania",
+      "capital_county": "c_marsabit",
+      "capital_county_v2_name": "Rendillestein",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Samalo",
+      "rationale": "Proto-Somali/Samaale highland-pastoral region.",
+      "top_areal_candidates": [
+        {
+          "stem": "Somali",
+          "category": "tribe",
+          "score": 11.15
+        },
+        {
+          "stem": "Ewaso Ng'iro",
+          "category": "hydronym",
+          "score": 8.95
+        },
+        {
+          "stem": "Dawa",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "d_shabelle": {
+      "duchy": "d_shabelle",
+      "kingdom": "k_bale",
+      "empire": "e_azania",
+      "capital_county": "c_gode",
+      "capital_county_v2_name": "Schabeelleburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Shabelle",
+      "rationale": "Pre-867 Shabelle River basin.",
+      "top_areal_candidates": [
+        {
+          "stem": "Berberoi",
+          "category": "tribe",
+          "score": 5.8
+        },
+        {
+          "stem": "Somali",
+          "category": "tribe",
+          "score": 5.4
+        },
+        {
+          "stem": "Haud",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    },
+    "d_west_ajuraan": {
+      "duchy": "d_west_ajuraan",
+      "kingdom": "k_zanj",
+      "empire": "e_azania",
+      "capital_county": "c_jubba",
+      "capital_county_v2_name": "Jubba",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Jubba",
+      "rationale": "13th-c. Ajuran Sultanate; promote pre-867 capital county Jubba.",
+      "top_areal_candidates": [
+        {
+          "stem": "Azanians",
+          "category": "tribe",
+          "score": 13.9
+        },
+        {
+          "stem": "Shebelle",
+          "category": "hydronym",
+          "score": 12.75
+        },
+        {
+          "stem": "Jubba",
+          "category": "hydronym",
+          "score": 12.4
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_kirghiz_khanate",
+    "batch": "Wave D2 Batch 3 (Iran, Steppe, South & Southeast Asia)",
+    "total_independent_duchies": 9,
+    "classification_counts": {
+      "capital_alias": 1,
+      "post867_anachronism": 4,
+      "pre867_choronym_or_ethnonym": 4
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 5,
+      "Track_D_Choronym": 4
+    }
+  },
+  "duchies": {
+    "d_arkhangai": {
+      "duchy": "d_arkhangai",
+      "kingdom": "k_naimania",
+      "empire": "e_kirghiz_khanate",
+      "capital_county": "c_oigon",
+      "capital_county_v2_name": "Oigonburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Oigonburch",
+      "rationale": "Modern 20th-c. Mongolian aimag (Arkhangai); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yenisei Kyrgyz",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Ider",
+          "category": "hydronym",
+          "score": 5.9
+        },
+        {
+          "stem": "Chuluut",
+          "category": "hydronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_gobi_altai": {
+      "duchy": "d_gobi_altai",
+      "kingdom": "k_naimania",
+      "empire": "e_kirghiz_khanate",
+      "capital_county": "c_sharga",
+      "capital_county_v2_name": "Timûrsstein",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Timûrsstein",
+      "rationale": "Modern 20th-c. Mongolian aimag (Govi-Altai); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yenisei Kyrgyz",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Xiongnu",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Altai",
+          "category": "oronym",
+          "score": 6.15
+        }
+      ]
+    },
+    "d_kargassia": {
+      "duchy": "d_kargassia",
+      "kingdom": "k_naimania",
+      "empire": "e_kirghiz_khanate",
+      "capital_county": "c_burugu_aallar",
+      "capital_county_v2_name": "Bischtaksburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Bischtaksburch",
+      "rationale": "17th-c. Russian exonym for Tofalaria; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yenisei Kyrgyz",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Sayan",
+          "category": "oronym",
+          "score": 8.85
+        },
+        {
+          "stem": "Dingling",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_khovsgol": {
+      "duchy": "d_khovsgol",
+      "kingdom": "k_naimania",
+      "empire": "e_kirghiz_khanate",
+      "capital_county": "c_darkhad_valley",
+      "capital_county_v2_name": "Darchat",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Khovsgol",
+      "rationale": "Pre-867 historical province/region Khovsgol across e_kirghiz_khanate.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tiele",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Delger mörön",
+          "category": "hydronym",
+          "score": 6.65
+        },
+        {
+          "stem": "Khövsgöl",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_ovorkhangai": {
+      "duchy": "d_ovorkhangai",
+      "kingdom": "k_naimania",
+      "empire": "e_kirghiz_khanate",
+      "capital_county": "c_bombogor",
+      "capital_county_v2_name": "Nirunburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Nirunburch",
+      "rationale": "Modern 20th-c. Mongolian aimag (Övörkhangai); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Baga Bogd",
+          "category": "oronym",
+          "score": 12.85
+        },
+        {
+          "stem": "Khangai",
+          "category": "oronym",
+          "score": 10.5
+        },
+        {
+          "stem": "Rouran Khaganate",
+          "category": "tribe",
+          "score": 9.8
+        }
+      ]
+    },
+    "d_tannu_ola": {
+      "duchy": "d_tannu_ola",
+      "kingdom": "k_naimania",
+      "empire": "e_kirghiz_khanate",
+      "capital_county": "c_central_tannu",
+      "capital_county_v2_name": "Tannu",
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Tannu",
+      "rationale": "Range name matching capital county c_central_tannu (Tannu).",
+      "top_areal_candidates": [
+        {
+          "stem": "Tannu-Ola",
+          "category": "oronym",
+          "score": 9.2
+        },
+        {
+          "stem": "Saka",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Yenisei Kyrgyz",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_ubsunur_hollow": {
+      "duchy": "d_ubsunur_hollow",
+      "kingdom": "k_naimania",
+      "empire": "e_kirghiz_khanate",
+      "capital_county": "c_tesiin_gol",
+      "capital_county_v2_name": "Tesiinburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Ubsunur Hollow",
+      "rationale": "Pre-867 historical province/region Ubsunur Hollow across e_kirghiz_khanate.",
+      "top_areal_candidates": [
+        {
+          "stem": "Uvs Lake Basin",
+          "category": "choronym",
+          "score": 7.95
+        },
+        {
+          "stem": "Yenisei Kyrgyz",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Tiele",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_western_sayan": {
+      "duchy": "d_western_sayan",
+      "kingdom": "k_naimania",
+      "empire": "e_kirghiz_khanate",
+      "capital_county": "c_kantegir",
+      "capital_county_v2_name": "Kîrkîzburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Western Sayan",
+      "rationale": "Pre-867 historical province/region Western Sayan across e_kirghiz_khanate.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yenisei Kyrgyz",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Abakan",
+          "category": "hydronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Sayan",
+          "category": "oronym",
+          "score": 8.15
+        }
+      ]
+    },
+    "d_zavkhan": {
+      "duchy": "d_zavkhan",
+      "kingdom": "k_naimania",
+      "empire": "e_kirghiz_khanate",
+      "capital_county": "c_khar_us",
+      "capital_county_v2_name": "Charusburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Zavkhan",
+      "rationale": "Pre-867 historical province/region Zavkhan across e_kirghiz_khanate.",
+      "top_areal_candidates": [
+        {
+          "stem": "Zavkhan",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Great Lakes Depression",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Uyghurs",
+          "category": "tribe",
+          "score": 7.05
+        }
+      ]
+    }
+  }
+}

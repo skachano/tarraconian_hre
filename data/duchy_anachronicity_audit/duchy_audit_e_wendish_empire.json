@@ -1,0 +1,258 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_wendish_empire",
+    "batch": "Wave D2 Batch 1 (Europe)",
+    "total_independent_duchies": 8,
+    "classification_counts": {
+      "post867_anachronism": 1,
+      "pre867_choronym_or_ethnonym": 7
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 1,
+      "Track_D_Choronym": 7
+    }
+  },
+  "duchies": {
+    "d_courland": {
+      "duchy": "d_courland",
+      "kingdom": "k_lithuania",
+      "empire": "e_wendish_empire",
+      "capital_county": "c_zemigalians",
+      "capital_county_v2_name": "Semigallia",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Kurland",
+      "rationale": "Pre-867 Curonian tribal land (Rimbert's Vita Anskarii, c. 854 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Abava",
+          "category": "hydronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Curonians",
+          "category": "tribe",
+          "score": 8.1
+        },
+        {
+          "stem": "Livonians",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_esthonia": {
+      "duchy": "d_esthonia",
+      "kingdom": "k_esthonia",
+      "empire": "e_wendish_empire",
+      "capital_county": "c_narva",
+      "capital_county_v2_name": "Turnu Garde",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Estland",
+      "rationale": "Pre-867 Aesti / Estland (Wulfstan c. 880).",
+      "top_areal_candidates": [
+        {
+          "stem": "Estonians",
+          "category": "tribe",
+          "score": 11.2
+        },
+        {
+          "stem": "Gulf of Finland",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Väinameri",
+          "category": "hydronym",
+          "score": 5.55
+        }
+      ]
+    },
+    "d_latgalians": {
+      "duchy": "d_latgalians",
+      "kingdom": "k_lithuania",
+      "empire": "e_wendish_empire",
+      "capital_county": "c_talava",
+      "capital_county_v2_name": "Talava",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Latgalia",
+      "rationale": "Pre-867 Baltic tribe Latgalians (Letigola).",
+      "top_areal_candidates": [
+        {
+          "stem": "Latgalians",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Vidzeme Upland",
+          "category": "oronym",
+          "score": 7.8
+        },
+        {
+          "stem": "Gauja",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_lithuanians": {
+      "duchy": "d_lithuanians",
+      "kingdom": "k_lithuania",
+      "empire": "e_wendish_empire",
+      "capital_county": "c_kernave",
+      "capital_county_v2_name": "Lietuwiaiburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Litauen",
+      "rationale": "Early medieval Baltic Lithuania (Lietuva).",
+      "top_areal_candidates": [
+        {
+          "stem": "Lithuanians",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Neman",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Yotvingians",
+          "category": "tribe",
+          "score": 8.1
+        }
+      ]
+    },
+    "d_livonia": {
+      "duchy": "d_livonia",
+      "kingdom": "k_esthonia",
+      "empire": "e_wendish_empire",
+      "capital_county": "c_dorpat",
+      "capital_county_v2_name": "Eestlasedburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Livland",
+      "rationale": "Pre-867 Finnic Livonian coastland.",
+      "top_areal_candidates": [
+        {
+          "stem": "Estonians",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Livonians",
+          "category": "tribe",
+          "score": 7.4
+        },
+        {
+          "stem": "Gulf of Riga",
+          "category": "hydronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_masuria": {
+      "duchy": "d_masuria",
+      "kingdom": "k_lithuania",
+      "empire": "e_wendish_empire",
+      "capital_county": "c_torun",
+      "capital_county_v2_name": "Chelmnogrot",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Chelmnogrot",
+      "rationale": "Post-15th-c. Polish Masurian settlement name; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Chełmno Land",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Galindians",
+          "category": "tribe",
+          "score": 7.75
+        },
+        {
+          "stem": "Masovians",
+          "category": "tribe",
+          "score": 5.8
+        }
+      ]
+    },
+    "d_prussia": {
+      "duchy": "d_prussia",
+      "kingdom": "k_lithuania",
+      "empire": "e_wendish_empire",
+      "capital_county": "c_natangia",
+      "capital_county_v2_name": "Natangia",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Prussia",
+      "rationale": "Pre-867 Old Prussian tribal land (Bavarian Geographer Bruzi, 845 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Pregolya",
+          "category": "hydronym",
+          "score": 9.0
+        },
+        {
+          "stem": "Vistula",
+          "category": "hydronym",
+          "score": 9.0
+        },
+        {
+          "stem": "Pogesanians",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_samogitia": {
+      "duchy": "d_samogitia",
+      "kingdom": "k_lithuania",
+      "empire": "e_wendish_empire",
+      "capital_county": "c_raseiniai",
+      "capital_county_v2_name": "Hilaryburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Samogitia",
+      "rationale": "Early medieval Western Lithuanian lowland Žemaitija / Samogitia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Samogitians",
+          "category": "tribe",
+          "score": 11.2
+        },
+        {
+          "stem": "Skalvians",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Curonians",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    }
+  }
+}

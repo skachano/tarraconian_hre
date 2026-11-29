@@ -1,0 +1,289 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_srivijaya",
+    "batch": "Wave D2 Batch 3 (Iran, Steppe, South & Southeast Asia)",
+    "total_independent_duchies": 9,
+    "classification_counts": {
+      "capital_alias": 3,
+      "post867_anachronism": 3,
+      "pre867_choronym_or_ethnonym": 3
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 6,
+      "Track_D_Choronym": 3
+    }
+  },
+  "duchies": {
+    "d_BOR_barune": {
+      "duchy": "d_BOR_barune",
+      "kingdom": "k_tanjungnagara",
+      "empire": "e_srivijaya",
+      "capital_county": "c_BOR_brunei",
+      "capital_county_v2_name": "Malayutempel",
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Malayutempel",
+      "rationale": "Old Malay form of capital county c_BOR_brunei.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kadazan-Dusun",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Murut",
+          "category": "tribe",
+          "score": 9.4
+        },
+        {
+          "stem": "Padas",
+          "category": "hydronym",
+          "score": 8.3
+        }
+      ]
+    },
+    "d_BOR_kutai": {
+      "duchy": "d_BOR_kutai",
+      "kingdom": "k_tanjungnagara",
+      "empire": "e_srivijaya",
+      "capital_county": "c_BOR_berau",
+      "capital_county_v2_name": "Unatempel",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Kutai",
+      "rationale": "Pre-867 Kutai Martadipura kingdom (4th c. Yupa inscriptions).",
+      "top_areal_candidates": [
+        {
+          "stem": "Bugis",
+          "category": "tribe",
+          "score": 12.5
+        },
+        {
+          "stem": "Mahakam",
+          "category": "hydronym",
+          "score": 8.95
+        },
+        {
+          "stem": "Makassar",
+          "category": "hydronym",
+          "score": 8.6
+        }
+      ]
+    },
+    "d_BOR_nan_sarunai": {
+      "duchy": "d_BOR_nan_sarunai",
+      "kingdom": "k_tanjungnagara",
+      "empire": "e_srivijaya",
+      "capital_county": "c_BOR_banjar",
+      "capital_county_v2_name": "Ingadschutempel",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Ingadschutempel",
+      "rationale": "Late medieval Ma'anyan polity; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Ngaju",
+          "category": "tribe",
+          "score": 11.2
+        },
+        {
+          "stem": "Barito",
+          "category": "hydronym",
+          "score": 9.0
+        },
+        {
+          "stem": "Kahayan",
+          "category": "hydronym",
+          "score": 8.3
+        }
+      ]
+    },
+    "d_BOR_tanjungpura": {
+      "duchy": "d_BOR_tanjungpura",
+      "kingdom": "k_tanjungnagara",
+      "empire": "e_srivijaya",
+      "capital_county": "c_BOR_sambas",
+      "capital_county_v2_name": "Karimata",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Tanjungpura",
+      "rationale": "Early medieval West Borneo kingdom Tanjungpura.",
+      "top_areal_candidates": [
+        {
+          "stem": "Dayak",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Kapuas",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Malays",
+          "category": "tribe",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_JAV_taruma": {
+      "duchy": "d_JAV_taruma",
+      "kingdom": "k_yavakadvipa",
+      "empire": "e_srivijaya",
+      "capital_county": "c_JAV_sunda",
+      "capital_county_v2_name": "Sunda",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Taruma",
+      "rationale": "Pre-867 West Javanese kingdom Tarumanagara (4th–7th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Sundanese",
+          "category": "tribe",
+          "score": 12.25
+        },
+        {
+          "stem": "Citarum",
+          "category": "hydronym",
+          "score": 6.65
+        },
+        {
+          "stem": "Jakarta",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_MAL_langkasuka": {
+      "duchy": "d_MAL_langkasuka",
+      "kingdom": "k_hujung_medini",
+      "empire": "e_srivijaya",
+      "capital_county": "c_MAL_patani",
+      "capital_county_v2_name": "Langkasuka",
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Langkasuka",
+      "rationale": "Matches capital county c_MAL_patani (resolved Langkasuka).",
+      "top_areal_candidates": [
+        {
+          "stem": "Thai Malays",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Malays",
+          "category": "tribe",
+          "score": 7.75
+        },
+        {
+          "stem": "Semang",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_SUM_aceh": {
+      "duchy": "d_SUM_aceh",
+      "kingdom": "k_malayadvipa",
+      "empire": "e_srivijaya",
+      "capital_county": "c_SUM_lambri",
+      "capital_county_v2_name": "Binnenstat",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Binnenstat",
+      "rationale": "15th/16th-c. Aceh Sultanate; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Strait of Malacca",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Acehnese",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Batak",
+          "category": "tribe",
+          "score": 7.75
+        }
+      ]
+    },
+    "d_SUM_riau": {
+      "duchy": "d_SUM_riau",
+      "kingdom": "k_malayadvipa",
+      "empire": "e_srivijaya",
+      "capital_county": "c_SUM_muara_takus",
+      "capital_county_v2_name": "Barisangrat",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Barisangrat",
+      "rationale": "17th/18th-c. Johor-Riau Sultanate; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Malays",
+          "category": "tribe",
+          "score": 13.15
+        },
+        {
+          "stem": "Kampar",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Strait of Malacca",
+          "category": "hydronym",
+          "score": 8.6
+        }
+      ]
+    },
+    "d_handumans": {
+      "duchy": "d_handumans",
+      "kingdom": "k_malayadvipa",
+      "empire": "e_srivijaya",
+      "capital_county": "c_andamans",
+      "capital_county_v2_name": "Andaman",
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Andaman",
+      "rationale": "Medieval spelling of pre-867 capital county c_andamans (Andaman).",
+      "top_areal_candidates": [
+        {
+          "stem": "Andamanese",
+          "category": "tribe",
+          "score": 5.8
+        },
+        {
+          "stem": "Jarawa",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Duncan Passage",
+          "category": "hydronym",
+          "score": 3.95
+        }
+      ]
+    }
+  }
+}

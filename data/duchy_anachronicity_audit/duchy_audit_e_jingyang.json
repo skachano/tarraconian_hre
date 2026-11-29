@@ -1,0 +1,464 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_jingyang",
+    "batch": "Wave D2 Batch 4 (Sinosphere)",
+    "total_independent_duchies": 17,
+    "classification_counts": {
+      "post867_anachronism": 3,
+      "pre867_sinosphere_circuit": 14
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 3,
+      "Track_D_Sino": 14
+    }
+  },
+  "duchies": {
+    "d_dingjiang": {
+      "duchy": "d_dingjiang",
+      "kingdom": "k_jiangxi",
+      "empire": "e_jingyang",
+      "capital_county": "c_xinhzou",
+      "capital_county_v2_name": "Schingouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Dingjiang",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Dingjiang) across e_jingyang.",
+      "top_areal_candidates": [
+        {
+          "stem": "She",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Han Chinese",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Poyang",
+          "category": "hydronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_eyue": {
+      "duchy": "d_eyue",
+      "kingdom": "k_shannan",
+      "empire": "e_jingyang",
+      "capital_county": "c_ezhou",
+      "capital_county_v2_name": "Egouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Eyue",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Eyue) across e_jingyang.",
+      "top_areal_candidates": [
+        {
+          "stem": "Han Chinese",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Dongting",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Yangtze",
+          "category": "hydronym",
+          "score": 2.85
+        }
+      ]
+    },
+    "d_huainan": {
+      "duchy": "d_huainan",
+      "kingdom": "k_huainan",
+      "empire": "e_jingyang",
+      "capital_county": "c_yangzhou",
+      "capital_county_v2_name": "Yanggouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Huainan",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Huainan) across e_jingyang.",
+      "top_areal_candidates": [
+        {
+          "stem": "Han Chinese",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Yangtze",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Yellow Sea",
+          "category": "hydronym",
+          "score": 2.85
+        }
+      ]
+    },
+    "d_huaixi": {
+      "duchy": "d_huaixi",
+      "kingdom": "k_huainan",
+      "empire": "e_jingyang",
+      "capital_county": "c_shouzhou",
+      "capital_county_v2_name": "Schougouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Huaixi",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Huaixi) across e_jingyang.",
+      "top_areal_candidates": []
+    },
+    "d_hunan": {
+      "duchy": "d_hunan",
+      "kingdom": "k_hunan",
+      "empire": "e_jingyang",
+      "capital_county": "c_chenzhou_1",
+      "capital_county_v2_name": "Chengouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Hunan",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Hunan) across e_jingyang.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yao",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Lei",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Nanling",
+          "category": "oronym",
+          "score": 3.1
+        }
+      ]
+    },
+    "d_jiangdong": {
+      "duchy": "d_jiangdong",
+      "kingdom": "k_jiangdong",
+      "empire": "e_jingyang",
+      "capital_county": "c_jiangning",
+      "capital_county_v2_name": "Flôzrûwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Jiangdong",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Jiangdong) across e_jingyang.",
+      "top_areal_candidates": []
+    },
+    "d_jiangxi": {
+      "duchy": "d_jiangxi",
+      "kingdom": "k_jiangxi",
+      "empire": "e_jingyang",
+      "capital_county": "c_hongzhou",
+      "capital_county_v2_name": "Honggouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Jiangxi",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Jiangxi) across e_jingyang.",
+      "top_areal_candidates": [
+        {
+          "stem": "Han Chinese",
+          "category": "tribe",
+          "score": 14.1
+        },
+        {
+          "stem": "Gan",
+          "category": "hydronym",
+          "score": 7.55
+        },
+        {
+          "stem": "Wugong",
+          "category": "oronym",
+          "score": 7.05
+        }
+      ]
+    },
+    "d_jianning": {
+      "duchy": "d_jianning",
+      "kingdom": "k_fujian",
+      "empire": "e_jingyang",
+      "capital_county": "c_jian_an",
+      "capital_county_v2_name": "Stichtfrit",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Stichtfrit",
+      "rationale": "Southern Song 1162 CE Jianningfu; promote pre-867 capital county Stichtfrit.",
+      "top_areal_candidates": [
+        {
+          "stem": "Wuyi",
+          "category": "oronym",
+          "score": 8.5
+        },
+        {
+          "stem": "Minyue",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "She",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_jingnan": {
+      "duchy": "d_jingnan",
+      "kingdom": "k_shannan",
+      "empire": "e_jingyang",
+      "capital_county": "c_jiangling",
+      "capital_county_v2_name": "Tschaoveste",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Jingnan",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Jingnan) across e_jingyang.",
+      "top_areal_candidates": [
+        {
+          "stem": "Jianghan",
+          "category": "choronym",
+          "score": 10.3
+        },
+        {
+          "stem": "Han Chinese",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Han",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_lingling": {
+      "duchy": "d_lingling",
+      "kingdom": "k_hunan",
+      "empire": "e_jingyang",
+      "capital_county": "c_yongzhou",
+      "capital_county_v2_name": "Yonggouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Lingling",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Lingling) across e_jingyang.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yao",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Yuecheng",
+          "category": "oronym",
+          "score": 7.8
+        },
+        {
+          "stem": "Zi",
+          "category": "hydronym",
+          "score": 5.55
+        }
+      ]
+    },
+    "d_pinghai": {
+      "duchy": "d_pinghai",
+      "kingdom": "k_fujian",
+      "empire": "e_jingyang",
+      "capital_county": "c_quanzhou",
+      "capital_county_v2_name": "Quangouwe",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Quangouwe",
+      "rationale": "Northern Song 978 CE military circuit Pinghaijun; promote capital county Quangouwe.",
+      "top_areal_candidates": [
+        {
+          "stem": "Taiwan",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Han Chinese",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "She",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_weiwu": {
+      "duchy": "d_weiwu",
+      "kingdom": "k_fujian",
+      "empire": "e_jingyang",
+      "capital_county": "c_fuzhou_1",
+      "capital_county_v2_name": "Fugouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Weiwu",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Weiwu) across e_jingyang.",
+      "top_areal_candidates": [
+        {
+          "stem": "Han Chinese",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "She",
+          "category": "tribe",
+          "score": 4.7
+        },
+        {
+          "stem": "Taiwan",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    },
+    "d_xiangdeng": {
+      "duchy": "d_xiangdeng",
+      "kingdom": "k_shannan",
+      "empire": "e_jingyang",
+      "capital_county": "c_dengzhou_1",
+      "capital_county_v2_name": "Denggouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Xiangdeng",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Xiangdeng) across e_jingyang.",
+      "top_areal_candidates": [
+        {
+          "stem": "Han Chinese",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Dan",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Funiu",
+          "category": "oronym",
+          "score": 3.1
+        }
+      ]
+    },
+    "d_xuanshe": {
+      "duchy": "d_xuanshe",
+      "kingdom": "k_jiangdong",
+      "empire": "e_jingyang",
+      "capital_county": "c_xuanzhou",
+      "capital_county_v2_name": "Schuangouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Xuanshe",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Xuanshe) across e_jingyang.",
+      "top_areal_candidates": [
+        {
+          "stem": "Han Chinese",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Nanyi",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Tianmu",
+          "category": "oronym",
+          "score": 2.35
+        }
+      ]
+    },
+    "d_zhaoxin": {
+      "duchy": "d_zhaoxin",
+      "kingdom": "k_jiangxi",
+      "empire": "e_jingyang",
+      "capital_county": "c_qianzhou",
+      "capital_county_v2_name": "Tschiangouwe",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Tschiangouwe",
+      "rationale": "Northern Song 975 CE military circuit Zhaoxinjun; promote capital county Tschiangouwe.",
+      "top_areal_candidates": [
+        {
+          "stem": "Gong",
+          "category": "hydronym",
+          "score": 3.2
+        },
+        {
+          "stem": "Gan",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Wuyi",
+          "category": "oronym",
+          "score": 2.7
+        }
+      ]
+    },
+    "d_zhedong": {
+      "duchy": "d_zhedong",
+      "kingdom": "k_liangzhe",
+      "empire": "e_jingyang",
+      "capital_county": "c_wenzhou_2",
+      "capital_county_v2_name": "Wengouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Zhedong",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Zhedong) across e_jingyang.",
+      "top_areal_candidates": []
+    },
+    "d_zhexi": {
+      "duchy": "d_zhexi",
+      "kingdom": "k_liangzhe",
+      "empire": "e_jingyang",
+      "capital_county": "c_hangzhou",
+      "capital_county_v2_name": "Hanggouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Zhexi",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Zhexi) across e_jingyang.",
+      "top_areal_candidates": []
+    }
+  }
+}

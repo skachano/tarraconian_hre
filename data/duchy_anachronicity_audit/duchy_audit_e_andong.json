@@ -1,0 +1,559 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_andong",
+    "batch": "Wave D2 Batch 4 (Sinosphere)",
+    "total_independent_duchies": 18,
+    "classification_counts": {
+      "capital_alias": 1,
+      "post867_anachronism": 6,
+      "pre867_sinosphere_circuit": 11
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 7,
+      "Track_D_Sino": 11
+    }
+  },
+  "duchies": {
+    "d_BAL_amnok_jangryeong": {
+      "duchy": "d_BAL_amnok_jangryeong",
+      "kingdom": "k_balhae",
+      "empire": "e_andong",
+      "capital_county": "c_BAL_east_amnok",
+      "capital_county_v2_name": "Amnoch",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Amnok",
+      "rationale": "Pre-867 Balhae Western Capital circuit Amnok-Jangryeong.",
+      "top_areal_candidates": [
+        {
+          "stem": "Changbai",
+          "category": "oronym",
+          "score": 9.2
+        },
+        {
+          "stem": "Goguryeo",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Yalu",
+          "category": "hydronym",
+          "score": 7.0
+        }
+      ]
+    },
+    "d_BAL_anwon": {
+      "duchy": "d_BAL_anwon",
+      "kingdom": "k_luzhen",
+      "empire": "e_andong",
+      "capital_county": "c_BAL_ningzhou",
+      "capital_county_v2_name": "Rûwegouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Anwon",
+      "rationale": "Pre-867 Balhae Anwon-bu commandery.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Razdolnaya",
+          "category": "hydronym",
+          "score": 6.95
+        },
+        {
+          "stem": "Khanka",
+          "category": "hydronym",
+          "score": 6.6
+        }
+      ]
+    },
+    "d_BAL_buyeo": {
+      "duchy": "d_BAL_buyeo",
+      "kingdom": "k_balhae",
+      "empire": "e_andong",
+      "capital_county": "c_BAL_yizhou",
+      "capital_county_v2_name": "Sumoschui",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Buyeo",
+      "rationale": "Pre-867 Balhae Buyeo-bu / Fuyu commandery.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yitong",
+          "category": "hydronym",
+          "score": 6.6
+        },
+        {
+          "stem": "Second Songhua",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Songnen",
+          "category": "choronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_BAL_cheolli": {
+      "duchy": "d_BAL_cheolli",
+      "kingdom": "k_luzhen",
+      "empire": "e_andong",
+      "capital_county": "c_BAL_delizhen",
+      "capital_county_v2_name": "Delidschen",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Cheolli",
+      "rationale": "Pre-867 Balhae Cheolli-bu northern frontier commandery.",
+      "top_areal_candidates": [
+        {
+          "stem": "Heishui Mohe",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Songhua",
+          "category": "hydronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_BAL_dongpyeong": {
+      "duchy": "d_BAL_dongpyeong",
+      "kingdom": "k_luzhen",
+      "empire": "e_andong",
+      "capital_county": "c_BAL_dongpyeong_yizhou",
+      "capital_county_v2_name": "Jidschou",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Dongpyeong",
+      "rationale": "Pre-867 Balhae Dongpyeong-bu commandery.",
+      "top_areal_candidates": [
+        {
+          "stem": "Muling",
+          "category": "hydronym",
+          "score": 7.0
+        },
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 5.45
+        },
+        {
+          "stem": "Parhae",
+          "category": "tribe",
+          "score": 5.05
+        }
+      ]
+    },
+    "d_BAL_hoewon": {
+      "duchy": "d_BAL_hoewon",
+      "kingdom": "k_luzhen",
+      "empire": "e_andong",
+      "capital_county": "c_BAL_south_hoewon",
+      "capital_county_v2_name": "Mohêberch",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Hoewon",
+      "rationale": "Pre-867 Balhae Hoewon-bu commandery.",
+      "top_areal_candidates": [
+        {
+          "stem": "Songhua",
+          "category": "hydronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Wanda",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "d_BAL_moe_su": {
+      "duchy": "d_BAL_moe_su",
+      "kingdom": "k_balhae",
+      "empire": "e_andong",
+      "capital_county": "c_BAL_makhil",
+      "capital_county_v2_name": "Mâkgouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Makhil",
+      "rationale": "Pre-867 Balhae Mohe/Sumo river commandery.",
+      "top_areal_candidates": [
+        {
+          "stem": "Second Songhua",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Songnen",
+          "category": "choronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Sushen",
+          "category": "tribe",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_BAL_parhae": {
+      "duchy": "d_BAL_parhae",
+      "kingdom": "k_balhae",
+      "empire": "e_andong",
+      "capital_county": "c_BAL_yongcheon",
+      "capital_county_v2_name": "Yongchôn",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Balhae",
+      "rationale": "Pre-867 Balhae Supreme Capital heartland (Sanggyeong).",
+      "top_areal_candidates": [
+        {
+          "stem": "Parhae",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Hailang",
+          "category": "hydronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Okjeo",
+          "category": "tribe",
+          "score": 7.4
+        }
+      ]
+    },
+    "d_BAL_yeojintang": {
+      "duchy": "d_BAL_yeojintang",
+      "kingdom": "k_luzhen",
+      "empire": "e_andong",
+      "capital_county": "c_BAL_solbin",
+      "capital_county_v2_name": "Solbin",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Solbin",
+      "rationale": "Later Jurchen-era Manchurian label; promote pre-867 capital county Solbin.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Khanka",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Sikhote-Alin",
+          "category": "oronym",
+          "score": 5.4
+        }
+      ]
+    },
+    "d_LIAO_dongjing": {
+      "duchy": "d_LIAO_dongjing",
+      "kingdom": "k_balhae",
+      "empire": "e_andong",
+      "capital_county": "c_LIAO_shenyang",
+      "capital_county_v2_name": "Anbiantôr",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Anbiantôr",
+      "rationale": "10th-c. Liao Eastern Capital circuit (Dongjing); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Goguryeo",
+          "category": "tribe",
+          "score": 9.75
+        },
+        {
+          "stem": "Hun",
+          "category": "hydronym",
+          "score": 8.05
+        },
+        {
+          "stem": "Yemaek",
+          "category": "tribe",
+          "score": 7.75
+        }
+      ]
+    },
+    "d_LIAO_shangjing": {
+      "duchy": "d_LIAO_shangjing",
+      "kingdom": "k_khitan",
+      "empire": "e_andong",
+      "capital_county": "c_LIAO_wuzhou",
+      "capital_county_v2_name": "Duveste",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Duveste",
+      "rationale": "10th-c. Liao Supreme Capital circuit (Shangjing); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Shiwei",
+          "category": "tribe",
+          "score": 8.45
+        },
+        {
+          "stem": "Taoer",
+          "category": "hydronym",
+          "score": 6.95
+        },
+        {
+          "stem": "Han Chinese",
+          "category": "tribe",
+          "score": 6.5
+        }
+      ]
+    },
+    "d_LIAO_zhongjing": {
+      "duchy": "d_LIAO_zhongjing",
+      "kingdom": "k_khitan",
+      "empire": "e_andong",
+      "capital_county": "c_lxj_yuyidong",
+      "capital_county_v2_name": "Schîtôr",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Schîtôr",
+      "rationale": "11th-c. Liao Central Capital circuit (Zhongjing, 1007 CE); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kumo Xi",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Yan",
+          "category": "oronym",
+          "score": 8.15
+        },
+        {
+          "stem": "Luan",
+          "category": "hydronym",
+          "score": 7.35
+        }
+      ]
+    },
+    "d_SW_puyudao": {
+      "duchy": "d_SW_puyudao",
+      "kingdom": "k_khitan",
+      "empire": "e_andong",
+      "capital_county": "c_SW_puyuzhou",
+      "capital_county_v2_name": "Fuyu",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Fuyu",
+      "rationale": "Circuit variant of pre-867 capital county c_SW_puyuzhou (Fuyu).",
+      "top_areal_candidates": [
+        {
+          "stem": "Lesser Khingan",
+          "category": "oronym",
+          "score": 12.25
+        },
+        {
+          "stem": "Shiwei",
+          "category": "tribe",
+          "score": 12.25
+        },
+        {
+          "stem": "Nen",
+          "category": "hydronym",
+          "score": 7.3
+        }
+      ]
+    },
+    "d_SW_qingxingan": {
+      "duchy": "d_SW_qingxingan",
+      "kingdom": "k_khitan",
+      "empire": "e_andong",
+      "capital_county": "c_SW_huangtouguo",
+      "capital_county_v2_name": "Weidschentôr",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Weidschentôr",
+      "rationale": "Modern Greater Khingan label; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Greater Khingan",
+          "category": "oronym",
+          "score": 12.25
+        },
+        {
+          "stem": "Shiwei",
+          "category": "tribe",
+          "score": 12.25
+        },
+        {
+          "stem": "Xianbei",
+          "category": "tribe",
+          "score": 9.4
+        }
+      ]
+    },
+    "d_SW_ruzheguo": {
+      "duchy": "d_SW_ruzheguo",
+      "kingdom": "k_balhae",
+      "empire": "e_andong",
+      "capital_county": "c_SW_ruzhejiang",
+      "capital_county_v2_name": "Dêhat",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Ruzhe",
+      "rationale": "Tang-era Mohe/Jurchen precursor territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Shiwei",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Nemor",
+          "category": "hydronym",
+          "score": 7.35
+        },
+        {
+          "stem": "Songnen",
+          "category": "choronym",
+          "score": 5.55
+        }
+      ]
+    },
+    "d_SW_sushenguo": {
+      "duchy": "d_SW_sushenguo",
+      "kingdom": "k_balhae",
+      "empire": "e_andong",
+      "capital_county": "c_SW_fancao",
+      "capital_county_v2_name": "Suschenhat",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Sushen",
+      "rationale": "Classical/Tang Sushen / Mohe ancestral territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Sushen",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Sanjiang",
+          "category": "choronym",
+          "score": 7.9
+        },
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_liaoxi": {
+      "duchy": "d_liaoxi",
+      "kingdom": "k_raole",
+      "empire": "e_andong",
+      "capital_county": "c_LIAO_liaozhou",
+      "capital_county_v2_name": "Tschidânburch",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Liaoxi",
+      "rationale": "Han/Tang Liaoxi frontier corridor.",
+      "top_areal_candidates": [
+        {
+          "stem": "Han Chinese",
+          "category": "tribe",
+          "score": 11.15
+        },
+        {
+          "stem": "Khitan",
+          "category": "tribe",
+          "score": 9.2
+        },
+        {
+          "stem": "Liao",
+          "category": "hydronym",
+          "score": 7.35
+        }
+      ]
+    },
+    "d_yanyun_yuyi": {
+      "duchy": "d_yanyun_yuyi",
+      "kingdom": "k_raole",
+      "empire": "e_andong",
+      "capital_county": "c_lxj_yangchengzhou",
+      "capital_county_v2_name": "Schîwerc",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Schîwerc",
+      "rationale": "Post-938 CE Sixteen Prefectures (Yanyun) label; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kumo Xi",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Yongding",
+          "category": "hydronym",
+          "score": 4.3
+        },
+        {
+          "stem": "Taihang",
+          "category": "oronym",
+          "score": 3.8
+        }
+      ]
+    }
+  }
+}

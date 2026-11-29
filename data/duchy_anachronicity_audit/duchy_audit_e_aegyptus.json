@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_aegyptus",
+    "batch": "Wave D2 Batch 2 (MENA & Africa)",
+    "total_independent_duchies": 5,
+    "classification_counts": {
+      "pre867_choronym_or_ethnonym": 5
+    },
+    "recommended_track_counts": {
+      "Track_D_Choronym": 5
+    }
+  },
+  "duchies": {
+    "d_al-said": {
+      "duchy": "d_al-said",
+      "kingdom": "k_egypt",
+      "empire": "e_aegyptus",
+      "capital_county": "c_qus",
+      "capital_county_v2_name": "Qus",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Upper Egypt",
+      "rationale": "Classical Thebaid / pre-867 Upper Egypt (al-Sa'id).",
+      "top_areal_candidates": [
+        {
+          "stem": "Banu Hilal",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Nile",
+          "category": "hydronym",
+          "score": 5.2
+        },
+        {
+          "stem": "Middle Egypt",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    },
+    "d_al-wahat": {
+      "duchy": "d_al-wahat",
+      "kingdom": "k_egypt",
+      "empire": "e_aegyptus",
+      "capital_county": "c_dakhla",
+      "capital_county_v2_name": "Dachla",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Wahat",
+      "rationale": "Pre-867 Egyptian Western Desert oases (al-Wahat).",
+      "top_areal_candidates": [
+        {
+          "stem": "Great Sand Sea",
+          "category": "choronym",
+          "score": 10.3
+        },
+        {
+          "stem": "Libyan",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Western Desert",
+          "category": "choronym",
+          "score": 7.9
+        }
+      ]
+    },
+    "d_cyrenaica": {
+      "duchy": "d_cyrenaica",
+      "kingdom": "k_egypt",
+      "empire": "e_aegyptus",
+      "capital_county": "c_barqa",
+      "capital_county_v2_name": "Barka-al-Martsch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Cyrenaica",
+      "rationale": "Classical Roman & Byzantine province Cyrenaica.",
+      "top_areal_candidates": [
+        {
+          "stem": "Cyrenaica",
+          "category": "choronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Jebel Akhdar",
+          "category": "oronym",
+          "score": 5.8
+        },
+        {
+          "stem": "Banu Sulaym",
+          "category": "tribe",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_delta": {
+      "duchy": "d_delta",
+      "kingdom": "k_egypt",
+      "empire": "e_aegyptus",
+      "capital_county": "c_damietta",
+      "capital_county_v2_name": "Dumiyat",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Nildelta",
+      "rationale": "Classical/pre-867 Lower Egypt / Nile Delta.",
+      "top_areal_candidates": []
+    },
+    "d_eastern_desert": {
+      "duchy": "d_eastern_desert",
+      "kingdom": "k_egypt",
+      "empire": "e_aegyptus",
+      "capital_county": "c_qusayr",
+      "capital_county_v2_name": "Myos-Horm",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Blemmyerland",
+      "rationale": "Classical Eastern Desert / Blemmyes territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Blemmyes",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Eastern Desert",
+          "category": "choronym",
+          "score": 5.55
+        },
+        {
+          "stem": "Gabal Sha'ib El Banat",
+          "category": "oronym",
+          "score": 5.45
+        }
+      ]
+    }
+  }
+}

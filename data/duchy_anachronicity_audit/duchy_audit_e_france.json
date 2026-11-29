@@ -1,0 +1,287 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_france",
+    "batch": "Wave D2 Batch 1 (Europe)",
+    "total_independent_duchies": 9,
+    "classification_counts": {
+      "post867_anachronism": 2,
+      "pre867_choronym_or_ethnonym": 7
+    },
+    "recommended_track_counts": {
+      "Track_D_Choronym": 9
+    }
+  },
+  "duchies": {
+    "d_aquitaine": {
+      "duchy": "d_aquitaine",
+      "kingdom": "k_france",
+      "empire": "e_france",
+      "capital_county": "c_saintonge",
+      "capital_county_v2_name": "Saintondsche",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Aquitaine",
+      "rationale": "Classical Roman & Carolingian Aquitania.",
+      "top_areal_candidates": [
+        {
+          "stem": "Santones",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Charente",
+          "category": "hydronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Périgord",
+          "category": "choronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_brittany": {
+      "duchy": "d_brittany",
+      "kingdom": "k_brittany",
+      "empire": "e_france",
+      "capital_county": "c_vannes",
+      "capital_county_v2_name": "Vannes",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Brittany",
+      "rationale": "Pre-867 Brittonic kingdom/duchy Brittany.",
+      "top_areal_candidates": [
+        {
+          "stem": "Osismii",
+          "category": "tribe",
+          "score": 9.05
+        },
+        {
+          "stem": "Veneti",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Blavet",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_burgundy": {
+      "duchy": "d_burgundy",
+      "kingdom": "k_france",
+      "empire": "e_france",
+      "capital_county": "c_dijon",
+      "capital_county_v2_name": "Didschôn",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Burgundy",
+      "rationale": "Pre-867 Burgundian/Carolingian Duchy of Burgundy.",
+      "top_areal_candidates": [
+        {
+          "stem": "Aedui",
+          "category": "tribe",
+          "score": 11.4
+        },
+        {
+          "stem": "Lingones",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Amous",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_champagne": {
+      "duchy": "d_champagne",
+      "kingdom": "k_france",
+      "empire": "e_france",
+      "capital_county": "c_reims",
+      "capital_county_v2_name": "Rêms",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Champagne",
+      "rationale": "Merovingian/Carolingian Campania Remensis (6th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Marne",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Remi",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Brie",
+          "category": "choronym",
+          "score": 7.2
+        }
+      ]
+    },
+    "d_flanders": {
+      "duchy": "d_flanders",
+      "kingdom": "k_france",
+      "empire": "e_france",
+      "capital_county": "c_brugge",
+      "capital_county_v2_name": "Bruges",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Flanders",
+      "rationale": "Pre-867 Carolingian Pagus Flandrensis (attested 7th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Morini",
+          "category": "tribe",
+          "score": 10.8
+        },
+        {
+          "stem": "Blootland",
+          "category": "choronym",
+          "score": 7.2
+        },
+        {
+          "stem": "Houtland",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    },
+    "d_gascogne": {
+      "duchy": "d_gascogne",
+      "kingdom": "k_france",
+      "empire": "e_france",
+      "capital_county": "c_bordeaux",
+      "capital_county_v2_name": "Bordeaux",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Gascogne",
+      "rationale": "Pre-867 Vasconia / Duchy of Gascony (602 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Tarusates",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Midouze",
+          "category": "hydronym",
+          "score": 5.2
+        },
+        {
+          "stem": "Chalosse",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    },
+    "d_languedoc": {
+      "duchy": "d_languedoc",
+      "kingdom": "k_france",
+      "empire": "e_france",
+      "capital_county": "c_montpellier",
+      "capital_county_v2_name": "Substantiôn",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Septimania",
+      "rationale": "13th-c. French royal term (Languedoc); restore pre-867 Carolingian Septimania.",
+      "top_areal_candidates": [
+        {
+          "stem": "Volcae Tectosages",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Volcae Arecomici",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Lauragais",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    },
+    "d_normandy": {
+      "duchy": "d_normandy",
+      "kingdom": "k_france",
+      "empire": "e_france",
+      "capital_county": "c_rouen",
+      "capital_county_v2_name": "Walveit",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Neustria",
+      "rationale": "911 CE Viking Duchy of Normandy; restore pre-867 Carolingian Neustria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Vexin",
+          "category": "choronym",
+          "score": 7.95
+        },
+        {
+          "stem": "Aulerci Eburovices",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Hiémois",
+          "category": "choronym",
+          "score": 7.2
+        }
+      ]
+    },
+    "d_poitou": {
+      "duchy": "d_poitou",
+      "kingdom": "k_france",
+      "empire": "e_france",
+      "capital_county": "c_poitiers",
+      "capital_county_v2_name": "Poitiêrs",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Poitou",
+      "rationale": "Classical Pictones / Carolingian Pagus Pictavensis.",
+      "top_areal_candidates": [
+        {
+          "stem": "Pictones",
+          "category": "tribe",
+          "score": 13.55
+        },
+        {
+          "stem": "Bocage vendéen",
+          "category": "choronym",
+          "score": 5.2
+        },
+        {
+          "stem": "Gâtine poitevine",
+          "category": "choronym",
+          "score": 5.2
+        }
+      ]
+    }
+  }
+}

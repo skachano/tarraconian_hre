@@ -1,0 +1,408 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_bengal",
+    "batch": "Wave D2 Batch 3 (Iran, Steppe, South & Southeast Asia)",
+    "total_independent_duchies": 13,
+    "classification_counts": {
+      "post867_anachronism": 2,
+      "pre867_choronym_or_ethnonym": 11
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 2,
+      "Track_D_Choronym": 11
+    }
+  },
+  "duchies": {
+    "d_dahala": {
+      "duchy": "d_dahala",
+      "kingdom": "k_gondwana",
+      "empire": "e_bengal",
+      "capital_county": "c_tripuri",
+      "capital_county_v2_name": "Drîstat",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Dahala",
+      "rationale": "Pre-867 historical province/region Dahala across e_bengal.",
+      "top_areal_candidates": [
+        {
+          "stem": "Gond",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Narmada",
+          "category": "hydronym",
+          "score": 8.05
+        },
+        {
+          "stem": "Mahakoshal",
+          "category": "choronym",
+          "score": 7.95
+        }
+      ]
+    },
+    "d_daksina_kosala": {
+      "duchy": "d_daksina_kosala",
+      "kingdom": "k_orissa",
+      "empire": "e_bengal",
+      "capital_county": "c_sripuri",
+      "capital_county_v2_name": "Schripuri",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Daksina Kosala",
+      "rationale": "Classical/pre-867 South Kosala kingdom.",
+      "top_areal_candidates": [
+        {
+          "stem": "Odia",
+          "category": "tribe",
+          "score": 7.75
+        },
+        {
+          "stem": "Mahanadi",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Dakshin Kosala",
+          "category": "choronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_dandakaranya": {
+      "duchy": "d_dandakaranya",
+      "kingdom": "k_orissa",
+      "empire": "e_bengal",
+      "capital_county": "c_cakrakuta",
+      "capital_county_v2_name": "Indrâbatî",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Dandakaranya",
+      "rationale": "Pre-867 historical province/region Dandakaranya across e_bengal.",
+      "top_areal_candidates": [
+        {
+          "stem": "Dandakaranya",
+          "category": "choronym",
+          "score": 9.0
+        },
+        {
+          "stem": "Gond",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Indravati",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_kalinga": {
+      "duchy": "d_kalinga",
+      "kingdom": "k_orissa",
+      "empire": "e_bengal",
+      "capital_county": "c_kalinganagar",
+      "capital_county_v2_name": "Kalinganagare",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Kalinga",
+      "rationale": "Pre-867 historical province/region Kalinga across e_bengal.",
+      "top_areal_candidates": [
+        {
+          "stem": "Telugus",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Vamsadhara",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Nagavali",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_monyul": {
+      "duchy": "d_monyul",
+      "kingdom": "k_kamarupa",
+      "empire": "e_bengal",
+      "capital_county": "c_tawang",
+      "capital_county_v2_name": "Himâlayatempel",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Monland",
+      "rationale": "Pre-867 Tibetan Monyul 'Monpa-land' (calqued -yul -> -lant).",
+      "top_areal_candidates": [
+        {
+          "stem": "Monpa",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Eastern Himalayas",
+          "category": "oronym",
+          "score": 8.85
+        },
+        {
+          "stem": "Monyul",
+          "category": "choronym",
+          "score": 8.3
+        }
+      ]
+    },
+    "d_nadia": {
+      "duchy": "d_nadia",
+      "kingdom": "k_bengal",
+      "empire": "e_bengal",
+      "capital_county": "c_vijayapura",
+      "capital_county_v2_name": "Bâgîrathîburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Bâgîrathîburch",
+      "rationale": "12th-c. Sena capital Nabadwip/Nadia; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bengalis",
+          "category": "tribe",
+          "score": 11.9
+        },
+        {
+          "stem": "Rarh region",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Damodar",
+          "category": "hydronym",
+          "score": 6.65
+        }
+      ]
+    },
+    "d_para_lauhitya": {
+      "duchy": "d_para_lauhitya",
+      "kingdom": "k_kamarupa",
+      "empire": "e_bengal",
+      "capital_county": "c_dimapur",
+      "capital_county_v2_name": "Baraâila",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Lauhitya",
+      "rationale": "Classical Brahmaputra (Lauhitya) valley.",
+      "top_areal_candidates": [
+        {
+          "stem": "Brahmaputra",
+          "category": "hydronym",
+          "score": 5.9
+        },
+        {
+          "stem": "Dimasa",
+          "category": "tribe",
+          "score": 5.8
+        },
+        {
+          "stem": "Meitei",
+          "category": "tribe",
+          "score": 4.7
+        }
+      ]
+    },
+    "d_suhma": {
+      "duchy": "d_suhma",
+      "kingdom": "k_bihar",
+      "empire": "e_bengal",
+      "capital_county": "c_midnapore",
+      "capital_county_v2_name": "Kansâbatî",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Suhma",
+      "rationale": "Pre-867 historical province/region Suhma across e_bengal.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bengalis",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Kangsabati",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Suhma Kingdom",
+          "category": "choronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_sutiya": {
+      "duchy": "d_sutiya",
+      "kingdom": "k_kamarupa",
+      "empire": "e_bengal",
+      "capital_county": "c_charaideo",
+      "capital_county_v2_name": "Dichau",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Dichau",
+      "rationale": "12th-c. Chutia kingdom (1187 CE); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Dihing",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Kamarupas",
+          "category": "tribe",
+          "score": 5.8
+        },
+        {
+          "stem": "Chutia",
+          "category": "tribe",
+          "score": 5.05
+        }
+      ]
+    },
+    "d_tirabhukti": {
+      "duchy": "d_tirabhukti",
+      "kingdom": "k_bihar",
+      "empire": "e_bengal",
+      "capital_county": "c_mithila",
+      "capital_county_v2_name": "Mithile",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Tirabhukti",
+      "rationale": "Pre-867 historical province/region Tirabhukti across e_bengal.",
+      "top_areal_candidates": [
+        {
+          "stem": "Maithils",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Bagmati",
+          "category": "hydronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Bhojpuri",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_tosali": {
+      "duchy": "d_tosali",
+      "kingdom": "k_orissa",
+      "empire": "e_bengal",
+      "capital_county": "c_kataka",
+      "capital_county_v2_name": "Mahânadî",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Tosali",
+      "rationale": "Pre-867 historical province/region Tosali across e_bengal.",
+      "top_areal_candidates": [
+        {
+          "stem": "Odia",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Santal",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Mahanadi",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_vanga": {
+      "duchy": "d_vanga",
+      "kingdom": "k_bengal",
+      "empire": "e_bengal",
+      "capital_county": "c_samatata",
+      "capital_county_v2_name": "Samatata",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Vanga",
+      "rationale": "Pre-867 historical province/region Vanga across e_bengal.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bengalis",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Samatata",
+          "category": "choronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Harikela",
+          "category": "choronym",
+          "score": 7.2
+        }
+      ]
+    },
+    "d_varendra": {
+      "duchy": "d_varendra",
+      "kingdom": "k_bihar",
+      "empire": "e_bengal",
+      "capital_county": "c_pundravardhana",
+      "capital_county_v2_name": "Pundravardhane",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Varendra",
+      "rationale": "Pre-867 historical province/region Varendra across e_bengal.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bengalis",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Varendra",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Brahmaputra",
+          "category": "hydronym",
+          "score": 5.55
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,319 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_abyssinia",
+    "batch": "Wave D2 Batch 2 (MENA & Africa)",
+    "total_independent_duchies": 10,
+    "classification_counts": {
+      "capital_alias": 2,
+      "post867_anachronism": 4,
+      "pre867_choronym_or_ethnonym": 4
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 6,
+      "Track_D_Choronym": 4
+    }
+  },
+  "duchies": {
+    "d_adal": {
+      "duchy": "d_adal",
+      "kingdom": "k_adal",
+      "empire": "e_abyssinia",
+      "capital_county": "c_dakkar",
+      "capital_county_v2_name": "Ererstein",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Ererstein",
+      "rationale": "14th/15th-c. Adal Sultanate; inherit capital county v2 (Ererstein).",
+      "top_areal_candidates": [
+        {
+          "stem": "Erer",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Somali",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Avalitae",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_aksum": {
+      "duchy": "d_aksum",
+      "kingdom": "k_abyssinia",
+      "empire": "e_abyssinia",
+      "capital_county": "c_tigre",
+      "capital_county_v2_name": "Aksumveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Aksum",
+      "rationale": "Classical/pre-867 Kingdom of Aksum.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tigrayans",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Mereb",
+          "category": "hydronym",
+          "score": 9.0
+        },
+        {
+          "stem": "Agaw",
+          "category": "tribe",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_alwa": {
+      "duchy": "d_alwa",
+      "kingdom": "x_script_2942",
+      "empire": "e_abyssinia",
+      "capital_county": "c_alodia",
+      "capital_county_v2_name": "Alodia",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Alodia",
+      "rationale": "Arabic form of pre-867 capital county c_alodia (Alodia).",
+      "top_areal_candidates": [
+        {
+          "stem": "Kushites",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Blue Nile",
+          "category": "hydronym",
+          "score": 12.4
+        },
+        {
+          "stem": "Jazira",
+          "category": "choronym",
+          "score": 11.7
+        }
+      ]
+    },
+    "d_dahlaks": {
+      "duchy": "d_dahlaks",
+      "kingdom": "k_abyssinia",
+      "empire": "e_abyssinia",
+      "capital_county": "c_dahlak",
+      "capital_county_v2_name": "Dahlakkebirburch",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Dahlakkebirburch",
+      "rationale": "Plural form of pre-867 capital county c_dahlak.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tigre",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Gulf of Zula",
+          "category": "hydronym",
+          "score": 5.55
+        },
+        {
+          "stem": "Dahlak",
+          "category": "topographic_feature",
+          "score": 4.95
+        }
+      ]
+    },
+    "d_gondar": {
+      "duchy": "d_gondar",
+      "kingdom": "k_abyssinia",
+      "empire": "e_abyssinia",
+      "capital_county": "c_dembiya",
+      "capital_county_v2_name": "Samên Tarârâ",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Samên Tarârâ",
+      "rationale": "Founded 1636 CE by Emperor Fasilides; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Amhara",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Agaw",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Tana",
+          "category": "hydronym",
+          "score": 7.7
+        }
+      ]
+    },
+    "d_makuria": {
+      "duchy": "d_makuria",
+      "kingdom": "k_nubia",
+      "empire": "e_abyssinia",
+      "capital_county": "c_dongola",
+      "capital_county_v2_name": "Tungul",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Makuria",
+      "rationale": "Pre-867 Christian Nubian kingdom of Makuria (6th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Nubians",
+          "category": "tribe",
+          "score": 18.25
+        },
+        {
+          "stem": "Nile",
+          "category": "hydronym",
+          "score": 14.75
+        },
+        {
+          "stem": "Cataracts of the Nile",
+          "category": "hydronym",
+          "score": 10.65
+        }
+      ]
+    },
+    "d_mora": {
+      "duchy": "d_mora",
+      "kingdom": "k_adal",
+      "empire": "e_abyssinia",
+      "capital_county": "c_awssa",
+      "capital_county_v2_name": "Hisn Afâr",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Hisn Afâr",
+      "rationale": "Late medieval sultanate Mora; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Afar",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Mille",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Avalitae",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_nobatia": {
+      "duchy": "d_nobatia",
+      "kingdom": "k_nubia",
+      "empire": "e_abyssinia",
+      "capital_county": "c_qasr_ibrim",
+      "capital_county_v2_name": "Prîm",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Nobatia",
+      "rationale": "Pre-867 Christian Nubian kingdom of Nobatia (4th–7th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Nile",
+          "category": "hydronym",
+          "score": 14.75
+        },
+        {
+          "stem": "Nubians",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Blemmyes",
+          "category": "tribe",
+          "score": 10.5
+        }
+      ]
+    },
+    "d_sanaag": {
+      "duchy": "d_sanaag",
+      "kingdom": "k_adal",
+      "empire": "e_abyssinia",
+      "capital_county": "c_mait",
+      "capital_county_v2_name": "Amba Sumâlê",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Sanaag",
+      "rationale": "Northern Somali highland/coastal region Sanaag.",
+      "top_areal_candidates": [
+        {
+          "stem": "Somali",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Cal Madow",
+          "category": "oronym",
+          "score": 8.15
+        },
+        {
+          "stem": "Nugaal",
+          "category": "topographic_feature",
+          "score": 7.3
+        }
+      ]
+    },
+    "d_sharka": {
+      "duchy": "d_sharka",
+      "kingdom": "k_damot",
+      "empire": "e_abyssinia",
+      "capital_county": "c_burji",
+      "capital_county_v2_name": "Thaddêusstein",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Thaddêusstein",
+      "rationale": "13th-c. Muslim Ethiopian principality Sharka; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Agaw",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Dawa",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Bilate",
+          "category": "hydronym",
+          "score": 5.55
+        }
+      ]
+    }
+  }
+}

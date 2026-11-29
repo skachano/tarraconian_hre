@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_kambuja",
+    "batch": "Wave D2 Batch 3 (Iran, Steppe, South & Southeast Asia)",
+    "total_independent_duchies": 1,
+    "classification_counts": {
+      "post867_anachronism": 1
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 1
+    }
+  },
+  "duchies": {
+    "d_phonsavan": {
+      "duchy": "d_phonsavan",
+      "kingdom": "k_chenla",
+      "empire": "e_kambuja",
+      "capital_county": "c_sanasomboon",
+      "capital_county_v2_name": "Sekong",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Sekong",
+      "rationale": "20th-c. Lao town name (Phonsavan); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Lao",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Mekong",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Bru",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    }
+  }
+}

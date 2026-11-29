@@ -1,0 +1,196 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_persia",
+    "batch": "Wave D2 Batch 3 (Iran, Steppe, South & Southeast Asia)",
+    "total_independent_duchies": 6,
+    "classification_counts": {
+      "pre867_choronym_or_ethnonym": 6
+    },
+    "recommended_track_counts": {
+      "Track_D_Choronym": 6
+    }
+  },
+  "duchies": {
+    "d_azerbaijan": {
+      "duchy": "d_azerbaijan",
+      "kingdom": "k_daylam",
+      "empire": "e_persia",
+      "capital_county": "c_tabriz",
+      "capital_county_v2_name": "Tabriz",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Azerbaijan",
+      "rationale": "Pre-867 historical province/region Azerbaijan across e_persia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Medes",
+          "category": "tribe",
+          "score": 13.2
+        },
+        {
+          "stem": "Aras",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Urmia",
+          "category": "hydronym",
+          "score": 8.65
+        }
+      ]
+    },
+    "d_daylam": {
+      "duchy": "d_daylam",
+      "kingdom": "k_daylam",
+      "empire": "e_persia",
+      "capital_county": "c_gilan",
+      "capital_county_v2_name": "Gilan",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Daylam",
+      "rationale": "Pre-867 historical province/region Daylam across e_persia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Sefid-Rud",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Gilaks",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Medes",
+          "category": "tribe",
+          "score": 4.7
+        }
+      ]
+    },
+    "d_makran": {
+      "duchy": "d_makran",
+      "kingdom": "k_makran",
+      "empire": "e_persia",
+      "capital_county": "c_panjgur",
+      "capital_county_v2_name": "Pandschgur",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Makran",
+      "rationale": "Pre-867 historical province/region Makran across e_persia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Central Makran",
+          "category": "oronym",
+          "score": 10.5
+        },
+        {
+          "stem": "Hingol",
+          "category": "hydronym",
+          "score": 6.25
+        },
+        {
+          "stem": "Siahan",
+          "category": "oronym",
+          "score": 6.15
+        }
+      ]
+    },
+    "d_nasa": {
+      "duchy": "d_nasa",
+      "kingdom": "k_khorasan",
+      "empire": "e_persia",
+      "capital_county": "c_abivard",
+      "capital_county_v2_name": "Abiwartburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Nasa",
+      "rationale": "Pre-867 historical province/region Nasa across e_persia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Dahae",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Atrek",
+          "category": "hydronym",
+          "score": 6.65
+        },
+        {
+          "stem": "Kopet Dag",
+          "category": "oronym",
+          "score": 6.15
+        }
+      ]
+    },
+    "d_sistan": {
+      "duchy": "d_sistan",
+      "kingdom": "k_makran",
+      "empire": "e_persia",
+      "capital_county": "c_zaranj",
+      "capital_county_v2_name": "Zarantsch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Sistan",
+      "rationale": "Pre-867 historical province/region Sistan across e_persia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Saka",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Helmand",
+          "category": "hydronym",
+          "score": 10.05
+        },
+        {
+          "stem": "Persians",
+          "category": "tribe",
+          "score": 9.75
+        }
+      ]
+    },
+    "d_tabaristan": {
+      "duchy": "d_tabaristan",
+      "kingdom": "k_daylam",
+      "empire": "e_persia",
+      "capital_county": "c_baduspan",
+      "capital_county_v2_name": "Paduspan",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Tabaristan",
+      "rationale": "Pre-867 historical province/region Tabaristan across e_persia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tapuri",
+          "category": "tribe",
+          "score": 5.45
+        },
+        {
+          "stem": "Haraz",
+          "category": "hydronym",
+          "score": 3.95
+        },
+        {
+          "stem": "Damavand",
+          "category": "oronym",
+          "score": 3.45
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_maghreb",
+    "batch": "Wave D2 Batch 2 (MENA & Africa)",
+    "total_independent_duchies": 8,
+    "classification_counts": {
+      "capital_alias": 1,
+      "post867_anachronism": 2,
+      "pre867_choronym_or_ethnonym": 5
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 3,
+      "Track_D_Choronym": 5
+    }
+  },
+  "duchies": {
+    "d_adrar": {
+      "duchy": "d_adrar",
+      "kingdom": "k_anbiya",
+      "empire": "e_maghreb",
+      "capital_county": "c_wadan",
+      "capital_county_v2_name": "Wadan",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Adrar",
+      "rationale": "Pre-867 Saharan Lamtuna plateau Adrar.",
+      "top_areal_candidates": [
+        {
+          "stem": "Lamtuna",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Adrar",
+          "category": "oronym",
+          "score": 8.15
+        },
+        {
+          "stem": "Aoukar",
+          "category": "choronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_fezzan": {
+      "duchy": "d_fezzan",
+      "kingdom": "k_sahara",
+      "empire": "e_maghreb",
+      "capital_county": "c_zawila",
+      "capital_county_v2_name": "Zawila",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Fezzan",
+      "rationale": "Classical Phazania / pre-867 Saharan province Fezzan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Garamantes",
+          "category": "tribe",
+          "score": 7.75
+        },
+        {
+          "stem": "Idehan Ubari",
+          "category": "choronym",
+          "score": 7.2
+        },
+        {
+          "stem": "Idehan Murzuq",
+          "category": "choronym",
+          "score": 5.55
+        }
+      ]
+    },
+    "d_gabes": {
+      "duchy": "d_gabes",
+      "kingdom": "k_africa",
+      "empire": "e_maghreb",
+      "capital_county": "c_sfax",
+      "capital_county_v2_name": "Sfax",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Sfax",
+      "rationale": "Promote pre-867 capital county Sfax.",
+      "top_areal_candidates": [
+        {
+          "stem": "Zenata",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Gulf of Gabès",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Kerkennah",
+          "category": "topographic_feature",
+          "score": 2.6
+        }
+      ]
+    },
+    "d_jerid": {
+      "duchy": "d_jerid",
+      "kingdom": "k_africa",
+      "empire": "e_maghreb",
+      "capital_county": "c_qashtiliya",
+      "capital_county_v2_name": "Kaschtiliya",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Jerid",
+      "rationale": "Pre-867 southern Tunisian oasis province Bilad al-Jarid.",
+      "top_areal_candidates": [
+        {
+          "stem": "Grand Erg Oriental",
+          "category": "choronym",
+          "score": 9.9
+        },
+        {
+          "stem": "Zenata",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Chott el Djerid",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_kairouan": {
+      "duchy": "d_kairouan",
+      "kingdom": "k_africa",
+      "empire": "e_maghreb",
+      "capital_county": "c_kairwan",
+      "capital_county_v2_name": "Walburch",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Walburch",
+      "rationale": "Spelling variant of pre-867 capital county c_kairwan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Oued Zeroud",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Sanhaja",
+          "category": "tribe",
+          "score": 5.45
+        },
+        {
+          "stem": "Gaetuli",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_kawar": {
+      "duchy": "d_kawar",
+      "kingdom": "k_sahara",
+      "empire": "e_maghreb",
+      "capital_county": "c_bilma",
+      "capital_county_v2_name": "Hisn Tûbû",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Kawar",
+      "rationale": "Pre-867 trans-Saharan salt-oasis corridor Kawar (666 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Toubou",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Erg of Bilma",
+          "category": "choronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Kaouar",
+          "category": "oronym",
+          "score": 8.5
+        }
+      ]
+    },
+    "d_kroumerie": {
+      "duchy": "d_kroumerie",
+      "kingdom": "k_africa",
+      "empire": "e_maghreb",
+      "capital_county": "c_constantine",
+      "capital_county_v2_name": "Constantine",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Constantine",
+      "rationale": "19th-c. French colonial tribal name (Kroumirie); promote Roman capital Constantine.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kutama",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Rhumel",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Seybouse",
+          "category": "hydronym",
+          "score": 3.2
+        }
+      ]
+    },
+    "d_tripolitania": {
+      "duchy": "d_tripolitania",
+      "kingdom": "k_africa",
+      "empire": "e_maghreb",
+      "capital_county": "c_djerba",
+      "capital_county_v2_name": "Jerba",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Tripolitania",
+      "rationale": "Classical Roman & Islamic province Tripolitania.",
+      "top_areal_candidates": [
+        {
+          "stem": "Hawwara",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Gulf of Gabès",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Nafusa Mountains",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    }
+  }
+}

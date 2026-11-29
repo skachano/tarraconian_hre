@@ -1,0 +1,168 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_africa",
+    "batch": "Wave D2 Batch 2 (MENA & Africa)",
+    "total_independent_duchies": 5,
+    "classification_counts": {
+      "capital_alias": 1,
+      "pre867_choronym_or_ethnonym": 4
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 1,
+      "Track_D_Choronym": 4
+    }
+  },
+  "duchies": {
+    "d_alger": {
+      "duchy": "d_alger",
+      "kingdom": "k_tahert",
+      "empire": "e_africa",
+      "capital_county": "c_algier",
+      "capital_county_v2_name": "Ikôsjen",
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Ikôsjen",
+      "rationale": "French spelling of capital county c_algier (Ikôsjen).",
+      "top_areal_candidates": [
+        {
+          "stem": "Sanhaja",
+          "category": "tribe",
+          "score": 6.15
+        },
+        {
+          "stem": "Mitidja",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Titteri",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_mzab": {
+      "duchy": "d_mzab",
+      "kingdom": "k_tahert",
+      "empire": "e_africa",
+      "capital_county": "c_wargla",
+      "capital_county_v2_name": "Al-Irk",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Mzab",
+      "rationale": "Pre-867 Saharan valley region M'zab.",
+      "top_areal_candidates": [
+        {
+          "stem": "Grand Erg Oriental",
+          "category": "choronym",
+          "score": 9.7
+        },
+        {
+          "stem": "M'zab",
+          "category": "choronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Saharan Atlas",
+          "category": "oronym",
+          "score": 8.15
+        }
+      ]
+    },
+    "d_rif": {
+      "duchy": "d_rif",
+      "kingdom": "k_maghreb",
+      "empire": "e_africa",
+      "capital_county": "c_tangiers",
+      "capital_county_v2_name": "Tangier",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Rif",
+      "rationale": "Pre-867 northern Moroccan mountain range Rif (Nekor).",
+      "top_areal_candidates": [
+        {
+          "stem": "Ghomara",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Rif",
+          "category": "oronym",
+          "score": 5.45
+        },
+        {
+          "stem": "Loukkos",
+          "category": "hydronym",
+          "score": 3.95
+        }
+      ]
+    },
+    "d_tafilalt": {
+      "duchy": "d_tafilalt",
+      "kingdom": "k_maghreb",
+      "empire": "e_africa",
+      "capital_county": "c_sijilmasa",
+      "capital_county_v2_name": "Sidschilmasa",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Tafilalt",
+      "rationale": "Pre-867 trans-Saharan oasis region Tafilalt (Sijilmasa, 757 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Oued Guir",
+          "category": "hydronym",
+          "score": 6.65
+        },
+        {
+          "stem": "Erg Chebbi",
+          "category": "choronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Miknasa",
+          "category": "tribe",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_zab": {
+      "duchy": "d_zab",
+      "kingdom": "k_tahert",
+      "empire": "e_africa",
+      "capital_county": "c_hodna",
+      "capital_county_v2_name": "Hodna",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Zab",
+      "rationale": "Pre-867 Byzantine/Aghlabid frontier province al-Zab.",
+      "top_areal_candidates": [
+        {
+          "stem": "Aurès",
+          "category": "oronym",
+          "score": 7.8
+        },
+        {
+          "stem": "Hawwara",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Numidians",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    }
+  }
+}

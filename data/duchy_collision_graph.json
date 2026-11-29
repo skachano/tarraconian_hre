@@ -1,0 +1,394 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "description": "Pre-run diagnostic of naive capital-county-inheritance duchy collisions across adjacent duchies and intra-kingdom peers.",
+    "sources": [
+      "data/duchy_geography.json",
+      "data/duchy_toponymic_profiles.json",
+      "data/duchy_areal_candidate_pools.json",
+      "data/ck3_adjacencies.json"
+    ],
+    "adjacent_duchy_collisions": 3,
+    "intra_kingdom_collision_groups": 3,
+    "intra_kingdom_duchies_involved": 6
+  },
+  "adjacent_duchy_collisions": [
+    {
+      "duchy_a": {
+        "duchy": "d_golog",
+        "kingdom": "k_gyalrong",
+        "empire": "e_tibet",
+        "capital_county": "c_maqen",
+        "capital_county_v2_name": "Ânîmatschîngschân",
+        "slug_match_class": "independent_duchy",
+        "has_duchy_capital_building": true,
+        "county_count": 3,
+        "is_imperial_frontier_duchy": false,
+        "top_areal_candidates": [
+          {
+            "stem": "Golok",
+            "category": "tribe",
+            "score": 11.55
+          },
+          {
+            "stem": "Yellow River",
+            "category": "hydronym",
+            "score": 10.05
+          },
+          {
+            "stem": "Amne Machin",
+            "category": "oronym",
+            "score": 9.55
+          }
+        ]
+      },
+      "duchy_b": {
+        "duchy": "d_malho",
+        "kingdom": "k_gyalrong",
+        "empire": "e_tibet",
+        "capital_county": "c_rebgong",
+        "capital_county_v2_name": "Ânîmatschîngschân",
+        "slug_match_class": "independent_duchy",
+        "has_duchy_capital_building": true,
+        "county_count": 3,
+        "is_imperial_frontier_duchy": false,
+        "top_areal_candidates": [
+          {
+            "stem": "Tuyuhun",
+            "category": "tribe",
+            "score": 11.2
+          },
+          {
+            "stem": "Yellow River",
+            "category": "hydronym",
+            "score": 9.7
+          },
+          {
+            "stem": "Amne Machin",
+            "category": "oronym",
+            "score": 9.2
+          }
+        ]
+      },
+      "same_kingdom": true,
+      "bearing_a_to_b": "NE",
+      "bearing_b_to_a": "SW"
+    },
+    {
+      "duchy_a": {
+        "duchy": "d_mogadishu",
+        "kingdom": "k_ajuraan",
+        "empire": "e_azania",
+        "capital_county": "c_mogadishu",
+        "capital_county_v2_name": "Schabeelleburch",
+        "slug_match_class": "exact_capital_county",
+        "has_duchy_capital_building": true,
+        "county_count": 4,
+        "is_imperial_frontier_duchy": false,
+        "top_areal_candidates": [
+          {
+            "stem": "Haud",
+            "category": "choronym",
+            "score": 14.4
+          },
+          {
+            "stem": "Shebelle",
+            "category": "hydronym",
+            "score": 10.75
+          },
+          {
+            "stem": "Banaadir",
+            "category": "choronym",
+            "score": 10.3
+          }
+        ]
+      },
+      "duchy_b": {
+        "duchy": "d_shabelle",
+        "kingdom": "k_bale",
+        "empire": "e_azania",
+        "capital_county": "c_gode",
+        "capital_county_v2_name": "Schabeelleburch",
+        "slug_match_class": "independent_duchy",
+        "has_duchy_capital_building": true,
+        "county_count": 2,
+        "is_imperial_frontier_duchy": false,
+        "top_areal_candidates": [
+          {
+            "stem": "Berberoi",
+            "category": "tribe",
+            "score": 5.8
+          },
+          {
+            "stem": "Somali",
+            "category": "tribe",
+            "score": 5.4
+          },
+          {
+            "stem": "Haud",
+            "category": "choronym",
+            "score": 4.85
+          }
+        ]
+      },
+      "same_kingdom": false,
+      "bearing_a_to_b": "NW",
+      "bearing_b_to_a": "SE"
+    },
+    {
+      "duchy_a": {
+        "duchy": "d_pagan",
+        "kingdom": "k_pagan",
+        "empire": "e_suvarnabhumi",
+        "capital_county": "c_pagan",
+        "capital_county_v2_name": "Ayeyarwady",
+        "slug_match_class": "exact_capital_county",
+        "has_duchy_capital_building": true,
+        "county_count": 5,
+        "is_imperial_frontier_duchy": false,
+        "top_areal_candidates": [
+          {
+            "stem": "Bamar",
+            "category": "tribe",
+            "score": 14.25
+          },
+          {
+            "stem": "Irrawaddy",
+            "category": "hydronym",
+            "score": 12.75
+          },
+          {
+            "stem": "Yaw",
+            "category": "hydronym",
+            "score": 6.65
+          }
+        ]
+      },
+      "duchy_b": {
+        "duchy": "d_tagaung",
+        "kingdom": "k_pagan",
+        "empire": "e_suvarnabhumi",
+        "capital_county": "c_takon",
+        "capital_county_v2_name": "Ayeyarwady",
+        "slug_match_class": "independent_duchy",
+        "has_duchy_capital_building": true,
+        "county_count": 4,
+        "is_imperial_frontier_duchy": false,
+        "top_areal_candidates": [
+          {
+            "stem": "Pyu",
+            "category": "tribe",
+            "score": 8.85
+          },
+          {
+            "stem": "Irrawaddy",
+            "category": "hydronym",
+            "score": 7.7
+          },
+          {
+            "stem": "Mu",
+            "category": "hydronym",
+            "score": 6.3
+          }
+        ]
+      },
+      "same_kingdom": true,
+      "bearing_a_to_b": "N",
+      "bearing_b_to_a": "S"
+    }
+  ],
+  "intra_kingdom_collisions": [
+    {
+      "kingdom": "k_gyalrong",
+      "empire": "e_tibet",
+      "normalized_stem": "animatschingschan",
+      "member_count": 2,
+      "members": [
+        {
+          "duchy": "d_golog",
+          "kingdom": "k_gyalrong",
+          "empire": "e_tibet",
+          "capital_county": "c_maqen",
+          "capital_county_v2_name": "Ânîmatschîngschân",
+          "slug_match_class": "independent_duchy",
+          "has_duchy_capital_building": true,
+          "county_count": 3,
+          "is_imperial_frontier_duchy": false,
+          "top_areal_candidates": [
+            {
+              "stem": "Golok",
+              "category": "tribe",
+              "score": 11.55
+            },
+            {
+              "stem": "Yellow River",
+              "category": "hydronym",
+              "score": 10.05
+            },
+            {
+              "stem": "Amne Machin",
+              "category": "oronym",
+              "score": 9.55
+            }
+          ]
+        },
+        {
+          "duchy": "d_malho",
+          "kingdom": "k_gyalrong",
+          "empire": "e_tibet",
+          "capital_county": "c_rebgong",
+          "capital_county_v2_name": "Ânîmatschîngschân",
+          "slug_match_class": "independent_duchy",
+          "has_duchy_capital_building": true,
+          "county_count": 3,
+          "is_imperial_frontier_duchy": false,
+          "top_areal_candidates": [
+            {
+              "stem": "Tuyuhun",
+              "category": "tribe",
+              "score": 11.2
+            },
+            {
+              "stem": "Yellow River",
+              "category": "hydronym",
+              "score": 9.7
+            },
+            {
+              "stem": "Amne Machin",
+              "category": "oronym",
+              "score": 9.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kingdom": "k_pagan",
+      "empire": "e_suvarnabhumi",
+      "normalized_stem": "ayeyarwady",
+      "member_count": 2,
+      "members": [
+        {
+          "duchy": "d_pagan",
+          "kingdom": "k_pagan",
+          "empire": "e_suvarnabhumi",
+          "capital_county": "c_pagan",
+          "capital_county_v2_name": "Ayeyarwady",
+          "slug_match_class": "exact_capital_county",
+          "has_duchy_capital_building": true,
+          "county_count": 5,
+          "is_imperial_frontier_duchy": false,
+          "top_areal_candidates": [
+            {
+              "stem": "Bamar",
+              "category": "tribe",
+              "score": 14.25
+            },
+            {
+              "stem": "Irrawaddy",
+              "category": "hydronym",
+              "score": 12.75
+            },
+            {
+              "stem": "Yaw",
+              "category": "hydronym",
+              "score": 6.65
+            }
+          ]
+        },
+        {
+          "duchy": "d_tagaung",
+          "kingdom": "k_pagan",
+          "empire": "e_suvarnabhumi",
+          "capital_county": "c_takon",
+          "capital_county_v2_name": "Ayeyarwady",
+          "slug_match_class": "independent_duchy",
+          "has_duchy_capital_building": true,
+          "county_count": 4,
+          "is_imperial_frontier_duchy": false,
+          "top_areal_candidates": [
+            {
+              "stem": "Pyu",
+              "category": "tribe",
+              "score": 8.85
+            },
+            {
+              "stem": "Irrawaddy",
+              "category": "hydronym",
+              "score": 7.7
+            },
+            {
+              "stem": "Mu",
+              "category": "hydronym",
+              "score": 6.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kingdom": "k_saryarka",
+      "empire": "e_tartaria",
+      "normalized_stem": "karkaralistein",
+      "member_count": 2,
+      "members": [
+        {
+          "duchy": "d_karabas",
+          "kingdom": "k_saryarka",
+          "empire": "e_tartaria",
+          "capital_county": "c_jasky_kart",
+          "capital_county_v2_name": "Karkaralîstein",
+          "slug_match_class": "noncapital_county",
+          "has_duchy_capital_building": false,
+          "county_count": 4,
+          "is_imperial_frontier_duchy": false,
+          "top_areal_candidates": [
+            {
+              "stem": "Kimaks",
+              "category": "tribe",
+              "score": 9.8
+            },
+            {
+              "stem": "Kipchaks",
+              "category": "tribe",
+              "score": 9.8
+            },
+            {
+              "stem": "Sileti",
+              "category": "hydronym",
+              "score": 8.65
+            }
+          ]
+        },
+        {
+          "duchy": "d_kentarlau",
+          "kingdom": "k_saryarka",
+          "empire": "e_tartaria",
+          "capital_county": "c_aigun",
+          "capital_county_v2_name": "Karkaralîstein",
+          "slug_match_class": "independent_duchy",
+          "has_duchy_capital_building": false,
+          "county_count": 4,
+          "is_imperial_frontier_duchy": false,
+          "top_areal_candidates": [
+            {
+              "stem": "Karkaraly",
+              "category": "oronym",
+              "score": 10.15
+            },
+            {
+              "stem": "Betpak-Dala",
+              "category": "choronym",
+              "score": 9.9
+            },
+            {
+              "stem": "Saka",
+              "category": "tribe",
+              "score": 9.8
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

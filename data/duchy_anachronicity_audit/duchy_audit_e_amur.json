@@ -1,0 +1,196 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_amur",
+    "batch": "Wave D2 Batch 3 (Iran, Steppe, South & Southeast Asia)",
+    "total_independent_duchies": 6,
+    "classification_counts": {
+      "pre867_choronym_or_ethnonym": 6
+    },
+    "recommended_track_counts": {
+      "Track_D_Choronym": 6
+    }
+  },
+  "duchies": {
+    "d_eman_amar": {
+      "duchy": "d_eman_amar",
+      "kingdom": "k_amur",
+      "empire": "e_amur",
+      "capital_county": "c_eman_nimen",
+      "capital_county_v2_name": "Jamalinberch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Amur",
+      "rationale": "Pre-867 Amur / Heishui River basin.",
+      "top_areal_candidates": [
+        {
+          "stem": "Negidals",
+          "category": "tribe",
+          "score": 5.45
+        },
+        {
+          "stem": "Evenki",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Nimelen",
+          "category": "hydronym",
+          "score": 3.95
+        }
+      ]
+    },
+    "d_eman_bureya": {
+      "duchy": "d_eman_bureya",
+      "kingdom": "k_amur",
+      "empire": "e_amur",
+      "capital_county": "c_eman_turma",
+      "capital_county_v2_name": "Niûmandschiângberch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Bureya",
+      "rationale": "Bureya River & range (Amur basin).",
+      "top_areal_candidates": [
+        {
+          "stem": "Evenki",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Bureya",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Bureya Range",
+          "category": "oronym",
+          "score": 6.15
+        }
+      ]
+    },
+    "d_eman_nivkhia": {
+      "duchy": "d_eman_nivkhia",
+      "kingdom": "k_amur",
+      "empire": "e_amur",
+      "capital_county": "c_eman_nurgan",
+      "capital_county_v2_name": "Nivchguhat",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Nivkhland",
+      "rationale": "Indigenous Nivkh lower-Amur & Sakhalin homeland.",
+      "top_areal_candidates": [
+        {
+          "stem": "Nivkh",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Amur",
+          "category": "hydronym",
+          "score": 6.65
+        },
+        {
+          "stem": "Amur Liman",
+          "category": "hydronym",
+          "score": 6.65
+        }
+      ]
+    },
+    "d_eman_samagero": {
+      "duchy": "d_eman_samagero",
+      "kingdom": "k_amur",
+      "empire": "e_amur",
+      "capital_county": "c_eman_tudali",
+      "capital_county_v2_name": "Elkanberch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Samagir",
+      "rationale": "Indigenous Tungusic Samagir Amur territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Negidals",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Gorin",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Badzhal",
+          "category": "oronym",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_eman_sikhotebei": {
+      "duchy": "d_eman_sikhotebei",
+      "kingdom": "k_aynumosir",
+      "empire": "e_amur",
+      "capital_county": "c_eman_wuguihai",
+      "capital_county_v2_name": "Mohêberch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Sikhote",
+      "rationale": "Sikhote-Alin coastal mountain range.",
+      "top_areal_candidates": [
+        {
+          "stem": "Sikhote-Alin",
+          "category": "oronym",
+          "score": 8.5
+        },
+        {
+          "stem": "Udege",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Oroch",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_sahaliyan": {
+      "duchy": "d_sahaliyan",
+      "kingdom": "k_aynumosir",
+      "empire": "e_amur",
+      "capital_county": "c_kusunkotan",
+      "capital_county_v2_name": "Aniwawanberch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Sahaliyan",
+      "rationale": "Tungusic name of Sakhalin / Amur mouth (Sahaliyan).",
+      "top_areal_candidates": [
+        {
+          "stem": "Sakhalin",
+          "category": "choronym",
+          "score": 10.3
+        },
+        {
+          "stem": "Mamiya",
+          "category": "hydronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Ainu",
+          "category": "tribe",
+          "score": 8.15
+        }
+      ]
+    }
+  }
+}

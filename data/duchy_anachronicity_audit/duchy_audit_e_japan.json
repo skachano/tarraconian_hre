@@ -1,0 +1,404 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_japan",
+    "batch": "Wave D2 Batch 4 (Sinosphere)",
+    "total_independent_duchies": 14,
+    "classification_counts": {
+      "pre867_sinosphere_circuit": 14
+    },
+    "recommended_track_counts": {
+      "Track_D_Sino": 14
+    }
+  },
+  "duchies": {
+    "d_east_bando": {
+      "duchy": "d_east_bando",
+      "kingdom": "k_azuma",
+      "empire": "e_japan",
+      "capital_county": "c_hitachi",
+      "capital_county_v2_name": "Hitachi",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "East Bando",
+      "rationale": "Pre-867 eastern Bandō / Kantō circuit.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Hōki",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Isumi",
+          "category": "hydronym",
+          "score": 2.85
+        }
+      ]
+    },
+    "d_east_sanindo": {
+      "duchy": "d_east_sanindo",
+      "kingdom": "k_yamato",
+      "empire": "e_japan",
+      "capital_county": "c_tajima",
+      "capital_county_v2_name": "Tajima",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "East Sanindo",
+      "rationale": "Pre-867 Ritsuryo eastern San'indō circuit.",
+      "top_areal_candidates": []
+    },
+    "d_east_sanyodo": {
+      "duchy": "d_east_sanyodo",
+      "kingdom": "k_yamato",
+      "empire": "e_japan",
+      "capital_county": "c_harima",
+      "capital_county_v2_name": "Harima",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "East Sanyodo",
+      "rationale": "Pre-867 Ritsuryo eastern San'yōdō circuit.",
+      "top_areal_candidates": []
+    },
+    "d_hitakami": {
+      "duchy": "d_hitakami",
+      "kingdom": "k_hitakami",
+      "empire": "e_japan",
+      "capital_county": "c_isawa",
+      "capital_county_v2_name": "Isawa",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Hitakami",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Hitakami) across e_japan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Emishi",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Kitakami",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Mabechi",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    },
+    "d_hokurikudo": {
+      "duchy": "d_hokurikudo",
+      "kingdom": "k_azuma",
+      "empire": "e_japan",
+      "capital_county": "c_echigo",
+      "capital_county_v2_name": "Echigo",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Hokurikudo",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Hokurikudo) across e_japan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Shinano",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Naeba",
+          "category": "oronym",
+          "score": 3.1
+        }
+      ]
+    },
+    "d_kinai": {
+      "duchy": "d_kinai",
+      "kingdom": "k_yamato",
+      "empire": "e_japan",
+      "capital_county": "c_yamato",
+      "capital_county_v2_name": "Yamato",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Kinai",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Kinai) across e_japan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Kumano",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Kii",
+          "category": "oronym",
+          "score": 3.1
+        }
+      ]
+    },
+    "d_nankaido": {
+      "duchy": "d_nankaido",
+      "kingdom": "k_yamato",
+      "empire": "e_japan",
+      "capital_county": "c_kii",
+      "capital_county_v2_name": "Kii",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Nankaido",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Nankaido) across e_japan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Doki",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Kii Channel",
+          "category": "hydronym",
+          "score": 2.85
+        }
+      ]
+    },
+    "d_north_saikaido": {
+      "duchy": "d_north_saikaido",
+      "kingdom": "k_tsukushi",
+      "empire": "e_japan",
+      "capital_county": "c_chikuzen",
+      "capital_county_v2_name": "Chikuzen",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "North Saikaido",
+      "rationale": "Pre-867 Ritsuryo northern Saikaidō (Kyushu) circuit.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Kumaso",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Genkai Sea",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    },
+    "d_south_saikaido": {
+      "duchy": "d_south_saikaido",
+      "kingdom": "k_tsukushi",
+      "empire": "e_japan",
+      "capital_county": "c_higo",
+      "capital_county_v2_name": "Higo",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "South Saikaido",
+      "rationale": "Pre-867 Ritsuryo southern Saikaidō (Kyushu) circuit.",
+      "top_areal_candidates": [
+        {
+          "stem": "Hayato",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Sendai",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Kirishima",
+          "category": "oronym",
+          "score": 2.35
+        }
+      ]
+    },
+    "d_tokaido": {
+      "duchy": "d_tokaido",
+      "kingdom": "k_azuma",
+      "empire": "e_japan",
+      "capital_county": "c_ise",
+      "capital_county_v2_name": "Ise",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Tokaido",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Tokaido) across e_japan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 9.05
+        },
+        {
+          "stem": "Hamana",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Kiso",
+          "category": "hydronym",
+          "score": 2.85
+        }
+      ]
+    },
+    "d_tosando": {
+      "duchy": "d_tosando",
+      "kingdom": "k_azuma",
+      "empire": "e_japan",
+      "capital_county": "c_omi",
+      "capital_county_v2_name": "Omi",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Tosando",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Tosando) across e_japan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 7.4
+        },
+        {
+          "stem": "Hida",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Jinzū",
+          "category": "hydronym",
+          "score": 2.85
+        }
+      ]
+    },
+    "d_west_bando": {
+      "duchy": "d_west_bando",
+      "kingdom": "k_azuma",
+      "empire": "e_japan",
+      "capital_county": "c_musashi",
+      "capital_county_v2_name": "Musaschi",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "West Bando",
+      "rationale": "Pre-867 western Bandō / Kantō circuit.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Asama",
+          "category": "oronym",
+          "score": 2.35
+        },
+        {
+          "stem": "Kusatsu-Shirane",
+          "category": "oronym",
+          "score": 2.35
+        }
+      ]
+    },
+    "d_west_sanindo": {
+      "duchy": "d_west_sanindo",
+      "kingdom": "k_yamato",
+      "empire": "e_japan",
+      "capital_county": "c_izumo",
+      "capital_county_v2_name": "Izumo",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "West Sanindo",
+      "rationale": "Pre-867 Ritsuryo western San'indō circuit.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Gōnokawa",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Miho",
+          "category": "hydronym",
+          "score": 2.85
+        }
+      ]
+    },
+    "d_west_sanyodo": {
+      "duchy": "d_west_sanyodo",
+      "kingdom": "k_yamato",
+      "empire": "e_japan",
+      "capital_county": "c_aki",
+      "capital_county_v2_name": "Aki",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "West Sanyodo",
+      "rationale": "Pre-867 Ritsuryo western San'yōdō circuit.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yamato",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Ashida",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Nishiki",
+          "category": "hydronym",
+          "score": 2.85
+        }
+      ]
+    }
+  }
+}

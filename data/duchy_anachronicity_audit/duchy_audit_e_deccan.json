@@ -1,0 +1,498 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_deccan",
+    "batch": "Wave D2 Batch 3 (Iran, Steppe, South & Southeast Asia)",
+    "total_independent_duchies": 16,
+    "classification_counts": {
+      "capital_alias": 3,
+      "pre867_choronym_or_ethnonym": 13
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 3,
+      "Track_D_Choronym": 13
+    }
+  },
+  "duchies": {
+    "d_chera_nadu": {
+      "duchy": "d_chera_nadu",
+      "kingdom": "k_tamilakam",
+      "empire": "e_deccan",
+      "capital_county": "c_kerala",
+      "capital_county_v2_name": "Kerala",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Chera",
+      "rationale": "Classical Sangam Chera kingdom.",
+      "top_areal_candidates": [
+        {
+          "stem": "Malayalis",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Maldivians",
+          "category": "tribe",
+          "score": 4.7
+        },
+        {
+          "stem": "Tuluvas",
+          "category": "tribe",
+          "score": 4.7
+        }
+      ]
+    },
+    "d_chola_nadu": {
+      "duchy": "d_chola_nadu",
+      "kingdom": "k_tamilakam",
+      "empire": "e_deccan",
+      "capital_county": "c_cholamandalam",
+      "capital_county_v2_name": "Cholamandalam",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Chola",
+      "rationale": "Classical Sangam Chola kingdom.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tamils",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Ponnaiyar",
+          "category": "hydronym",
+          "score": 5.2
+        },
+        {
+          "stem": "Tondaimandalam",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    },
+    "d_gangavadi": {
+      "duchy": "d_gangavadi",
+      "kingdom": "k_karnata",
+      "empire": "e_deccan",
+      "capital_county": "c_srirangapatna",
+      "capital_county_v2_name": "Manyapure",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Gangavadi",
+      "rationale": "Pre-867 historical province/region Gangavadi across e_deccan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kannadigas",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Kaveri",
+          "category": "hydronym",
+          "score": 7.35
+        },
+        {
+          "stem": "Shimsha",
+          "category": "hydronym",
+          "score": 4.3
+        }
+      ]
+    },
+    "d_konkana": {
+      "duchy": "d_konkana",
+      "kingdom": "k_maharastra",
+      "empire": "e_deccan",
+      "capital_county": "c_surparaka",
+      "capital_county_v2_name": "Surparaka",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Konkana",
+      "rationale": "Pre-867 historical province/region Konkana across e_deccan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Konkanis",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Ulhas",
+          "category": "hydronym",
+          "score": 3.95
+        },
+        {
+          "stem": "Vaitarna",
+          "category": "hydronym",
+          "score": 3.95
+        }
+      ]
+    },
+    "d_nasikya": {
+      "duchy": "d_nasikya",
+      "kingdom": "k_maharastra",
+      "empire": "e_deccan",
+      "capital_county": "c_trikuta",
+      "capital_county_v2_name": "Trikuta",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Nasikya",
+      "rationale": "Pre-867 historical province/region Nasikya across e_deccan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Marathas",
+          "category": "tribe",
+          "score": 9.2
+        },
+        {
+          "stem": "Godavari",
+          "category": "hydronym",
+          "score": 4.3
+        },
+        {
+          "stem": "Pravara",
+          "category": "hydronym",
+          "score": 4.3
+        }
+      ]
+    },
+    "d_nulambavadi": {
+      "duchy": "d_nulambavadi",
+      "kingdom": "k_karnata",
+      "empire": "e_deccan",
+      "capital_county": "c_uchangidurga",
+      "capital_county_v2_name": "Tungabhadre",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Nulambavadi",
+      "rationale": "Pre-867 historical province/region Nulambavadi across e_deccan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kannadigas",
+          "category": "tribe",
+          "score": 16.25
+        },
+        {
+          "stem": "Tungabhadra",
+          "category": "hydronym",
+          "score": 10.4
+        },
+        {
+          "stem": "Vedavathi",
+          "category": "hydronym",
+          "score": 10.4
+        }
+      ]
+    },
+    "d_pandya_nadu": {
+      "duchy": "d_pandya_nadu",
+      "kingdom": "k_tamilakam",
+      "empire": "e_deccan",
+      "capital_county": "c_madurai",
+      "capital_county_v2_name": "Madurai",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Pandya",
+      "rationale": "Classical Sangam Pandya kingdom.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tamils",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Vaigai",
+          "category": "hydronym",
+          "score": 7.0
+        },
+        {
+          "stem": "Vaippar",
+          "category": "hydronym",
+          "score": 4.3
+        }
+      ]
+    },
+    "d_raichur_doab": {
+      "duchy": "d_raichur_doab",
+      "kingdom": "k_karnata",
+      "empire": "e_deccan",
+      "capital_county": "c_idatarainadu",
+      "capital_county_v2_name": "Idatarainadu",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Raichur",
+      "rationale": "Pre-867 Krishna-Tungabhadra interfluve.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kannadigas",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Tungabhadra",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Malaprabha",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "d_rattapadi": {
+      "duchy": "d_rattapadi",
+      "kingdom": "k_maharastra",
+      "empire": "e_deccan",
+      "capital_county": "c_naldurg",
+      "capital_county_v2_name": "Borî",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Rattapadi",
+      "rationale": "Pre-867 historical province/region Rattapadi across e_deccan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Marathas",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Krishna",
+          "category": "hydronym",
+          "score": 9.3
+        },
+        {
+          "stem": "Bhima",
+          "category": "hydronym",
+          "score": 7.7
+        }
+      ]
+    },
+    "d_ruhunu": {
+      "duchy": "d_ruhunu",
+      "kingdom": "k_lanka",
+      "empire": "e_deccan",
+      "capital_county": "c_rohana",
+      "capital_county_v2_name": "Rohana",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Rohana",
+      "rationale": "Sinhalese form of pre-867 capital county c_rohana (Rohana).",
+      "top_areal_candidates": [
+        {
+          "stem": "Ruhuna",
+          "category": "choronym",
+          "score": 4.85
+        },
+        {
+          "stem": "Tamils",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Gal Oya",
+          "category": "hydronym",
+          "score": 2.85
+        }
+      ]
+    },
+    "d_sinhala": {
+      "duchy": "d_sinhala",
+      "kingdom": "k_lanka",
+      "empire": "e_deccan",
+      "capital_county": "c_phiti",
+      "capital_county_v2_name": "Pihiti",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Sinhala",
+      "rationale": "Pre-867 historical province/region Sinhala across e_deccan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Rajarata",
+          "category": "choronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Sinhalese",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Malwathu Oya",
+          "category": "hydronym",
+          "score": 6.65
+        }
+      ]
+    },
+    "d_tondai_nadu": {
+      "duchy": "d_tondai_nadu",
+      "kingdom": "k_tamilakam",
+      "empire": "e_deccan",
+      "capital_county": "c_candragiri",
+      "capital_county_v2_name": "Seschatschalam",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Tondaimandalam",
+      "rationale": "Pre-867 Pallava heartland Tondaimandalam.",
+      "top_areal_candidates": [
+        {
+          "stem": "Telugus",
+          "category": "tribe",
+          "score": 10.45
+        },
+        {
+          "stem": "Penna",
+          "category": "hydronym",
+          "score": 8.95
+        },
+        {
+          "stem": "Tamils",
+          "category": "tribe",
+          "score": 5.8
+        }
+      ]
+    },
+    "d_udayagiri": {
+      "duchy": "d_udayagiri",
+      "kingdom": "k_andhra",
+      "empire": "e_deccan",
+      "capital_county": "c_palakka",
+      "capital_county_v2_name": "Palakka",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Udayagiri",
+      "rationale": "Pre-867 historical province/region Udayagiri across e_deccan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Telugus",
+          "category": "tribe",
+          "score": 11.9
+        },
+        {
+          "stem": "Gundlakamma",
+          "category": "hydronym",
+          "score": 6.65
+        },
+        {
+          "stem": "Palnadu",
+          "category": "choronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_vengi": {
+      "duchy": "d_vengi",
+      "kingdom": "k_andhra",
+      "empire": "e_deccan",
+      "capital_county": "c_vengipura",
+      "capital_county_v2_name": "Vengipure",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Vengipure",
+      "rationale": "Short stem of pre-867 capital county c_vengipura (Vengipure).",
+      "top_areal_candidates": [
+        {
+          "stem": "Vengi",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Telugus",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Godavari",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_vidharba": {
+      "duchy": "d_vidharba",
+      "kingdom": "k_maharastra",
+      "empire": "e_deccan",
+      "capital_county": "c_acalapura",
+      "capital_county_v2_name": "Acalapureveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Vidharba",
+      "rationale": "Pre-867 historical province/region Vidharba across e_deccan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Wainganga",
+          "category": "hydronym",
+          "score": 8.95
+        },
+        {
+          "stem": "Marathas",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Gonds",
+          "category": "tribe",
+          "score": 7.75
+        }
+      ]
+    },
+    "d_warangal": {
+      "duchy": "d_warangal",
+      "kingdom": "k_telingana",
+      "empire": "e_deccan",
+      "capital_county": "c_orangallu",
+      "capital_county_v2_name": "Mandschire",
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Mandschire",
+      "rationale": "Matches capital county c_orangallu (post-867 Kakatiya).",
+      "top_areal_candidates": [
+        {
+          "stem": "Telugus",
+          "category": "tribe",
+          "score": 11.9
+        },
+        {
+          "stem": "Gonds",
+          "category": "tribe",
+          "score": 8.45
+        },
+        {
+          "stem": "Manjira",
+          "category": "hydronym",
+          "score": 7.35
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_macedonia",
+    "batch": "Wave D2 Batch 1 (Europe)",
+    "total_independent_duchies": 4,
+    "classification_counts": {
+      "pre867_choronym_or_ethnonym": 4
+    },
+    "recommended_track_counts": {
+      "Track_D_Choronym": 4
+    }
+  },
+  "duchies": {
+    "d_aegean_islands": {
+      "duchy": "d_aegean_islands",
+      "kingdom": "k_hellas",
+      "empire": "e_macedonia",
+      "capital_county": "c_naxos",
+      "capital_county_v2_name": "Naxos",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Aigaion",
+      "rationale": "Pre-867 Byzantine Theme Aigaion Pelagos (843 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Mysians",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Biga Çayı",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Sea of Marmara",
+          "category": "hydronym",
+          "score": 2.85
+        }
+      ]
+    },
+    "d_athens": {
+      "duchy": "d_athens",
+      "kingdom": "k_hellas",
+      "empire": "e_macedonia",
+      "capital_county": "c_attica",
+      "capital_county_v2_name": "Attica",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Athen",
+      "rationale": "Classical/Byzantine metropolis Athens (Attica).",
+      "top_areal_candidates": [
+        {
+          "stem": "Locrians",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Spercheios",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Kallidromo",
+          "category": "oronym",
+          "score": 2.35
+        }
+      ]
+    },
+    "d_ephese": {
+      "duchy": "d_ephese",
+      "kingdom": "k_hellas",
+      "empire": "e_macedonia",
+      "capital_county": "c_ionia",
+      "capital_county_v2_name": "Ionia",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Ephesos",
+      "rationale": "Classical/Byzantine metropolis Ephesos.",
+      "top_areal_candidates": []
+    },
+    "d_thrace": {
+      "duchy": "d_thrace",
+      "kingdom": "k_thessalonika",
+      "empire": "e_macedonia",
+      "capital_county": "c_byzantion",
+      "capital_county_v2_name": "Constantinople",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Thrace",
+      "rationale": "Classical Roman & Byzantine Theme Thrake (680 CE).",
+      "top_areal_candidates": []
+    }
+  }
+}

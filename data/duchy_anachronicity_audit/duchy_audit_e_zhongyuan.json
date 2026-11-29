@@ -1,0 +1,388 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_zhongyuan",
+    "batch": "Wave D2 Batch 4 (Sinosphere)",
+    "total_independent_duchies": 22,
+    "classification_counts": {
+      "pre867_sinosphere_circuit": 22
+    },
+    "recommended_track_counts": {
+      "Track_D_Sino": 22
+    }
+  },
+  "duchies": {
+    "d_biansong": {
+      "duchy": "d_biansong",
+      "kingdom": "k_henan",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_bianzhou",
+      "capital_county_v2_name": "Biangouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Biansong",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Biansong) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_cangjing": {
+      "duchy": "d_cangjing",
+      "kingdom": "k_hebei",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_cangzhou",
+      "capital_county_v2_name": "Canggouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Cangjing",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Cangjing) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_chengde": {
+      "duchy": "d_chengde",
+      "kingdom": "k_hebei",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_zhenzhou",
+      "capital_county_v2_name": "Dschengouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Chengde",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Chengde) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_chenxu": {
+      "duchy": "d_chenxu",
+      "kingdom": "k_henan",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_yingchuan",
+      "capital_county_v2_name": "Yingchuan",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Chenxu",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Chenxu) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_dongji": {
+      "duchy": "d_dongji",
+      "kingdom": "k_henan",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_henan",
+      "capital_county_v2_name": "Henan",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Dongji",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Dongji) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_hedong": {
+      "duchy": "d_hedong",
+      "kingdom": "k_hedong",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_taiyuan",
+      "capital_county_v2_name": "Allergrôzstveit",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Hedong",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Hedong) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_heyang": {
+      "duchy": "d_heyang",
+      "kingdom": "k_hebei",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_huaizhou",
+      "capital_county_v2_name": "Huaigouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Heyang",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Heyang) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_sanggan": {
+      "duchy": "d_sanggan",
+      "kingdom": "k_daibei",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_huaian",
+      "capital_county_v2_name": "Koesterfrit",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Sanggan",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Sanggan) across e_zhongyuan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Khitan",
+          "category": "tribe",
+          "score": 9.4
+        },
+        {
+          "stem": "Sanggan",
+          "category": "hydronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Shatuo",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_shanguo": {
+      "duchy": "d_shanguo",
+      "kingdom": "k_henan",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_shanzhou_2",
+      "capital_county_v2_name": "Schangouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Shanguo",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Shanguo) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_weibo": {
+      "duchy": "d_weibo",
+      "kingdom": "k_hebei",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_weizhou",
+      "capital_county_v2_name": "Weigouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Weibo",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Weibo) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_xinan": {
+      "duchy": "d_xinan",
+      "kingdom": "k_daibei",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_linzhou",
+      "capital_county_v2_name": "Lingouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Xinan",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Xinan) across e_zhongyuan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Hetao",
+          "category": "choronym",
+          "score": 7.2
+        },
+        {
+          "stem": "Tangut",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Xianbei",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_xingming": {
+      "duchy": "d_xingming",
+      "kingdom": "k_hebei",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_mingzhou",
+      "capital_county_v2_name": "Minggouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Xingming",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Xingming) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_xusi": {
+      "duchy": "d_xusi",
+      "kingdom": "k_qingxu",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_xuzhou_1",
+      "capital_county_v2_name": "Schugouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Xusi",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Xusi) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_yanhai": {
+      "duchy": "d_yanhai",
+      "kingdom": "k_qingxu",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_langya",
+      "capital_county_v2_name": "Langya",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Yanhai",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Yanhai) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_yanmen": {
+      "duchy": "d_yanmen",
+      "kingdom": "k_hedong",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_daizhou",
+      "capital_county_v2_name": "Daigouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Yanmen",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Yanmen) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_yideng": {
+      "duchy": "d_yideng",
+      "kingdom": "k_youji",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_dingzhou",
+      "capital_county_v2_name": "Dinggouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Yideng",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Yideng) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_yingmo": {
+      "duchy": "d_yingmo",
+      "kingdom": "k_youji",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_hejian",
+      "capital_county_v2_name": "Flôzmidden",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Yingmo",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Yingmo) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_yuncao": {
+      "duchy": "d_yuncao",
+      "kingdom": "k_qingxu",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_yunzhou",
+      "capital_county_v2_name": "Yungouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Yuncao",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Yuncao) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_yunshuo": {
+      "duchy": "d_yunshuo",
+      "kingdom": "k_daibei",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_datong_2",
+      "capital_county_v2_name": "Wolchengouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Yunshuo",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Yunshuo) across e_zhongyuan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Shatuo",
+          "category": "tribe",
+          "score": 12.5
+        },
+        {
+          "stem": "Heng",
+          "category": "oronym",
+          "score": 7.8
+        },
+        {
+          "stem": "Khitan",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_zelu": {
+      "duchy": "d_zelu",
+      "kingdom": "k_hedong",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_zezhou",
+      "capital_county_v2_name": "Zegouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Zelu",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Zelu) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_zhenghua": {
+      "duchy": "d_zhenghua",
+      "kingdom": "k_henan",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_huazhou",
+      "capital_county_v2_name": "Huagouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Zhenghua",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Zhenghua) across e_zhongyuan.",
+      "top_areal_candidates": []
+    },
+    "d_ziqing": {
+      "duchy": "d_ziqing",
+      "kingdom": "k_qingxu",
+      "empire": "e_zhongyuan",
+      "capital_county": "c_laizhou",
+      "capital_county_v2_name": "Laigouwe",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "Ziqing",
+      "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Ziqing) across e_zhongyuan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Han Chinese",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Bohai Sea",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Laizhou",
+          "category": "hydronym",
+          "score": 2.85
+        }
+      ]
+    }
+  }
+}

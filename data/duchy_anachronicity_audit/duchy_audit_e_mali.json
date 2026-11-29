@@ -1,0 +1,378 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_mali",
+    "batch": "Wave D2 Batch 2 (MENA & Africa)",
+    "total_independent_duchies": 12,
+    "classification_counts": {
+      "post867_anachronism": 3,
+      "pre867_choronym_or_ethnonym": 9
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 3,
+      "Track_D_Choronym": 9
+    }
+  },
+  "duchies": {
+    "d_bobo": {
+      "duchy": "d_bobo",
+      "kingdom": "k_jenne",
+      "empire": "e_mali",
+      "capital_county": "c_sikasso",
+      "capital_county_v2_name": "Tata Syenamba",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Bobo",
+      "rationale": "Indigenous Bobo savanna ethnonymic territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kénédougou",
+          "category": "choronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Senufo",
+          "category": "tribe",
+          "score": 5.45
+        },
+        {
+          "stem": "Soninke",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_diafunu": {
+      "duchy": "d_diafunu",
+      "kingdom": "k_ghana",
+      "empire": "e_mali",
+      "capital_county": "c_yelimane",
+      "capital_county_v2_name": "Marakaveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Diafunu",
+      "rationale": "Pre-867 Soninke province Diafunu (Ghana Empire).",
+      "top_areal_candidates": [
+        {
+          "stem": "Soninke",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Kolinbiné",
+          "category": "hydronym",
+          "score": 9.0
+        },
+        {
+          "stem": "Kaarta",
+          "category": "choronym",
+          "score": 7.95
+        }
+      ]
+    },
+    "d_djolof": {
+      "duchy": "d_djolof",
+      "kingdom": "k_takrur",
+      "empire": "e_mali",
+      "capital_county": "c_baol",
+      "capital_county_v2_name": "Sêrereburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Sêrereburch",
+      "rationale": "14th-c. Wolof Jolof Empire; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Guiers",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Serer",
+          "category": "tribe",
+          "score": 5.8
+        },
+        {
+          "stem": "Ferlo",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_futa_jalon": {
+      "duchy": "d_futa_jalon",
+      "kingdom": "k_mali",
+      "empire": "e_mali",
+      "capital_county": "c_timbi",
+      "capital_county_v2_name": "Tata Konkourê",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Futa Jalon",
+      "rationale": "Pre-867 West African highland massif Fouta Djallon.",
+      "top_areal_candidates": [
+        {
+          "stem": "Fouta Djallon",
+          "category": "oronym",
+          "score": 7.2
+        },
+        {
+          "stem": "Susu",
+          "category": "tribe",
+          "score": 5.4
+        },
+        {
+          "stem": "Yalunka",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_kaabu": {
+      "duchy": "d_kaabu",
+      "kingdom": "k_kaabu",
+      "empire": "e_mali",
+      "capital_county": "c_jara",
+      "capital_county_v2_name": "Castel-Gambia",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Castel-Gambia",
+      "rationale": "13th-c. Mali Empire western province Kaabu; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Fuladu",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Senegambia",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Gambia",
+          "category": "hydronym",
+          "score": 4.3
+        }
+      ]
+    },
+    "d_kawkaw": {
+      "duchy": "d_kawkaw",
+      "kingdom": "k_songhay",
+      "empire": "e_mali",
+      "capital_county": "c_gao",
+      "capital_county_v2_name": "Gaoburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Kawkaw",
+      "rationale": "Pre-867 Songhai kingdom of Gao / Kawkaw (al-Ya'qubi, 872 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Niger",
+          "category": "hydronym",
+          "score": 12.4
+        },
+        {
+          "stem": "Azawad",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Sanhaja",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_loma": {
+      "duchy": "d_loma",
+      "kingdom": "k_mali",
+      "empire": "e_mali",
+      "capital_county": "c_kisi",
+      "capital_county_v2_name": "Yalunkaburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Loma",
+      "rationale": "Indigenous Loma forest-highland territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yalunka",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Fouta Djallon",
+          "category": "oronym",
+          "score": 6.5
+        },
+        {
+          "stem": "Loma",
+          "category": "oronym",
+          "score": 6.45
+        }
+      ]
+    },
+    "d_lower_gurma": {
+      "duchy": "d_lower_gurma",
+      "kingdom": "k_gurma",
+      "empire": "e_mali",
+      "capital_county": "c_bura",
+      "capital_county_v2_name": "Wakoreveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Lower Gurma",
+      "rationale": "Indigenous southern Gurma savanna territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Soninke",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Niger",
+          "category": "hydronym",
+          "score": 9.0
+        },
+        {
+          "stem": "Gurma",
+          "category": "tribe",
+          "score": 7.4
+        }
+      ]
+    },
+    "d_manding": {
+      "duchy": "d_manding",
+      "kingdom": "k_mali",
+      "empire": "e_mali",
+      "capital_county": "c_bure",
+      "capital_county_v2_name": "Bure",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Manding",
+      "rationale": "Pre-867 Mandinka heartland Manding / Kangaba.",
+      "top_areal_candidates": [
+        {
+          "stem": "Niger",
+          "category": "hydronym",
+          "score": 14.75
+        },
+        {
+          "stem": "Upper Guinea",
+          "category": "choronym",
+          "score": 11.0
+        },
+        {
+          "stem": "Milo",
+          "category": "hydronym",
+          "score": 9.0
+        }
+      ]
+    },
+    "d_timbuktu": {
+      "duchy": "d_timbuktu",
+      "kingdom": "k_songhay",
+      "empire": "e_mali",
+      "capital_county": "c_arawan",
+      "capital_county_v2_name": "Azawâtburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Azawâtburch",
+      "rationale": "Founded c. 1100 CE as Tuareg seasonal camp; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Azawad",
+          "category": "choronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Erg Chech",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Taoudenni",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_wagadu": {
+      "duchy": "d_wagadu",
+      "kingdom": "k_ghana",
+      "empire": "e_mali",
+      "capital_county": "c_awkar",
+      "capital_county_v2_name": "Awkar",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Wagadu",
+      "rationale": "Pre-867 Ghana Empire heartland Wagadu.",
+      "top_areal_candidates": [
+        {
+          "stem": "Aoukar",
+          "category": "choronym",
+          "score": 12.4
+        },
+        {
+          "stem": "Sahel",
+          "category": "choronym",
+          "score": 11.35
+        },
+        {
+          "stem": "Soninke",
+          "category": "tribe",
+          "score": 11.2
+        }
+      ]
+    },
+    "d_wuli": {
+      "duchy": "d_wuli",
+      "kingdom": "k_kaabu",
+      "empire": "e_mali",
+      "capital_county": "c_saalum",
+      "capital_county_v2_name": "Seereerburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Wuli",
+      "rationale": "Traditional upper Gambia River region Wuli.",
+      "top_areal_candidates": [
+        {
+          "stem": "Saloum",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Serer",
+          "category": "tribe",
+          "score": 5.8
+        },
+        {
+          "stem": "Ferlo",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    }
+  }
+}

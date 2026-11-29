@@ -1,0 +1,348 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_caspian-pontic_steppe",
+    "batch": "Wave D2 Batch 3 (Iran, Steppe, South & Southeast Asia)",
+    "total_independent_duchies": 11,
+    "classification_counts": {
+      "post867_anachronism": 4,
+      "pre867_choronym_or_ethnonym": 7
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 4,
+      "Track_D_Choronym": 7
+    }
+  },
+  "duchies": {
+    "d_chuvashia": {
+      "duchy": "d_chuvashia",
+      "kingdom": "k_pontic_steppe",
+      "empire": "e_caspian-pontic_steppe",
+      "capital_county": "c_saratov",
+      "capital_county_v2_name": "Rhabühil",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Rhabühil",
+      "rationale": "Post-15th-c. Chuvash ethnonym; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Khopyor",
+          "category": "hydronym",
+          "score": 11.7
+        },
+        {
+          "stem": "Sura",
+          "category": "hydronym",
+          "score": 10.65
+        },
+        {
+          "stem": "Burtas",
+          "category": "tribe",
+          "score": 9.8
+        }
+      ]
+    },
+    "d_ciscaucasia": {
+      "duchy": "d_ciscaucasia",
+      "kingdom": "k_caucasus",
+      "empire": "e_caspian-pontic_steppe",
+      "capital_county": "c_derbent",
+      "capital_county_v2_name": "Derbent",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Ciscaucasia",
+      "rationale": "Northern Caucasus steppe corridor.",
+      "top_areal_candidates": [
+        {
+          "stem": "Khazars",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Circassians",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Sulak",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_crimea": {
+      "duchy": "d_crimea",
+      "kingdom": "k_pontic_steppe",
+      "empire": "e_caspian-pontic_steppe",
+      "capital_county": "c_kerch",
+      "capital_county_v2_name": "Panticapaeum",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Taurica",
+      "rationale": "Classical/Byzantine Taurica / Crimea peninsula.",
+      "top_areal_candidates": [
+        {
+          "stem": "Sea of Azov",
+          "category": "hydronym",
+          "score": 6.65
+        },
+        {
+          "stem": "Syvash",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Tauri",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_don_valley": {
+      "duchy": "d_don_valley",
+      "kingdom": "k_pontic_steppe",
+      "empire": "e_caspian-pontic_steppe",
+      "capital_county": "c_golden_hills",
+      "capital_county_v2_name": "Zolstein",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Don",
+      "rationale": "Classical Tanais / Don River steppe.",
+      "top_areal_candidates": [
+        {
+          "stem": "Burtas",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Kipchaks",
+          "category": "tribe",
+          "score": 9.4
+        },
+        {
+          "stem": "Khopyor",
+          "category": "hydronym",
+          "score": 8.65
+        }
+      ]
+    },
+    "d_khazaria": {
+      "duchy": "d_khazaria",
+      "kingdom": "x_script_5503",
+      "empire": "e_caspian-pontic_steppe",
+      "capital_county": "c_sarkel",
+      "capital_county_v2_name": "Sarkelburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Khazaria",
+      "rationale": "Pre-867 historical province/region Khazaria across e_caspian-pontic_steppe.",
+      "top_areal_candidates": [
+        {
+          "stem": "Khazars",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Elton",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Aorsi",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_kizilyedisan": {
+      "duchy": "d_kizilyedisan",
+      "kingdom": "k_pontic_steppe",
+      "empire": "e_caspian-pontic_steppe",
+      "capital_county": "c_cherkassy",
+      "capital_county_v2_name": "Roszelle",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Roszelle",
+      "rationale": "18th-c. Nogai Yedisan horde; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Scythians",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Kipchaks",
+          "category": "tribe",
+          "score": 9.05
+        },
+        {
+          "stem": "Dniester",
+          "category": "hydronym",
+          "score": 8.65
+        }
+      ]
+    },
+    "d_levedia": {
+      "duchy": "d_levedia",
+      "kingdom": "k_pontic_steppe",
+      "empire": "e_caspian-pontic_steppe",
+      "capital_county": "c_lozova",
+      "capital_county_v2_name": "Lozowamarch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Levedia",
+      "rationale": "Pre-867 historical province/region Levedia across e_caspian-pontic_steppe.",
+      "top_areal_candidates": [
+        {
+          "stem": "Vorskla",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Oril",
+          "category": "hydronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Khazars",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_mordvinia": {
+      "duchy": "d_mordvinia",
+      "kingdom": "k_pontic_steppe",
+      "empire": "e_caspian-pontic_steppe",
+      "capital_county": "c_cheboksary",
+      "capital_county_v2_name": "Môrdenwerc",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Mordvinia",
+      "rationale": "Pre-867 historical province/region Mordvinia across e_caspian-pontic_steppe.",
+      "top_areal_candidates": [
+        {
+          "stem": "Sabirs",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Sura",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Khazars",
+          "category": "tribe",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_red_levedia": {
+      "duchy": "d_red_levedia",
+      "kingdom": "k_pontic_steppe",
+      "empire": "e_caspian-pontic_steppe",
+      "capital_county": "c_khortytsia",
+      "capital_county_v2_name": "Hûpoltzveste",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Hûpoltzveste",
+      "rationale": "Mod color-split of Levedia; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Khazars",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Kalmius",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Molochna",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_tobol-ishim": {
+      "duchy": "d_tobol-ishim",
+      "kingdom": "k_qara_dala",
+      "empire": "e_caspian-pontic_steppe",
+      "capital_county": "c_petropavl",
+      "capital_county_v2_name": "Kîmaktarburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Tobol Ishim",
+      "rationale": "Pre-867 historical province/region Tobol Ishim across e_caspian-pontic_steppe.",
+      "top_areal_candidates": [
+        {
+          "stem": "Ishim Steppe",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "West Siberian Plain",
+          "category": "choronym",
+          "score": 7.95
+        },
+        {
+          "stem": "Sabirs",
+          "category": "tribe",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_yedisan": {
+      "duchy": "d_yedisan",
+      "kingdom": "k_pontic_steppe",
+      "empire": "e_caspian-pontic_steppe",
+      "capital_county": "c_ladyzyn",
+      "capital_county_v2_name": "Sarmatyburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Sarmatyburch",
+      "rationale": "18th-c. Nogai Yedisan horde; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kipchaks",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Sarmatians",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Kodyma",
+          "category": "hydronym",
+          "score": 6.65
+        }
+      ]
+    }
+  }
+}

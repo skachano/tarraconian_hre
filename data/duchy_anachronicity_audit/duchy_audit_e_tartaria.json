@@ -1,0 +1,498 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_tartaria",
+    "batch": "Wave D2 Batch 3 (Iran, Steppe, South & Southeast Asia)",
+    "total_independent_duchies": 16,
+    "classification_counts": {
+      "post867_anachronism": 4,
+      "pre867_choronym_or_ethnonym": 12
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 4,
+      "Track_D_Choronym": 12
+    }
+  },
+  "duchies": {
+    "d_akaltay": {
+      "duchy": "d_akaltay",
+      "kingdom": "k_dzungaria",
+      "empire": "e_tartaria",
+      "capital_county": "c_agairik",
+      "capital_county_v2_name": "Karlukkaya",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Akaltay",
+      "rationale": "Pre-867 historical province/region Akaltay across e_tartaria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Göktürks",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Karluks",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Kimaks",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_alakol": {
+      "duchy": "d_alakol",
+      "kingdom": "k_zhetysu",
+      "empire": "e_tartaria",
+      "capital_county": "c_bazarka",
+      "capital_county_v2_name": "Karlukveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Alakol",
+      "rationale": "Pre-867 historical province/region Alakol across e_tartaria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Karluks",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Alakol",
+          "category": "hydronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Türgesh",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_altaishan": {
+      "duchy": "d_altaishan",
+      "kingdom": "k_kipchak",
+      "empire": "e_tartaria",
+      "capital_county": "c_tavan_bogd",
+      "capital_county_v2_name": "Tavanbokt",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Altaishan",
+      "rationale": "Pre-867 historical province/region Altaishan across e_tartaria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Chuya",
+          "category": "choronym",
+          "score": 7.95
+        },
+        {
+          "stem": "Saka",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Biya",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_gurbantunggut": {
+      "duchy": "d_gurbantunggut",
+      "kingdom": "k_dzungaria",
+      "empire": "e_tartaria",
+      "capital_county": "c_hoboksar",
+      "capital_county_v2_name": "Deburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Gurbantunggut",
+      "rationale": "Pre-867 historical province/region Gurbantunggut across e_tartaria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Dzungaria",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Karluks",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Xiongnu",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_ili-alatau": {
+      "duchy": "d_ili-alatau",
+      "kingdom": "k_zhetysu",
+      "empire": "e_tartaria",
+      "capital_county": "c_ghulja",
+      "capital_county_v2_name": "Türgeschburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Ili Alatau",
+      "rationale": "Pre-867 historical province/region Ili Alatau across e_tartaria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Issyk-Kul",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Jetisu",
+          "category": "choronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Karluks",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_kentarlau": {
+      "duchy": "d_kentarlau",
+      "kingdom": "k_saryarka",
+      "empire": "e_tartaria",
+      "capital_county": "c_aigun",
+      "capital_county_v2_name": "Karkaralîstein",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Karkaralîstein",
+      "rationale": "Modern Kazakh highland name; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Karkaraly",
+          "category": "oronym",
+          "score": 10.15
+        },
+        {
+          "stem": "Betpak-Dala",
+          "category": "choronym",
+          "score": 9.9
+        },
+        {
+          "stem": "Saka",
+          "category": "tribe",
+          "score": 9.8
+        }
+      ]
+    },
+    "d_khovd": {
+      "duchy": "d_khovd",
+      "kingdom": "k_dzungaria",
+      "empire": "e_tartaria",
+      "capital_county": "c_harhiraa",
+      "capital_county_v2_name": "Harhirâ",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Khovd",
+      "rationale": "Pre-867 historical province/region Khovd across e_tartaria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yenisei Kyrgyz",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Khar-Us",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Tavan Bogd",
+          "category": "oronym",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_kokturgay": {
+      "duchy": "d_kokturgay",
+      "kingdom": "k_cuman",
+      "empire": "e_tartaria",
+      "capital_county": "c_achu",
+      "capital_county_v2_name": "Mansurenstein",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Mansurenstein",
+      "rationale": "Mod-coined steppe compound; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Saryarka",
+          "category": "choronym",
+          "score": 7.95
+        },
+        {
+          "stem": "Saka",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Turgay",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_kulyndy_steppe": {
+      "duchy": "d_kulyndy_steppe",
+      "kingdom": "k_saryarka",
+      "empire": "e_tartaria",
+      "capital_county": "c_barnaul",
+      "capital_county_v2_name": "Barnaulveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Kulyndy Steppe",
+      "rationale": "Pre-867 historical province/region Kulyndy Steppe across e_tartaria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Chany",
+          "category": "hydronym",
+          "score": 11.35
+        },
+        {
+          "stem": "Kimaks",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Kipchaks",
+          "category": "tribe",
+          "score": 9.8
+        }
+      ]
+    },
+    "d_naiman_gobi": {
+      "duchy": "d_naiman_gobi",
+      "kingdom": "k_dzungaria",
+      "empire": "e_tartaria",
+      "capital_county": "c_balgun",
+      "capital_county_v2_name": "Uygurbao",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Uygurbao",
+      "rationale": "Post-11th-c. Naiman confederation; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Altai",
+          "category": "oronym",
+          "score": 8.15
+        },
+        {
+          "stem": "Dzungaria",
+          "category": "choronym",
+          "score": 7.9
+        },
+        {
+          "stem": "Uyghurs",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_qyzylsaryarka": {
+      "duchy": "d_qyzylsaryarka",
+      "kingdom": "k_cuman",
+      "empire": "e_tartaria",
+      "capital_county": "c_eghiz_kara",
+      "capital_county_v2_name": "Karkaralîstein",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Karkaralîstein",
+      "rationale": "Mod directional compound; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Saryarka",
+          "category": "choronym",
+          "score": 7.95
+        },
+        {
+          "stem": "Kimaks",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Kipchaks",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_salair": {
+      "duchy": "d_salair",
+      "kingdom": "k_kipchak",
+      "empire": "e_tartaria",
+      "capital_county": "c_biia",
+      "capital_county_v2_name": "Bijaburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Salair",
+      "rationale": "Pre-867 historical province/region Salair across e_tartaria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kuznetsk Alatau",
+          "category": "oronym",
+          "score": 12.85
+        },
+        {
+          "stem": "Tiele",
+          "category": "tribe",
+          "score": 12.15
+        },
+        {
+          "stem": "Tom",
+          "category": "hydronym",
+          "score": 11.7
+        }
+      ]
+    },
+    "d_saryarka": {
+      "duchy": "d_saryarka",
+      "kingdom": "k_saryarka",
+      "empire": "e_tartaria",
+      "capital_county": "c_kaska",
+      "capital_county_v2_name": "Jemekveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Saryarka",
+      "rationale": "Pre-867 historical province/region Saryarka across e_tartaria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kimaks",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Saka",
+          "category": "tribe",
+          "score": 9.05
+        },
+        {
+          "stem": "Tengiz",
+          "category": "hydronym",
+          "score": 8.65
+        }
+      ]
+    },
+    "d_talas_alatau": {
+      "duchy": "d_talas_alatau",
+      "kingdom": "k_zhetysu",
+      "empire": "e_tartaria",
+      "capital_county": "c_balashagun",
+      "capital_county_v2_name": "Suyabstein",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Talas Alatau",
+      "rationale": "Pre-867 historical province/region Talas Alatau across e_tartaria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Chu",
+          "category": "hydronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Kyrgyz Ala-Too",
+          "category": "oronym",
+          "score": 7.8
+        },
+        {
+          "stem": "Türgesh",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_tarbagatai": {
+      "duchy": "d_tarbagatai",
+      "kingdom": "k_zhetysu",
+      "empire": "e_tartaria",
+      "capital_county": "c_ebi-nor",
+      "capital_county_v2_name": "Satiburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Tarbagatai",
+      "rationale": "Pre-867 historical province/region Tarbagatai across e_tartaria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Dzungaria",
+          "category": "choronym",
+          "score": 12.65
+        },
+        {
+          "stem": "Xiongnu",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Dzungarian Gate",
+          "category": "topographic_feature",
+          "score": 7.65
+        }
+      ]
+    },
+    "d_zhetysu": {
+      "duchy": "d_zhetysu",
+      "kingdom": "k_zhetysu",
+      "empire": "e_tartaria",
+      "capital_county": "c_aksuyek",
+      "capital_county_v2_name": "Geziburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Zhetysu",
+      "rationale": "Pre-867 historical province/region Zhetysu across e_tartaria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Karluks",
+          "category": "tribe",
+          "score": 12.15
+        },
+        {
+          "stem": "Wusun",
+          "category": "tribe",
+          "score": 12.15
+        },
+        {
+          "stem": "Türgesh",
+          "category": "tribe",
+          "score": 11.4
+        }
+      ]
+    }
+  }
+}

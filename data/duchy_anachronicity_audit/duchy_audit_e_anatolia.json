@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_anatolia",
+    "batch": "Wave D2 Batch 1 (Europe)",
+    "total_independent_duchies": 4,
+    "classification_counts": {
+      "pre867_choronym_or_ethnonym": 4
+    },
+    "recommended_track_counts": {
+      "Track_D_Choronym": 4
+    }
+  },
+  "duchies": {
+    "d_anatolia": {
+      "duchy": "d_anatolia",
+      "kingdom": "k_anatolia",
+      "empire": "e_anatolia",
+      "capital_county": "c_lycaonia",
+      "capital_county_v2_name": "Lycaonia",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Anatolikon",
+      "rationale": "Pre-867 Byzantine Theme Anatolikon (7th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Paroreios Phrygia",
+          "category": "choronym",
+          "score": 4.85
+        },
+        {
+          "stem": "Luwians",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Solymoi",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_cibyrrhaeot": {
+      "duchy": "d_cibyrrhaeot",
+      "kingdom": "k_anatolia",
+      "empire": "e_anatolia",
+      "capital_county": "c_lycia",
+      "capital_county_v2_name": "Lycia",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Kibyrrhaioton",
+      "rationale": "Pre-867 Byzantine naval Theme Kibyrrhaioton (7th c.).",
+      "top_areal_candidates": []
+    },
+    "d_georgia": {
+      "duchy": "d_georgia",
+      "kingdom": "k_georgia",
+      "empire": "e_anatolia",
+      "capital_county": "c_kakheti",
+      "capital_county_v2_name": "Kacheti",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Iberia",
+      "rationale": "Classical/pre-867 Caucasian Iberia / Georgia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Armenians",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Kakhetians",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Legae",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_tao-klarjeti": {
+      "duchy": "d_tao-klarjeti",
+      "kingdom": "k_georgia",
+      "empire": "e_anatolia",
+      "capital_county": "c_tao",
+      "capital_county_v2_name": "Tao",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Tao-Klarjeti",
+      "rationale": "Pre-867 Bagratid Georgian principality Tao-Klarjeti (813 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Chalybes",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Taochi",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Alans",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    }
+  }
+}

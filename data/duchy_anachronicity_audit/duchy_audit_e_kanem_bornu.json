@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_kanem_bornu",
+    "batch": "Wave D2 Batch 2 (MENA & Africa)",
+    "total_independent_duchies": 3,
+    "classification_counts": {
+      "pre867_choronym_or_ethnonym": 3
+    },
+    "recommended_track_counts": {
+      "Track_D_Choronym": 3
+    }
+  },
+  "duchies": {
+    "d_darfur": {
+      "duchy": "d_darfur",
+      "kingdom": "k_darfur",
+      "empire": "e_kanem_bornu",
+      "capital_county": "c_el_fasher",
+      "capital_county_v2_name": "Bêriburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Darfur",
+      "rationale": "Indigenous Fur / Jebel Marra highland territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Darfur",
+          "category": "choronym",
+          "score": 11.0
+        },
+        {
+          "stem": "Zaghawa",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Fur",
+          "category": "tribe",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_salamat": {
+      "duchy": "d_salamat",
+      "kingdom": "k_sao",
+      "empire": "e_kanem_bornu",
+      "capital_county": "c_dar_rashid",
+      "capital_county_v2_name": "Dwiyongiburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Salamat",
+      "rationale": "Bahr Salamat river basin (Chad).",
+      "top_areal_candidates": [
+        {
+          "stem": "Sao",
+          "category": "tribe",
+          "score": 5.45
+        },
+        {
+          "stem": "Sara",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Bahr Aouk",
+          "category": "hydronym",
+          "score": 3.95
+        }
+      ]
+    },
+    "d_west_darfur": {
+      "duchy": "d_west_darfur",
+      "kingdom": "k_darfur",
+      "empire": "e_kanem_bornu",
+      "capital_county": "c_ayn_farah",
+      "capital_county_v2_name": "Ainfarahveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "West Darfur",
+      "rationale": "Western Jebel Marra / Darfur highland region.",
+      "top_areal_candidates": [
+        {
+          "stem": "Jebel Marra",
+          "category": "oronym",
+          "score": 8.5
+        },
+        {
+          "stem": "Zaghawa",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Fur",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    }
+  }
+}

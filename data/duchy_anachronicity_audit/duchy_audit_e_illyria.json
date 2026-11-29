@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_illyria",
+    "batch": "Wave D2 Batch 1 (Europe)",
+    "total_independent_duchies": 9,
+    "classification_counts": {
+      "capital_alias": 1,
+      "pre867_choronym_or_ethnonym": 8
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 1,
+      "Track_D_Choronym": 8
+    }
+  },
+  "duchies": {
+    "d_bosna": {
+      "duchy": "d_bosna",
+      "kingdom": "k_croatia",
+      "empire": "e_illyria",
+      "capital_county": "c_rama",
+      "capital_county_v2_name": "Rama",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Bosna",
+      "rationale": "Early medieval Bosna River land (DAI Bosona).",
+      "top_areal_candidates": [
+        {
+          "stem": "Autariatae",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Krivaja",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Ardiaei",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_calabria": {
+      "duchy": "d_calabria",
+      "kingdom": "k_sicily",
+      "empire": "e_illyria",
+      "capital_county": "c_reggio_calabria",
+      "capital_county_v2_name": "Lazarôsburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Calabria",
+      "rationale": "Classical & Byzantine Duchy of Calabria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bruttii",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Crati",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Gulf of Squillace",
+          "category": "hydronym",
+          "score": 2.85
+        }
+      ]
+    },
+    "d_croatia": {
+      "duchy": "d_croatia",
+      "kingdom": "k_croatia",
+      "empire": "e_illyria",
+      "capital_county": "c_gacka",
+      "capital_county_v2_name": "Gacka",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Croatia",
+      "rationale": "Pre-867 Duchy of Croatia (Trpimir, 852 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Histri",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Liburnians",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Catari",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_dalmatia": {
+      "duchy": "d_dalmatia",
+      "kingdom": "k_croatia",
+      "empire": "e_illyria",
+      "capital_county": "c_zadar",
+      "capital_county_v2_name": "Zadar",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Dalmatia",
+      "rationale": "Classical Roman & Byzantine Theme Dalmatia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Croats",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Liburnians",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Dalmatae",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_epirus": {
+      "duchy": "d_epirus",
+      "kingdom": "k_epirus",
+      "empire": "e_illyria",
+      "capital_county": "c_nicopolis",
+      "capital_county_v2_name": "Nicopolis",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Epirus",
+      "rationale": "Classical Roman & Byzantine province Epirus.",
+      "top_areal_candidates": [
+        {
+          "stem": "Amfilochia",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Bylliones",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Ezeritai",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_lower_bosna": {
+      "duchy": "d_lower_bosna",
+      "kingdom": "k_croatia",
+      "empire": "e_illyria",
+      "capital_county": "c_soli",
+      "capital_county_v2_name": "Soli",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Lower Bosna",
+      "rationale": "Early medieval northern Bosnian / Soli basin.",
+      "top_areal_candidates": [
+        {
+          "stem": "Breuci",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Daesitiates",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Podrinje",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_slavonia": {
+      "duchy": "d_slavonia",
+      "kingdom": "k_croatia",
+      "empire": "e_illyria",
+      "capital_county": "c_zagreb",
+      "capital_county_v2_name": "Andautonîe",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Slavonia",
+      "rationale": "Pre-867 Lower Pannonian Slavic duchy (Ljudevit Posavski, 819 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Turopolje",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Drava",
+          "category": "hydronym",
+          "score": 5.2
+        },
+        {
+          "stem": "Carni",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_usora": {
+      "duchy": "d_usora",
+      "kingdom": "k_croatia",
+      "empire": "e_illyria",
+      "capital_county": "c_zachlumia",
+      "capital_county_v2_name": "Zachlumia",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Usora",
+      "rationale": "Early medieval northern Bosnian-Herzegovinian region Usora.",
+      "top_areal_candidates": [
+        {
+          "stem": "Herzegovina",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Goths",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Grabaei",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_venice": {
+      "duchy": "d_venice",
+      "kingdom": "k_venice",
+      "empire": "e_illyria",
+      "capital_county": "c_venezia",
+      "capital_county_v2_name": "Venezie",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Venezie",
+      "rationale": "English form of pre-867 capital county c_venezia (Venezie).",
+      "top_areal_candidates": [
+        {
+          "stem": "Adriatic Veneti",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Brenta",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Venetian",
+          "category": "hydronym",
+          "score": 2.85
+        }
+      ]
+    }
+  }
+}

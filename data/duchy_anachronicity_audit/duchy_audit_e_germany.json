@@ -1,0 +1,1669 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_germany",
+    "batch": "Wave D2 Batch 1 (Europe)",
+    "total_independent_duchies": 55,
+    "classification_counts": {
+      "capital_alias": 7,
+      "post867_anachronism": 7,
+      "pre867_choronym_or_ethnonym": 41
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 14,
+      "Track_D_Choronym": 41
+    }
+  },
+  "duchies": {
+    "d_algarve": {
+      "duchy": "d_algarve",
+      "kingdom": "k_badajoz",
+      "empire": "e_germany",
+      "capital_county": "c_silves",
+      "capital_county_v2_name": "Arade",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Algarve",
+      "rationale": "Pre-867 Umayyad western province al-Gharb al-Andalus (8th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Cynetes",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Arade",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Mira",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    },
+    "d_alsace": {
+      "duchy": "d_alsace",
+      "kingdom": "k_east_francia",
+      "empire": "e_germany",
+      "capital_county": "c_strassburg",
+      "capital_county_v2_name": "Wechburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Elsass",
+      "rationale": "Merovingian/Carolingian Duchy of Alsace (Alisatia, 7th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Triboci",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Rauraci",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Mediomatrici",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_angria": {
+      "duchy": "d_angria",
+      "kingdom": "k_east_francia",
+      "empire": "e_germany",
+      "capital_county": "c_minden",
+      "capital_county_v2_name": "Minden",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Engern",
+      "rationale": "Pre-867 Saxon stem-province Engern (Angrivarii).",
+      "top_areal_candidates": [
+        {
+          "stem": "Cherusci",
+          "category": "tribe",
+          "score": 11.75
+        },
+        {
+          "stem": "Angrivarii",
+          "category": "tribe",
+          "score": 11.2
+        },
+        {
+          "stem": "Weser",
+          "category": "hydronym",
+          "score": 8.65
+        }
+      ]
+    },
+    "d_anhalt": {
+      "duchy": "d_anhalt",
+      "kingdom": "k_east_francia",
+      "empire": "e_germany",
+      "capital_county": "c_blankenburg",
+      "capital_county_v2_name": "Hart",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Hart",
+      "rationale": "11th-c. Ascanian castle Anhalt (1123); inherit capital county v2 (Hart).",
+      "top_areal_candidates": [
+        {
+          "stem": "Harz",
+          "category": "oronym",
+          "score": 8.15
+        },
+        {
+          "stem": "Cherusci",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Hermunduri",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_aragon": {
+      "duchy": "d_aragon",
+      "kingdom": "k_valencia",
+      "empire": "e_germany",
+      "capital_county": "c_zaragoza",
+      "capital_county_v2_name": "Zaragoza",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Aragon",
+      "rationale": "Pre-867 Carolingian Pyrenean county of Aragón (802 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Sedetani",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Ebro",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Gállego",
+          "category": "hydronym",
+          "score": 8.3
+        }
+      ]
+    },
+    "d_asturias": {
+      "duchy": "d_asturias",
+      "kingdom": "k_leon",
+      "empire": "e_germany",
+      "capital_county": "c_asturias_de_oviedo",
+      "capital_county_v2_name": "Oviedo",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Asturia",
+      "rationale": "Pre-867 Kingdom of Asturias (718 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Astures",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Cantabrian Sea",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Asturias",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_bavaria": {
+      "duchy": "d_bavaria",
+      "kingdom": "k_bavaria",
+      "empire": "e_germany",
+      "capital_county": "c_regensburg",
+      "capital_county_v2_name": "Flôzburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Beiern",
+      "rationale": "Pre-867 Agilolfing/Carolingian stem-duchy Bavaria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Baiuvarii",
+          "category": "tribe",
+          "score": 22.25
+        },
+        {
+          "stem": "Vindelici",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Isar",
+          "category": "hydronym",
+          "score": 8.65
+        }
+      ]
+    },
+    "d_cantabria": {
+      "duchy": "d_cantabria",
+      "kingdom": "k_castille",
+      "empire": "e_germany",
+      "capital_county": "c_asturias_de_santillana",
+      "capital_county_v2_name": "Sadsche",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Cantabria",
+      "rationale": "Classical/Visigothic Duchy of Cantabria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Cantabri",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Ebro",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Trasmiera",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_canterbury": {
+      "duchy": "d_canterbury",
+      "kingdom": "k_england",
+      "empire": "e_germany",
+      "capital_county": "c_kent",
+      "capital_county_v2_name": "Kent",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Kent",
+      "rationale": "Archdiocese of Canterbury; inherit pre-867 capital county Kent.",
+      "top_areal_candidates": [
+        {
+          "stem": "Regni",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Cantiaci",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Weald",
+          "category": "topographic_feature",
+          "score": 4.95
+        }
+      ]
+    },
+    "d_carinthia": {
+      "duchy": "d_carinthia",
+      "kingdom": "k_bavaria",
+      "empire": "e_germany",
+      "capital_county": "c_karnten",
+      "capital_county_v2_name": "Kärnten",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Kärnten",
+      "rationale": "Latin/English form of pre-867 capital county c_karnten (Kärnten).",
+      "top_areal_candidates": [
+        {
+          "stem": "Carantanians",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Taurisci",
+          "category": "tribe",
+          "score": 7.75
+        },
+        {
+          "stem": "Mur",
+          "category": "hydronym",
+          "score": 5.9
+        }
+      ]
+    },
+    "d_castilla": {
+      "duchy": "d_castilla",
+      "kingdom": "k_castille",
+      "empire": "e_germany",
+      "capital_county": "c_burgos",
+      "capital_county_v2_name": "Disterschberch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "frontier_march",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Kastilien",
+      "rationale": "Pre-867 Asturian frontier march Castella (attested 800 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Vaccaei",
+          "category": "tribe",
+          "score": 9.4
+        },
+        {
+          "stem": "Turmodigi",
+          "category": "tribe",
+          "score": 5.8
+        },
+        {
+          "stem": "Meseta Central",
+          "category": "oronym",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_corsica": {
+      "duchy": "d_corsica",
+      "kingdom": "k_sardinia",
+      "empire": "e_germany",
+      "capital_county": "c_bastia",
+      "capital_county_v2_name": "Mariane",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Korsika",
+      "rationale": "Classical Roman & Carolingian island Corsica.",
+      "top_areal_candidates": [
+        {
+          "stem": "Corsi",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Tyrrhenian Sea",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Restonica",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    },
+    "d_currezia": {
+      "duchy": "d_currezia",
+      "kingdom": "k_east_francia",
+      "empire": "e_germany",
+      "capital_county": "c_grisons",
+      "capital_county_v2_name": "Chur",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Raetia",
+      "rationale": "Classical/Carolingian Raetia Curiensis (Churrätien).",
+      "top_areal_candidates": [
+        {
+          "stem": "Raeti",
+          "category": "tribe",
+          "score": 5.45
+        },
+        {
+          "stem": "Helvetii",
+          "category": "tribe",
+          "score": 4.7
+        },
+        {
+          "stem": "Alpine Rhine",
+          "category": "hydronym",
+          "score": 3.95
+        }
+      ]
+    },
+    "d_dauphine": {
+      "duchy": "d_dauphine",
+      "kingdom": "k_burgundy",
+      "empire": "e_germany",
+      "capital_county": "c_lyon",
+      "capital_county_v2_name": "Lyôn",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Lyôn",
+      "rationale": "12th-c. Dauphin title (1142); promote pre-867 capital county Lyôn.",
+      "top_areal_candidates": [
+        {
+          "stem": "Rhône",
+          "category": "hydronym",
+          "score": 5.2
+        },
+        {
+          "stem": "Aedui",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Ambarri",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_deheubarth": {
+      "duchy": "d_deheubarth",
+      "kingdom": "k_england",
+      "empire": "e_germany",
+      "capital_county": "c_glamorgan",
+      "capital_county_v2_name": "Morgannwch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Deheubarth",
+      "rationale": "Early medieval southern Welsh realm Deheubarth.",
+      "top_areal_candidates": [
+        {
+          "stem": "Silures",
+          "category": "tribe",
+          "score": 11.2
+        },
+        {
+          "stem": "Demetae",
+          "category": "tribe",
+          "score": 7.4
+        },
+        {
+          "stem": "Usk",
+          "category": "hydronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_east_franconia": {
+      "duchy": "d_east_franconia",
+      "kingdom": "k_east_francia",
+      "empire": "e_germany",
+      "capital_county": "c_wurzburg",
+      "capital_county_v2_name": "Rietburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Ostfranken",
+      "rationale": "Pre-867 Carolingian stem-duchy East Franconia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Franks",
+          "category": "tribe",
+          "score": 16.1
+        },
+        {
+          "stem": "Alemanni",
+          "category": "tribe",
+          "score": 7.4
+        },
+        {
+          "stem": "Thuringi",
+          "category": "tribe",
+          "score": 7.05
+        }
+      ]
+    },
+    "d_emilia": {
+      "duchy": "d_emilia",
+      "kingdom": "k_italy",
+      "empire": "e_germany",
+      "capital_county": "c_modena",
+      "capital_county_v2_name": "Modena",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Emilia",
+      "rationale": "Classical Roman Regio VIII Aemilia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Boii",
+          "category": "tribe",
+          "score": 5.45
+        },
+        {
+          "stem": "Enza",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Panaro",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    },
+    "d_galicia": {
+      "duchy": "d_galicia",
+      "kingdom": "k_spanish_galicia",
+      "empire": "e_germany",
+      "capital_county": "c_astorga",
+      "capital_county_v2_name": "Barthôlomêburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Galicia",
+      "rationale": "Classical Roman & Suebic province Gallaecia.",
+      "top_areal_candidates": [
+        {
+          "stem": "O Eume",
+          "category": "choronym",
+          "score": 7.2
+        },
+        {
+          "stem": "Artabri",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "El Bierzo",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_gelre": {
+      "duchy": "d_gelre",
+      "kingdom": "k_frisia",
+      "empire": "e_germany",
+      "capital_county": "c_guelders",
+      "capital_county_v2_name": "Niers",
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Niers",
+      "rationale": "Dutch form of capital county c_guelders; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Batavi",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Chamavi",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Betuwe",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_gloucester": {
+      "duchy": "d_gloucester",
+      "kingdom": "k_england",
+      "empire": "e_germany",
+      "capital_county": "c_gloucestershire",
+      "capital_county_v2_name": "Liechtburch",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Liechtburch",
+      "rationale": "Short stem of capital county c_gloucestershire (Liechtburch).",
+      "top_areal_candidates": [
+        {
+          "stem": "Dobunni",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Atrebates",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Gewisse",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_gwynedd": {
+      "duchy": "d_gwynedd",
+      "kingdom": "k_england",
+      "empire": "e_germany",
+      "capital_county": "c_cardiganshire",
+      "capital_county_v2_name": "Ceredigion",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Gwynedd",
+      "rationale": "Pre-867 Welsh kingdom of Gwynedd (5th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Ordovices",
+          "category": "tribe",
+          "score": 12.85
+        },
+        {
+          "stem": "Ceredigion",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Dee",
+          "category": "hydronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_hesse": {
+      "duchy": "d_hesse",
+      "kingdom": "k_east_francia",
+      "empire": "e_germany",
+      "capital_county": "c_kassel",
+      "capital_county_v2_name": "Habichtswalt",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Hessen",
+      "rationale": "Pre-867 Frankish/Chatti province Hassia (attested 738 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Chatti",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Wetterau",
+          "category": "choronym",
+          "score": 4.85
+        },
+        {
+          "stem": "Mattiaci",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_holstein": {
+      "duchy": "d_holstein",
+      "kingdom": "k_east_francia",
+      "empire": "e_germany",
+      "capital_county": "c_lubeck",
+      "capital_county_v2_name": "Günthersmarch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Holtsaten",
+      "rationale": "Pre-867 Nordalbingian Saxon tribe Holtsaten (Holstein).",
+      "top_areal_candidates": [
+        {
+          "stem": "Saxons",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Eider",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Obotrites",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_istria": {
+      "duchy": "d_istria",
+      "kingdom": "k_italy",
+      "empire": "e_germany",
+      "capital_county": "c_pula",
+      "capital_county_v2_name": "Pula",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Istria",
+      "rationale": "Classical Roman & Carolingian March of Istria.",
+      "top_areal_candidates": [
+        {
+          "stem": "Histri",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Mirna",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Učka",
+          "category": "oronym",
+          "score": 3.1
+        }
+      ]
+    },
+    "d_julich": {
+      "duchy": "d_julich",
+      "kingdom": "k_lotharingia",
+      "empire": "e_germany",
+      "capital_county": "c_aachen",
+      "capital_county_v2_name": "Âchen",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Âchen",
+      "rationale": "Post-867 county of Jülich; promote imperial capital county Âchen.",
+      "top_areal_candidates": [
+        {
+          "stem": "Lower Rhine",
+          "category": "choronym",
+          "score": 5.2
+        },
+        {
+          "stem": "Eburones",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Campine",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    },
+    "d_krain": {
+      "duchy": "d_krain",
+      "kingdom": "k_bavaria",
+      "empire": "e_germany",
+      "capital_county": "c_kranj",
+      "capital_county_v2_name": "Kranj",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "frontier_march",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Krain",
+      "rationale": "Pre-867 Slavic/Carolingian Carniola / Krain (Carniola 8th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Latobici",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Sava",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Carni",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_lancaster": {
+      "duchy": "d_lancaster",
+      "kingdom": "k_england",
+      "empire": "e_germany",
+      "capital_county": "c_cheshire",
+      "capital_county_v2_name": "Tschester",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Tschester",
+      "rationale": "Post-867 Lancaster; promote pre-867 capital county c_cheshire (Tschester).",
+      "top_areal_candidates": [
+        {
+          "stem": "Brigantes",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Peak District",
+          "category": "oronym",
+          "score": 5.45
+        },
+        {
+          "stem": "Cornovii",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_latium": {
+      "duchy": "d_latium",
+      "kingdom": "k_romagna",
+      "empire": "e_germany",
+      "capital_county": "c_roma",
+      "capital_county_v2_name": "Rome",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Latium",
+      "rationale": "Classical Roman heartland Latium.",
+      "top_areal_candidates": [
+        {
+          "stem": "Etruscans",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Sabines",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Lake of Cutilia",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    },
+    "d_lausitz": {
+      "duchy": "d_lausitz",
+      "kingdom": "k_sorbia",
+      "empire": "e_germany",
+      "capital_county": "c_juterbog",
+      "capital_county_v2_name": "Serbywart",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Lausitz",
+      "rationale": "Pre-867 West Slavic Lusizi / Lusatia (Bavarian Geographer, 845 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Sorbs",
+          "category": "tribe",
+          "score": 15.9
+        },
+        {
+          "stem": "Elbe",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Lower Lusatia",
+          "category": "choronym",
+          "score": 7.55
+        }
+      ]
+    },
+    "d_lower_lorraine": {
+      "duchy": "d_lower_lorraine",
+      "kingdom": "k_lotharingia",
+      "empire": "e_germany",
+      "capital_county": "c_cologne",
+      "capital_county_v2_name": "Cologne",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Lower Lorraine",
+      "rationale": "Carolingian northern Lotharingia (855 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Sugambri",
+          "category": "tribe",
+          "score": 9.4
+        },
+        {
+          "stem": "Bructeri",
+          "category": "tribe",
+          "score": 7.4
+        },
+        {
+          "stem": "Tencteri",
+          "category": "tribe",
+          "score": 7.05
+        }
+      ]
+    },
+    "d_nordgau": {
+      "duchy": "d_nordgau",
+      "kingdom": "k_bavaria",
+      "empire": "e_germany",
+      "capital_county": "c_eichstadt",
+      "capital_county_v2_name": "Eichenstat",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Nordgau",
+      "rationale": "Carolingian Bavarian Nordgau (attested 806 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Varisci",
+          "category": "tribe",
+          "score": 10.45
+        },
+        {
+          "stem": "Hermunduri",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Sulz",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_nordmark": {
+      "duchy": "d_nordmark",
+      "kingdom": "k_pomerania",
+      "empire": "e_germany",
+      "capital_county": "c_mecklenburg",
+      "capital_county_v2_name": "Obodritiburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Obodritiburch",
+      "rationale": "965 CE Ottonian Northern March; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mecklenburg Lake Plateau",
+          "category": "choronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Warnabi",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Kessinians",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_osterreich": {
+      "duchy": "d_osterreich",
+      "kingdom": "k_bavaria",
+      "empire": "e_germany",
+      "capital_county": "c_vienna",
+      "capital_county_v2_name": "Vindobône",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "frontier_march",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Osterreich",
+      "rationale": "Carolingian Avar/Eastern March (Marcha orientalis, 796 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Quadi",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Weinviertel",
+          "category": "choronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Waldviertel",
+          "category": "choronym",
+          "score": 7.55
+        }
+      ]
+    },
+    "d_ostfalen": {
+      "duchy": "d_ostfalen",
+      "kingdom": "k_east_francia",
+      "empire": "e_germany",
+      "capital_county": "c_luneburg",
+      "capital_county_v2_name": "Elmanau",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Ostfalen",
+      "rationale": "Pre-867 Saxon stem-province Ostfalen (attested 775 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Lombards",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Aller",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Lüneburg Heath",
+          "category": "choronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_ostmark": {
+      "duchy": "d_ostmark",
+      "kingdom": "k_pomerania",
+      "empire": "e_germany",
+      "capital_county": "c_brandenburg",
+      "capital_county_v2_name": "Stodorjaneburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "frontier_march",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Ostmark",
+      "rationale": "Carolingian/Ottonian Saxon Eastern March.",
+      "top_areal_candidates": [
+        {
+          "stem": "Hevelli",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Havel",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Havelland",
+          "category": "choronym",
+          "score": 8.3
+        }
+      ]
+    },
+    "d_piedmonte": {
+      "duchy": "d_piedmonte",
+      "kingdom": "k_burgundy",
+      "empire": "e_germany",
+      "capital_county": "c_monferrato",
+      "capital_county_v2_name": "Asti",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Piemont",
+      "rationale": "Subalpine Lombard/Frankish march Piedmont.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bagienni",
+          "category": "tribe",
+          "score": 4.7
+        },
+        {
+          "stem": "Salassi",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Taurini",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_pomerelia": {
+      "duchy": "d_pomerelia",
+      "kingdom": "k_pomerania",
+      "empire": "e_germany",
+      "capital_county": "c_slupsk",
+      "capital_county_v2_name": "Slowintzeburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Pomerelia",
+      "rationale": "Early medieval eastern Pomeranian coastland (Pomorze).",
+      "top_areal_candidates": [
+        {
+          "stem": "Pomeranians",
+          "category": "tribe",
+          "score": 13.2
+        },
+        {
+          "stem": "Kashubians",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Kashubia",
+          "category": "choronym",
+          "score": 8.3
+        }
+      ]
+    },
+    "d_pommerania": {
+      "duchy": "d_pommerania",
+      "kingdom": "k_pomerania",
+      "empire": "e_germany",
+      "capital_county": "c_stettin",
+      "capital_county_v2_name": "Richardisburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Pommern",
+      "rationale": "Early medieval West Slavic Baltic coastland Pomerania.",
+      "top_areal_candidates": [
+        {
+          "stem": "Pomeranians",
+          "category": "tribe",
+          "score": 16.25
+        },
+        {
+          "stem": "Pomeranian Lakeland",
+          "category": "choronym",
+          "score": 9.9
+        },
+        {
+          "stem": "Prissani",
+          "category": "tribe",
+          "score": 9.05
+        }
+      ]
+    },
+    "d_powys": {
+      "duchy": "d_powys",
+      "kingdom": "k_england",
+      "empire": "e_germany",
+      "capital_county": "c_maldwyn",
+      "capital_county_v2_name": "Sêfernburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Powys",
+      "rationale": "Pre-867 Welsh kingdom of Powys (5th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Ordovices",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Cambrian",
+          "category": "oronym",
+          "score": 5.45
+        },
+        {
+          "stem": "Severn",
+          "category": "hydronym",
+          "score": 3.95
+        }
+      ]
+    },
+    "d_romagna": {
+      "duchy": "d_romagna",
+      "kingdom": "k_romagna",
+      "empire": "e_germany",
+      "capital_county": "c_ravenna",
+      "capital_county_v2_name": "Ravenne",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Romagna",
+      "rationale": "Pre-867 Byzantine Exarchate of Ravenna / Romania.",
+      "top_areal_candidates": [
+        {
+          "stem": "Lingones",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Po",
+          "category": "hydronym",
+          "score": 5.2
+        },
+        {
+          "stem": "Apennine",
+          "category": "oronym",
+          "score": 4.7
+        }
+      ]
+    },
+    "d_sardinia": {
+      "duchy": "d_sardinia",
+      "kingdom": "k_sardinia",
+      "empire": "e_germany",
+      "capital_county": "c_cagliari",
+      "capital_county_v2_name": "Caljari",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Sardinia",
+      "rationale": "Classical Roman & Byzantine island province Sardinia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Ilienses",
+          "category": "tribe",
+          "score": 12.85
+        },
+        {
+          "stem": "Balares",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Campidano",
+          "category": "choronym",
+          "score": 7.95
+        }
+      ]
+    },
+    "d_sicily": {
+      "duchy": "d_sicily",
+      "kingdom": "x_script_4328",
+      "empire": "e_germany",
+      "capital_county": "c_palermo",
+      "capital_county_v2_name": "Palermcastel",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Sicily",
+      "rationale": "Classical Roman & Byzantine theme Sicily.",
+      "top_areal_candidates": [
+        {
+          "stem": "Elymians",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Sicani",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Sicels",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_steyermark": {
+      "duchy": "d_steyermark",
+      "kingdom": "k_bavaria",
+      "empire": "e_germany",
+      "capital_county": "c_graz",
+      "capital_county_v2_name": "Schöckel",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Schöckel",
+      "rationale": "10th/11th-c. Steyr march (Styria); inherit capital county v2 (Schöckel).",
+      "top_areal_candidates": [
+        {
+          "stem": "Taurisci",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Pannonian Avars",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Carantanians",
+          "category": "tribe",
+          "score": 8.15
+        }
+      ]
+    },
+    "d_swabia": {
+      "duchy": "d_swabia",
+      "kingdom": "k_east_francia",
+      "empire": "e_germany",
+      "capital_county": "c_grunningen",
+      "capital_county_v2_name": "Grünningen",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Swaben",
+      "rationale": "Pre-867 Alamannic/Suebic stem-duchy Swabia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Alemanni",
+          "category": "tribe",
+          "score": 20.25
+        },
+        {
+          "stem": "Swabian Jura",
+          "category": "oronym",
+          "score": 11.75
+        },
+        {
+          "stem": "Lentienses",
+          "category": "tribe",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_thuringia": {
+      "duchy": "d_thuringia",
+      "kingdom": "k_east_francia",
+      "empire": "e_germany",
+      "capital_county": "c_schmalkalden",
+      "capital_county_v2_name": "Wirraha",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Thuringia",
+      "rationale": "Pre-867 Germanic kingdom & Carolingian march Thuringia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Thuringi",
+          "category": "tribe",
+          "score": 11.9
+        },
+        {
+          "stem": "Unstrut",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Saale",
+          "category": "hydronym",
+          "score": 5.9
+        }
+      ]
+    },
+    "d_toscana": {
+      "duchy": "d_toscana",
+      "kingdom": "k_italy",
+      "empire": "e_germany",
+      "capital_county": "c_firenze",
+      "capital_county_v2_name": "Florentze",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Toscana",
+      "rationale": "Classical Tuscia / Lombard-Carolingian March of Tuscany.",
+      "top_areal_candidates": [
+        {
+          "stem": "Etruscans",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Chianti",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Arno",
+          "category": "hydronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_transcarpathia": {
+      "duchy": "d_transcarpathia",
+      "kingdom": "k_hungary",
+      "empire": "e_germany",
+      "capital_county": "c_bereg",
+      "capital_county_v2_name": "Batâr",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Batâr",
+      "rationale": "Modern 20th-c. geographic term; inherit capital county v2 (Batâr).",
+      "top_areal_candidates": [
+        {
+          "stem": "White Croats",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Tisza",
+          "category": "hydronym",
+          "score": 7.35
+        },
+        {
+          "stem": "Eastern Beskids",
+          "category": "oronym",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_transjurania": {
+      "duchy": "d_transjurania",
+      "kingdom": "k_burgundy",
+      "empire": "e_germany",
+      "capital_county": "c_bern",
+      "capital_county_v2_name": "Brenodôr",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Transjurania",
+      "rationale": "Carolingian Duchy of Transjurane Burgundy (859 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Helvetii",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Aare",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Jura",
+          "category": "oronym",
+          "score": 4.7
+        }
+      ]
+    },
+    "d_tyrol": {
+      "duchy": "d_tyrol",
+      "kingdom": "k_bavaria",
+      "empire": "e_germany",
+      "capital_county": "c_innsbruck",
+      "capital_county_v2_name": "Veldidene",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Veldidene",
+      "rationale": "12th-c. Castle Tyrol (1140); promote Roman capital county Veldidene.",
+      "top_areal_candidates": [
+        {
+          "stem": "Focunates",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Laianci",
+          "category": "tribe",
+          "score": 4.7
+        },
+        {
+          "stem": "Ambidravi",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_upper_burgundy": {
+      "duchy": "d_upper_burgundy",
+      "kingdom": "k_burgundy",
+      "empire": "e_germany",
+      "capital_county": "c_besancon",
+      "capital_county_v2_name": "Besantzôn",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Upper Burgundy",
+      "rationale": "Carolingian Upper Burgundy (Franche-Comté / Besançon).",
+      "top_areal_candidates": [
+        {
+          "stem": "Sequani",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Jura",
+          "category": "oronym",
+          "score": 8.15
+        },
+        {
+          "stem": "Doubs",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_upper_lorraine": {
+      "duchy": "d_upper_lorraine",
+      "kingdom": "k_lotharingia",
+      "empire": "e_germany",
+      "capital_county": "c_metz",
+      "capital_county_v2_name": "Metz",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Upper Lorraine",
+      "rationale": "Carolingian southern Lotharingia (Metz, 855 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Mediomatrici",
+          "category": "tribe",
+          "score": 13.55
+        },
+        {
+          "stem": "Leuci",
+          "category": "tribe",
+          "score": 7.75
+        },
+        {
+          "stem": "Treveri",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_utrecht": {
+      "duchy": "d_utrecht",
+      "kingdom": "k_frisia",
+      "empire": "e_germany",
+      "capital_county": "c_nedersticht",
+      "capital_county_v2_name": "Ûzenflôz",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Ûzenflôz",
+      "rationale": "Seat name of pre-867 capital county c_nedersticht (Ûzenflôz).",
+      "top_areal_candidates": [
+        {
+          "stem": "Tubantes",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Veluwe",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Drenthe",
+          "category": "choronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_west_franconia": {
+      "duchy": "d_west_franconia",
+      "kingdom": "k_east_francia",
+      "empire": "e_germany",
+      "capital_county": "c_frankfurt",
+      "capital_county_v2_name": "Frankfurt",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Westfranken",
+      "rationale": "Pre-867 Rhenish Franconia (Frankfurt).",
+      "top_areal_candidates": [
+        {
+          "stem": "Mattiaci",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Bucinobantes",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Neckar Suebi",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_westfalen": {
+      "duchy": "d_westfalen",
+      "kingdom": "k_east_francia",
+      "empire": "e_germany",
+      "capital_county": "c_osnabruck",
+      "capital_county_v2_name": "Flôzbrücke",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Westfalen",
+      "rationale": "Pre-867 Saxon stem-province Westfalen (attested 775 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Bructeri",
+          "category": "tribe",
+          "score": 11.75
+        },
+        {
+          "stem": "Ems",
+          "category": "hydronym",
+          "score": 7.9
+        },
+        {
+          "stem": "Ampsivarii",
+          "category": "tribe",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_york": {
+      "duchy": "d_york",
+      "kingdom": "k_england",
+      "empire": "e_germany",
+      "capital_county": "c_north_riding",
+      "capital_county_v2_name": "Wilhalmcastel",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Wilhalmcastel",
+      "rationale": "Seat name of pre-867 capital county c_north_riding (Wilhalmcastel).",
+      "top_areal_candidates": [
+        {
+          "stem": "Brigantes",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "North Sea",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Deirans",
+          "category": "tribe",
+          "score": 5.45
+        }
+      ]
+    }
+  }
+}

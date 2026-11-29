@@ -1,0 +1,2248 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "batch": "Wave D2 Batch 2 (MENA & Africa)",
+    "empires": [
+      "e_arabia",
+      "e_abyssinia",
+      "e_maghreb",
+      "e_africa",
+      "e_aegyptus",
+      "e_azania",
+      "e_oriens",
+      "e_guinea",
+      "e_mali",
+      "e_kanem_bornu"
+    ],
+    "total_independent_duchies": 75,
+    "classification_counts": {
+      "capital_alias": 8,
+      "post867_anachronism": 15,
+      "pre867_choronym_or_ethnonym": 52
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 23,
+      "Track_D_Choronym": 52
+    }
+  },
+  "duchies": {
+    "d_adal": {
+      "duchy": "d_adal",
+      "kingdom": "k_adal",
+      "empire": "e_abyssinia",
+      "capital_county": "c_dakkar",
+      "capital_county_v2_name": "Ererstein",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Ererstein",
+      "rationale": "14th/15th-c. Adal Sultanate; inherit capital county v2 (Ererstein).",
+      "top_areal_candidates": [
+        {
+          "stem": "Erer",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Somali",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Avalitae",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_adiukru": {
+      "duchy": "d_adiukru",
+      "kingdom": "k_akan",
+      "empire": "e_guinea",
+      "capital_county": "c_aowin",
+      "capital_county_v2_name": "Akanfoveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Adiukru",
+      "rationale": "Indigenous coastal Akan/Lagoon people Adjukru.",
+      "top_areal_candidates": [
+        {
+          "stem": "Akan",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Bandama",
+          "category": "hydronym",
+          "score": 5.55
+        },
+        {
+          "stem": "Anyi",
+          "category": "tribe",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_adrar": {
+      "duchy": "d_adrar",
+      "kingdom": "k_anbiya",
+      "empire": "e_maghreb",
+      "capital_county": "c_wadan",
+      "capital_county_v2_name": "Wadan",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Adrar",
+      "rationale": "Pre-867 Saharan Lamtuna plateau Adrar.",
+      "top_areal_candidates": [
+        {
+          "stem": "Lamtuna",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Adrar",
+          "category": "oronym",
+          "score": 8.15
+        },
+        {
+          "stem": "Aoukar",
+          "category": "choronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_aksum": {
+      "duchy": "d_aksum",
+      "kingdom": "k_abyssinia",
+      "empire": "e_abyssinia",
+      "capital_county": "c_tigre",
+      "capital_county_v2_name": "Aksumveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Aksum",
+      "rationale": "Classical/pre-867 Kingdom of Aksum.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tigrayans",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Mereb",
+          "category": "hydronym",
+          "score": 9.0
+        },
+        {
+          "stem": "Agaw",
+          "category": "tribe",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_al-said": {
+      "duchy": "d_al-said",
+      "kingdom": "k_egypt",
+      "empire": "e_aegyptus",
+      "capital_county": "c_qus",
+      "capital_county_v2_name": "Qus",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Upper Egypt",
+      "rationale": "Classical Thebaid / pre-867 Upper Egypt (al-Sa'id).",
+      "top_areal_candidates": [
+        {
+          "stem": "Banu Hilal",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Nile",
+          "category": "hydronym",
+          "score": 5.2
+        },
+        {
+          "stem": "Middle Egypt",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    },
+    "d_al-wahat": {
+      "duchy": "d_al-wahat",
+      "kingdom": "k_egypt",
+      "empire": "e_aegyptus",
+      "capital_county": "c_dakhla",
+      "capital_county_v2_name": "Dachla",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Wahat",
+      "rationale": "Pre-867 Egyptian Western Desert oases (al-Wahat).",
+      "top_areal_candidates": [
+        {
+          "stem": "Great Sand Sea",
+          "category": "choronym",
+          "score": 10.3
+        },
+        {
+          "stem": "Libyan",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Western Desert",
+          "category": "choronym",
+          "score": 7.9
+        }
+      ]
+    },
+    "d_alger": {
+      "duchy": "d_alger",
+      "kingdom": "k_tahert",
+      "empire": "e_africa",
+      "capital_county": "c_algier",
+      "capital_county_v2_name": "Ikôsjen",
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Ikôsjen",
+      "rationale": "French spelling of capital county c_algier (Ikôsjen).",
+      "top_areal_candidates": [
+        {
+          "stem": "Sanhaja",
+          "category": "tribe",
+          "score": 6.15
+        },
+        {
+          "stem": "Mitidja",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Titteri",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_alwa": {
+      "duchy": "d_alwa",
+      "kingdom": "x_script_2942",
+      "empire": "e_abyssinia",
+      "capital_county": "c_alodia",
+      "capital_county_v2_name": "Alodia",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Alodia",
+      "rationale": "Arabic form of pre-867 capital county c_alodia (Alodia).",
+      "top_areal_candidates": [
+        {
+          "stem": "Kushites",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Blue Nile",
+          "category": "hydronym",
+          "score": 12.4
+        },
+        {
+          "stem": "Jazira",
+          "category": "choronym",
+          "score": 11.7
+        }
+      ]
+    },
+    "d_amman": {
+      "duchy": "d_amman",
+      "kingdom": "k_arabia",
+      "empire": "e_arabia",
+      "capital_county": "c_balqa",
+      "capital_county_v2_name": "Balka",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Balka",
+      "rationale": "Seat name of pre-867 capital county c_balqa (Balka).",
+      "top_areal_candidates": [
+        {
+          "stem": "Syrian",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Ammon",
+          "category": "choronym",
+          "score": 7.95
+        },
+        {
+          "stem": "Banu Kalb",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_antioch": {
+      "duchy": "d_antioch",
+      "kingdom": "k_syria",
+      "empire": "e_oriens",
+      "capital_county": "c_antiocheia",
+      "capital_county_v2_name": "Zakarecastel",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Zakarecastel",
+      "rationale": "English form of pre-867 capital county c_antiocheia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Arameans",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Orontes",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Jebel Aqra",
+          "category": "oronym",
+          "score": 3.1
+        }
+      ]
+    },
+    "d_ashanti": {
+      "duchy": "d_ashanti",
+      "kingdom": "k_akan",
+      "empire": "e_guinea",
+      "capital_county": "c_adanse",
+      "capital_county_v2_name": "Ofinstat",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Ofinstat",
+      "rationale": "17th-c. Ashanti Empire (1670); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Akan",
+          "category": "tribe",
+          "score": 13.2
+        },
+        {
+          "stem": "Pra",
+          "category": "hydronym",
+          "score": 11.35
+        },
+        {
+          "stem": "Guan",
+          "category": "tribe",
+          "score": 11.2
+        }
+      ]
+    },
+    "d_bahrain": {
+      "duchy": "d_bahrain",
+      "kingdom": "k_arabia",
+      "empire": "e_arabia",
+      "capital_county": "c_qatif",
+      "capital_county_v2_name": "Târût",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Bahrayn",
+      "rationale": "Pre-867 Eastern Arabian province al-Bahrayn.",
+      "top_areal_candidates": [
+        {
+          "stem": "Ad-Dahna",
+          "category": "choronym",
+          "score": 7.95
+        },
+        {
+          "stem": "Eastern Arabia",
+          "category": "choronym",
+          "score": 7.95
+        },
+        {
+          "stem": "Banu Bakr",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_bobo": {
+      "duchy": "d_bobo",
+      "kingdom": "k_jenne",
+      "empire": "e_mali",
+      "capital_county": "c_sikasso",
+      "capital_county_v2_name": "Tata Syenamba",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Bobo",
+      "rationale": "Indigenous Bobo savanna ethnonymic territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kénédougou",
+          "category": "choronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Senufo",
+          "category": "tribe",
+          "score": 5.45
+        },
+        {
+          "stem": "Soninke",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_bonde_la_ufa": {
+      "duchy": "d_bonde_la_ufa",
+      "kingdom": "k_zanj",
+      "empire": "e_azania",
+      "capital_county": "c_taveta",
+      "capital_county_v2_name": "Wataitaveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Ufa",
+      "rationale": "Swahili Rift Valley region (Bonde la Ufa).",
+      "top_areal_candidates": [
+        {
+          "stem": "Taita",
+          "category": "tribe",
+          "score": 5.8
+        },
+        {
+          "stem": "Pokomo",
+          "category": "tribe",
+          "score": 4.7
+        },
+        {
+          "stem": "Chala",
+          "category": "hydronym",
+          "score": 4.3
+        }
+      ]
+    },
+    "d_borgu": {
+      "duchy": "d_borgu",
+      "kingdom": "k_borgu",
+      "empire": "e_guinea",
+      "capital_county": "c_nikki",
+      "capital_county_v2_name": "Baribaburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Borgu",
+      "rationale": "Traditional Bariba/Borgu middle-Niger region.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bariba",
+          "category": "tribe",
+          "score": 16.25
+        },
+        {
+          "stem": "Oli",
+          "category": "hydronym",
+          "score": 11.7
+        },
+        {
+          "stem": "Okpara",
+          "category": "hydronym",
+          "score": 9.0
+        }
+      ]
+    },
+    "d_brong": {
+      "duchy": "d_brong",
+      "kingdom": "k_akan",
+      "empire": "e_guinea",
+      "capital_county": "c_begho",
+      "capital_county_v2_name": "Soninkeburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Soninkeburch",
+      "rationale": "15th-c. Bono/Brong state; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Guan",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Black Volta",
+          "category": "hydronym",
+          "score": 12.05
+        },
+        {
+          "stem": "Pru",
+          "category": "hydronym",
+          "score": 8.95
+        }
+      ]
+    },
+    "d_cyrenaica": {
+      "duchy": "d_cyrenaica",
+      "kingdom": "k_egypt",
+      "empire": "e_aegyptus",
+      "capital_county": "c_barqa",
+      "capital_county_v2_name": "Barka-al-Martsch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Cyrenaica",
+      "rationale": "Classical Roman & Byzantine province Cyrenaica.",
+      "top_areal_candidates": [
+        {
+          "stem": "Cyrenaica",
+          "category": "choronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Jebel Akhdar",
+          "category": "oronym",
+          "score": 5.8
+        },
+        {
+          "stem": "Banu Sulaym",
+          "category": "tribe",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_dahlaks": {
+      "duchy": "d_dahlaks",
+      "kingdom": "k_abyssinia",
+      "empire": "e_abyssinia",
+      "capital_county": "c_dahlak",
+      "capital_county_v2_name": "Dahlakkebirburch",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Dahlakkebirburch",
+      "rationale": "Plural form of pre-867 capital county c_dahlak.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tigre",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Gulf of Zula",
+          "category": "hydronym",
+          "score": 5.55
+        },
+        {
+          "stem": "Dahlak",
+          "category": "topographic_feature",
+          "score": 4.95
+        }
+      ]
+    },
+    "d_darfur": {
+      "duchy": "d_darfur",
+      "kingdom": "k_darfur",
+      "empire": "e_kanem_bornu",
+      "capital_county": "c_el_fasher",
+      "capital_county_v2_name": "Bêriburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Darfur",
+      "rationale": "Indigenous Fur / Jebel Marra highland territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Darfur",
+          "category": "choronym",
+          "score": 11.0
+        },
+        {
+          "stem": "Zaghawa",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Fur",
+          "category": "tribe",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_delta": {
+      "duchy": "d_delta",
+      "kingdom": "k_egypt",
+      "empire": "e_aegyptus",
+      "capital_county": "c_damietta",
+      "capital_county_v2_name": "Dumiyat",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Nildelta",
+      "rationale": "Classical/pre-867 Lower Egypt / Nile Delta.",
+      "top_areal_candidates": []
+    },
+    "d_diafunu": {
+      "duchy": "d_diafunu",
+      "kingdom": "k_ghana",
+      "empire": "e_mali",
+      "capital_county": "c_yelimane",
+      "capital_county_v2_name": "Marakaveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Diafunu",
+      "rationale": "Pre-867 Soninke province Diafunu (Ghana Empire).",
+      "top_areal_candidates": [
+        {
+          "stem": "Soninke",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Kolinbiné",
+          "category": "hydronym",
+          "score": 9.0
+        },
+        {
+          "stem": "Kaarta",
+          "category": "choronym",
+          "score": 7.95
+        }
+      ]
+    },
+    "d_diyarbakr": {
+      "duchy": "d_diyarbakr",
+      "kingdom": "k_jazira",
+      "empire": "e_arabia",
+      "capital_county": "c_tall_basma",
+      "capital_county_v2_name": "Tûr Abdîn",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Diyarbakr",
+      "rationale": "Pre-867 Upper Mesopotamian tribal province Diyar Bakr (7th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Tigris",
+          "category": "hydronym",
+          "score": 11.35
+        },
+        {
+          "stem": "Kurds",
+          "category": "tribe",
+          "score": 9.4
+        },
+        {
+          "stem": "Taurus",
+          "category": "oronym",
+          "score": 7.75
+        }
+      ]
+    },
+    "d_diyarmudar": {
+      "duchy": "d_diyarmudar",
+      "kingdom": "k_jazira",
+      "empire": "e_arabia",
+      "capital_county": "c_raqqa",
+      "capital_county_v2_name": "Rakka",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Diyarmudar",
+      "rationale": "Pre-867 Upper Mesopotamian tribal province Diyar Mudar (7th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Taghlib",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Euphrates",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Banu Uqayl",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_diyarrabia": {
+      "duchy": "d_diyarrabia",
+      "kingdom": "k_jazira",
+      "empire": "e_arabia",
+      "capital_county": "c_mosul",
+      "capital_county_v2_name": "Mosul",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Diyarrabia",
+      "rationale": "Pre-867 Upper Mesopotamian tribal province Diyar Rabi'a (7th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Upper Mesopotamia",
+          "category": "choronym",
+          "score": 13.0
+        },
+        {
+          "stem": "Tigris",
+          "category": "hydronym",
+          "score": 11.35
+        },
+        {
+          "stem": "Assyrians",
+          "category": "tribe",
+          "score": 9.8
+        }
+      ]
+    },
+    "d_djolof": {
+      "duchy": "d_djolof",
+      "kingdom": "k_takrur",
+      "empire": "e_mali",
+      "capital_county": "c_baol",
+      "capital_county_v2_name": "Sêrereburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Sêrereburch",
+      "rationale": "14th-c. Wolof Jolof Empire; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Guiers",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Serer",
+          "category": "tribe",
+          "score": 5.8
+        },
+        {
+          "stem": "Ferlo",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_eastern_desert": {
+      "duchy": "d_eastern_desert",
+      "kingdom": "k_egypt",
+      "empire": "e_aegyptus",
+      "capital_county": "c_qusayr",
+      "capital_county_v2_name": "Myos-Horm",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Blemmyerland",
+      "rationale": "Classical Eastern Desert / Blemmyes territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Blemmyes",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Eastern Desert",
+          "category": "choronym",
+          "score": 5.55
+        },
+        {
+          "stem": "Gabal Sha'ib El Banat",
+          "category": "oronym",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_euphrates": {
+      "duchy": "d_euphrates",
+      "kingdom": "k_jazira",
+      "empire": "e_arabia",
+      "capital_county": "c_rahba",
+      "capital_county_v2_name": "Al-Rahba",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Euphrates",
+      "rationale": "Classical/Abbasid middle Euphrates river province.",
+      "top_areal_candidates": [
+        {
+          "stem": "Euphrates",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Taghlib",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Syrian",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    },
+    "d_eweland": {
+      "duchy": "d_eweland",
+      "kingdom": "k_akan",
+      "empire": "e_guinea",
+      "capital_county": "c_ewe",
+      "capital_county_v2_name": "Ewe",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Eweland",
+      "rationale": "Indigenous Ewe coastal-inland territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Volta",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Guan",
+          "category": "tribe",
+          "score": 7.4
+        },
+        {
+          "stem": "Ewe",
+          "category": "tribe",
+          "score": 6.15
+        }
+      ]
+    },
+    "d_fars": {
+      "duchy": "d_fars",
+      "kingdom": "k_persia",
+      "empire": "e_arabia",
+      "capital_county": "c_istakhr",
+      "capital_county_v2_name": "Istachr",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Fars",
+      "rationale": "Classical Persis / Sasanian-Abbasid province Fars.",
+      "top_areal_candidates": [
+        {
+          "stem": "Persians",
+          "category": "tribe",
+          "score": 13.9
+        },
+        {
+          "stem": "Zagros",
+          "category": "oronym",
+          "score": 12.45
+        },
+        {
+          "stem": "Azd",
+          "category": "tribe",
+          "score": 7.05
+        }
+      ]
+    },
+    "d_fezzan": {
+      "duchy": "d_fezzan",
+      "kingdom": "k_sahara",
+      "empire": "e_maghreb",
+      "capital_county": "c_zawila",
+      "capital_county_v2_name": "Zawila",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Fezzan",
+      "rationale": "Classical Phazania / pre-867 Saharan province Fezzan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Garamantes",
+          "category": "tribe",
+          "score": 7.75
+        },
+        {
+          "stem": "Idehan Ubari",
+          "category": "choronym",
+          "score": 7.2
+        },
+        {
+          "stem": "Idehan Murzuq",
+          "category": "choronym",
+          "score": 5.55
+        }
+      ]
+    },
+    "d_futa_jalon": {
+      "duchy": "d_futa_jalon",
+      "kingdom": "k_mali",
+      "empire": "e_mali",
+      "capital_county": "c_timbi",
+      "capital_county_v2_name": "Tata Konkourê",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Futa Jalon",
+      "rationale": "Pre-867 West African highland massif Fouta Djallon.",
+      "top_areal_candidates": [
+        {
+          "stem": "Fouta Djallon",
+          "category": "oronym",
+          "score": 7.2
+        },
+        {
+          "stem": "Susu",
+          "category": "tribe",
+          "score": 5.4
+        },
+        {
+          "stem": "Yalunka",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_gabes": {
+      "duchy": "d_gabes",
+      "kingdom": "k_africa",
+      "empire": "e_maghreb",
+      "capital_county": "c_sfax",
+      "capital_county_v2_name": "Sfax",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Sfax",
+      "rationale": "Promote pre-867 capital county Sfax.",
+      "top_areal_candidates": [
+        {
+          "stem": "Zenata",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Gulf of Gabès",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Kerkennah",
+          "category": "topographic_feature",
+          "score": 2.6
+        }
+      ]
+    },
+    "d_gondar": {
+      "duchy": "d_gondar",
+      "kingdom": "k_abyssinia",
+      "empire": "e_abyssinia",
+      "capital_county": "c_dembiya",
+      "capital_county_v2_name": "Samên Tarârâ",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Samên Tarârâ",
+      "rationale": "Founded 1636 CE by Emperor Fasilides; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Amhara",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Agaw",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Tana",
+          "category": "hydronym",
+          "score": 7.7
+        }
+      ]
+    },
+    "d_greater_armenia": {
+      "duchy": "d_greater_armenia",
+      "kingdom": "k_armenia",
+      "empire": "e_arabia",
+      "capital_county": "c_hayk",
+      "capital_county_v2_name": "Haych",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Armenia",
+      "rationale": "Classical/pre-867 Armenia Major / Greater Armenia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Armenians",
+          "category": "tribe",
+          "score": 12.85
+        },
+        {
+          "stem": "Armenian",
+          "category": "oronym",
+          "score": 7.8
+        },
+        {
+          "stem": "Akhuryan",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_gyaman": {
+      "duchy": "d_gyaman",
+      "kingdom": "k_akan",
+      "empire": "e_guinea",
+      "capital_county": "c_ndenye",
+      "capital_county_v2_name": "Bouraveste",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Bouraveste",
+      "rationale": "15th-c. Abron kingdom Gyaman; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Komoé",
+          "category": "hydronym",
+          "score": 7.35
+        },
+        {
+          "stem": "Anyi",
+          "category": "tribe",
+          "score": 5.45
+        },
+        {
+          "stem": "Baoulé",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_hafun": {
+      "duchy": "d_hafun",
+      "kingdom": "k_ajuraan",
+      "empire": "e_azania",
+      "capital_county": "c_ras_hafun",
+      "capital_county_v2_name": "Oponeburch",
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Oponeburch",
+      "rationale": "Short stem of capital county c_ras_hafun (Oponeburch).",
+      "top_areal_candidates": [
+        {
+          "stem": "Berberoi",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Karkaar",
+          "category": "oronym",
+          "score": 5.75
+        },
+        {
+          "stem": "Haud",
+          "category": "choronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_igboland": {
+      "duchy": "d_igboland",
+      "kingdom": "k_igbo-benue",
+      "empire": "e_guinea",
+      "capital_county": "c_ibibo",
+      "capital_county_v2_name": "Ibibio",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Igboland",
+      "rationale": "Pre-867 Igbo-Ukwu / Igbo ethnonymic region.",
+      "top_areal_candidates": [
+        {
+          "stem": "Igbo",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Cross River",
+          "category": "hydronym",
+          "score": 7.35
+        },
+        {
+          "stem": "Igala",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_jawf": {
+      "duchy": "d_jawf",
+      "kingdom": "k_arabia",
+      "empire": "e_arabia",
+      "capital_county": "c_al_jawf",
+      "capital_county_v2_name": "Adummatu",
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Adummatu",
+      "rationale": "Article-stripped alias of capital county c_al_jawf (Adummatu).",
+      "top_areal_candidates": [
+        {
+          "stem": "Syrian",
+          "category": "choronym",
+          "score": 7.95
+        },
+        {
+          "stem": "Banu Kalb",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "An-Nafud",
+          "category": "choronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_jerid": {
+      "duchy": "d_jerid",
+      "kingdom": "k_africa",
+      "empire": "e_maghreb",
+      "capital_county": "c_qashtiliya",
+      "capital_county_v2_name": "Kaschtiliya",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Jerid",
+      "rationale": "Pre-867 southern Tunisian oasis province Bilad al-Jarid.",
+      "top_areal_candidates": [
+        {
+          "stem": "Grand Erg Oriental",
+          "category": "choronym",
+          "score": 9.9
+        },
+        {
+          "stem": "Zenata",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Chott el Djerid",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_kaabu": {
+      "duchy": "d_kaabu",
+      "kingdom": "k_kaabu",
+      "empire": "e_mali",
+      "capital_county": "c_jara",
+      "capital_county_v2_name": "Castel-Gambia",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Castel-Gambia",
+      "rationale": "13th-c. Mali Empire western province Kaabu; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Fuladu",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Senegambia",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Gambia",
+          "category": "hydronym",
+          "score": 4.3
+        }
+      ]
+    },
+    "d_kairouan": {
+      "duchy": "d_kairouan",
+      "kingdom": "k_africa",
+      "empire": "e_maghreb",
+      "capital_county": "c_kairwan",
+      "capital_county_v2_name": "Walburch",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Walburch",
+      "rationale": "Spelling variant of pre-867 capital county c_kairwan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Oued Zeroud",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Sanhaja",
+          "category": "tribe",
+          "score": 5.45
+        },
+        {
+          "stem": "Gaetuli",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_kawar": {
+      "duchy": "d_kawar",
+      "kingdom": "k_sahara",
+      "empire": "e_maghreb",
+      "capital_county": "c_bilma",
+      "capital_county_v2_name": "Hisn Tûbû",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Kawar",
+      "rationale": "Pre-867 trans-Saharan salt-oasis corridor Kawar (666 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Toubou",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Erg of Bilma",
+          "category": "choronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Kaouar",
+          "category": "oronym",
+          "score": 8.5
+        }
+      ]
+    },
+    "d_kawkaw": {
+      "duchy": "d_kawkaw",
+      "kingdom": "k_songhay",
+      "empire": "e_mali",
+      "capital_county": "c_gao",
+      "capital_county_v2_name": "Gaoburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Kawkaw",
+      "rationale": "Pre-867 Songhai kingdom of Gao / Kawkaw (al-Ya'qubi, 872 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Niger",
+          "category": "hydronym",
+          "score": 12.4
+        },
+        {
+          "stem": "Azawad",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Sanhaja",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_khuzestan": {
+      "duchy": "d_khuzestan",
+      "kingdom": "k_persia",
+      "empire": "e_arabia",
+      "capital_county": "c_ahvaz",
+      "capital_county_v2_name": "Ahvazpyrgos",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Khuzestan",
+      "rationale": "Sasanian/Abbasid province Khuzestan (Susiana).",
+      "top_areal_candidates": [
+        {
+          "stem": "Karun",
+          "category": "hydronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Elamites",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Uxians",
+          "category": "tribe",
+          "score": 7.4
+        }
+      ]
+    },
+    "d_kohestan": {
+      "duchy": "d_kohestan",
+      "kingdom": "k_persia",
+      "empire": "e_arabia",
+      "capital_county": "c_qain",
+      "capital_county_v2_name": "Kainkerman",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Quhistan",
+      "rationale": "Pre-867 Sasanian/Abbasid highland province Quhistan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Quhistan",
+          "category": "choronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Parthians",
+          "category": "tribe",
+          "score": 9.2
+        },
+        {
+          "stem": "Great Salt Desert",
+          "category": "choronym",
+          "score": 8.65
+        }
+      ]
+    },
+    "d_kroumerie": {
+      "duchy": "d_kroumerie",
+      "kingdom": "k_africa",
+      "empire": "e_maghreb",
+      "capital_county": "c_constantine",
+      "capital_county_v2_name": "Constantine",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Constantine",
+      "rationale": "19th-c. French colonial tribal name (Kroumirie); promote Roman capital Constantine.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kutama",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Rhumel",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Seybouse",
+          "category": "hydronym",
+          "score": 3.2
+        }
+      ]
+    },
+    "d_lebanon": {
+      "duchy": "d_lebanon",
+      "kingdom": "k_syria",
+      "empire": "e_oriens",
+      "capital_county": "c_beirut",
+      "capital_county_v2_name": "Beirutstein",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Libanon",
+      "rationale": "Classical Phoenicia / Mount Lebanon province.",
+      "top_areal_candidates": [
+        {
+          "stem": "Phoenicians",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Levantine Sea",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Lebanon",
+          "category": "oronym",
+          "score": 2.35
+        }
+      ]
+    },
+    "d_loma": {
+      "duchy": "d_loma",
+      "kingdom": "k_mali",
+      "empire": "e_mali",
+      "capital_county": "c_kisi",
+      "capital_county_v2_name": "Yalunkaburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Loma",
+      "rationale": "Indigenous Loma forest-highland territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yalunka",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Fouta Djallon",
+          "category": "oronym",
+          "score": 6.5
+        },
+        {
+          "stem": "Loma",
+          "category": "oronym",
+          "score": 6.45
+        }
+      ]
+    },
+    "d_lower_gurma": {
+      "duchy": "d_lower_gurma",
+      "kingdom": "k_gurma",
+      "empire": "e_mali",
+      "capital_county": "c_bura",
+      "capital_county_v2_name": "Wakoreveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Lower Gurma",
+      "rationale": "Indigenous southern Gurma savanna territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Soninke",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Niger",
+          "category": "hydronym",
+          "score": 9.0
+        },
+        {
+          "stem": "Gurma",
+          "category": "tribe",
+          "score": 7.4
+        }
+      ]
+    },
+    "d_makuria": {
+      "duchy": "d_makuria",
+      "kingdom": "k_nubia",
+      "empire": "e_abyssinia",
+      "capital_county": "c_dongola",
+      "capital_county_v2_name": "Tungul",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Makuria",
+      "rationale": "Pre-867 Christian Nubian kingdom of Makuria (6th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Nubians",
+          "category": "tribe",
+          "score": 18.25
+        },
+        {
+          "stem": "Nile",
+          "category": "hydronym",
+          "score": 14.75
+        },
+        {
+          "stem": "Cataracts of the Nile",
+          "category": "hydronym",
+          "score": 10.65
+        }
+      ]
+    },
+    "d_manding": {
+      "duchy": "d_manding",
+      "kingdom": "k_mali",
+      "empire": "e_mali",
+      "capital_county": "c_bure",
+      "capital_county_v2_name": "Bure",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Manding",
+      "rationale": "Pre-867 Mandinka heartland Manding / Kangaba.",
+      "top_areal_candidates": [
+        {
+          "stem": "Niger",
+          "category": "hydronym",
+          "score": 14.75
+        },
+        {
+          "stem": "Upper Guinea",
+          "category": "choronym",
+          "score": 11.0
+        },
+        {
+          "stem": "Milo",
+          "category": "hydronym",
+          "score": 9.0
+        }
+      ]
+    },
+    "d_mora": {
+      "duchy": "d_mora",
+      "kingdom": "k_adal",
+      "empire": "e_abyssinia",
+      "capital_county": "c_awssa",
+      "capital_county_v2_name": "Hisn Afâr",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Hisn Afâr",
+      "rationale": "Late medieval sultanate Mora; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Afar",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Mille",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Avalitae",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_mzab": {
+      "duchy": "d_mzab",
+      "kingdom": "k_tahert",
+      "empire": "e_africa",
+      "capital_county": "c_wargla",
+      "capital_county_v2_name": "Al-Irk",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Mzab",
+      "rationale": "Pre-867 Saharan valley region M'zab.",
+      "top_areal_candidates": [
+        {
+          "stem": "Grand Erg Oriental",
+          "category": "choronym",
+          "score": 9.7
+        },
+        {
+          "stem": "M'zab",
+          "category": "choronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Saharan Atlas",
+          "category": "oronym",
+          "score": 8.15
+        }
+      ]
+    },
+    "d_najd": {
+      "duchy": "d_najd",
+      "kingdom": "k_arabia",
+      "empire": "e_arabia",
+      "capital_county": "c_surrah",
+      "capital_county_v2_name": "Nufut as-Surrah",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Najd",
+      "rationale": "Pre-867 Central Arabian highland plateau Najd.",
+      "top_areal_candidates": [
+        {
+          "stem": "Najd",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Tayy",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "An-Nafud",
+          "category": "choronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_nobatia": {
+      "duchy": "d_nobatia",
+      "kingdom": "k_nubia",
+      "empire": "e_abyssinia",
+      "capital_county": "c_qasr_ibrim",
+      "capital_county_v2_name": "Prîm",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Nobatia",
+      "rationale": "Pre-867 Christian Nubian kingdom of Nobatia (4th–7th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Nile",
+          "category": "hydronym",
+          "score": 14.75
+        },
+        {
+          "stem": "Nubians",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Blemmyes",
+          "category": "tribe",
+          "score": 10.5
+        }
+      ]
+    },
+    "d_oman": {
+      "duchy": "d_oman",
+      "kingdom": "k_arabia",
+      "empire": "e_arabia",
+      "capital_county": "c_nizwa",
+      "capital_county_v2_name": "Nizwa",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Oman",
+      "rationale": "Classical/pre-867 Ibadi Imamate & province Oman.",
+      "top_areal_candidates": [
+        {
+          "stem": "Azd",
+          "category": "tribe",
+          "score": 18.25
+        },
+        {
+          "stem": "Hajar",
+          "category": "oronym",
+          "score": 13.55
+        },
+        {
+          "stem": "Jebel Akhdar",
+          "category": "oronym",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_oultrejourdain": {
+      "duchy": "d_oultrejourdain",
+      "kingdom": "k_jerusalem",
+      "empire": "e_arabia",
+      "capital_county": "c_negev",
+      "capital_county_v2_name": "Negeuwe",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Negeuwe",
+      "rationale": "12th-c. Crusader lordship (Oultrejordain); inherit pre-867 capital county Negeuwe.",
+      "top_areal_candidates": [
+        {
+          "stem": "Nabataeans",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Seir",
+          "category": "oronym",
+          "score": 5.45
+        },
+        {
+          "stem": "Edom",
+          "category": "choronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_palestine": {
+      "duchy": "d_palestine",
+      "kingdom": "k_jerusalem",
+      "empire": "e_arabia",
+      "capital_county": "c_jerusalem",
+      "capital_county_v2_name": "Fridstat",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Palastina",
+      "rationale": "Classical Roman & Umayyad/Abbasid Jund Filastin.",
+      "top_areal_candidates": []
+    },
+    "d_rif": {
+      "duchy": "d_rif",
+      "kingdom": "k_maghreb",
+      "empire": "e_africa",
+      "capital_county": "c_tangiers",
+      "capital_county_v2_name": "Tangier",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Rif",
+      "rationale": "Pre-867 northern Moroccan mountain range Rif (Nekor).",
+      "top_areal_candidates": [
+        {
+          "stem": "Ghomara",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Rif",
+          "category": "oronym",
+          "score": 5.45
+        },
+        {
+          "stem": "Loukkos",
+          "category": "hydronym",
+          "score": 3.95
+        }
+      ]
+    },
+    "d_salamat": {
+      "duchy": "d_salamat",
+      "kingdom": "k_sao",
+      "empire": "e_kanem_bornu",
+      "capital_county": "c_dar_rashid",
+      "capital_county_v2_name": "Dwiyongiburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Salamat",
+      "rationale": "Bahr Salamat river basin (Chad).",
+      "top_areal_candidates": [
+        {
+          "stem": "Sao",
+          "category": "tribe",
+          "score": 5.45
+        },
+        {
+          "stem": "Sara",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Bahr Aouk",
+          "category": "hydronym",
+          "score": 3.95
+        }
+      ]
+    },
+    "d_samalo": {
+      "duchy": "d_samalo",
+      "kingdom": "k_bale",
+      "empire": "e_azania",
+      "capital_county": "c_marsabit",
+      "capital_county_v2_name": "Rendillestein",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Samalo",
+      "rationale": "Proto-Somali/Samaale highland-pastoral region.",
+      "top_areal_candidates": [
+        {
+          "stem": "Somali",
+          "category": "tribe",
+          "score": 11.15
+        },
+        {
+          "stem": "Ewaso Ng'iro",
+          "category": "hydronym",
+          "score": 8.95
+        },
+        {
+          "stem": "Dawa",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "d_sanaag": {
+      "duchy": "d_sanaag",
+      "kingdom": "k_adal",
+      "empire": "e_abyssinia",
+      "capital_county": "c_mait",
+      "capital_county_v2_name": "Amba Sumâlê",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Sanaag",
+      "rationale": "Northern Somali highland/coastal region Sanaag.",
+      "top_areal_candidates": [
+        {
+          "stem": "Somali",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Cal Madow",
+          "category": "oronym",
+          "score": 8.15
+        },
+        {
+          "stem": "Nugaal",
+          "category": "topographic_feature",
+          "score": 7.3
+        }
+      ]
+    },
+    "d_sapi": {
+      "duchy": "d_sapi",
+      "kingdom": "k_guinea",
+      "empire": "e_guinea",
+      "capital_county": "c_sanda",
+      "capital_county_v2_name": "Sanda",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Sapi",
+      "rationale": "Indigenous Upper Guinea coastal peoples Sapi.",
+      "top_areal_candidates": [
+        {
+          "stem": "Susu",
+          "category": "tribe",
+          "score": 9.75
+        },
+        {
+          "stem": "Temne",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Little Scarcies",
+          "category": "hydronym",
+          "score": 7.35
+        }
+      ]
+    },
+    "d_shabelle": {
+      "duchy": "d_shabelle",
+      "kingdom": "k_bale",
+      "empire": "e_azania",
+      "capital_county": "c_gode",
+      "capital_county_v2_name": "Schabeelleburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Shabelle",
+      "rationale": "Pre-867 Shabelle River basin.",
+      "top_areal_candidates": [
+        {
+          "stem": "Berberoi",
+          "category": "tribe",
+          "score": 5.8
+        },
+        {
+          "stem": "Somali",
+          "category": "tribe",
+          "score": 5.4
+        },
+        {
+          "stem": "Haud",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    },
+    "d_shammar": {
+      "duchy": "d_shammar",
+      "kingdom": "k_arabia",
+      "empire": "e_arabia",
+      "capital_county": "c_tabuk",
+      "capital_county_v2_name": "Tabuch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Tabuch",
+      "rationale": "Late medieval Shammar confederation; promote pre-867 capital county Tabuch.",
+      "top_areal_candidates": [
+        {
+          "stem": "An-Nafud",
+          "category": "choronym",
+          "score": 7.95
+        },
+        {
+          "stem": "Syrian",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Hejaz",
+          "category": "oronym",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_sharka": {
+      "duchy": "d_sharka",
+      "kingdom": "k_damot",
+      "empire": "e_abyssinia",
+      "capital_county": "c_burji",
+      "capital_county_v2_name": "Thaddêusstein",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Thaddêusstein",
+      "rationale": "13th-c. Muslim Ethiopian principality Sharka; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Agaw",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Dawa",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Bilate",
+          "category": "hydronym",
+          "score": 5.55
+        }
+      ]
+    },
+    "d_tafilalt": {
+      "duchy": "d_tafilalt",
+      "kingdom": "k_maghreb",
+      "empire": "e_africa",
+      "capital_county": "c_sijilmasa",
+      "capital_county_v2_name": "Sidschilmasa",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Tafilalt",
+      "rationale": "Pre-867 trans-Saharan oasis region Tafilalt (Sijilmasa, 757 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Oued Guir",
+          "category": "hydronym",
+          "score": 6.65
+        },
+        {
+          "stem": "Erg Chebbi",
+          "category": "choronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Miknasa",
+          "category": "tribe",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_timbuktu": {
+      "duchy": "d_timbuktu",
+      "kingdom": "k_songhay",
+      "empire": "e_mali",
+      "capital_county": "c_arawan",
+      "capital_county_v2_name": "Azawâtburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Azawâtburch",
+      "rationale": "Founded c. 1100 CE as Tuareg seasonal camp; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Azawad",
+          "category": "choronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Erg Chech",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Taoudenni",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_tripolitania": {
+      "duchy": "d_tripolitania",
+      "kingdom": "k_africa",
+      "empire": "e_maghreb",
+      "capital_county": "c_djerba",
+      "capital_county_v2_name": "Jerba",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Tripolitania",
+      "rationale": "Classical Roman & Islamic province Tripolitania.",
+      "top_areal_candidates": [
+        {
+          "stem": "Hawwara",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Gulf of Gabès",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Nafusa Mountains",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "d_urdunn": {
+      "duchy": "d_urdunn",
+      "kingdom": "k_jerusalem",
+      "empire": "e_arabia",
+      "capital_county": "c_tiberias",
+      "capital_county_v2_name": "Tiberias",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Urdunn",
+      "rationale": "Pre-867 Umayyad/Abbasid military province Jund al-Urdunn.",
+      "top_areal_candidates": [
+        {
+          "stem": "Gilead",
+          "category": "choronym",
+          "score": 4.85
+        },
+        {
+          "stem": "Ghassanids",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Yarmuk",
+          "category": "hydronym",
+          "score": 2.85
+        }
+      ]
+    },
+    "d_wagadu": {
+      "duchy": "d_wagadu",
+      "kingdom": "k_ghana",
+      "empire": "e_mali",
+      "capital_county": "c_awkar",
+      "capital_county_v2_name": "Awkar",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Wagadu",
+      "rationale": "Pre-867 Ghana Empire heartland Wagadu.",
+      "top_areal_candidates": [
+        {
+          "stem": "Aoukar",
+          "category": "choronym",
+          "score": 12.4
+        },
+        {
+          "stem": "Sahel",
+          "category": "choronym",
+          "score": 11.35
+        },
+        {
+          "stem": "Soninke",
+          "category": "tribe",
+          "score": 11.2
+        }
+      ]
+    },
+    "d_west_ajuraan": {
+      "duchy": "d_west_ajuraan",
+      "kingdom": "k_zanj",
+      "empire": "e_azania",
+      "capital_county": "c_jubba",
+      "capital_county_v2_name": "Jubba",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Jubba",
+      "rationale": "13th-c. Ajuran Sultanate; promote pre-867 capital county Jubba.",
+      "top_areal_candidates": [
+        {
+          "stem": "Azanians",
+          "category": "tribe",
+          "score": 13.9
+        },
+        {
+          "stem": "Shebelle",
+          "category": "hydronym",
+          "score": 12.75
+        },
+        {
+          "stem": "Jubba",
+          "category": "hydronym",
+          "score": 12.4
+        }
+      ]
+    },
+    "d_west_darfur": {
+      "duchy": "d_west_darfur",
+      "kingdom": "k_darfur",
+      "empire": "e_kanem_bornu",
+      "capital_county": "c_ayn_farah",
+      "capital_county_v2_name": "Ainfarahveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "West Darfur",
+      "rationale": "Western Jebel Marra / Darfur highland region.",
+      "top_areal_candidates": [
+        {
+          "stem": "Jebel Marra",
+          "category": "oronym",
+          "score": 8.5
+        },
+        {
+          "stem": "Zaghawa",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Fur",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_wuli": {
+      "duchy": "d_wuli",
+      "kingdom": "k_kaabu",
+      "empire": "e_mali",
+      "capital_county": "c_saalum",
+      "capital_county_v2_name": "Seereerburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Wuli",
+      "rationale": "Traditional upper Gambia River region Wuli.",
+      "top_areal_candidates": [
+        {
+          "stem": "Saloum",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Serer",
+          "category": "tribe",
+          "score": 5.8
+        },
+        {
+          "stem": "Ferlo",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_zab": {
+      "duchy": "d_zab",
+      "kingdom": "k_tahert",
+      "empire": "e_africa",
+      "capital_county": "c_hodna",
+      "capital_county_v2_name": "Hodna",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Zab",
+      "rationale": "Pre-867 Byzantine/Aghlabid frontier province al-Zab.",
+      "top_areal_candidates": [
+        {
+          "stem": "Aurès",
+          "category": "oronym",
+          "score": 7.8
+        },
+        {
+          "stem": "Hawwara",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Numidians",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    }
+  }
+}

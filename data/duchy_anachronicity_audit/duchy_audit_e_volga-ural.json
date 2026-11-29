@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_volga-ural",
+    "batch": "Wave D2 Batch 3 (Iran, Steppe, South & Southeast Asia)",
+    "total_independent_duchies": 4,
+    "classification_counts": {
+      "pre867_choronym_or_ethnonym": 4
+    },
+    "recommended_track_counts": {
+      "Track_D_Choronym": 4
+    }
+  },
+  "duchies": {
+    "d_bashkiria": {
+      "duchy": "d_bashkiria",
+      "kingdom": "k_bashkiria",
+      "empire": "e_volga-ural",
+      "capital_county": "c_birsk",
+      "capital_county_v2_name": "Baschkorttarveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Bashkiria",
+      "rationale": "Pre-867 historical province/region Bashkiria across e_volga-ural.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bashkirs",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Hungarians",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Belaya",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_udmurtia": {
+      "duchy": "d_udmurtia",
+      "kingdom": "k_permia",
+      "empire": "e_volga-ural",
+      "capital_county": "c_kolyn",
+      "capital_county_v2_name": "Udmurtdschosburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Udmurtia",
+      "rationale": "Pre-867 historical province/region Udmurtia across e_volga-ural.",
+      "top_areal_candidates": [
+        {
+          "stem": "Udmurts",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Cheptsa",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Komi",
+          "category": "tribe",
+          "score": 7.75
+        }
+      ]
+    },
+    "d_vogulia": {
+      "duchy": "d_vogulia",
+      "kingdom": "k_bashkiria",
+      "empire": "e_volga-ural",
+      "capital_county": "c_chadrinsk",
+      "capital_county_v2_name": "Wogulyburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Vogulia",
+      "rationale": "Pre-867 historical province/region Vogulia across e_volga-ural.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mansi",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Miass",
+          "category": "hydronym",
+          "score": 6.65
+        },
+        {
+          "stem": "Pyshma",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_volga_bulgaria": {
+      "duchy": "d_volga_bulgaria",
+      "kingdom": "k_volga_bulgaria",
+      "empire": "e_volga-ural",
+      "capital_county": "c_bolghar",
+      "capital_county_v2_name": "Idelburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Volga Bulgaria",
+      "rationale": "Pre-867 Volga Bulgar state (7th–9th c.).",
+      "top_areal_candidates": [
+        {
+          "stem": "Volga",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Sheshma",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Burtas",
+          "category": "tribe",
+          "score": 7.05
+        }
+      ]
+    }
+  }
+}

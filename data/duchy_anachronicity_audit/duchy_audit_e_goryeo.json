@@ -1,0 +1,138 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_goryeo",
+    "batch": "Wave D2 Batch 4 (Sinosphere)",
+    "total_independent_duchies": 4,
+    "classification_counts": {
+      "post867_anachronism": 3,
+      "pre867_sinosphere_circuit": 1
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 3,
+      "Track_D_Sino": 1
+    }
+  },
+  "duchies": {
+    "d_BAL_southern_balhae": {
+      "duchy": "d_BAL_southern_balhae",
+      "kingdom": "k_silla",
+      "empire": "e_goryeo",
+      "capital_county": "c_BAL_namhae",
+      "capital_county_v2_name": "Namhê",
+      "classification": "pre867_sinosphere_circuit",
+      "is_historical_at_867": true,
+      "duchy_basis": "sinosphere_prefecture",
+      "recommended_track": "Track_D_Sino",
+      "canonical_pre867_stem": "South Balhae",
+      "rationale": "Pre-867 Balhae southern maritime provinces (Namhae-bu).",
+      "top_areal_candidates": [
+        {
+          "stem": "Hamgyong",
+          "category": "oronym",
+          "score": 7.8
+        },
+        {
+          "stem": "Okjeo",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Mohe",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_bukgye": {
+      "duchy": "d_bukgye",
+      "kingdom": "k_goguryeo",
+      "empire": "e_goryeo",
+      "capital_county": "c_seogyeong",
+      "capital_county_v2_name": "Pjongjang",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Pjongjang",
+      "rationale": "10th-c. Goryeo Northern Border circuit (Bukgye); promote capital county Pjongjang.",
+      "top_areal_candidates": [
+        {
+          "stem": "Goguryeo",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Taedong",
+          "category": "hydronym",
+          "score": 10.75
+        },
+        {
+          "stem": "Koreans",
+          "category": "tribe",
+          "score": 9.8
+        }
+      ]
+    },
+    "d_donggye": {
+      "duchy": "d_donggye",
+      "kingdom": "k_silla",
+      "empire": "e_goryeo",
+      "capital_county": "c_myeongju",
+      "capital_county_v2_name": "Dunkelmêrgouwe",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Dunkelmêrgouwe",
+      "rationale": "10th-c. Goryeo Eastern Border circuit (Donggye); promote capital county Dunkelmêrgouwe.",
+      "top_areal_candidates": [
+        {
+          "stem": "Dongye",
+          "category": "tribe",
+          "score": 10.8
+        },
+        {
+          "stem": "Taebaek",
+          "category": "oronym",
+          "score": 7.4
+        },
+        {
+          "stem": "Gwandong",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    },
+    "d_yukju": {
+      "duchy": "d_yukju",
+      "kingdom": "k_goguryeo",
+      "empire": "e_goryeo",
+      "capital_county": "c_jangjeong",
+      "capital_county_v2_name": "Gangnamsanmêch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Gangnamsanmêch",
+      "rationale": "10th-c. Goryeo Six Garrison Prefectures (Gangdong Yukju); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Goguryeo",
+          "category": "tribe",
+          "score": 13.2
+        },
+        {
+          "stem": "Koreans",
+          "category": "tribe",
+          "score": 9.05
+        },
+        {
+          "stem": "Korea",
+          "category": "hydronym",
+          "score": 7.9
+        }
+      ]
+    }
+  }
+}

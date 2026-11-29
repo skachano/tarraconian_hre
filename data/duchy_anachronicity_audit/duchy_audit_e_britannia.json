@@ -1,0 +1,168 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_britannia",
+    "batch": "Wave D2 Batch 1 (Europe)",
+    "total_independent_duchies": 5,
+    "classification_counts": {
+      "post867_anachronism": 1,
+      "pre867_choronym_or_ethnonym": 4
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 1,
+      "Track_D_Choronym": 4
+    }
+  },
+  "duchies": {
+    "d_albany": {
+      "duchy": "d_albany",
+      "kingdom": "k_scotland",
+      "empire": "e_britannia",
+      "capital_county": "c_gowrie",
+      "capital_county_v2_name": "Gowrie",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Alba",
+      "rationale": "Pre-867 Gaelic/Pictish heartland Alba / Albany.",
+      "top_areal_candidates": [
+        {
+          "stem": "Venicones",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Taexali",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Vacomagi",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_meath": {
+      "duchy": "d_meath",
+      "kingdom": "k_ireland",
+      "empire": "e_britannia",
+      "capital_county": "c_dublin",
+      "capital_county_v2_name": "Dublinburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Meath",
+      "rationale": "Pre-867 Irish central kingdom Mide / Meath.",
+      "top_areal_candidates": [
+        {
+          "stem": "Cauci",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Ciannachta",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Eblani",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_munster": {
+      "duchy": "d_munster",
+      "kingdom": "k_ireland",
+      "empire": "e_britannia",
+      "capital_county": "c_thomond",
+      "capital_county_v2_name": "Thomont",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Munster",
+      "rationale": "Pre-867 Irish provincial kingdom Mumu / Munster.",
+      "top_areal_candidates": [
+        {
+          "stem": "Eóganacht Áine",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Uí Fidgenti",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Éile",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_the_isles": {
+      "duchy": "d_the_isles",
+      "kingdom": "k_scotland",
+      "empire": "e_britannia",
+      "capital_county": "c_isle_of_man",
+      "capital_county_v2_name": "Man",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Sudreyjar",
+      "rationale": "Viking-age Hebrides & Man realm Suðreyjar.",
+      "top_areal_candidates": [
+        {
+          "stem": "Manx",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Norse-Gaels",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Irish Sea",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    },
+    "d_western_isles": {
+      "duchy": "d_western_isles",
+      "kingdom": "k_scotland",
+      "empire": "e_britannia",
+      "capital_county": "c_inner_hebrides",
+      "capital_county_v2_name": "Islay",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Islay",
+      "rationale": "Modern geographic label; promote pre-867 capital island county Islay.",
+      "top_areal_candidates": [
+        {
+          "stem": "Epidii",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Norse-Gaels",
+          "category": "tribe",
+          "score": 4.7
+        },
+        {
+          "stem": "Cenél Loairn",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    }
+  }
+}

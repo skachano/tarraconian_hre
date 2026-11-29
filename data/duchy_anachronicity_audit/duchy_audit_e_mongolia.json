@@ -1,0 +1,739 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_mongolia",
+    "batch": "Wave D2 Batch 3 (Iran, Steppe, South & Southeast Asia)",
+    "total_independent_duchies": 24,
+    "classification_counts": {
+      "capital_alias": 1,
+      "post867_anachronism": 9,
+      "pre867_choronym_or_ethnonym": 14
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 10,
+      "Track_D_Choronym": 14
+    }
+  },
+  "duchies": {
+    "d_EM_onon": {
+      "duchy": "d_EM_onon",
+      "kingdom": "k_buryatia",
+      "empire": "e_mongolia",
+      "capital_county": "c_EM_doodonon",
+      "capital_county_v2_name": "Chentiynstein",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Onon",
+      "rationale": "Pre-867 Onon River valley.",
+      "top_areal_candidates": [
+        {
+          "stem": "Shiwei",
+          "category": "tribe",
+          "score": 13.2
+        },
+        {
+          "stem": "Kherlen",
+          "category": "hydronym",
+          "score": 11.35
+        },
+        {
+          "stem": "Khentii",
+          "category": "oronym",
+          "score": 9.2
+        }
+      ]
+    },
+    "d_EM_wajiezi": {
+      "duchy": "d_EM_wajiezi",
+      "kingdom": "k_otuken",
+      "empire": "e_mongolia",
+      "capital_county": "c_EM_khiltsaiz",
+      "capital_county_v2_name": "Schiwei",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Schiwei",
+      "rationale": "Later Ming/Jurchen tribal term; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Shiwei",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Shilka",
+          "category": "hydronym",
+          "score": 12.75
+        },
+        {
+          "stem": "Onon",
+          "category": "hydronym",
+          "score": 12.4
+        }
+      ]
+    },
+    "d_SW_dashiweiguo": {
+      "duchy": "d_SW_dashiweiguo",
+      "kingdom": "k_otuken",
+      "empire": "e_mongolia",
+      "capital_county": "c_SW_mengwuo",
+      "capital_county_v2_name": "Mengwu",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Shiwei",
+      "rationale": "Tang-era Great Shiwei confederation (Da Shiwei).",
+      "top_areal_candidates": [
+        {
+          "stem": "Shiwei",
+          "category": "tribe",
+          "score": 16.25
+        },
+        {
+          "stem": "Hailar",
+          "category": "hydronym",
+          "score": 14.75
+        },
+        {
+          "stem": "Greater Khingan",
+          "category": "oronym",
+          "score": 14.25
+        }
+      ]
+    },
+    "d_SW_heicheziguo": {
+      "duchy": "d_SW_heicheziguo",
+      "kingdom": "k_otuken",
+      "empire": "e_mongolia",
+      "capital_county": "c_SW_zhongcheziguo",
+      "capital_county_v2_name": "Middeltschezi",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Heichezi",
+      "rationale": "Tang-era Heichezi Shiwei confederation.",
+      "top_areal_candidates": [
+        {
+          "stem": "Khitan",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Buir",
+          "category": "hydronym",
+          "score": 12.75
+        },
+        {
+          "stem": "Hulun",
+          "category": "hydronym",
+          "score": 12.75
+        }
+      ]
+    },
+    "d_angara": {
+      "duchy": "d_angara",
+      "kingdom": "k_buryatia",
+      "empire": "e_mongolia",
+      "capital_county": "c_kada",
+      "capital_county_v2_name": "Kadeburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Angara",
+      "rationale": "Pre-867 historical province/region Angara across e_mongolia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kurykans",
+          "category": "tribe",
+          "score": 12.85
+        },
+        {
+          "stem": "Baikal",
+          "category": "hydronym",
+          "score": 10.65
+        },
+        {
+          "stem": "Belaya",
+          "category": "hydronym",
+          "score": 10.65
+        }
+      ]
+    },
+    "d_bargujin_tukum": {
+      "duchy": "d_bargujin_tukum",
+      "kingdom": "k_buryatia",
+      "empire": "e_mongolia",
+      "capital_county": "c_chuya",
+      "capital_county_v2_name": "Tschuyeveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Bargujin Tukum",
+      "rationale": "Pre-867 historical province/region Bargujin Tukum across e_mongolia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kurykans",
+          "category": "tribe",
+          "score": 12.85
+        },
+        {
+          "stem": "Evenki",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Upper Angara",
+          "category": "hydronym",
+          "score": 8.65
+        }
+      ]
+    },
+    "d_blue_khakassia": {
+      "duchy": "d_blue_khakassia",
+      "kingdom": "k_buryatia",
+      "empire": "e_mongolia",
+      "capital_county": "c_anja",
+      "capital_county_v2_name": "Andschaburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Andschaburch",
+      "rationale": "Modern 20th-c. ethnonym Khakassia; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Dingling",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Ket",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Abakan",
+          "category": "hydronym",
+          "score": 8.65
+        }
+      ]
+    },
+    "d_chuna_valley": {
+      "duchy": "d_chuna_valley",
+      "kingdom": "k_buryatia",
+      "empire": "e_mongolia",
+      "capital_county": "c_bratsk",
+      "capital_county_v2_name": "Kurykans",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Chuna Valley",
+      "rationale": "Pre-867 historical province/region Chuna Valley across e_mongolia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kurykans",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Ket",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Yugh",
+          "category": "tribe",
+          "score": 9.8
+        }
+      ]
+    },
+    "d_dauria": {
+      "duchy": "d_dauria",
+      "kingdom": "k_buryatia",
+      "empire": "e_mongolia",
+      "capital_county": "c_bargajan",
+      "capital_county_v2_name": "Demirveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Dauria",
+      "rationale": "Pre-867 historical province/region Dauria across e_mongolia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kurykans",
+          "category": "tribe",
+          "score": 12.85
+        },
+        {
+          "stem": "Evenki",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Vitim",
+          "category": "hydronym",
+          "score": 8.65
+        }
+      ]
+    },
+    "d_eastern_sayan": {
+      "duchy": "d_eastern_sayan",
+      "kingdom": "k_buryatia",
+      "empire": "e_mongolia",
+      "capital_county": "c_karauda",
+      "capital_county_v2_name": "Kîrkîzburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Eastern Sayan",
+      "rationale": "Pre-867 historical province/region Eastern Sayan across e_mongolia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kitoy",
+          "category": "hydronym",
+          "score": 11.0
+        },
+        {
+          "stem": "Dingling",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Kurykans",
+          "category": "tribe",
+          "score": 9.8
+        }
+      ]
+    },
+    "d_em_tataria": {
+      "duchy": "d_em_tataria",
+      "kingdom": "k_buryatia",
+      "empire": "e_mongolia",
+      "capital_county": "c_em_dutulun",
+      "capital_county_v2_name": "Ulzburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Tatarland",
+      "rationale": "Pre-867 Otuz-Tatar / Shiwei steppe.",
+      "top_areal_candidates": [
+        {
+          "stem": "Shiwei",
+          "category": "tribe",
+          "score": 12.15
+        },
+        {
+          "stem": "Hulun",
+          "category": "hydronym",
+          "score": 10.65
+        },
+        {
+          "stem": "Xiongnu",
+          "category": "tribe",
+          "score": 9.8
+        }
+      ]
+    },
+    "d_em_wuguguo": {
+      "duchy": "d_em_wuguguo",
+      "kingdom": "k_gobi",
+      "empire": "e_mongolia",
+      "capital_county": "c_em_akhulun",
+      "capital_county_v2_name": "Tatars",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Tatars",
+      "rationale": "Liao-era 10th-c. Wugu confederation; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tatars",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Kherlen",
+          "category": "hydronym",
+          "score": 12.75
+        },
+        {
+          "stem": "Buir",
+          "category": "hydronym",
+          "score": 10.65
+        }
+      ]
+    },
+    "d_gobi_dadaels": {
+      "duchy": "d_gobi_dadaels",
+      "kingdom": "k_otuken",
+      "empire": "e_mongolia",
+      "capital_county": "c_em_dadaels",
+      "capital_county_v2_name": "Gurvanstein",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Gurvanstein",
+      "rationale": "Mod-coined steppe compound; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Gurvan Saikhan",
+          "category": "oronym",
+          "score": 6.85
+        },
+        {
+          "stem": "Ulaan",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Khongoryn Els",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_gobi_ongi": {
+      "duchy": "d_gobi_ongi",
+      "kingdom": "k_otuken",
+      "empire": "e_mongolia",
+      "capital_county": "c_gobi_ongi_gol",
+      "capital_county_v2_name": "Ongi",
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Ongi",
+      "rationale": "Short stem of capital county c_gobi_ongi_gol (Ongi).",
+      "top_areal_candidates": [
+        {
+          "stem": "Ulaan",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Ongi",
+          "category": "hydronym",
+          "score": 5.9
+        },
+        {
+          "stem": "Gurvan Saikhan",
+          "category": "oronym",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_gobi_shatuoguo": {
+      "duchy": "d_gobi_shatuoguo",
+      "kingdom": "k_gobi",
+      "empire": "e_mongolia",
+      "capital_county": "c_gobi_dorngovi",
+      "capital_county_v2_name": "Schâtuôbao",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Schâtuôbao",
+      "rationale": "Post-867 Shatuo kingdom label; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Shatuo",
+          "category": "tribe",
+          "score": 16.25
+        },
+        {
+          "stem": "Yin",
+          "category": "oronym",
+          "score": 14.25
+        },
+        {
+          "stem": "Xilin",
+          "category": "hydronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_khakass_hollow": {
+      "duchy": "d_khakass_hollow",
+      "kingdom": "k_buryatia",
+      "empire": "e_mongolia",
+      "capital_county": "c_abakan",
+      "capital_county_v2_name": "Abakanburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Abakanburch",
+      "rationale": "Modern 20th-c. Khakassia label; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Göktürks",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Minusinsk Hollow",
+          "category": "choronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Dingling",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_ogrash": {
+      "duchy": "d_ogrash",
+      "kingdom": "k_buryatia",
+      "empire": "e_mongolia",
+      "capital_county": "c_khentii",
+      "capital_county_v2_name": "Langdschuxuburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Langdschuxuburch",
+      "rationale": "Mod-coined steppe duchy; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Shiwei",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Rouran Khaganate",
+          "category": "tribe",
+          "score": 9.05
+        },
+        {
+          "stem": "Menza",
+          "category": "hydronym",
+          "score": 8.65
+        }
+      ]
+    },
+    "d_orkhon": {
+      "duchy": "d_orkhon",
+      "kingdom": "k_otuken",
+      "empire": "e_mongolia",
+      "capital_county": "c_karabalgasun",
+      "capital_county_v2_name": "Orduburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Orkhon",
+      "rationale": "Pre-867 historical province/region Orkhon across e_mongolia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Orkhon",
+          "category": "hydronym",
+          "score": 12.75
+        },
+        {
+          "stem": "Khangai",
+          "category": "oronym",
+          "score": 11.55
+        },
+        {
+          "stem": "Göktürks",
+          "category": "tribe",
+          "score": 11.55
+        }
+      ]
+    },
+    "d_selenga_valley": {
+      "duchy": "d_selenga_valley",
+      "kingdom": "k_buryatia",
+      "empire": "e_mongolia",
+      "capital_county": "c_baibalik",
+      "capital_county_v2_name": "Baibalikburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Selenga Valley",
+      "rationale": "Pre-867 historical province/region Selenga Valley across e_mongolia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Uyghurs",
+          "category": "tribe",
+          "score": 12.15
+        },
+        {
+          "stem": "Xiongnu",
+          "category": "tribe",
+          "score": 12.15
+        },
+        {
+          "stem": "Kurykans",
+          "category": "tribe",
+          "score": 9.05
+        }
+      ]
+    },
+    "d_shoria": {
+      "duchy": "d_shoria",
+      "kingdom": "k_buryatia",
+      "empire": "e_mongolia",
+      "capital_county": "c_kuzbas",
+      "capital_county_v2_name": "Togliveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Shoria",
+      "rationale": "Pre-867 historical province/region Shoria across e_mongolia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yenisei Kyrgyz",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Tom",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Shors",
+          "category": "tribe",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_togina": {
+      "duchy": "d_togina",
+      "kingdom": "k_buryatia",
+      "empire": "e_mongolia",
+      "capital_county": "c_arzhan",
+      "capital_county_v2_name": "Tuveburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Tuveburch",
+      "rationale": "Mod-coined Tuvan duchy; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Tuvans",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Little Yenisei",
+          "category": "hydronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Eastern Sayan",
+          "category": "oronym",
+          "score": 8.85
+        }
+      ]
+    },
+    "d_tsagaanbaigal": {
+      "duchy": "d_tsagaanbaigal",
+      "kingdom": "k_buryatia",
+      "empire": "e_mongolia",
+      "capital_county": "c_irkutsk",
+      "capital_county_v2_name": "Arugtaiburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Arugtaiburch",
+      "rationale": "Mod-coined Baikal compound; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kurykans",
+          "category": "tribe",
+          "score": 11.9
+        },
+        {
+          "stem": "Baikal",
+          "category": "hydronym",
+          "score": 10.4
+        },
+        {
+          "stem": "Angara",
+          "category": "hydronym",
+          "score": 7.0
+        }
+      ]
+    },
+    "d_uda_valley": {
+      "duchy": "d_uda_valley",
+      "kingdom": "k_buryatia",
+      "empire": "e_mongolia",
+      "capital_county": "c_chikoy",
+      "capital_county_v2_name": "Tschikoyburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Uda Valley",
+      "rationale": "Pre-867 historical province/region Uda Valley across e_mongolia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kurykans",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Selenga",
+          "category": "hydronym",
+          "score": 7.35
+        },
+        {
+          "stem": "Yablonoi",
+          "category": "oronym",
+          "score": 5.8
+        }
+      ]
+    },
+    "d_yenisei_kan": {
+      "duchy": "d_yenisei_kan",
+      "kingdom": "k_buryatia",
+      "empire": "e_mongolia",
+      "capital_county": "c_kansk",
+      "capital_county_v2_name": "Îsenveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Yenisei Kan",
+      "rationale": "Pre-867 historical province/region Yenisei Kan across e_mongolia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Yenisei Kyrgyz",
+          "category": "tribe",
+          "score": 16.25
+        },
+        {
+          "stem": "Yenisei",
+          "category": "hydronym",
+          "score": 14.75
+        },
+        {
+          "stem": "Kan",
+          "category": "hydronym",
+          "score": 11.7
+        }
+      ]
+    }
+  }
+}

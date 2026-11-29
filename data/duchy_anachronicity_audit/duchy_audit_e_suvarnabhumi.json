@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_suvarnabhumi",
+    "batch": "Wave D2 Batch 3 (Iran, Steppe, South & Southeast Asia)",
+    "total_independent_duchies": 8,
+    "classification_counts": {
+      "capital_alias": 1,
+      "post867_anachronism": 2,
+      "pre867_choronym_or_ethnonym": 5
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 3,
+      "Track_D_Choronym": 5
+    }
+  },
+  "duchies": {
+    "d_arakan": {
+      "duchy": "d_arakan",
+      "kingdom": "k_pagan",
+      "empire": "e_suvarnabhumi",
+      "capital_county": "c_vaisali",
+      "capital_county_v2_name": "Vaischâli",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Arakan",
+      "rationale": "Pre-867 historical province/region Arakan across e_suvarnabhumi.",
+      "top_areal_candidates": [
+        {
+          "stem": "Rakhine",
+          "category": "tribe",
+          "score": 9.2
+        },
+        {
+          "stem": "Arakan",
+          "category": "oronym",
+          "score": 8.5
+        },
+        {
+          "stem": "Pyu",
+          "category": "tribe",
+          "score": 7.4
+        }
+      ]
+    },
+    "d_muang_sua": {
+      "duchy": "d_muang_sua",
+      "kingdom": "k_dvaravati",
+      "empire": "e_suvarnabhumi",
+      "capital_county": "c_luang_prabang",
+      "capital_county_v2_name": "Laowîe",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Muang Sua",
+      "rationale": "Pre-867 historical province/region Muang Sua across e_suvarnabhumi.",
+      "top_areal_candidates": [
+        {
+          "stem": "Lanna",
+          "category": "tribe",
+          "score": 8.1
+        },
+        {
+          "stem": "Khmu",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Mekong",
+          "category": "hydronym",
+          "score": 5.9
+        }
+      ]
+    },
+    "d_ramannadesa": {
+      "duchy": "d_ramannadesa",
+      "kingdom": "k_pagan",
+      "empire": "e_suvarnabhumi",
+      "capital_county": "c_dagon",
+      "capital_county_v2_name": "Muttame",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Ramannadesa",
+      "rationale": "Pre-867 historical province/region Ramannadesa across e_suvarnabhumi.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mon",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Gulf of Martaban",
+          "category": "hydronym",
+          "score": 7.35
+        },
+        {
+          "stem": "Irrawaddy Delta",
+          "category": "topographic_feature",
+          "score": 5.65
+        }
+      ]
+    },
+    "d_sipsongpanna": {
+      "duchy": "d_sipsongpanna",
+      "kingdom": "k_dvaravati",
+      "empire": "e_suvarnabhumi",
+      "capital_county": "c_chiang_rung",
+      "capital_county_v2_name": "Tailuewîe",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Tailuewîe",
+      "rationale": "12th-c. Tai Lue kingdom (1180 CE); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mekong",
+          "category": "hydronym",
+          "score": 8.05
+        },
+        {
+          "stem": "Tai Lue",
+          "category": "tribe",
+          "score": 6.5
+        },
+        {
+          "stem": "Sipsongpanna",
+          "category": "choronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_tagaung": {
+      "duchy": "d_tagaung",
+      "kingdom": "k_pagan",
+      "empire": "e_suvarnabhumi",
+      "capital_county": "c_takon",
+      "capital_county_v2_name": "Ayeyarwady",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Tagaung",
+      "rationale": "Pre-867 historical province/region Tagaung across e_suvarnabhumi.",
+      "top_areal_candidates": [
+        {
+          "stem": "Pyu",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Irrawaddy",
+          "category": "hydronym",
+          "score": 7.7
+        },
+        {
+          "stem": "Mu",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_tengchong": {
+      "duchy": "d_tengchong",
+      "kingdom": "k_pagan",
+      "empire": "e_suvarnabhumi",
+      "capital_county": "c_momauk",
+      "capital_county_v2_name": "Tapingveste",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Tapingveste",
+      "rationale": "Ming-era garrison name (Tengchong); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kachin",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Shan",
+          "category": "tribe",
+          "score": 7.75
+        },
+        {
+          "stem": "Gaoligong",
+          "category": "oronym",
+          "score": 6.5
+        }
+      ]
+    },
+    "d_tun_sun": {
+      "duchy": "d_tun_sun",
+      "kingdom": "k_dvaravati",
+      "empire": "e_suvarnabhumi",
+      "capital_county": "c_THAI_phetchaburi",
+      "capital_county_v2_name": "Tanaosri",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Tun Sun",
+      "rationale": "Pre-867 historical province/region Tun Sun across e_suvarnabhumi.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mon",
+          "category": "tribe",
+          "score": 8.1
+        },
+        {
+          "stem": "Tai",
+          "category": "tribe",
+          "score": 6.15
+        },
+        {
+          "stem": "Tenasserim",
+          "category": "oronym",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_yongchang": {
+      "duchy": "d_yongchang",
+      "kingdom": "k_pagan",
+      "empire": "e_suvarnabhumi",
+      "capital_county": "c_yongchang_yongchang",
+      "capital_county_v2_name": "Yongtschang",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Yongtschang",
+      "rationale": "Short stem of pre-867 capital county c_yongchang_yongchang (Yongtschang).",
+      "top_areal_candidates": [
+        {
+          "stem": "Salween",
+          "category": "hydronym",
+          "score": 10.05
+        },
+        {
+          "stem": "Shan",
+          "category": "tribe",
+          "score": 7.4
+        },
+        {
+          "stem": "Gaoligong",
+          "category": "oronym",
+          "score": 6.5
+        }
+      ]
+    }
+  }
+}

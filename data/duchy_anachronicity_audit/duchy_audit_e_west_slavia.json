@@ -1,0 +1,319 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_west_slavia",
+    "batch": "Wave D2 Batch 1 (Europe)",
+    "total_independent_duchies": 10,
+    "classification_counts": {
+      "capital_alias": 1,
+      "post867_anachronism": 1,
+      "pre867_choronym_or_ethnonym": 8
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 2,
+      "Track_D_Choronym": 8
+    }
+  },
+  "duchies": {
+    "d_bohemia": {
+      "duchy": "d_bohemia",
+      "kingdom": "k_bohemia",
+      "empire": "e_west_slavia",
+      "capital_county": "c_praha",
+      "capital_county_v2_name": "Tschechenwart",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Bohemia",
+      "rationale": "Classical/pre-867 Boiohaemum / Duchy of Bohemia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Czechs",
+          "category": "tribe",
+          "score": 16.25
+        },
+        {
+          "stem": "Boii",
+          "category": "tribe",
+          "score": 12.85
+        },
+        {
+          "stem": "Elbe",
+          "category": "hydronym",
+          "score": 11.7
+        }
+      ]
+    },
+    "d_cherven_cities": {
+      "duchy": "d_cherven_cities",
+      "kingdom": "k_galicia-volhynia",
+      "empire": "e_west_slavia",
+      "capital_county": "c_belz",
+      "capital_county_v2_name": "Wîltrûtstein",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Wîltrûtstein",
+      "rationale": "981 CE Primary Chronicle term; inherit capital county v2 (Wîltrûtstein).",
+      "top_areal_candidates": [
+        {
+          "stem": "Lendians",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Roztocze",
+          "category": "oronym",
+          "score": 8.5
+        },
+        {
+          "stem": "Buzhans",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_kuyavia": {
+      "duchy": "d_kuyavia",
+      "kingdom": "k_poland",
+      "empire": "e_west_slavia",
+      "capital_county": "c_kujawy",
+      "capital_county_v2_name": "Kujawy",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Kujawy",
+      "rationale": "Latinized form of pre-867 capital county c_kujawy (Kujawy).",
+      "top_areal_candidates": [
+        {
+          "stem": "Polans",
+          "category": "tribe",
+          "score": 10.1
+        },
+        {
+          "stem": "Warta",
+          "category": "hydronym",
+          "score": 8.95
+        },
+        {
+          "stem": "Lechites",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_lesser_poland": {
+      "duchy": "d_lesser_poland",
+      "kingdom": "k_poland",
+      "empire": "e_west_slavia",
+      "capital_county": "c_krakowska",
+      "capital_county_v2_name": "Wisljanewart",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Wislanen",
+      "rationale": "Pre-867 Vistulan tribal heartland (Little Poland).",
+      "top_areal_candidates": [
+        {
+          "stem": "Vistula",
+          "category": "hydronym",
+          "score": 18.4
+        },
+        {
+          "stem": "Vistulans",
+          "category": "tribe",
+          "score": 16.25
+        },
+        {
+          "stem": "Lesser Poland",
+          "category": "choronym",
+          "score": 11.7
+        }
+      ]
+    },
+    "d_lower_silesia": {
+      "duchy": "d_lower_silesia",
+      "kingdom": "k_poland",
+      "empire": "e_west_slavia",
+      "capital_county": "c_breslau",
+      "capital_county_v2_name": "Slenschanieburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Lower Silesia",
+      "rationale": "Pre-867 Silesian tribal basin (Sleenzane, Bavarian Geographer 845).",
+      "top_areal_candidates": [
+        {
+          "stem": "Dadosesani",
+          "category": "tribe",
+          "score": 15.5
+        },
+        {
+          "stem": "Oder",
+          "category": "hydronym",
+          "score": 14.4
+        },
+        {
+          "stem": "Bóbr",
+          "category": "hydronym",
+          "score": 10.95
+        }
+      ]
+    },
+    "d_mazovia": {
+      "duchy": "d_mazovia",
+      "kingdom": "k_poland",
+      "empire": "e_west_slavia",
+      "capital_county": "c_plocka",
+      "capital_county_v2_name": "Mazowischanewart",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Mazovia",
+      "rationale": "Early medieval West Slavic province Masovia.",
+      "top_areal_candidates": [
+        {
+          "stem": "Masovians",
+          "category": "tribe",
+          "score": 16.25
+        },
+        {
+          "stem": "Masovia",
+          "category": "choronym",
+          "score": 14.05
+        },
+        {
+          "stem": "Vistula",
+          "category": "hydronym",
+          "score": 12.05
+        }
+      ]
+    },
+    "d_moravia": {
+      "duchy": "d_moravia",
+      "kingdom": "k_moravia",
+      "empire": "e_west_slavia",
+      "capital_county": "c_olomouc",
+      "capital_county_v2_name": "Morawa",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Moravia",
+      "rationale": "Pre-867 Great Moravia (attested 822 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Moravians",
+          "category": "tribe",
+          "score": 16.25
+        },
+        {
+          "stem": "Morava",
+          "category": "hydronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Oslava",
+          "category": "hydronym",
+          "score": 7.55
+        }
+      ]
+    },
+    "d_upper_silesia": {
+      "duchy": "d_upper_silesia",
+      "kingdom": "k_poland",
+      "empire": "e_west_slavia",
+      "capital_county": "c_opole",
+      "capital_county_v2_name": "Opoletwert",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Upper Silesia",
+      "rationale": "Pre-867 Opolini / upper Silesian basin (845 CE).",
+      "top_areal_candidates": [
+        {
+          "stem": "Silesia",
+          "category": "choronym",
+          "score": 13.7
+        },
+        {
+          "stem": "Opolans",
+          "category": "tribe",
+          "score": 13.2
+        },
+        {
+          "stem": "Golensizi",
+          "category": "tribe",
+          "score": 7.4
+        }
+      ]
+    },
+    "d_volhynia": {
+      "duchy": "d_volhynia",
+      "kingdom": "k_galicia-volhynia",
+      "empire": "e_west_slavia",
+      "capital_county": "c_volodymyr",
+      "capital_county_v2_name": "Wartmarch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Volhynia",
+      "rationale": "Pre-867 East Slavic tribe Volhynians (Bavarian Geographer Velunzani).",
+      "top_areal_candidates": [
+        {
+          "stem": "Polesia",
+          "category": "choronym",
+          "score": 10.65
+        },
+        {
+          "stem": "Dregoviches",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Western Bug",
+          "category": "hydronym",
+          "score": 9.35
+        }
+      ]
+    },
+    "d_wielkopolska": {
+      "duchy": "d_wielkopolska",
+      "kingdom": "k_poland",
+      "empire": "e_west_slavia",
+      "capital_county": "c_poznanska",
+      "capital_county_v2_name": "Îsenwart",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Polen",
+      "rationale": "Pre-867 Polan tribal heartland Greater Poland.",
+      "top_areal_candidates": [
+        {
+          "stem": "Polans",
+          "category": "tribe",
+          "score": 16.25
+        },
+        {
+          "stem": "Warta",
+          "category": "hydronym",
+          "score": 14.75
+        },
+        {
+          "stem": "Greater Poland",
+          "category": "choronym",
+          "score": 14.4
+        }
+      ]
+    }
+  }
+}

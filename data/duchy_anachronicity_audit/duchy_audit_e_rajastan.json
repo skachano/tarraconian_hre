@@ -1,0 +1,739 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_rajastan",
+    "batch": "Wave D2 Batch 3 (Iran, Steppe, South & Southeast Asia)",
+    "total_independent_duchies": 24,
+    "classification_counts": {
+      "capital_alias": 2,
+      "post867_anachronism": 1,
+      "pre867_choronym_or_ethnonym": 21
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 3,
+      "Track_D_Choronym": 21
+    }
+  },
+  "duchies": {
+    "d_ajmer": {
+      "duchy": "d_ajmer",
+      "kingdom": "k_rajputana",
+      "empire": "e_rajastan",
+      "capital_county": "c_ajayameru",
+      "capital_county_v2_name": "Âdâvale",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Âdâvale",
+      "rationale": "Founded 1113 CE by Ajayadeva; inherit capital county v2 (Âdâvale).",
+      "top_areal_candidates": [
+        {
+          "stem": "Rajputs",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Aravalli",
+          "category": "oronym",
+          "score": 8.5
+        },
+        {
+          "stem": "Meenas",
+          "category": "tribe",
+          "score": 8.45
+        }
+      ]
+    },
+    "d_akara_dasarna": {
+      "duchy": "d_akara_dasarna",
+      "kingdom": "k_malwa",
+      "empire": "e_rajastan",
+      "capital_county": "c_vidisa",
+      "capital_county_v2_name": "Vidiseburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Dasarna",
+      "rationale": "Classical Malwa kingdom Akara-Dasarna.",
+      "top_areal_candidates": [
+        {
+          "stem": "Malavas",
+          "category": "tribe",
+          "score": 11.9
+        },
+        {
+          "stem": "Betwa",
+          "category": "hydronym",
+          "score": 8.05
+        },
+        {
+          "stem": "Malwa",
+          "category": "choronym",
+          "score": 7.95
+        }
+      ]
+    },
+    "d_anartta": {
+      "duchy": "d_anartta",
+      "kingdom": "k_gujarat",
+      "empire": "e_rajastan",
+      "capital_county": "c_dvaraka",
+      "capital_county_v2_name": "Dvarake",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Anartta",
+      "rationale": "Pre-867 historical province/region Anartta across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Abhiras",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Gulf of Kutch",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Kathis",
+          "category": "tribe",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_anupa": {
+      "duchy": "d_anupa",
+      "kingdom": "k_malwa",
+      "empire": "e_rajastan",
+      "capital_county": "c_thalner",
+      "capital_county_v2_name": "Tâptîkot",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Anupa",
+      "rationale": "Pre-867 historical province/region Anupa across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Abhiras",
+          "category": "tribe",
+          "score": 9.2
+        },
+        {
+          "stem": "Satpura",
+          "category": "oronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Bhils",
+          "category": "tribe",
+          "score": 7.75
+        }
+      ]
+    },
+    "d_dadhipadra": {
+      "duchy": "d_dadhipadra",
+      "kingdom": "k_malwa",
+      "empire": "e_rajastan",
+      "capital_county": "c_dhara",
+      "capital_county_v2_name": "Darakot",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Dadhipadra",
+      "rationale": "Pre-867 historical province/region Dadhipadra across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Malavas",
+          "category": "tribe",
+          "score": 5.8
+        },
+        {
+          "stem": "Gambhir",
+          "category": "hydronym",
+          "score": 4.3
+        },
+        {
+          "stem": "Narmada",
+          "category": "hydronym",
+          "score": 4.3
+        }
+      ]
+    },
+    "d_gandhara": {
+      "duchy": "d_gandhara",
+      "kingdom": "k_punjab",
+      "empire": "e_rajastan",
+      "capital_county": "c_udabhanda",
+      "capital_county_v2_name": "Udabhandaburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Gandhara",
+      "rationale": "Pre-867 historical province/region Gandhara across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Pashtuns",
+          "category": "tribe",
+          "score": 10.8
+        },
+        {
+          "stem": "Indus",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Kurram",
+          "category": "hydronym",
+          "score": 5.55
+        }
+      ]
+    },
+    "d_gurjara_mandala": {
+      "duchy": "d_gurjara_mandala",
+      "kingdom": "k_gujarat",
+      "empire": "e_rajastan",
+      "capital_county": "c_sarasvata_mandala",
+      "capital_county_v2_name": "Sarasvata",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Gurjaraland",
+      "rationale": "Pre-867 Gurjara-Pratihara heartland.",
+      "top_areal_candidates": [
+        {
+          "stem": "Mahi",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Bhils",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Sabarmati",
+          "category": "hydronym",
+          "score": 6.65
+        }
+      ]
+    },
+    "d_haritanaka": {
+      "duchy": "d_haritanaka",
+      "kingdom": "k_delhi",
+      "empire": "e_rajastan",
+      "capital_county": "c_tribandapura",
+      "capital_county_v2_name": "Vikramagarh",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Haritanaka",
+      "rationale": "Pre-867 historical province/region Haritanaka across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Ghaggar-Hakra",
+          "category": "hydronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Jats",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Yaudheya",
+          "category": "tribe",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_jangladesh": {
+      "duchy": "d_jangladesh",
+      "kingdom": "k_rajputana",
+      "empire": "e_rajastan",
+      "capital_county": "c_reni",
+      "capital_county_v2_name": "Dschatt",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Jangladesh",
+      "rationale": "Pre-867 historical province/region Jangladesh across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Thar",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Bagar",
+          "category": "choronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Jats",
+          "category": "tribe",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_jejakabhukti": {
+      "duchy": "d_jejakabhukti",
+      "kingdom": "k_kosala",
+      "empire": "e_rajastan",
+      "capital_county": "c_mahoba",
+      "capital_county_v2_name": "Vetravatîburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Jejakabhukti",
+      "rationale": "Pre-867 historical province/region Jejakabhukti across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Chandelas",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Ken",
+          "category": "hydronym",
+          "score": 6.6
+        },
+        {
+          "stem": "Chedis",
+          "category": "tribe",
+          "score": 5.05
+        }
+      ]
+    },
+    "d_kasi": {
+      "duchy": "d_kasi",
+      "kingdom": "k_kosala",
+      "empire": "e_rajastan",
+      "capital_county": "c_jaunpur",
+      "capital_county_v2_name": "Gomtî",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Kasi",
+      "rationale": "Pre-867 historical province/region Kasi across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Rajbhars",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Ganges",
+          "category": "hydronym",
+          "score": 6.65
+        },
+        {
+          "stem": "Karmanasa",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_khasa": {
+      "duchy": "d_khasa",
+      "kingdom": "k_himalaya",
+      "empire": "e_rajastan",
+      "capital_county": "c_jumla",
+      "capital_county_v2_name": "Karnâlî",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Khasa",
+      "rationale": "Pre-867 historical province/region Khasa across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Khasas",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Magars",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Gandaki",
+          "category": "hydronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_kurmanchal": {
+      "duchy": "d_kurmanchal",
+      "kingdom": "k_himalaya",
+      "empire": "e_rajastan",
+      "capital_county": "c_kumaon",
+      "capital_county_v2_name": "Kumaon",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Kumaon",
+      "rationale": "Sanskrit name of pre-867 capital county c_kumaon (Kumaon).",
+      "top_areal_candidates": [
+        {
+          "stem": "Khasas",
+          "category": "tribe",
+          "score": 8.45
+        },
+        {
+          "stem": "Kumaonis",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Mahakali",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_kuru": {
+      "duchy": "d_kuru",
+      "kingdom": "k_delhi",
+      "empire": "e_rajastan",
+      "capital_county": "c_delhi",
+      "capital_county_v2_name": "Indraprasthe",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Kuru",
+      "rationale": "Pre-867 historical province/region Kuru across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Gurjars",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Kurus",
+          "category": "tribe",
+          "score": 7.75
+        },
+        {
+          "stem": "Yamuna",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_lahore": {
+      "duchy": "d_lahore",
+      "kingdom": "k_punjab",
+      "empire": "e_rajastan",
+      "capital_county": "c_lahur",
+      "capital_county_v2_name": "Pandschâbî",
+      "classification": "capital_alias",
+      "is_historical_at_867": false,
+      "duchy_basis": "capital_seat",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Pandschâbî",
+      "rationale": "Modern spelling of capital county c_lahur.",
+      "top_areal_candidates": [
+        {
+          "stem": "Chenab",
+          "category": "hydronym",
+          "score": 12.05
+        },
+        {
+          "stem": "Dogras",
+          "category": "tribe",
+          "score": 10.1
+        },
+        {
+          "stem": "Ravi",
+          "category": "hydronym",
+          "score": 8.65
+        }
+      ]
+    },
+    "d_lata": {
+      "duchy": "d_lata",
+      "kingdom": "k_gujarat",
+      "empire": "e_rajastan",
+      "capital_county": "c_vadodara",
+      "capital_county_v2_name": "Vadodareburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Lata",
+      "rationale": "Pre-867 historical province/region Lata across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Bhils",
+          "category": "tribe",
+          "score": 4.7
+        },
+        {
+          "stem": "Kolis",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Tapti",
+          "category": "hydronym",
+          "score": 3.2
+        }
+      ]
+    },
+    "d_limbuwan": {
+      "duchy": "d_limbuwan",
+      "kingdom": "k_himalaya",
+      "empire": "e_rajastan",
+      "capital_county": "c_ilam",
+      "capital_county_v2_name": "Mecî",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Limbuwan",
+      "rationale": "Pre-867 historical province/region Limbuwan across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kiratas",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Limbus",
+          "category": "tribe",
+          "score": 5.05
+        },
+        {
+          "stem": "Mechi",
+          "category": "hydronym",
+          "score": 4.3
+        }
+      ]
+    },
+    "d_maru": {
+      "duchy": "d_maru",
+      "kingdom": "k_rajputana",
+      "empire": "e_rajastan",
+      "capital_county": "c_mandavyapura",
+      "capital_county_v2_name": "Tugentstat",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Maru",
+      "rationale": "Pre-867 historical province/region Maru across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Rajputs",
+          "category": "tribe",
+          "score": 13.55
+        },
+        {
+          "stem": "Aravalli",
+          "category": "oronym",
+          "score": 7.75
+        },
+        {
+          "stem": "Luni",
+          "category": "hydronym",
+          "score": 6.65
+        }
+      ]
+    },
+    "d_nepal": {
+      "duchy": "d_nepal",
+      "kingdom": "k_himalaya",
+      "empire": "e_rajastan",
+      "capital_county": "c_kathmandu",
+      "capital_county_v2_name": "Vâgmatîklûse",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Nepal",
+      "rationale": "Pre-867 historical province/region Nepal across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Newars",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Terai",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Bagmati",
+          "category": "hydronym",
+          "score": 7.0
+        }
+      ]
+    },
+    "d_pamir": {
+      "duchy": "d_pamir",
+      "kingdom": "k_kashmir",
+      "empire": "e_rajastan",
+      "capital_county": "c_gilgit",
+      "capital_county_v2_name": "Klein-Bolor",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Pamir",
+      "rationale": "Pre-867 historical province/region Pamir across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Burushos",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Karakoram",
+          "category": "oronym",
+          "score": 5.8
+        },
+        {
+          "stem": "Wakhis",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_saryupara": {
+      "duchy": "d_saryupara",
+      "kingdom": "k_kosala",
+      "empire": "e_rajastan",
+      "capital_county": "c_ayodhya",
+      "capital_county_v2_name": "Ayodhyeveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Saryupara",
+      "rationale": "Pre-867 historical province/region Saryupara across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Ghaghara",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Tharus",
+          "category": "tribe",
+          "score": 7.4
+        },
+        {
+          "stem": "Awadh",
+          "category": "choronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_saurashtra": {
+      "duchy": "d_saurashtra",
+      "kingdom": "k_gujarat",
+      "empire": "e_rajastan",
+      "capital_county": "c_valabhi",
+      "capital_county_v2_name": "Valabhiveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Saurashtra",
+      "rationale": "Pre-867 historical province/region Saurashtra across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Maitrakas",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Shetrunji",
+          "category": "hydronym",
+          "score": 7.35
+        },
+        {
+          "stem": "Girnar",
+          "category": "oronym",
+          "score": 6.1
+        }
+      ]
+    },
+    "d_sauvira": {
+      "duchy": "d_sauvira",
+      "kingdom": "k_sindh",
+      "empire": "e_rajastan",
+      "capital_county": "c_debul",
+      "capital_county_v2_name": "Debul",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Sauvira",
+      "rationale": "Pre-867 historical province/region Sauvira across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Sindhis",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Thar",
+          "category": "choronym",
+          "score": 8.25
+        },
+        {
+          "stem": "Samma",
+          "category": "tribe",
+          "score": 8.15
+        }
+      ]
+    },
+    "d_stravani": {
+      "duchy": "d_stravani",
+      "kingdom": "k_sindh",
+      "empire": "e_rajastan",
+      "capital_county": "c_ludrava",
+      "capital_county_v2_name": "Lavanavatî",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Stravani",
+      "rationale": "Pre-867 historical province/region Stravani across e_rajastan.",
+      "top_areal_candidates": [
+        {
+          "stem": "Luni",
+          "category": "hydronym",
+          "score": 7.35
+        },
+        {
+          "stem": "Thar",
+          "category": "choronym",
+          "score": 6.65
+        },
+        {
+          "stem": "Bhati",
+          "category": "tribe",
+          "score": 5.8
+        }
+      ]
+    }
+  }
+}

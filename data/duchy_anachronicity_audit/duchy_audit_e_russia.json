@@ -1,0 +1,168 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_russia",
+    "batch": "Wave D2 Batch 1 (Europe)",
+    "total_independent_duchies": 5,
+    "classification_counts": {
+      "post867_anachronism": 1,
+      "pre867_choronym_or_ethnonym": 4
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 1,
+      "Track_D_Choronym": 4
+    }
+  },
+  "duchies": {
+    "d_biarmia": {
+      "duchy": "d_biarmia",
+      "kingdom": "k_bjarmaland",
+      "empire": "e_russia",
+      "capital_county": "c_kholmogory",
+      "capital_county_v2_name": "Bjarmiansburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Biarmia",
+      "rationale": "Pre-867 White Sea/Dvina Finnic realm Bjarmaland (Ohthere).",
+      "top_areal_candidates": [
+        {
+          "stem": "Onega",
+          "category": "hydronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Bjarmians",
+          "category": "tribe",
+          "score": 9.55
+        },
+        {
+          "stem": "White Sea",
+          "category": "hydronym",
+          "score": 9.35
+        }
+      ]
+    },
+    "d_chernigov": {
+      "duchy": "d_chernigov",
+      "kingdom": "k_ruthenia",
+      "empire": "e_russia",
+      "capital_county": "c_starodub",
+      "capital_county_v2_name": "Desinazelle",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Desinazelle",
+      "rationale": "First attested 907 CE (post-867); inherit capital county v2 (Desinazelle).",
+      "top_areal_candidates": [
+        {
+          "stem": "Severians",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Seym",
+          "category": "hydronym",
+          "score": 9.3
+        },
+        {
+          "stem": "Desna",
+          "category": "hydronym",
+          "score": 7.0
+        }
+      ]
+    },
+    "d_chudia": {
+      "duchy": "d_chudia",
+      "kingdom": "k_bjarmaland",
+      "empire": "e_russia",
+      "capital_county": "c_totma",
+      "capital_county_v2_name": "Chudiburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Chudia",
+      "rationale": "Pre-867 Finnic Zavolochye Chud territory.",
+      "top_areal_candidates": [
+        {
+          "stem": "Chud",
+          "category": "tribe",
+          "score": 9.2
+        },
+        {
+          "stem": "Kubenskoye",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Vepsians",
+          "category": "tribe",
+          "score": 5.05
+        }
+      ]
+    },
+    "d_opolye": {
+      "duchy": "d_opolye",
+      "kingdom": "k_opolye",
+      "empire": "e_russia",
+      "capital_county": "c_yaroslavl",
+      "capital_county_v2_name": "Merjaburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Opolye",
+      "rationale": "Early medieval Vladimir-Suzdal open agricultural plain Opolye.",
+      "top_areal_candidates": [
+        {
+          "stem": "Meryans",
+          "category": "tribe",
+          "score": 12.25
+        },
+        {
+          "stem": "Zalesye",
+          "category": "choronym",
+          "score": 7.9
+        },
+        {
+          "stem": "Krivichs",
+          "category": "tribe",
+          "score": 7.75
+        }
+      ]
+    },
+    "d_vepsia": {
+      "duchy": "d_vepsia",
+      "kingdom": "k_novgorod",
+      "empire": "e_russia",
+      "capital_county": "c_tikhvin",
+      "capital_county_v2_name": "Tichwinwerc",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Vepsia",
+      "rationale": "Pre-867 Finnic tribe Ves' / Vepsians (Primary Chronicle).",
+      "top_areal_candidates": [
+        {
+          "stem": "Vepsians",
+          "category": "tribe",
+          "score": 11.9
+        },
+        {
+          "stem": "Msta",
+          "category": "hydronym",
+          "score": 3.95
+        },
+        {
+          "stem": "Chagodoshcha",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    }
+  }
+}

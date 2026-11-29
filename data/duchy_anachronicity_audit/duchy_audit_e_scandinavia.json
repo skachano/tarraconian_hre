@@ -1,0 +1,709 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "empire": "e_scandinavia",
+    "batch": "Wave D2 Batch 1 (Europe)",
+    "total_independent_duchies": 23,
+    "classification_counts": {
+      "capital_alias": 3,
+      "post867_anachronism": 2,
+      "pre867_choronym_or_ethnonym": 18
+    },
+    "recommended_track_counts": {
+      "Track_D_Cap": 5,
+      "Track_D_Choronym": 18
+    }
+  },
+  "duchies": {
+    "d_aarjetje": {
+      "duchy": "d_aarjetje",
+      "kingdom": "k_sapmi",
+      "empire": "e_scandinavia",
+      "capital_county": "c_pite",
+      "capital_county_v2_name": "Pite",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Aarjetje",
+      "rationale": "Indigenous Pite/Ume Sámi highland region.",
+      "top_areal_candidates": [
+        {
+          "stem": "Forest Sámi",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Sámi",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Southern Sámi",
+          "category": "tribe",
+          "score": 7.05
+        }
+      ]
+    },
+    "d_agder": {
+      "duchy": "d_agder",
+      "kingdom": "k_norway",
+      "empire": "e_scandinavia",
+      "capital_county": "c_nedenes",
+      "capital_county_v2_name": "Trymlingarburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Agder",
+      "rationale": "Pre-867 Norwegian petty kingdom Agðir.",
+      "top_areal_candidates": [
+        {
+          "stem": "Egder",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Byglandsfjorden",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Kvina",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    },
+    "d_bergslagen": {
+      "duchy": "d_bergslagen",
+      "kingdom": "k_sweden",
+      "empire": "e_scandinavia",
+      "capital_county": "c_dalabergslagen",
+      "capital_county_v2_name": "Faleneberch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Faleneberch",
+      "rationale": "14th-c. Swedish mining district; inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Swedes",
+          "category": "tribe",
+          "score": 12.25
+        },
+        {
+          "stem": "Siljan",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Geats",
+          "category": "tribe",
+          "score": 5.4
+        }
+      ]
+    },
+    "d_dalir": {
+      "duchy": "d_dalir",
+      "kingdom": "k_norway",
+      "empire": "e_scandinavia",
+      "capital_county": "c_hedmork",
+      "capital_county_v2_name": "Landesberch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Dalir",
+      "rationale": "Pre-867 Norwegian inland valley province Upplönd/Dalir.",
+      "top_areal_candidates": [
+        {
+          "stem": "Heiner",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Trønder",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Sámi",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_duortnoseatnu": {
+      "duchy": "d_duortnoseatnu",
+      "kingdom": "k_sapmi",
+      "empire": "e_scandinavia",
+      "capital_county": "c_siggevara",
+      "capital_county_v2_name": "Siggevaraberch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Duortnos",
+      "rationale": "Indigenous Sámi Torne River region.",
+      "top_areal_candidates": [
+        {
+          "stem": "Sámi",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Lule Sámi",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Mountain Sámi",
+          "category": "tribe",
+          "score": 7.05
+        }
+      ]
+    },
+    "d_giemajohka": {
+      "duchy": "d_giemajohka",
+      "kingdom": "k_sapmi",
+      "empire": "e_scandinavia",
+      "capital_county": "c_peaccam",
+      "capital_county_v2_name": "Peaccam",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Giemajohka",
+      "rationale": "Indigenous Sámi Kemi/Inari river region.",
+      "top_areal_candidates": [
+        {
+          "stem": "Kemi Sámi",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Karelians",
+          "category": "tribe",
+          "score": 9.4
+        },
+        {
+          "stem": "Kola Sámi",
+          "category": "tribe",
+          "score": 9.05
+        }
+      ]
+    },
+    "d_gotland": {
+      "duchy": "d_gotland",
+      "kingdom": "k_sweden",
+      "empire": "e_scandinavia",
+      "capital_county": "c_gutland",
+      "capital_county_v2_name": "Gotlant",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Gotlant",
+      "rationale": "Standard spelling of pre-867 capital county c_gutland (Gotlant).",
+      "top_areal_candidates": [
+        {
+          "stem": "Gutes",
+          "category": "tribe",
+          "score": 5.8
+        },
+        {
+          "stem": "Gotland",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Vagoth",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_guoldat": {
+      "duchy": "d_guoldat",
+      "kingdom": "k_sapmi",
+      "empire": "e_scandinavia",
+      "capital_county": "c_jovvkuj",
+      "capital_county_v2_name": "Jovvkuj",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Guoldat",
+      "rationale": "Indigenous Sámi Kola Peninsula (Guoládat).",
+      "top_areal_candidates": [
+        {
+          "stem": "Ter Sámi",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Kildin Sámi",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Kola",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_halogaland": {
+      "duchy": "d_halogaland",
+      "kingdom": "k_norway",
+      "empire": "e_scandinavia",
+      "capital_county": "c_bothin",
+      "capital_county_v2_name": "Kjartânsberch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Halogaland",
+      "rationale": "Pre-867 northern Norwegian realm Hálogaland (Ohthere).",
+      "top_areal_candidates": [
+        {
+          "stem": "Norsemen",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Sámi",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Vesterålen",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    },
+    "d_iceland": {
+      "duchy": "d_iceland",
+      "kingdom": "k_norway",
+      "empire": "e_scandinavia",
+      "capital_county": "c_vestisland",
+      "capital_county_v2_name": "Reykjavîkburch",
+      "classification": "post867_anachronism",
+      "is_historical_at_867": false,
+      "duchy_basis": "anachronistic_post867",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Reykjavîkburch",
+      "rationale": "Iceland settled c. 874 CE (post-867); inherit capital county v2.",
+      "top_areal_candidates": [
+        {
+          "stem": "Papar",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Breiðafjörður",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Faxaflói",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    },
+    "d_jamtland": {
+      "duchy": "d_jamtland",
+      "kingdom": "k_norway",
+      "empire": "e_scandinavia",
+      "capital_county": "c_jamtfir",
+      "capital_county_v2_name": "Jämtlant",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Jämtlant",
+      "rationale": "Standard spelling of pre-867 capital county c_jamtfir (Jämtlant).",
+      "top_areal_candidates": [
+        {
+          "stem": "Jämtar",
+          "category": "tribe",
+          "score": 11.2
+        },
+        {
+          "stem": "Sámi",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Hälsingar",
+          "category": "tribe",
+          "score": 9.05
+        }
+      ]
+    },
+    "d_jylland": {
+      "duchy": "d_jylland",
+      "kingdom": "k_denmark",
+      "empire": "e_scandinavia",
+      "capital_county": "c_aarhus",
+      "capital_county_v2_name": "Gellonesveste",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Jylland",
+      "rationale": "Pre-867 Jutland Peninsula (Jutes / Jótar).",
+      "top_areal_candidates": [
+        {
+          "stem": "Charudes",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Jutes",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Cimbri",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_karelia": {
+      "duchy": "d_karelia",
+      "kingdom": "k_finland",
+      "empire": "e_scandinavia",
+      "capital_county": "c_kakisalmi",
+      "capital_county_v2_name": "Îsentorn",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Karelia",
+      "rationale": "Pre-867 Finnic Karelian homeland (Kirjalaland).",
+      "top_areal_candidates": [
+        {
+          "stem": "Karelians",
+          "category": "tribe",
+          "score": 18.25
+        },
+        {
+          "stem": "Karelian Isthmus",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Onega",
+          "category": "hydronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_norrland": {
+      "duchy": "d_norrland",
+      "kingdom": "k_sweden",
+      "empire": "e_scandinavia",
+      "capital_county": "c_halsingland",
+      "capital_county_v2_name": "Hälsinglant",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Norrland",
+      "rationale": "Northern Swedish coastal lands Norrland.",
+      "top_areal_candidates": [
+        {
+          "stem": "Sámi",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Swedes",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Forest Sámi",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_northern_isles": {
+      "duchy": "d_northern_isles",
+      "kingdom": "k_norway",
+      "empire": "e_scandinavia",
+      "capital_county": "c_faereyar",
+      "capital_county_v2_name": "Färöer",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "island_or_physiographic",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Nordreyjar",
+      "rationale": "Pre-867 Norse Northern Isles (Orkney/Shetland/Faroes, Norðreyjar).",
+      "top_areal_candidates": [
+        {
+          "stem": "Picts",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Papar",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Mainland",
+          "category": "topographic_feature",
+          "score": 4.2
+        }
+      ]
+    },
+    "d_pohjanmaa": {
+      "duchy": "d_pohjanmaa",
+      "kingdom": "k_finland",
+      "empire": "e_scandinavia",
+      "capital_county": "c_oulu",
+      "capital_county_v2_name": "Cypriânburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Kvenland",
+      "rationale": "Pre-867 Ostrobothnia / Kvenland (Ohthere's Cwenas).",
+      "top_areal_candidates": [
+        {
+          "stem": "Kvens",
+          "category": "tribe",
+          "score": 12.85
+        },
+        {
+          "stem": "Kainuu",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Forest Sámi",
+          "category": "tribe",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_savo": {
+      "duchy": "d_savo",
+      "kingdom": "k_finland",
+      "empire": "e_scandinavia",
+      "capital_county": "c_olavinlinna",
+      "capital_county_v2_name": "Ecgberhtwerc",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Savo",
+      "rationale": "Traditional Finnic inland lake province Savonia / Savo.",
+      "top_areal_candidates": [
+        {
+          "stem": "Karelians",
+          "category": "tribe",
+          "score": 11.2
+        },
+        {
+          "stem": "Sámi",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Tavastians",
+          "category": "tribe",
+          "score": 4.7
+        }
+      ]
+    },
+    "d_smaland": {
+      "duchy": "d_smaland",
+      "kingdom": "k_sweden",
+      "empire": "e_scandinavia",
+      "capital_county": "c_more",
+      "capital_county_v2_name": "More",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Smaland",
+      "rationale": "Pre-867 southern Swedish petty lands Småland.",
+      "top_areal_candidates": [
+        {
+          "stem": "Geats",
+          "category": "tribe",
+          "score": 16.25
+        },
+        {
+          "stem": "Emån",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Alsterån",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_svealand": {
+      "duchy": "d_svealand",
+      "kingdom": "k_sweden",
+      "empire": "e_scandinavia",
+      "capital_county": "c_upland",
+      "capital_county_v2_name": "Uplant",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Svealand",
+      "rationale": "Pre-867 core Swedish realm Svíþjóð / Svealand.",
+      "top_areal_candidates": [
+        {
+          "stem": "Swedes",
+          "category": "tribe",
+          "score": 12.25
+        },
+        {
+          "stem": "Mälaren",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Roslagen",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_trandalog": {
+      "duchy": "d_trandalog",
+      "kingdom": "k_norway",
+      "empire": "e_scandinavia",
+      "capital_county": "c_trandheim",
+      "capital_county_v2_name": "Trondheim",
+      "classification": "capital_alias",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Cap",
+      "canonical_pre867_stem": "Trondheim",
+      "rationale": "Norse legal district of pre-867 capital county c_trandheim (Trondheim).",
+      "top_areal_candidates": [
+        {
+          "stem": "Trønder",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Norsemen",
+          "category": "tribe",
+          "score": 7.4
+        },
+        {
+          "stem": "Beitstadfjorden",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    },
+    "d_vestlandi": {
+      "duchy": "d_vestlandi",
+      "kingdom": "k_norway",
+      "empire": "e_scandinavia",
+      "capital_county": "c_rogalandi",
+      "capital_county_v2_name": "Rogalant",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Vestland",
+      "rationale": "Pre-867 Western Norway coastal fjords Vestlandet.",
+      "top_areal_candidates": [
+        {
+          "stem": "Charudes",
+          "category": "tribe",
+          "score": 8.1
+        },
+        {
+          "stem": "Rugii",
+          "category": "tribe",
+          "score": 5.8
+        },
+        {
+          "stem": "Norsemen",
+          "category": "tribe",
+          "score": 5.4
+        }
+      ]
+    },
+    "d_viken": {
+      "duchy": "d_viken",
+      "kingdom": "k_norway",
+      "empire": "e_scandinavia",
+      "capital_county": "c_vingulmork",
+      "capital_county_v2_name": "Wingulmarch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "pagus_district",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Viken",
+      "rationale": "Pre-867 Oslofjord maritime realm Vík / Viken.",
+      "top_areal_candidates": [
+        {
+          "stem": "Norsemen",
+          "category": "tribe",
+          "score": 9.2
+        },
+        {
+          "stem": "Geats",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Oslofjord",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_vuovdisamieana": {
+      "duchy": "d_vuovdisamieana",
+      "kingdom": "k_sapmi",
+      "empire": "e_scandinavia",
+      "capital_county": "c_biton",
+      "capital_county_v2_name": "Bitonburch",
+      "classification": "pre867_choronym_or_ethnonym",
+      "is_historical_at_867": true,
+      "duchy_basis": "ethnonym_land",
+      "recommended_track": "Track_D_Choronym",
+      "canonical_pre867_stem": "Sameland",
+      "rationale": "Indigenous Forest Sámi Lapland region.",
+      "top_areal_candidates": [
+        {
+          "stem": "Sámi",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Forest Sámi",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Kvens",
+          "category": "tribe",
+          "score": 7.4
+        }
+      ]
+    }
+  }
+}

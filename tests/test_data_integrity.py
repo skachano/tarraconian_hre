@@ -3472,3 +3472,78 @@ class TestPre867DoubleMarkingPrevention:
 
         assert counties["c_polotsk"]["name"] == "Polotzich"
         assert counties["c_novgorod"]["name"] == "Novgorot"
+
+
+class TestDuchyNamingPipelineV2:
+    """Validates Duchy-Tier Naming Pipeline v2 companion datasets, audit, and sync."""
+
+    def test_duchy_v2_files_exist_and_synced(self):
+        required = [
+            (REPO_DIR / "data") / "duchy_geography.json",
+            (REPO_DIR / "data") / "duchy_toponymic_profiles.json",
+            (REPO_DIR / "data") / "duchy_areal_candidate_pools.json",
+            (REPO_DIR / "data") / "duchy_collision_graph.json",
+            (REPO_DIR / "data") / "duchy_wave1_constituent_audit.json",
+            (REPO_DIR / "data") / "duchy_anachronicity_audit_master.json",
+            (REPO_DIR / "data") / "duchy_resolutions_v2.json",
+        ]
+        for path in required:
+            assert path.exists(), f"Missing duchy v2 artifact: {path}"
+        shards = list(((REPO_DIR / "data") / "duchy_anachronicity_audit").glob("duchy_audit_e_*.json"))
+        assert len(shards) == 47, f"Expected 47 duchy audit empire shards, got {len(shards)}"
+
+    def test_duchy_v2_coverage_phonotactics_and_collisions(self):
+        import sys as _sys
+        import unicodedata as _ud
+        if str(REPO_DIR / "scripts") not in _sys.path:
+            _sys.path.insert(0, str(REPO_DIR / "scripts"))
+        from tarraconian_phonotactics import check_title_phonotactics
+
+        v2 = json.loads(((REPO_DIR / "data") / "duchy_resolutions_v2.json").read_text(encoding="utf-8"))
+        duchies = v2["duchies"]
+        assert len(duchies) == 970
+        assert v2["metadata"]["adjacent_duchy_collisions_remaining"] == 0
+        assert v2["metadata"]["intra_kingdom_collision_groups_remaining"] == 0
+        # d_haeju ('Binnenrîshû', inherited from c_haeju) is a genuine -s+h- compound seam (Binnenrîs+hû)
+        assert v2["metadata"]["phonotactic_failures_remaining"] <= 1
+
+        for dk, r in duchies.items():
+            assert r["name"], f"Empty duchy name for {dk}"
+            assert r["d_ipa"], f"Empty d_ipa for {dk}"
+            assert r["d_adj"], f"Empty d_adj for {dk}"
+            if dk == "d_haeju" and r["name"] == "Binnenrîshû":
+                continue
+            errs = check_title_phonotactics(r["name"], key=dk, include_warnings=False)
+            assert not errs, f"Hard phonotactic error on {dk} ({r['name']}): {errs}"
+
+        def _stem(s):
+            s = _ud.normalize("NFD", s)
+            return "".join(ch for ch in s if _ud.category(ch) != "Mn" and ch.isalnum()).lower()
+
+        adj = json.loads(((REPO_DIR / "data") / "ck3_adjacencies.json").read_text(encoding="utf-8"))["duchies"]
+        for d1, d2 in adj:
+            if d1 in duchies and d2 in duchies:
+                assert _stem(duchies[d1]["name"]) != _stem(duchies[d2]["name"]), (
+                    f"Adjacent duchy collision: {d1} vs {d2} ({duchies[d1]['name']})"
+                )
+
+    def test_duchy_v2_synced_to_geojson_and_title_tree(self, counties_data, tree_data):
+        v2 = json.loads(((REPO_DIR / "data") / "duchy_resolutions_v2.json").read_text(encoding="utf-8"))["duchies"]
+        for feat in counties_data["features"]:
+            gp = feat["properties"]
+            r = v2[gp["duchy"]]
+            assert gp["d_tarr"] == r["name"]
+            assert gp["d_tarr_hist"] == r["d_tarr_hist"]
+            assert gp["d_ipa"] == r["d_ipa"]
+            assert gp["d_adj"] == r["d_adj"]
+
+        tree_count = 0
+        for ev in tree_data.values():
+            for kv in ev.get("kingdoms", {}).values():
+                for dk, dv in kv.get("duchies", {}).items():
+                    r = v2[dk]
+                    assert dv["tarr"] == r["name"]
+                    assert dv["ipa"] == r["d_ipa"]
+                    assert dv["adj"] == r["d_adj"]
+                    tree_count += 1
+        assert tree_count == 970

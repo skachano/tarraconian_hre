@@ -1,0 +1,4253 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "wave": "Wave D1 (noncapital_county duchy matches)",
+    "total_wave_d1_duchies": 104,
+    "bucket_counts": {
+      "1_no_bldg_eponymous_seat": 45,
+      "2_bldg_but_pre867_eponymous": 9,
+      "3_bldg_both_pre867": 30,
+      "4_bldg_pre867_cap_vs_post867_eponymous": 7,
+      "4a_curated_pre867_eponymous_override": 1,
+      "5_bldg_both_post867": 12
+    },
+    "recommended_track_counts": {
+      "Track_D_Anchor": 85,
+      "Track_D_Cap": 19
+    }
+  },
+  "duchies": {
+    "d_BOR_santubong": {
+      "duchy": "d_BOR_santubong",
+      "kingdom": "k_tanjungnagara",
+      "empire": "e_srivijaya",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_BOR_santubong",
+      "recommended_name_preview": "Santubongtempel",
+      "rationale": "No duchy_capital_building present (capital c_BOR_iban was a barony-count heuristic); anchor duchy to its eponymous constituent county c_BOR_santubong (Santubongtempel).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_BOR_iban",
+        "v2_name": "Iban",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_BOR_santubong",
+        "v2_name": "Santubongtempel",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Iban",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Rajang",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Melanau",
+          "category": "tribe",
+          "score": 8.15
+        }
+      ]
+    },
+    "d_EM_yujuelu": {
+      "duchy": "d_EM_yujuelu",
+      "kingdom": "k_otuken",
+      "empire": "e_mongolia",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_EM_yujuelu",
+      "recommended_name_preview": "Yujuelu",
+      "rationale": "No duchy_capital_building present (capital c_EM_tsetsen was a barony-count heuristic); anchor duchy to its eponymous constituent county c_EM_yujuelu (Yujuelu).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_EM_tsetsen",
+        "v2_name": "Tatarburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_EM_yujuelu",
+        "v2_name": "Yujuelu",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Tatars",
+          "category": "tribe",
+          "score": 11.9
+        },
+        {
+          "stem": "Argun",
+          "category": "hydronym",
+          "score": 10.4
+        },
+        {
+          "stem": "Greater Khingan",
+          "category": "oronym",
+          "score": 10.25
+        }
+      ]
+    },
+    "d_PHI_maguindanao": {
+      "duchy": "d_PHI_maguindanao",
+      "kingdom": "k_kabisay-an",
+      "empire": "e_nusantara",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_PHI_maguindanao",
+      "recommended_name_preview": "Maguindanao",
+      "rationale": "Both capital c_PHI_lanao (Lanao) and eponymous constituent county c_PHI_maguindanao (Maguindanao) are pre-867 anchored; preserve eponymous duchy seat Maguindanao.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_PHI_lanao",
+        "v2_name": "Lanao",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_PHI_maguindanao",
+        "v2_name": "Maguindanao",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Maguindanao",
+          "category": "tribe",
+          "score": 8.45
+        },
+        {
+          "stem": "Pulangi",
+          "category": "hydronym",
+          "score": 6.95
+        },
+        {
+          "stem": "Maranao",
+          "category": "tribe",
+          "score": 6.15
+        }
+      ]
+    },
+    "d_PHI_tondo": {
+      "duchy": "d_PHI_tondo",
+      "kingdom": "k_lusung",
+      "empire": "e_nusantara",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_PHI_tondo",
+      "recommended_name_preview": "Maynilatempel",
+      "rationale": "No duchy_capital_building present (capital c_PHI_ibalong was a barony-count heuristic); anchor duchy to its eponymous constituent county c_PHI_tondo (Maynilatempel).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_PHI_ibalong",
+        "v2_name": "Ibalong",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_PHI_tondo",
+        "v2_name": "Maynilatempel",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Tagalog",
+          "category": "tribe",
+          "score": 9.15
+        },
+        {
+          "stem": "Bicolano",
+          "category": "tribe",
+          "score": 6.5
+        },
+        {
+          "stem": "Tablas",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "d_SUM_palembang": {
+      "duchy": "d_SUM_palembang",
+      "kingdom": "k_malayadvipa",
+      "empire": "e_srivijaya",
+      "bucket": "4a_curated_pre867_eponymous_override",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_SUM_palembang",
+      "recommended_name_preview": "Schrîvidschaya",
+      "rationale": "Eponymous constituent county c_SUM_palembang carries pre-867 Srivijaya capital Schrîvidschaya (683 CE).",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_SUM_lampung",
+        "v2_name": "Lampung",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_SUM_palembang",
+        "v2_name": "Schrîvidschaya",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Malays",
+          "category": "tribe",
+          "score": 12.8
+        },
+        {
+          "stem": "Lampung",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Musi",
+          "category": "hydronym",
+          "score": 7.55
+        }
+      ]
+    },
+    "d_SW_lingxiguo": {
+      "duchy": "d_SW_lingxiguo",
+      "kingdom": "k_shiwei",
+      "empire": "e_mongolia",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_SW_lingxiguo",
+      "recommended_name_preview": "Schiwêitscheng",
+      "rationale": "No duchy_capital_building present (capital c_SW_powoguo was a barony-count heuristic); anchor duchy to its eponymous constituent county c_SW_lingxiguo (Schiwêitscheng).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_SW_powoguo",
+        "v2_name": "Schiwêiguan",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_SW_lingxiguo",
+        "v2_name": "Schiwêitscheng",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Shiwei",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Amur",
+          "category": "hydronym",
+          "score": 10.05
+        },
+        {
+          "stem": "Greater Khingan",
+          "category": "oronym",
+          "score": 9.55
+        }
+      ]
+    },
+    "d_SuMa_konawe": {
+      "duchy": "d_SuMa_konawe",
+      "kingdom": "k_sulawesi",
+      "empire": "e_nusantara",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_SuMa_konawe",
+      "recommended_name_preview": "Konawe",
+      "rationale": "No duchy_capital_building present (capital c_SuMa_butun was a barony-count heuristic); anchor duchy to its eponymous constituent county c_SuMa_konawe (Konawe).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_SuMa_butun",
+        "v2_name": "Butun",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_SuMa_konawe",
+        "v2_name": "Konawe",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Tolo",
+          "category": "hydronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Butonese",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Bugis",
+          "category": "tribe",
+          "score": 8.45
+        }
+      ]
+    },
+    "d_air": {
+      "duchy": "d_air",
+      "kingdom": "k_sahara",
+      "empire": "e_maghreb",
+      "bucket": "5_bldg_both_post867",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_takkeda",
+      "recommended_name_preview": "Ayerklûse",
+      "rationale": "Both capital building county c_takkeda (Ayerklûse) and constituent county c_air are post-867; follow the 1194 duchy capital building seat Ayerklûse.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_takkeda",
+        "v2_name": "Ayerklûse",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_air",
+        "v2_name": "Idukalklûse",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Ténéré",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Erg of Bilma",
+          "category": "choronym",
+          "score": 4.85
+        },
+        {
+          "stem": "Aïr",
+          "category": "oronym",
+          "score": 3.45
+        }
+      ]
+    },
+    "d_aqtobe": {
+      "duchy": "d_aqtobe",
+      "kingdom": "k_bashkiria",
+      "empire": "e_volga-ural",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_aqtobe",
+      "recommended_name_preview": "Rîtterstein",
+      "rationale": "No duchy_capital_building present (capital c_ilek was a barony-count heuristic); anchor duchy to its eponymous constituent county c_aqtobe (Rîtterstein).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_ilek",
+        "v2_name": "Ilech",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_aqtobe",
+        "v2_name": "Rîtterstein",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Ural",
+          "category": "hydronym",
+          "score": 11.7
+        },
+        {
+          "stem": "Obshchy Syrt",
+          "category": "oronym",
+          "score": 10.15
+        },
+        {
+          "stem": "Bashkirs",
+          "category": "tribe",
+          "score": 9.05
+        }
+      ]
+    },
+    "d_asir": {
+      "duchy": "d_asir",
+      "kingdom": "k_arabia",
+      "empire": "e_arabia",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_asir",
+      "recommended_name_preview": "Asir",
+      "rationale": "Both capital c_aqiq (Akich Tamra) and eponymous constituent county c_asir (Asir) are pre-867 anchored; preserve eponymous duchy seat Asir.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_aqiq",
+        "v2_name": "Akich Tamra",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_asir",
+        "v2_name": "Asir",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Asir",
+          "category": "choronym",
+          "score": 5.6
+        },
+        {
+          "stem": "Azd",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Khath'am",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_baigaur": {
+      "duchy": "d_baigaur",
+      "kingdom": "k_funan",
+      "empire": "e_kambuja",
+      "bucket": "5_bldg_both_post867",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_ca_mau",
+      "recommended_name_preview": "U Minh",
+      "rationale": "Both capital building county c_ca_mau (U Minh) and constituent county c_baigaur are post-867; follow the 1194 duchy capital building seat U Minh.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_ca_mau",
+        "v2_name": "U Minh",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_baigaur",
+        "v2_name": "Nokor",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Khmer",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Mekong",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Vietnamese",
+          "category": "tribe",
+          "score": 7.75
+        }
+      ]
+    },
+    "d_barcelona": {
+      "duchy": "d_barcelona",
+      "kingdom": "k_france",
+      "empire": "e_france",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_barcelona",
+      "recommended_name_preview": "Barcelonaburch",
+      "rationale": "Both capital c_urgell (Wazzerdal) and eponymous constituent county c_barcelona (Barcelonaburch) are pre-867 anchored; preserve eponymous duchy seat Barcelonaburch.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_urgell",
+        "v2_name": "Wazzerdal",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_barcelona",
+        "v2_name": "Barcelonaburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Cessetani",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Ilergetes",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Empordà",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    },
+    "d_barsuki": {
+      "duchy": "d_barsuki",
+      "kingdom": "k_cuman",
+      "empire": "e_tartaria",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_barsuki",
+      "recommended_name_preview": "Landesburch",
+      "rationale": "No duchy_capital_building present (capital c_airyuk was a barony-count heuristic); anchor duchy to its eponymous constituent county c_barsuki (Landesburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_airyuk",
+        "v2_name": "Mugaljarstein",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_barsuki",
+        "v2_name": "Landesburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Sarmatians",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Aral Karakum",
+          "category": "choronym",
+          "score": 7.2
+        },
+        {
+          "stem": "Ural",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_bedford": {
+      "duchy": "d_bedford",
+      "kingdom": "k_england",
+      "empire": "e_germany",
+      "bucket": "4_bldg_pre867_cap_vs_post867_eponymous",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_middlesex",
+      "recommended_name_preview": "Middelsachsen",
+      "rationale": "Duchy capital building county c_middlesex (Middelsachsen) is pre-867 anchored while eponymous county c_bedford is post-867; promote pre-867 capital Middelsachsen.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_middlesex",
+        "v2_name": "Middelsachsen",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_bedford",
+        "v2_name": "Flêtwîch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Catuvellauni",
+          "category": "tribe",
+          "score": 9.05
+        },
+        {
+          "stem": "Middle Angles",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Thames",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_beja": {
+      "duchy": "d_beja",
+      "kingdom": "k_badajoz",
+      "empire": "e_germany",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_beja",
+      "recommended_name_preview": "Bedscha",
+      "rationale": "Both capital c_lisboa (Lisboa) and eponymous constituent county c_beja (Bedscha) are pre-867 anchored; preserve eponymous duchy seat Bedscha.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_lisboa",
+        "v2_name": "Lisboa",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_beja",
+        "v2_name": "Bedscha",
+        "county_track": "Track_C_Anchor",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Lusitani",
+          "category": "tribe",
+          "score": 7.4
+        },
+        {
+          "stem": "Sorraia",
+          "category": "hydronym",
+          "score": 5.2
+        },
+        {
+          "stem": "Alentejo",
+          "category": "choronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_benevento": {
+      "duchy": "d_benevento",
+      "kingdom": "k_sicily",
+      "empire": "e_illyria",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_benevento",
+      "recommended_name_preview": "Benevent",
+      "rationale": "Both capital c_foggia (Lutschere) and eponymous constituent county c_benevento (Benevent) are pre-867 anchored; preserve eponymous duchy seat Benevent.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_foggia",
+        "v2_name": "Lutschere",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_benevento",
+        "v2_name": "Benevent",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Daunians",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Irpinia",
+          "category": "choronym",
+          "score": 4.85
+        },
+        {
+          "stem": "Lombards",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_cephalonia": {
+      "duchy": "d_cephalonia",
+      "kingdom": "k_epirus",
+      "empire": "e_illyria",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_cephalonia",
+      "recommended_name_preview": "Kefalonia",
+      "rationale": "Both capital c_buthrotum (Butrotum) and eponymous constituent county c_cephalonia (Kefalonia) are pre-867 anchored; preserve eponymous duchy seat Kefalonia.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_buthrotum",
+        "v2_name": "Butrotum",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_cephalonia",
+        "v2_name": "Kefalonia",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Baiounitai",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Ionian Sea",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Pantokrator",
+          "category": "oronym",
+          "score": 3.1
+        }
+      ]
+    },
+    "d_connacht": {
+      "duchy": "d_connacht",
+      "kingdom": "k_ireland",
+      "empire": "e_britannia",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_connacht",
+      "recommended_name_preview": "Connacht",
+      "rationale": "Both capital c_mayo (Mayo) and eponymous constituent county c_connacht (Connacht) are pre-867 anchored; preserve eponymous duchy seat Connacht.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_mayo",
+        "v2_name": "Mayo",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_connacht",
+        "v2_name": "Connacht",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Partraige",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Annaly",
+          "category": "choronym",
+          "score": 4.85
+        },
+        {
+          "stem": "Connemara",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    },
+    "d_cornwall": {
+      "duchy": "d_cornwall",
+      "kingdom": "k_england",
+      "empire": "e_germany",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_cornwall",
+      "recommended_name_preview": "Kornwal",
+      "rationale": "Both capital c_devon (Devon) and eponymous constituent county c_cornwall (Kornwal) are pre-867 anchored; preserve eponymous duchy seat Kornwal.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_devon",
+        "v2_name": "Devon",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_cornwall",
+        "v2_name": "Kornwal",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Dumnonii",
+          "category": "tribe",
+          "score": 9.2
+        },
+        {
+          "stem": "Clyst",
+          "category": "hydronym",
+          "score": 3.6
+        },
+        {
+          "stem": "Dart",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    },
+    "d_dagomba": {
+      "duchy": "d_dagomba",
+      "kingdom": "k_gur",
+      "empire": "e_guinea",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_dagomba",
+      "recommended_name_preview": "Zaliveste",
+      "rationale": "No duchy_capital_building present (capital c_daboya was a barony-count heuristic); anchor duchy to its eponymous constituent county c_dagomba (Zaliveste).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_daboya",
+        "v2_name": "Guanburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_dagomba",
+        "v2_name": "Zaliveste",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "White Volta",
+          "category": "hydronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Guan",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Black Volta",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_degelen": {
+      "duchy": "d_degelen",
+      "kingdom": "k_saryarka",
+      "empire": "e_tartaria",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_degelen",
+      "recommended_name_preview": "Degelenstein",
+      "rationale": "No duchy_capital_building present (capital c_ak-taylak was a barony-count heuristic); anchor duchy to its eponymous constituent county c_degelen (Degelenstein).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_ak-taylak",
+        "v2_name": "Achburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_degelen",
+        "v2_name": "Degelenstein",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Saryarka",
+          "category": "choronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Karkaraly",
+          "category": "oronym",
+          "score": 7.8
+        },
+        {
+          "stem": "Kimaks",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_finland": {
+      "duchy": "d_finland",
+      "kingdom": "k_finland",
+      "empire": "e_scandinavia",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_finland",
+      "recommended_name_preview": "Vinlant",
+      "rationale": "No duchy_capital_building present (capital c_nyland was a barony-count heuristic); anchor duchy to its eponymous constituent county c_finland (Vinlant).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_nyland",
+        "v2_name": "Tafêistvirki",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_finland",
+        "v2_name": "Vinlant",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Tavastians",
+          "category": "tribe",
+          "score": 13.2
+        },
+        {
+          "stem": "Finns",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Fenni",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_frisia": {
+      "duchy": "d_frisia",
+      "kingdom": "k_frisia",
+      "empire": "e_germany",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_frisia",
+      "recommended_name_preview": "Werîslant",
+      "rationale": "Both capital c_dokkum (Castel-Dokkum) and eponymous constituent county c_frisia (Werîslant) are pre-867 anchored; preserve eponymous duchy seat Werîslant.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_dokkum",
+        "v2_name": "Castel-Dokkum",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_frisia",
+        "v2_name": "Werîslant",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Chauci",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Frisii",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Fivelingo",
+          "category": "choronym",
+          "score": 5.6
+        }
+      ]
+    },
+    "d_friuli": {
+      "duchy": "d_friuli",
+      "kingdom": "k_italy",
+      "empire": "e_germany",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_friuli",
+      "recommended_name_preview": "Friuli",
+      "rationale": "Both capital c_aquileia (Aquilêe) and eponymous constituent county c_friuli (Friuli) are pre-867 anchored; preserve eponymous duchy seat Friuli.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_aquileia",
+        "v2_name": "Aquilêe",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_friuli",
+        "v2_name": "Friuli",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Carni",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Tagliamento",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Adriatic Veneti",
+          "category": "tribe",
+          "score": 4.7
+        }
+      ]
+    },
+    "d_galloway": {
+      "duchy": "d_galloway",
+      "kingdom": "k_scotland",
+      "empire": "e_britannia",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_galloway",
+      "recommended_name_preview": "Galloway",
+      "rationale": "Both capital c_lennox (Lennox) and eponymous constituent county c_galloway (Galloway) are pre-867 anchored; preserve eponymous duchy seat Galloway.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_lennox",
+        "v2_name": "Lennox",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_galloway",
+        "v2_name": "Galloway",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Damnonii",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Novantae",
+          "category": "tribe",
+          "score": 7.4
+        },
+        {
+          "stem": "Selgovae",
+          "category": "tribe",
+          "score": 7.05
+        }
+      ]
+    },
+    "d_gauda": {
+      "duchy": "d_gauda",
+      "kingdom": "k_bihar",
+      "empire": "e_bengal",
+      "bucket": "2_bldg_but_pre867_eponymous",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_gauda",
+      "recommended_name_preview": "Gauda",
+      "rationale": "Eponymous constituent county c_gauda (Gauda) is pre-867 anchored while building county c_laksmanavati (Gaude) is post-867; anchor to c_gauda.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_laksmanavati",
+        "v2_name": "Gaude",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_gauda",
+        "v2_name": "Gauda",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Bengalis",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Varendra",
+          "category": "choronym",
+          "score": 7.95
+        },
+        {
+          "stem": "Santal",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_halych": {
+      "duchy": "d_halych",
+      "kingdom": "k_galicia-volhynia",
+      "empire": "e_west_slavia",
+      "bucket": "5_bldg_both_post867",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_lviv",
+      "recommended_name_preview": "Emelrîchsstein",
+      "rationale": "Both capital building county c_lviv (Emelrîchsstein) and constituent county c_halych are post-867; follow the 1194 duchy capital building seat Emelrîchsstein.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_lviv",
+        "v2_name": "Emelrîchsstein",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_halych",
+        "v2_name": "Pyrêtkirkja",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Tivertsi",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Podolian Upland",
+          "category": "oronym",
+          "score": 8.85
+        },
+        {
+          "stem": "White Croats",
+          "category": "tribe",
+          "score": 8.5
+        }
+      ]
+    },
+    "d_hezhong": {
+      "duchy": "d_hezhong",
+      "kingdom": "k_hedong",
+      "empire": "e_zhongyuan",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_hezhong",
+      "recommended_name_preview": "Hedschong",
+      "rationale": "Both capital c_cizhou (Cigouwe) and eponymous constituent county c_hezhong (Hedschong) are pre-867 anchored; preserve eponymous duchy seat Hedschong.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_cizhou",
+        "v2_name": "Cigouwe",
+        "county_track": "Track_C_Sino",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_hezhong",
+        "v2_name": "Hedschong",
+        "county_track": "Track_C_Sino",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": []
+    },
+    "d_ishim": {
+      "duchy": "d_ishim",
+      "kingdom": "k_sibir",
+      "empire": "e_siberia",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_ishim",
+      "recommended_name_preview": "Ischimburch",
+      "rationale": "No duchy_capital_building present (capital c_dolgujar was a barony-count heuristic); anchor duchy to its eponymous constituent county c_ishim (Ischimburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_dolgujar",
+        "v2_name": "Sabirs",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_ishim",
+        "v2_name": "Ischimburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Sabirs",
+          "category": "tribe",
+          "score": 9.2
+        },
+        {
+          "stem": "Irtysh",
+          "category": "hydronym",
+          "score": 6.65
+        },
+        {
+          "stem": "West Siberian Plain",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    },
+    "d_itil": {
+      "duchy": "d_itil",
+      "kingdom": "k_oghuz_il",
+      "empire": "e_turan",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_itil",
+      "recommended_name_preview": "Itilburch",
+      "rationale": "No duchy_capital_building present (capital c_uzen was a barony-count heuristic); anchor duchy to its eponymous constituent county c_itil (Itilburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_uzen",
+        "v2_name": "Uzenburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_itil",
+        "v2_name": "Itilburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Volga",
+          "category": "hydronym",
+          "score": 11.0
+        },
+        {
+          "stem": "Caspian",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Khazars",
+          "category": "tribe",
+          "score": 8.1
+        }
+      ]
+    },
+    "d_jabal_kufs": {
+      "duchy": "d_jabal_kufs",
+      "kingdom": "k_makran",
+      "empire": "e_persia",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_jabal_kufs",
+      "recommended_name_preview": "Kufs",
+      "rationale": "Both capital c_bampur (Pura) and eponymous constituent county c_jabal_kufs (Kufs) are pre-867 anchored; preserve eponymous duchy seat Kufs.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_bampur",
+        "v2_name": "Pura",
+        "county_track": "Track_C_Anchor",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_jabal_kufs",
+        "v2_name": "Kufs",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Persians",
+          "category": "tribe",
+          "score": 7.75
+        },
+        {
+          "stem": "Bashagard",
+          "category": "oronym",
+          "score": 6.85
+        },
+        {
+          "stem": "Jebal Barez",
+          "category": "oronym",
+          "score": 5.75
+        }
+      ]
+    },
+    "d_jalmat": {
+      "duchy": "d_jalmat",
+      "kingdom": "k_bashkiria",
+      "empire": "e_volga-ural",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_jalmat",
+      "recommended_name_preview": "Zäyburch",
+      "rationale": "No duchy_capital_building present (capital c_belebey was a barony-count heuristic); anchor duchy to its eponymous constituent county c_jalmat (Zäyburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_belebey",
+        "v2_name": "Sibelsburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_jalmat",
+        "v2_name": "Zäyburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Ik",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Bashkirs",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Zay",
+          "category": "hydronym",
+          "score": 3.9
+        }
+      ]
+    },
+    "d_jawf-al-yamani": {
+      "duchy": "d_jawf-al-yamani",
+      "kingdom": "k_yemen",
+      "empire": "e_arabia",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_jawf-al-yamani",
+      "recommended_name_preview": "Jawf",
+      "rationale": "Both capital c_wabar (Wabar) and eponymous constituent county c_jawf-al-yamani (Jawf) are pre-867 anchored; preserve eponymous duchy seat Jawf.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_wabar",
+        "v2_name": "Wabar",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_jawf-al-yamani",
+        "v2_name": "Jawf",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Ramlat al-Sab'atayn",
+          "category": "choronym",
+          "score": 10.65
+        },
+        {
+          "stem": "Rub' al Khali",
+          "category": "choronym",
+          "score": 10.3
+        },
+        {
+          "stem": "Kinda",
+          "category": "tribe",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_kabul": {
+      "duchy": "d_kabul",
+      "kingdom": "k_kabulistan",
+      "empire": "e_persia",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_kabul",
+      "recommended_name_preview": "Keyghobadidstein",
+      "rationale": "Both capital c_bamian (Bamian) and eponymous constituent county c_kabul (Keyghobadidstein) are pre-867 anchored; preserve eponymous duchy seat Keyghobadidstein.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_bamian",
+        "v2_name": "Bamian",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_kabul",
+        "v2_name": "Keyghobadidstein",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Hindu Kush",
+          "category": "oronym",
+          "score": 8.85
+        },
+        {
+          "stem": "Kambojas",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Kabul",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_karabas": {
+      "duchy": "d_karabas",
+      "kingdom": "k_saryarka",
+      "empire": "e_tartaria",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_karabas",
+      "recommended_name_preview": "Tengizburch",
+      "rationale": "No duchy_capital_building present (capital c_jasky_kart was a barony-count heuristic); anchor duchy to its eponymous constituent county c_karabas (Tengizburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_jasky_kart",
+        "v2_name": "Kîptschakburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_karabas",
+        "v2_name": "Tengizburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Kimaks",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Kipchaks",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Sileti",
+          "category": "hydronym",
+          "score": 8.65
+        }
+      ]
+    },
+    "d_katu_yaryk": {
+      "duchy": "d_katu_yaryk",
+      "kingdom": "k_naimania",
+      "empire": "e_kirghiz_khanate",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_katu_yaryk",
+      "recommended_name_preview": "Katujarykburch",
+      "rationale": "No duchy_capital_building present (capital c_kara_khol was a barony-count heuristic); anchor duchy to its eponymous constituent county c_katu_yaryk (Katujarykburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_kara_khol",
+        "v2_name": "Dschyrgalsburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_katu_yaryk",
+        "v2_name": "Katujarykburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Telengits",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Chulyshman",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Saka",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_kazym": {
+      "duchy": "d_kazym",
+      "kingdom": "k_yugra",
+      "empire": "e_siberia",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_kazym",
+      "recommended_name_preview": "Kazym",
+      "rationale": "No duchy_capital_building present (capital c_koda was a barony-count heuristic); anchor duchy to its eponymous constituent county c_kazym (Kazym).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_koda",
+        "v2_name": "Koda",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_kazym",
+        "v2_name": "Kazym",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Khanty",
+          "category": "tribe",
+          "score": 11.2
+        },
+        {
+          "stem": "Ob",
+          "category": "hydronym",
+          "score": 10.05
+        },
+        {
+          "stem": "Agan",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_khopyor": {
+      "duchy": "d_khopyor",
+      "kingdom": "k_pontic_steppe",
+      "empire": "e_caspian-pontic_steppe",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_khopyor",
+      "recommended_name_preview": "Chopyorwerc",
+      "rationale": "No duchy_capital_building present (capital c_balachev was a barony-count heuristic); anchor duchy to its eponymous constituent county c_khopyor (Chopyorwerc).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_balachev",
+        "v2_name": "Komânburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_khopyor",
+        "v2_name": "Chopyorwerc",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Mordvins",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Bityug",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Medveditsa",
+          "category": "hydronym",
+          "score": 9.35
+        }
+      ]
+    },
+    "d_kono": {
+      "duchy": "d_kono",
+      "kingdom": "k_guinea",
+      "empire": "e_guinea",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_kono",
+      "recommended_name_preview": "Tata Kuranko",
+      "rationale": "No duchy_capital_building present (capital c_gola was a barony-count heuristic); anchor duchy to its eponymous constituent county c_kono (Tata Kuranko).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_gola",
+        "v2_name": "Gola",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_kono",
+        "v2_name": "Tata Kuranko",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Sewa",
+          "category": "hydronym",
+          "score": 5.55
+        },
+        {
+          "stem": "Gola",
+          "category": "tribe",
+          "score": 5.45
+        },
+        {
+          "stem": "Moa",
+          "category": "hydronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_kurdistan": {
+      "duchy": "d_kurdistan",
+      "kingdom": "k_jazira",
+      "empire": "e_arabia",
+      "bucket": "4_bldg_pre867_cap_vs_post867_eponymous",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_irbil",
+      "recommended_name_preview": "Irbil",
+      "rationale": "Duchy capital building county c_irbil (Irbil) is pre-867 anchored while eponymous county c_kurdistan is post-867; promote pre-867 capital Irbil.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_irbil",
+        "v2_name": "Irbil",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_kurdistan",
+        "v2_name": "Kandîl",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Kurds",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Zagros",
+          "category": "oronym",
+          "score": 5.4
+        },
+        {
+          "stem": "Little Zab",
+          "category": "hydronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_kurgan": {
+      "duchy": "d_kurgan",
+      "kingdom": "k_qara_dala",
+      "empire": "e_caspian-pontic_steppe",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_kurgan",
+      "recommended_name_preview": "Kyptschakiburch",
+      "rationale": "No duchy_capital_building present (capital c_kostanay was a barony-count heuristic); anchor duchy to its eponymous constituent county c_kurgan (Kyptschakiburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_kostanay",
+        "v2_name": "Syrkaburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_kurgan",
+        "v2_name": "Kyptschakiburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Ayat",
+          "category": "hydronym",
+          "score": 9.0
+        },
+        {
+          "stem": "Uy",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Kipchaks",
+          "category": "tribe",
+          "score": 8.15
+        }
+      ]
+    },
+    "d_kush-murun": {
+      "duchy": "d_kush-murun",
+      "kingdom": "k_qara_dala",
+      "empire": "e_caspian-pontic_steppe",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_kush-murun",
+      "recommended_name_preview": "Kuschveste",
+      "rationale": "No duchy_capital_building present (capital c_abugan was a barony-count heuristic); anchor duchy to its eponymous constituent county c_kush-murun (Kuschveste).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_abugan",
+        "v2_name": "Abuganburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_kush-murun",
+        "v2_name": "Kuschveste",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Ubagan",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Tobol",
+          "category": "hydronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Kipchaks",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_lam_tay": {
+      "duchy": "d_lam_tay",
+      "kingdom": "k_viet",
+      "empire": "e_lingnan",
+      "bucket": "5_bldg_both_post867",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_quoc_oai",
+      "recommended_name_preview": "Sanjuânschân",
+      "rationale": "Both capital building county c_quoc_oai (Sanjuânschân) and constituent county c_lam_tay are post-867; follow the 1194 duchy capital building seat Sanjuânschân.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_quoc_oai",
+        "v2_name": "Sanjuânschân",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_lam_tay",
+        "v2_name": "Gouwespitze",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Muong",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Viet",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Ba Vì mountain range",
+          "category": "oronym",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_langshan": {
+      "duchy": "d_langshan",
+      "kingdom": "k_xia",
+      "empire": "e_yongliang",
+      "bucket": "4_bldg_pre867_cap_vs_post867_eponymous",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_hequ",
+      "recommended_name_preview": "Flôzkrûmme",
+      "rationale": "Duchy capital building county c_hequ (Flôzkrûmme) is pre-867 anchored while eponymous county c_langshan is post-867; promote pre-867 capital Flôzkrûmme.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_hequ",
+        "v2_name": "Flôzkrûmme",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_langshan",
+        "v2_name": "Schiânbêitôr",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Hetao",
+          "category": "choronym",
+          "score": 7.95
+        },
+        {
+          "stem": "Yellow River",
+          "category": "hydronym",
+          "score": 6.65
+        },
+        {
+          "stem": "Shatuo",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_lena": {
+      "duchy": "d_lena",
+      "kingdom": "k_buryatia",
+      "empire": "e_mongolia",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_lena",
+      "recommended_name_preview": "Lenaburch",
+      "rationale": "No duchy_capital_building present (capital c_gatsuurgazar was a barony-count heuristic); anchor duchy to its eponymous constituent county c_lena (Lenaburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_gatsuurgazar",
+        "v2_name": "Burchânsburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_lena",
+        "v2_name": "Lenaburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Kurykans",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Evenki",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Angara",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_lingtsang": {
+      "duchy": "d_lingtsang",
+      "kingdom": "k_kham",
+      "empire": "e_tibet",
+      "bucket": "5_bldg_both_post867",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_ariksar",
+      "recommended_name_preview": "Tschüeêrschân",
+      "rationale": "Both capital building county c_ariksar (Tschüeêrschân) and constituent county c_lingtsang are post-867; follow the 1194 duchy capital building seat Tschüeêrschân.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_ariksar",
+        "v2_name": "Tschüeêrschân",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_lingtsang",
+        "v2_name": "Jalôngdschiâng",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Horpa",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Yalong",
+          "category": "hydronym",
+          "score": 6.65
+        },
+        {
+          "stem": "Chola",
+          "category": "oronym",
+          "score": 6.15
+        }
+      ]
+    },
+    "d_macva": {
+      "duchy": "d_macva",
+      "kingdom": "k_serbia",
+      "empire": "e_byzantium",
+      "bucket": "5_bldg_both_post867",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_beograd",
+      "recommended_name_preview": "Singidûn",
+      "rationale": "Both capital building county c_beograd (Singidûn) and constituent county c_macva are post-867; follow the 1194 duchy capital building seat Singidûn.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_beograd",
+        "v2_name": "Singidûn",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_macva",
+        "v2_name": "Belisariphrourion",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Scordisci",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Sava",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "West Morava",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_manatau": {
+      "duchy": "d_manatau",
+      "kingdom": "k_caspian_steppe",
+      "empire": "e_caspian-pontic_steppe",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_manatau",
+      "recommended_name_preview": "Üstirtstein",
+      "rationale": "No duchy_capital_building present (capital c_basagha was a barony-count heuristic); anchor duchy to its eponymous constituent county c_manatau (Üstirtstein).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_basagha",
+        "v2_name": "Îsenstein",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_manatau",
+        "v2_name": "Üstirtstein",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Khazars",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Caspian",
+          "category": "choronym",
+          "score": 7.95
+        },
+        {
+          "stem": "Ustyurt",
+          "category": "oronym",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_meissen": {
+      "duchy": "d_meissen",
+      "kingdom": "k_sorbia",
+      "empire": "e_germany",
+      "bucket": "5_bldg_both_post867",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_dresden",
+      "recommended_name_preview": "Glomatschenjowart",
+      "rationale": "Both capital building county c_dresden (Glomatschenjowart) and constituent county c_meissen are post-867; follow the 1194 duchy capital building seat Glomatschenjowart.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_dresden",
+        "v2_name": "Glomatschenjowart",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_meissen",
+        "v2_name": "Meissenwart",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Sorbs",
+          "category": "tribe",
+          "score": 20.25
+        },
+        {
+          "stem": "Daleminzi",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Ore Mountains",
+          "category": "oronym",
+          "score": 10.5
+        }
+      ]
+    },
+    "d_mema": {
+      "duchy": "d_mema",
+      "kingdom": "k_ghana",
+      "empire": "e_mali",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_mema",
+      "recommended_name_preview": "Mema",
+      "rationale": "Both capital c_massina (Massina) and eponymous constituent county c_mema (Mema) are pre-867 anchored; preserve eponymous duchy seat Mema.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_massina",
+        "v2_name": "Massina",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_mema",
+        "v2_name": "Mema",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Inner Niger Delta",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Macina",
+          "category": "choronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Bozo",
+          "category": "tribe",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_menas": {
+      "duchy": "d_menas",
+      "kingdom": "k_aynumosir",
+      "empire": "e_amur",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_menas",
+      "recommended_name_preview": "Menas",
+      "rationale": "No duchy_capital_building present (capital c_simenas was a barony-count heuristic); anchor duchy to its eponymous constituent county c_menas (Menas).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_simenas",
+        "v2_name": "Simenas",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_menas",
+        "v2_name": "Menas",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Ainu",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Nemuro",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Kushiro",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    },
+    "d_mesopotamia": {
+      "duchy": "d_mesopotamia",
+      "kingdom": "k_armenia",
+      "empire": "e_arabia",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_mesopotamia",
+      "recommended_name_preview": "Mesopotamia",
+      "rationale": "Both capital c_theodosiopolis (Tôdosiopel) and eponymous constituent county c_mesopotamia (Mesopotamia) are pre-867 anchored; preserve eponymous duchy seat Mesopotamia.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_theodosiopolis",
+        "v2_name": "Tôdosiopel",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_mesopotamia",
+        "v2_name": "Mesopotamia",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Armenians",
+          "category": "tribe",
+          "score": 4.7
+        },
+        {
+          "stem": "Murat",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Taurus",
+          "category": "oronym",
+          "score": 2.7
+        }
+      ]
+    },
+    "d_mugodzhar_hills": {
+      "duchy": "d_mugodzhar_hills",
+      "kingdom": "k_qara_dala",
+      "empire": "e_caspian-pontic_steppe",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_mugodzhar_hills",
+      "recommended_name_preview": "Mugoddschar",
+      "rationale": "No duchy_capital_building present (capital c_jitikul was a barony-count heuristic); anchor duchy to its eponymous constituent county c_mugodzhar_hills (Mugoddschar).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_jitikul",
+        "v2_name": "Dschetikölbühil",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_mugodzhar_hills",
+        "v2_name": "Mugoddschar",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Tobol",
+          "category": "hydronym",
+          "score": 10.65
+        },
+        {
+          "stem": "Sarmatians",
+          "category": "tribe",
+          "score": 9.8
+        },
+        {
+          "stem": "Turgay",
+          "category": "hydronym",
+          "score": 8.65
+        }
+      ]
+    },
+    "d_mukdahan": {
+      "duchy": "d_mukdahan",
+      "kingdom": "k_chenla",
+      "empire": "e_kambuja",
+      "bucket": "4_bldg_pre867_cap_vs_post867_eponymous",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_canasha",
+      "recommended_name_preview": "Canasapura",
+      "rationale": "Duchy capital building county c_canasha (Canasapura) is pre-867 anchored while eponymous county c_mukdahan is post-867; promote pre-867 capital Canasapura.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_canasha",
+        "v2_name": "Canasapura",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_mukdahan",
+        "v2_name": "Prasat Kularaksa",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Lao",
+          "category": "tribe",
+          "score": 13.5
+        },
+        {
+          "stem": "Chi",
+          "category": "hydronym",
+          "score": 9.0
+        },
+        {
+          "stem": "Khorat",
+          "category": "oronym",
+          "score": 7.4
+        }
+      ]
+    },
+    "d_multan": {
+      "duchy": "d_multan",
+      "kingdom": "k_punjab",
+      "empire": "e_rajastan",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_multan",
+      "recommended_name_preview": "Multan",
+      "rationale": "Both capital c_karur (Karur) and eponymous constituent county c_multan (Multan) are pre-867 anchored; preserve eponymous duchy seat Multan.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_karur",
+        "v2_name": "Karur",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_multan",
+        "v2_name": "Multan",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Jats",
+          "category": "tribe",
+          "score": 11.15
+        },
+        {
+          "stem": "Pashtuns",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Indus",
+          "category": "hydronym",
+          "score": 6.25
+        }
+      ]
+    },
+    "d_nagormo": {
+      "duchy": "d_nagormo",
+      "kingdom": "k_amdo",
+      "empire": "e_tibet",
+      "bucket": "5_bldg_both_post867",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_hohaseco",
+      "recommended_name_preview": "Hohodschiliklûse",
+      "rationale": "Both capital building county c_hohaseco (Hohodschiliklûse) and constituent county c_nagormo are post-867; follow the 1194 duchy capital building seat Hohodschiliklûse.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_hohaseco",
+        "v2_name": "Hohodschiliklûse",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_nagormo",
+        "v2_name": "Kûnlûnschân",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Kunlun",
+          "category": "oronym",
+          "score": 14.25
+        },
+        {
+          "stem": "Tuyuhun",
+          "category": "tribe",
+          "score": 13.5
+        },
+        {
+          "stem": "Sumpa",
+          "category": "tribe",
+          "score": 5.45
+        }
+      ]
+    },
+    "d_naqis": {
+      "duchy": "d_naqis",
+      "kingdom": "k_blemmyia",
+      "empire": "e_aegyptus",
+      "bucket": "4_bldg_pre867_cap_vs_post867_eponymous",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_allaqi",
+      "recommended_name_preview": "Allaki",
+      "rationale": "Duchy capital building county c_allaqi (Allaki) is pre-867 anchored while eponymous county c_naqis is post-867; promote pre-867 capital Allaki.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_allaqi",
+        "v2_name": "Allaki",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_naqis",
+        "v2_name": "Atbaystein",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Blemmyes",
+          "category": "tribe",
+          "score": 12.5
+        },
+        {
+          "stem": "Nubian",
+          "category": "choronym",
+          "score": 11.35
+        },
+        {
+          "stem": "Beja",
+          "category": "tribe",
+          "score": 10.5
+        }
+      ]
+    },
+    "d_nizhny_novgorod": {
+      "duchy": "d_nizhny_novgorod",
+      "kingdom": "k_opolye",
+      "empire": "e_russia",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_nizhny_novgorod",
+      "recommended_name_preview": "Paksyaysburch",
+      "rationale": "No duchy_capital_building present (capital c_manturovo was a barony-count heuristic); anchor duchy to its eponymous constituent county c_nizhny_novgorod (Paksyaysburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_manturovo",
+        "v2_name": "Merjaburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_nizhny_novgorod",
+        "v2_name": "Paksyaysburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Meryans",
+          "category": "tribe",
+          "score": 11.9
+        },
+        {
+          "stem": "Volga",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Unzha",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_northumberland": {
+      "duchy": "d_northumberland",
+      "kingdom": "k_england",
+      "empire": "e_germany",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_northumberland",
+      "recommended_name_preview": "Nortumberlant",
+      "rationale": "Both capital c_cumberland (Kumberlant) and eponymous constituent county c_northumberland (Nortumberlant) are pre-867 anchored; preserve eponymous duchy seat Nortumberlant.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_cumberland",
+        "v2_name": "Kumberlant",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_northumberland",
+        "v2_name": "Nortumberlant",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Brigantes",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Carvetii",
+          "category": "tribe",
+          "score": 5.45
+        },
+        {
+          "stem": "Northumbrians",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_nushiro": {
+      "duchy": "d_nushiro",
+      "kingdom": "k_hitakami",
+      "empire": "e_japan",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_nushiro",
+      "recommended_name_preview": "Stillpûldê",
+      "rationale": "Both capital c_tokisara (Tokisara) and eponymous constituent county c_nushiro (Stillpûldê) are pre-867 anchored; preserve eponymous duchy seat Stillpûldê.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_tokisara",
+        "v2_name": "Tokisara",
+        "county_track": "Track_C_Anchor",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_nushiro",
+        "v2_name": "Stillpûldê",
+        "county_track": "Track_C_Anchor",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Emishi",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Yoneshiro",
+          "category": "hydronym",
+          "score": 2.85
+        },
+        {
+          "stem": "Oga",
+          "category": "topographic_feature",
+          "score": 1.85
+        }
+      ]
+    },
+    "d_nyitra": {
+      "duchy": "d_nyitra",
+      "kingdom": "k_moravia",
+      "empire": "e_west_slavia",
+      "bucket": "2_bldg_but_pre867_eponymous",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_nyitra",
+      "recommended_name_preview": "Nitra",
+      "rationale": "Eponymous constituent county c_nyitra (Nitra) is pre-867 anchored while building county c_trenscen (Leukarist) is post-867; anchor to c_nyitra.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_trenscen",
+        "v2_name": "Leukarist",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_nyitra",
+        "v2_name": "Nitra",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Slovaks",
+          "category": "tribe",
+          "score": 20.25
+        },
+        {
+          "stem": "Quadi",
+          "category": "tribe",
+          "score": 12.5
+        },
+        {
+          "stem": "Cotini",
+          "category": "tribe",
+          "score": 9.4
+        }
+      ]
+    },
+    "d_pate": {
+      "duchy": "d_pate",
+      "kingdom": "k_zanj",
+      "empire": "e_azania",
+      "bucket": "5_bldg_both_post867",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_lamu",
+      "recommended_name_preview": "Zandschburch",
+      "rationale": "Both capital building county c_lamu (Zandschburch) and constituent county c_pate are post-867; follow the 1194 duchy capital building seat Zandschburch.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_lamu",
+        "v2_name": "Zandschburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_pate",
+        "v2_name": "Hisn Tschudâdschâr",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Zanj",
+          "category": "tribe",
+          "score": 9.2
+        },
+        {
+          "stem": "Bajuni Islands",
+          "category": "topographic_feature",
+          "score": 5.3
+        },
+        {
+          "stem": "Manda",
+          "category": "topographic_feature",
+          "score": 5.3
+        }
+      ]
+    },
+    "d_pecheneg": {
+      "duchy": "d_pecheneg",
+      "kingdom": "k_caspian_steppe",
+      "empire": "e_caspian-pontic_steppe",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_pecheneg",
+      "recommended_name_preview": "Petschenegbühil",
+      "rationale": "No duchy_capital_building present (capital c_jambalar was a barony-count heuristic); anchor duchy to its eponymous constituent county c_pecheneg (Petschenegbühil).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_jambalar",
+        "v2_name": "Kyptschakyburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_pecheneg",
+        "v2_name": "Petschenegbühil",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Caspian",
+          "category": "choronym",
+          "score": 10.3
+        },
+        {
+          "stem": "Ryn",
+          "category": "choronym",
+          "score": 10.3
+        },
+        {
+          "stem": "Khazars",
+          "category": "tribe",
+          "score": 7.8
+        }
+      ]
+    },
+    "d_perm": {
+      "duchy": "d_perm",
+      "kingdom": "k_bashkiria",
+      "empire": "e_volga-ural",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_perm",
+      "recommended_name_preview": "Permburch",
+      "rationale": "No duchy_capital_building present (capital c_kumych was a barony-count heuristic); anchor duchy to its eponymous constituent county c_perm (Permburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_kumych",
+        "v2_name": "Kumytschburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_perm",
+        "v2_name": "Permburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Komi",
+          "category": "tribe",
+          "score": 13.9
+        },
+        {
+          "stem": "Bashkirs",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Chusovaya",
+          "category": "hydronym",
+          "score": 9.7
+        }
+      ]
+    },
+    "d_philippopolis": {
+      "duchy": "d_philippopolis",
+      "kingdom": "k_bulgaria",
+      "empire": "e_byzantium",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_philippopolis",
+      "recommended_name_preview": "Filippopel",
+      "rationale": "Both capital c_beroe (Hypatiburch) and eponymous constituent county c_philippopolis (Filippopel) are pre-867 anchored; preserve eponymous duchy seat Filippopel.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_beroe",
+        "v2_name": "Hypatiburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_philippopolis",
+        "v2_name": "Filippopel",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Odrysae",
+          "category": "tribe",
+          "score": 16.25
+        },
+        {
+          "stem": "Rhodope",
+          "category": "oronym",
+          "score": 11.5
+        },
+        {
+          "stem": "Bessi",
+          "category": "tribe",
+          "score": 11.15
+        }
+      ]
+    },
+    "d_provence": {
+      "duchy": "d_provence",
+      "kingdom": "k_burgundy",
+      "empire": "e_germany",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_provence",
+      "recommended_name_preview": "Provenze",
+      "rationale": "Both capital c_venaissin (Venaissin) and eponymous constituent county c_provence (Provenze) are pre-867 anchored; preserve eponymous duchy seat Provenze.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_venaissin",
+        "v2_name": "Venaissin",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_provence",
+        "v2_name": "Provenze",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Salluvii",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Caturiges",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Ligurians",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_rashka": {
+      "duchy": "d_rashka",
+      "kingdom": "k_serbia",
+      "empire": "e_byzantium",
+      "bucket": "2_bldg_but_pre867_eponymous",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_rashka",
+      "recommended_name_preview": "Raska",
+      "rationale": "Eponymous constituent county c_rashka (Raska) is pre-867 anchored while building county c_hvosno (Sitnitza) is post-867; anchor to c_rashka.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_hvosno",
+        "v2_name": "Sitnitza",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_rashka",
+        "v2_name": "Raska",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Dardani",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Autariatae",
+          "category": "tribe",
+          "score": 11.5
+        },
+        {
+          "stem": "West Morava",
+          "category": "hydronym",
+          "score": 7.55
+        }
+      ]
+    },
+    "d_ratanpur": {
+      "duchy": "d_ratanpur",
+      "kingdom": "k_gondwana",
+      "empire": "e_bengal",
+      "bucket": "5_bldg_both_post867",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_tummana",
+      "recommended_name_preview": "Maikalestein",
+      "rationale": "Both capital building county c_tummana (Maikalestein) and constituent county c_ratanpur are post-867; follow the 1194 duchy capital building seat Maikalestein.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_tummana",
+        "v2_name": "Maikalestein",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_ratanpur",
+        "v2_name": "Hasadêveveste",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Gond",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Hasdeo",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Dakshin Kosala",
+          "category": "choronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_semey": {
+      "duchy": "d_semey",
+      "kingdom": "k_zhetysu",
+      "empire": "e_tartaria",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_semey",
+      "recommended_name_preview": "Tschilensburch",
+      "rationale": "No duchy_capital_building present (capital c_kalbin was a barony-count heuristic); anchor duchy to its eponymous constituent county c_semey (Tschilensburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_kalbin",
+        "v2_name": "Kalbinstein",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_semey",
+        "v2_name": "Tschilensburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Zaysan",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Kipchaks",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Karluks",
+          "category": "tribe",
+          "score": 6.7
+        }
+      ]
+    },
+    "d_shamir": {
+      "duchy": "d_shamir",
+      "kingdom": "k_nubia",
+      "empire": "e_abyssinia",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_shamir",
+      "recommended_name_preview": "Nîlburch",
+      "rationale": "No duchy_capital_building present (capital c_abu_hammad was a barony-count heuristic); anchor duchy to its eponymous constituent county c_shamir (Nîlburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_abu_hammad",
+        "v2_name": "Al-Nîl",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_shamir",
+        "v2_name": "Nîlburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Nubians",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Nubian",
+          "category": "choronym",
+          "score": 10.65
+        },
+        {
+          "stem": "Nile",
+          "category": "hydronym",
+          "score": 9.35
+        }
+      ]
+    },
+    "d_showa": {
+      "duchy": "d_showa",
+      "kingdom": "k_abyssinia",
+      "empire": "e_abyssinia",
+      "bucket": "2_bldg_but_pre867_eponymous",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_showa",
+      "recommended_name_preview": "Schowa",
+      "rationale": "Eponymous constituent county c_showa (Schowa) is pre-867 anchored while building county c_waj (Zekwâlâstein) is post-867; anchor to c_showa.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_waj",
+        "v2_name": "Zekwâlâstein",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_showa",
+        "v2_name": "Schowa",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Amhara",
+          "category": "tribe",
+          "score": 9.4
+        },
+        {
+          "stem": "Awash",
+          "category": "hydronym",
+          "score": 8.25
+        },
+        {
+          "stem": "Gurage",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_sibir": {
+      "duchy": "d_sibir",
+      "kingdom": "k_sibir",
+      "empire": "e_siberia",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_sibir",
+      "recommended_name_preview": "Sawiryburch",
+      "rationale": "No duchy_capital_building present (capital c_belogorje was a barony-count heuristic); anchor duchy to its eponymous constituent county c_sibir (Sawiryburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_belogorje",
+        "v2_name": "Demiankaburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_sibir",
+        "v2_name": "Sawiryburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Irtysh",
+          "category": "hydronym",
+          "score": 12.4
+        },
+        {
+          "stem": "Khanty",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Sabirs",
+          "category": "tribe",
+          "score": 8.45
+        }
+      ]
+    },
+    "d_silla": {
+      "duchy": "d_silla",
+      "kingdom": "k_takrur",
+      "empire": "e_mali",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_silla",
+      "recommended_name_preview": "Sôninkeburch",
+      "rationale": "No duchy_capital_building present (capital c_galam was a barony-count heuristic); anchor duchy to its eponymous constituent county c_silla (Sôninkeburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_galam",
+        "v2_name": "Fathburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_silla",
+        "v2_name": "Sôninkeburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Senegal",
+          "category": "hydronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Soninke",
+          "category": "tribe",
+          "score": 8.85
+        },
+        {
+          "stem": "Futa Tooro",
+          "category": "choronym",
+          "score": 5.55
+        }
+      ]
+    },
+    "d_somerset": {
+      "duchy": "d_somerset",
+      "kingdom": "k_england",
+      "empire": "e_germany",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_somerset",
+      "recommended_name_preview": "Somerset",
+      "rationale": "Both capital c_hampton (Wintschester) and eponymous constituent county c_somerset (Somerset) are pre-867 anchored; preserve eponymous duchy seat Somerset.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_hampton",
+        "v2_name": "Wintschester",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_somerset",
+        "v2_name": "Somerset",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Durotriges",
+          "category": "tribe",
+          "score": 7.8
+        },
+        {
+          "stem": "Atrebates",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Meonwara",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_sukhothai": {
+      "duchy": "d_sukhothai",
+      "kingdom": "k_dvaravati",
+      "empire": "e_suvarnabhumi",
+      "bucket": "5_bldg_both_post867",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_chakangrao",
+      "recommended_name_preview": "Ping",
+      "rationale": "Both capital building county c_chakangrao (Ping) and constituent county c_sukhothai are post-867; follow the 1194 duchy capital building seat Ping.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_chakangrao",
+        "v2_name": "Ping",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_sukhothai",
+        "v2_name": "Luang",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Tai",
+          "category": "tribe",
+          "score": 12.25
+        },
+        {
+          "stem": "Yom",
+          "category": "hydronym",
+          "score": 8.25
+        },
+        {
+          "stem": "Bueng Boraphet",
+          "category": "hydronym",
+          "score": 5.2
+        }
+      ]
+    },
+    "d_sum": {
+      "duchy": "d_sum",
+      "kingdom": "k_aynumosir",
+      "empire": "e_amur",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_sum",
+      "recommended_name_preview": "Sum",
+      "rationale": "No duchy_capital_building present (capital c_iskar was a barony-count heuristic); anchor duchy to its eponymous constituent county c_sum (Sum).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_iskar",
+        "v2_name": "Apenankaburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_sum",
+        "v2_name": "Sum",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Ainu",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Ishikari",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Uchiura",
+          "category": "hydronym",
+          "score": 5.55
+        }
+      ]
+    },
+    "d_tagant": {
+      "duchy": "d_tagant",
+      "kingdom": "k_ghana",
+      "empire": "e_mali",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_tagant",
+      "recommended_name_preview": "Tizi Sandaki",
+      "rationale": "No duchy_capital_building present (capital c_hodh was a barony-count heuristic); anchor duchy to its eponymous constituent county c_tagant (Tizi Sandaki).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_hodh",
+        "v2_name": "Hodh",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_tagant",
+        "v2_name": "Tizi Sandaki",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Aoukar",
+          "category": "choronym",
+          "score": 11.0
+        },
+        {
+          "stem": "Godala",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Lamtuna",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_tara": {
+      "duchy": "d_tara",
+      "kingdom": "k_sibir",
+      "empire": "e_siberia",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_tara",
+      "recommended_name_preview": "Taraburch",
+      "rationale": "No duchy_capital_building present (capital c_petropavolsk was a barony-count heuristic); anchor duchy to its eponymous constituent county c_tara (Taraburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_petropavolsk",
+        "v2_name": "Kyptschakiburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_tara",
+        "v2_name": "Taraburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Sabirs",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Irtysh",
+          "category": "hydronym",
+          "score": 7.9
+        },
+        {
+          "stem": "Kipchaks",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_thessalonika": {
+      "duchy": "d_thessalonika",
+      "kingdom": "x_script_7238",
+      "empire": "e_byzantium",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_thessalonika",
+      "recommended_name_preview": "Sâlonîch",
+      "rationale": "Both capital c_chalkidike (Chalkidike) and eponymous constituent county c_thessalonika (Sâlonîch) are pre-867 anchored; preserve eponymous duchy seat Sâlonîch.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_chalkidike",
+        "v2_name": "Chalkidike",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_thessalonika",
+        "v2_name": "Sâlonîch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Bisaltae",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Volvi",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Strymonian",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_tiande": {
+      "duchy": "d_tiande",
+      "kingdom": "k_xia",
+      "empire": "e_yongliang",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_tiande",
+      "recommended_name_preview": "Hêmeldôget",
+      "rationale": "Both capital c_lxj_fengzhou (Fenggouwe) and eponymous constituent county c_tiande (Hêmeldôget) are pre-867 anchored; preserve eponymous duchy seat Hêmeldôget.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_lxj_fengzhou",
+        "v2_name": "Fenggouwe",
+        "county_track": "Track_C_Sino",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_tiande",
+        "v2_name": "Hêmeldôget",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": []
+    },
+    "d_tibesti": {
+      "duchy": "d_tibesti",
+      "kingdom": "k_sahara",
+      "empire": "e_maghreb",
+      "bucket": "2_bldg_but_pre867_eponymous",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_tibesti",
+      "recommended_name_preview": "Tibesti",
+      "rationale": "Eponymous constituent county c_tibesti (Tibesti) is pre-867 anchored while building county c_ain_galakka (Marîecastel) is post-867; anchor to c_tibesti.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_ain_galakka",
+        "v2_name": "Marîecastel",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_tibesti",
+        "v2_name": "Tibesti",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Toubou",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Djurab",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Zaghawa",
+          "category": "tribe",
+          "score": 8.15
+        }
+      ]
+    },
+    "d_tokumbay": {
+      "duchy": "d_tokumbay",
+      "kingdom": "k_saryarka",
+      "empire": "e_tartaria",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_tokumbay",
+      "recommended_name_preview": "Kîptschakveste",
+      "rationale": "No duchy_capital_building present (capital c_arkalyk was a barony-count heuristic); anchor duchy to its eponymous constituent county c_tokumbay (Kîptschakveste).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_arkalyk",
+        "v2_name": "Kîptschakburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_tokumbay",
+        "v2_name": "Kîptschakveste",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Kimaks",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Kipchaks",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Ishim",
+          "category": "hydronym",
+          "score": 5.95
+        }
+      ]
+    },
+    "d_toro": {
+      "duchy": "d_toro",
+      "kingdom": "k_guinea",
+      "empire": "e_guinea",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_toro",
+      "recommended_name_preview": "Toro",
+      "rationale": "No duchy_capital_building present (capital c_konyan was a barony-count heuristic); anchor duchy to its eponymous constituent county c_toro (Toro).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_konyan",
+        "v2_name": "Konyan",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_toro",
+        "v2_name": "Toro",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Bafing",
+          "category": "hydronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Sankarani",
+          "category": "hydronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Milo",
+          "category": "hydronym",
+          "score": 6.65
+        }
+      ]
+    },
+    "d_toulouse": {
+      "duchy": "d_toulouse",
+      "kingdom": "k_france",
+      "empire": "e_france",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_toulouse",
+      "recommended_name_preview": "Toulouse",
+      "rationale": "Both capital c_quercy (Kertzy) and eponymous constituent county c_toulouse (Toulouse) are pre-867 anchored; preserve eponymous duchy seat Toulouse.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_quercy",
+        "v2_name": "Kertzy",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_toulouse",
+        "v2_name": "Toulouse",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Tarn",
+          "category": "hydronym",
+          "score": 10.65
+        },
+        {
+          "stem": "Ruteni",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Cadurci",
+          "category": "tribe",
+          "score": 5.1
+        }
+      ]
+    },
+    "d_tunis": {
+      "duchy": "d_tunis",
+      "kingdom": "k_africa",
+      "empire": "e_maghreb",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_tunis",
+      "recommended_name_preview": "Tunis",
+      "rationale": "Both capital c_medjerda (Medjerda) and eponymous constituent county c_tunis (Tunis) are pre-867 anchored; preserve eponymous duchy seat Tunis.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_medjerda",
+        "v2_name": "Medjerda",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_tunis",
+        "v2_name": "Tunis",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Sanhaja",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Kutama",
+          "category": "tribe",
+          "score": 4.35
+        },
+        {
+          "stem": "Bizerte",
+          "category": "hydronym",
+          "score": 2.85
+        }
+      ]
+    },
+    "d_turgay": {
+      "duchy": "d_turgay",
+      "kingdom": "k_cuman",
+      "empire": "e_tartaria",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_turgay",
+      "recommended_name_preview": "Wartburch",
+      "rationale": "No duchy_capital_building present (capital c_tumar was a barony-count heuristic); anchor duchy to its eponymous constituent county c_turgay (Wartburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_tumar",
+        "v2_name": "Guranduksveste",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_turgay",
+        "v2_name": "Wartburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Ishim",
+          "category": "hydronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Irgiz",
+          "category": "hydronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Saka",
+          "category": "tribe",
+          "score": 7.45
+        }
+      ]
+    },
+    "d_ungvar": {
+      "duchy": "d_ungvar",
+      "kingdom": "k_hungary",
+      "empire": "e_germany",
+      "bucket": "5_bldg_both_post867",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_zemplen",
+      "recommended_name_preview": "Bodroch",
+      "rationale": "Both capital building county c_zemplen (Bodroch) and constituent county c_ungvar are post-867; follow the 1194 duchy capital building seat Bodroch.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_zemplen",
+        "v2_name": "Bodroch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_ungvar",
+        "v2_name": "Wihorlât",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Cotini",
+          "category": "tribe",
+          "score": 13.55
+        },
+        {
+          "stem": "White Croats",
+          "category": "tribe",
+          "score": 10.5
+        },
+        {
+          "stem": "Hornád",
+          "category": "hydronym",
+          "score": 9.35
+        }
+      ]
+    },
+    "d_upper_gurma": {
+      "duchy": "d_upper_gurma",
+      "kingdom": "k_gurma",
+      "empire": "e_mali",
+      "bucket": "2_bldg_but_pre867_eponymous",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_upper_gurma",
+      "recommended_name_preview": "Obergurma",
+      "rationale": "Eponymous constituent county c_upper_gurma (Obergurma) is pre-867 anchored while building county c_oudalan (Bêliburch) is post-867; anchor to c_upper_gurma.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_oudalan",
+        "v2_name": "Bêliburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_upper_gurma",
+        "v2_name": "Obergurma",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Liptako",
+          "category": "choronym",
+          "score": 8.65
+        },
+        {
+          "stem": "Béli",
+          "category": "hydronym",
+          "score": 6.65
+        },
+        {
+          "stem": "Azawad",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    },
+    "d_ural": {
+      "duchy": "d_ural",
+      "kingdom": "k_bashkiria",
+      "empire": "e_volga-ural",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_ural",
+      "recommended_name_preview": "Uralburch",
+      "rationale": "No duchy_capital_building present (capital c_kerken was a barony-count heuristic); anchor duchy to its eponymous constituent county c_ural (Uralburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_kerken",
+        "v2_name": "Kondairburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_ural",
+        "v2_name": "Uralburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Komi",
+          "category": "tribe",
+          "score": 11.9
+        },
+        {
+          "stem": "Vishera",
+          "category": "hydronym",
+          "score": 6.3
+        },
+        {
+          "stem": "Kama",
+          "category": "hydronym",
+          "score": 5.9
+        }
+      ]
+    },
+    "d_uraltau": {
+      "duchy": "d_uraltau",
+      "kingdom": "k_bashkiria",
+      "empire": "e_volga-ural",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_uraltau",
+      "recommended_name_preview": "Uraltau",
+      "rationale": "No duchy_capital_building present (capital c_duvan was a barony-count heuristic); anchor duchy to its eponymous constituent county c_uraltau (Uraltau).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_duvan",
+        "v2_name": "Sirtschânsveste",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_uraltau",
+        "v2_name": "Uraltau",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Bashkirs",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Ay",
+          "category": "hydronym",
+          "score": 10.65
+        },
+        {
+          "stem": "Ufa",
+          "category": "hydronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_uzboy": {
+      "duchy": "d_uzboy",
+      "kingdom": "k_transoxiana",
+      "empire": "e_turan",
+      "bucket": "2_bldg_but_pre867_eponymous",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_uzboy",
+      "recommended_name_preview": "Uzboy",
+      "rationale": "Eponymous constituent county c_uzboy (Uzboy) is pre-867 anchored while building county c_kurtysh (Dâhehhâburch) is post-867; anchor to c_uzboy.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_kurtysh",
+        "v2_name": "Dâhehhâburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_uzboy",
+        "v2_name": "Uzboy",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Dahae",
+          "category": "tribe",
+          "score": 12.15
+        },
+        {
+          "stem": "Uzboy",
+          "category": "hydronym",
+          "score": 12.05
+        },
+        {
+          "stem": "Oghuz Turks",
+          "category": "tribe",
+          "score": 9.8
+        }
+      ]
+    },
+    "d_valois": {
+      "duchy": "d_valois",
+      "kingdom": "k_france",
+      "empire": "e_france",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_valois",
+      "recommended_name_preview": "Valois",
+      "rationale": "Both capital c_ile_de_france (Paris) and eponymous constituent county c_valois (Valois) are pre-867 anchored; preserve eponymous duchy seat Valois.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_ile_de_france",
+        "v2_name": "Paris",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_valois",
+        "v2_name": "Valois",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Bellovaci",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Parisii",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Beauvaisis",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    },
+    "d_vaspurakan": {
+      "duchy": "d_vaspurakan",
+      "kingdom": "k_armenia",
+      "empire": "e_arabia",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_vaspurakan",
+      "recommended_name_preview": "Vaspurakan",
+      "rationale": "Both capital c_apahunik (Apahunich) and eponymous constituent county c_vaspurakan (Vaspurakan) are pre-867 anchored; preserve eponymous duchy seat Vaspurakan.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_apahunik",
+        "v2_name": "Apahunich",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_vaspurakan",
+        "v2_name": "Vaspurakan",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Urartians",
+          "category": "tribe",
+          "score": 7.45
+        },
+        {
+          "stem": "Armenians",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Van",
+          "category": "hydronym",
+          "score": 3.6
+        }
+      ]
+    },
+    "d_vastergotland": {
+      "duchy": "d_vastergotland",
+      "kingdom": "k_sweden",
+      "empire": "e_scandinavia",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_vastergotland",
+      "recommended_name_preview": "Westergötlant",
+      "rationale": "No duchy_capital_building present (capital c_skara was a barony-count heuristic); anchor duchy to its eponymous constituent county c_vastergotland (Westergötlant).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_skara",
+        "v2_name": "Landeswerc",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_vastergotland",
+        "v2_name": "Westergötlant",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Geats",
+          "category": "tribe",
+          "score": 14.25
+        },
+        {
+          "stem": "Dalsland",
+          "category": "choronym",
+          "score": 4.85
+        },
+        {
+          "stem": "Norsemen",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_vijaya": {
+      "duchy": "d_vijaya",
+      "kingdom": "k_champa",
+      "empire": "e_kambuja",
+      "bucket": "4_bldg_pre867_cap_vs_post867_eponymous",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_panduranga",
+      "recommended_name_preview": "Panduranga",
+      "rationale": "Duchy capital building county c_panduranga (Panduranga) is pre-867 anchored while eponymous county c_vijaya is post-867; promote pre-867 capital Panduranga.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_panduranga",
+        "v2_name": "Panduranga",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_vijaya",
+        "v2_name": "Côn",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Chams",
+          "category": "tribe",
+          "score": 10.85
+        },
+        {
+          "stem": "Cam Ranh",
+          "category": "hydronym",
+          "score": 5.95
+        },
+        {
+          "stem": "Bahnar",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_viscaya": {
+      "duchy": "d_viscaya",
+      "kingdom": "k_navarra",
+      "empire": "e_germany",
+      "bucket": "2_bldg_but_pre867_eponymous",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_viscaya",
+      "recommended_name_preview": "Viscaya",
+      "rationale": "Eponymous constituent county c_viscaya (Viscaya) is pre-867 anchored while building county c_ipuskoa (Oias) is post-867; anchor to c_viscaya.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_ipuskoa",
+        "v2_name": "Oias",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_viscaya",
+        "v2_name": "Viscaya",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Varduli",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Vascones",
+          "category": "tribe",
+          "score": 5.1
+        },
+        {
+          "stem": "Caristii",
+          "category": "tribe",
+          "score": 4.35
+        }
+      ]
+    },
+    "d_vodamayutja": {
+      "duchy": "d_vodamayutja",
+      "kingdom": "k_delhi",
+      "empire": "e_rajastan",
+      "bucket": "4_bldg_pre867_cap_vs_post867_eponymous",
+      "recommended_track": "Track_D_Cap",
+      "recommended_county_key": "c_katehar",
+      "recommended_name_preview": "Gangadvare",
+      "rationale": "Duchy capital building county c_katehar (Gangadvare) is pre-867 anchored while eponymous county c_vodamayutja is post-867; promote pre-867 capital Gangadvare.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_katehar",
+        "v2_name": "Gangadvare",
+        "county_track": "Track_C_Anchor",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_vodamayutja",
+        "v2_name": "Râmganggâ",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Ganges",
+          "category": "hydronym",
+          "score": 10.4
+        },
+        {
+          "stem": "Ramganga",
+          "category": "hydronym",
+          "score": 10.05
+        },
+        {
+          "stem": "Panchalas",
+          "category": "tribe",
+          "score": 8.85
+        }
+      ]
+    },
+    "d_voronezh": {
+      "duchy": "d_voronezh",
+      "kingdom": "k_pontic_steppe",
+      "empire": "e_caspian-pontic_steppe",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_voronezh",
+      "recommended_name_preview": "Woroneschbühil",
+      "rationale": "No duchy_capital_building present (capital c_karatayak was a barony-count heuristic); anchor duchy to its eponymous constituent county c_voronezh (Woroneschbühil).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_karatayak",
+        "v2_name": "Karatayakbühil",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_voronezh",
+        "v2_name": "Woroneschbühil",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Central Russian Upland",
+          "category": "oronym",
+          "score": 10.15
+        },
+        {
+          "stem": "Kipchaks",
+          "category": "tribe",
+          "score": 6.7
+        },
+        {
+          "stem": "Oka-Don Lowland",
+          "category": "topographic_feature",
+          "score": 6.55
+        }
+      ]
+    },
+    "d_wagadugu": {
+      "duchy": "d_wagadugu",
+      "kingdom": "k_gur",
+      "empire": "e_guinea",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_wagadugu",
+      "recommended_name_preview": "Guanburch",
+      "rationale": "No duchy_capital_building present (capital c_po was a barony-count heuristic); anchor duchy to its eponymous constituent county c_wagadugu (Guanburch).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": true,
+      "capital_county": {
+        "county_key": "c_po",
+        "v2_name": "Bissaveste",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_wagadugu",
+        "v2_name": "Guanburch",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Guan",
+          "category": "tribe",
+          "score": 8.5
+        },
+        {
+          "stem": "Mossi Kingdoms",
+          "category": "choronym",
+          "score": 7.95
+        },
+        {
+          "stem": "Red Volta",
+          "category": "hydronym",
+          "score": 7.0
+        }
+      ]
+    },
+    "d_wandala": {
+      "duchy": "d_wandala",
+      "kingdom": "k_sao",
+      "empire": "e_kanem_bornu",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_wandala",
+      "recommended_name_preview": "Wandala",
+      "rationale": "No duchy_capital_building present (capital c_diamare was a barony-count heuristic); anchor duchy to its eponymous constituent county c_wandala (Wandala).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_diamare",
+        "v2_name": "Diamare",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_wandala",
+        "v2_name": "Wandala",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Sao",
+          "category": "tribe",
+          "score": 10.15
+        },
+        {
+          "stem": "Logone",
+          "category": "hydronym",
+          "score": 9.35
+        },
+        {
+          "stem": "Diamaré",
+          "category": "choronym",
+          "score": 9.0
+        }
+      ]
+    },
+    "d_wenyon": {
+      "duchy": "d_wenyon",
+      "kingdom": "k_guinea",
+      "empire": "e_guinea",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_wenyon",
+      "recommended_name_preview": "Birni Grebo",
+      "rationale": "No duchy_capital_building present (capital c_grebo was a barony-count heuristic); anchor duchy to its eponymous constituent county c_wenyon (Birni Grebo).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_grebo",
+        "v2_name": "Birni Klao",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_wenyon",
+        "v2_name": "Birni Grebo",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Pepper Coast",
+          "category": "choronym",
+          "score": 7.95
+        },
+        {
+          "stem": "Cavalla",
+          "category": "hydronym",
+          "score": 7.0
+        },
+        {
+          "stem": "Kru",
+          "category": "tribe",
+          "score": 6.15
+        }
+      ]
+    },
+    "d_yazd": {
+      "duchy": "d_yazd",
+      "kingdom": "k_persia",
+      "empire": "e_arabia",
+      "bucket": "2_bldg_but_pre867_eponymous",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_yazd",
+      "recommended_name_preview": "Jazt",
+      "rationale": "Eponymous constituent county c_yazd (Jazt) is pre-867 anchored while building county c_mafaza (Asagartija) is post-867; anchor to c_yazd.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_mafaza",
+        "v2_name": "Asagartija",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_yazd",
+        "v2_name": "Jazt",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Great Salt Desert",
+          "category": "choronym",
+          "score": 9.7
+        },
+        {
+          "stem": "Persians",
+          "category": "tribe",
+          "score": 9.15
+        },
+        {
+          "stem": "Lut",
+          "category": "choronym",
+          "score": 6.3
+        }
+      ]
+    },
+    "d_zabulistan": {
+      "duchy": "d_zabulistan",
+      "kingdom": "k_kabulistan",
+      "empire": "e_persia",
+      "bucket": "3_bldg_both_pre867",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_zabulistan",
+      "recommended_name_preview": "Zabulistan",
+      "rationale": "Both capital c_ghazna (Gazna) and eponymous constituent county c_zabulistan (Zabulistan) are pre-867 anchored; preserve eponymous duchy seat Zabulistan.",
+      "has_duchy_capital_building": true,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_ghazna",
+        "v2_name": "Gazna",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": true
+      },
+      "matched_constituent_county": {
+        "county_key": "c_zabulistan",
+        "v2_name": "Zabulistan",
+        "county_track": "Track_C_Choronym",
+        "pre867_anchored": true
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Pashtuns",
+          "category": "tribe",
+          "score": 11.55
+        },
+        {
+          "stem": "Arachosia",
+          "category": "choronym",
+          "score": 8.3
+        },
+        {
+          "stem": "Arghandab",
+          "category": "hydronym",
+          "score": 8.25
+        }
+      ]
+    },
+    "d_zammour": {
+      "duchy": "d_zammour",
+      "kingdom": "k_anbiya",
+      "empire": "e_maghreb",
+      "bucket": "1_no_bldg_eponymous_seat",
+      "recommended_track": "Track_D_Anchor",
+      "recommended_county_key": "c_zammour",
+      "recommended_name_preview": "Zammour",
+      "rationale": "No duchy_capital_building present (capital c_tiris was a barony-count heuristic); anchor duchy to its eponymous constituent county c_zammour (Zammour).",
+      "has_duchy_capital_building": false,
+      "is_imperial_frontier_duchy": false,
+      "capital_county": {
+        "county_key": "c_tiris",
+        "v2_name": "Nawâdîbûhâven",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "matched_constituent_county": {
+        "county_key": "c_zammour",
+        "v2_name": "Zammour",
+        "county_track": "Track_C_Cap",
+        "pre867_anchored": false
+      },
+      "top_areal_candidates": [
+        {
+          "stem": "Gudala",
+          "category": "tribe",
+          "score": 8.15
+        },
+        {
+          "stem": "Lamtuna",
+          "category": "tribe",
+          "score": 7.05
+        },
+        {
+          "stem": "Erg Chech",
+          "category": "choronym",
+          "score": 4.85
+        }
+      ]
+    }
+  }
+}
