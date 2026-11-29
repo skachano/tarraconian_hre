@@ -17255,59 +17255,38 @@
           "source_url": "https://en.wikipedia.org/wiki/Mari_people"
         },
         {
-          "name": "Volga",
+          "name": "Vetluga",
           "disambiguation_note": null,
-          "localisation_stem": "Volga",
+          "localisation_stem": "Vetluga",
           "category": "hydronym",
           "feature_subtype": "river",
-          "relationship": "North of the Volga River.",
+          "relationship": "Major Volga tributary flowing directly through Vetluga.",
           "language_variants": [
             {
-              "form": "Volga",
-              "native_script": null,
+              "form": "Vetluga",
+              "native_script": "Ветлуга",
               "language": "Russian",
               "language_code": "rus",
-              "notes": "Russian Волга."
+              "notes": "Modern Russian hydronym."
             },
             {
-              "form": "İdel",
-              "native_script": null,
-              "language": "Tatar",
-              "language_code": "tat",
-              "notes": "Tatar Идел."
-            },
-            {
-              "form": "Atăl",
-              "native_script": null,
-              "language": "Chuvash",
-              "language_code": "chv",
-              "notes": "Chuvash Атăл."
-            },
-            {
-              "form": "Jul",
-              "native_script": null,
-              "language": "Mari",
-              "language_code": "chm",
-              "notes": "Mari Юл."
-            },
-            {
-              "form": "Rha",
-              "native_script": null,
-              "language": "Latin",
-              "language_code": "lat",
-              "notes": "Ptolemy's Geography (c. 150 CE) as Ῥᾶ / Rha."
+              "form": "Vütla",
+              "native_script": "Вüтла",
+              "language": "Meadow Mari",
+              "language_code": "mhr",
+              "notes": "Mari name (Vütla)."
             }
           ],
-          "earliest_attestation_year": 140,
-          "earliest_attestation_note": "c. 140 CE as Rha in Ptolemy's Geography; 1113 CE as Volga in the Primary Chronicle.",
-          "attestation_basis": "attested_pre_867",
+          "earliest_attestation_year": 1200,
+          "earliest_attestation_note": "1200 CE (Early Russian chronicles of the Upper/Middle Volga).",
+          "attestation_basis": "indigenous_pre_literate",
           "valid_for_bookmarks": {
             "867": true,
             "1066": true,
             "1178": true
           },
-          "etymology_notes": "Slavic Volga from Proto-Slavic *vьlga ('wetness, moisture'); Turkic İdel/Atăl from *Ätil ('great river').",
-          "source_url": "https://en.wikipedia.org/wiki/Volga"
+          "etymology_notes": "From Mari Вӱтла (Vütla), from vüt ('water') + -la suffix.",
+          "source_url": "https://en.wikipedia.org/wiki/Vetluga_(river)"
         },
         {
           "name": "Rutka",

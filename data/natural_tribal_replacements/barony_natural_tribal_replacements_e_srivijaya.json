@@ -2645,31 +2645,31 @@
           "source_url": "https://en.wikipedia.org/wiki/Senoi"
         },
         {
-          "name": "Langat River",
+          "name": "Klang River",
           "disambiguation_note": null,
-          "localisation_stem": "Langat",
+          "localisation_stem": "Klang",
           "category": "hydronym",
           "feature_subtype": "river",
-          "relationship": "Major river draining southern Selangor just south of Kelang toward Jugra.",
+          "relationship": "Major river in Selangor flowing through Klang into the Strait of Malacca.",
           "language_variants": [
             {
-              "form": "Sungai Langat",
+              "form": "Sungai Klang",
               "native_script": null,
               "language": "Malay",
               "language_code": "msa",
-              "notes": "Malay hydronym"
+              "notes": "Modern Malay form"
             }
           ],
           "earliest_attestation_year": null,
-          "earliest_attestation_note": "Pre-literate river basin of western Peninsular Malaysia.",
+          "earliest_attestation_note": "Indigenous Peninsular Malaysian hydronym.",
           "attestation_basis": "indigenous_pre_literate",
           "valid_for_bookmarks": {
             "867": true,
             "1066": true,
             "1178": true
           },
-          "etymology_notes": "River rising at Mount Nuang in the Titiwangsa Range and flowing past Jugra to the Malacca Strait.",
-          "source_url": "https://en.wikipedia.org/wiki/Langat_River"
+          "etymology_notes": "Indigenous Malay/Mon-Khmer hydronym of Selangor.",
+          "source_url": "https://en.wikipedia.org/wiki/Klang_River"
         },
         {
           "name": "Strait of Malacca",
@@ -3022,6 +3022,33 @@
           "source_url": "https://en.wikipedia.org/wiki/Malays_(ethnic_group)"
         },
         {
+          "name": "Muar River",
+          "disambiguation_note": null,
+          "localisation_stem": "Muar",
+          "category": "hydronym",
+          "feature_subtype": "river",
+          "relationship": "Major river of Johor flowing directly through Muar.",
+          "language_variants": [
+            {
+              "form": "Sungai Muar",
+              "native_script": null,
+              "language": "Malay",
+              "language_code": "msa",
+              "notes": "Malay hydronym"
+            }
+          ],
+          "earliest_attestation_year": 1365,
+          "earliest_attestation_note": "Attested as Muar in the 1365 CE Nagarakretagama and the Sejarah Melayu.",
+          "attestation_basis": "indigenous_pre_literate",
+          "valid_for_bookmarks": {
+            "867": true,
+            "1066": true,
+            "1178": true
+          },
+          "etymology_notes": "Major river of northwestern Johor linked to the Penarikan portage to Pahang.",
+          "source_url": "https://en.wikipedia.org/wiki/Muar_River"
+        },
+        {
           "name": "Mount Ophir",
           "disambiguation_note": null,
           "localisation_stem": "Ophir",
@@ -3047,54 +3074,6 @@
           },
           "etymology_notes": "Isolated mountain rising on the Johor-Melaka borderland.",
           "source_url": "https://en.wikipedia.org/wiki/Mount_Ophir"
-        },
-        {
-          "name": "Strait of Malacca",
-          "disambiguation_note": null,
-          "localisation_stem": "Strait of Malacca",
-          "category": "hydronym",
-          "feature_subtype": "strait",
-          "relationship": "Maritime strait bordering the Muar estuary.",
-          "language_variants": [
-            {
-              "form": "Selat Melaka",
-              "native_script": null,
-              "language": "Malay",
-              "language_code": "msa",
-              "notes": "Malay hydronym"
-            },
-            {
-              "form": "Selat Malaka",
-              "native_script": null,
-              "language": "Indonesian",
-              "language_code": "ind",
-              "notes": "Indonesian hydronym"
-            },
-            {
-              "form": "Máliùjiǎ Hǎixiá",
-              "native_script": "麻六甲海峽",
-              "language": "Chinese",
-              "language_code": "zho",
-              "notes": "Chinese hydronym"
-            },
-            {
-              "form": "Maḍīq Malaqā",
-              "native_script": "مضيق ملقا",
-              "language": "Arabic",
-              "language_code": "ara",
-              "notes": "Arabic hydronym"
-            }
-          ],
-          "earliest_attestation_year": 671,
-          "earliest_attestation_note": "Primary maritime passage between Sumatra and the Malay Peninsula attested in 7th century CE Tang and Arab navigational texts.",
-          "attestation_basis": "attested_pre_867",
-          "valid_for_bookmarks": {
-            "867": true,
-            "1066": true,
-            "1178": true
-          },
-          "etymology_notes": "Strategic maritime strait separating Sumatra from the Malay Peninsula.",
-          "source_url": "https://en.wikipedia.org/wiki/Strait_of_Malacca"
         }
       ]
     },
@@ -11136,31 +11115,38 @@
           "source_url": "https://en.wikipedia.org/wiki/Malays_(ethnic_group)"
         },
         {
-          "name": "Lematang River",
+          "name": "Musi River",
           "disambiguation_note": null,
-          "localisation_stem": "Lematang",
+          "localisation_stem": "Musi",
           "category": "hydronym",
           "feature_subtype": "river",
-          "relationship": "Major tributary joining the middle Musi from the southwest.",
+          "relationship": "Major southern Sumatran river (namesake of Musi).",
           "language_variants": [
             {
-              "form": "Sungai Lematang",
+              "form": "Musi",
               "native_script": null,
-              "language": "Indonesian",
-              "language_code": "ind",
-              "notes": "Indonesian hydronym"
+              "language": "Telugu",
+              "language_code": "tel",
+              "notes": "Telugu river name"
+            },
+            {
+              "form": "Muchukunda",
+              "native_script": null,
+              "language": "Sanskrit",
+              "language_code": "san",
+              "notes": "Sanskrit Puranic name"
             }
           ],
-          "earliest_attestation_year": null,
-          "earliest_attestation_note": "Major tributary draining the Pasemah highlands into the Musi River.",
+          "earliest_attestation_year": 1000,
+          "earliest_attestation_note": "c. 11th century CE (Kalyani Chalukya and Kakatiya inscriptions)",
           "attestation_basis": "indigenous_pre_literate",
           "valid_for_bookmarks": {
             "867": true,
             "1066": true,
             "1178": true
           },
-          "etymology_notes": "River of South Sumatra rising near Mount Dempo.",
-          "source_url": "https://en.wikipedia.org/wiki/Lematang_River"
+          "etymology_notes": "Tributary of the Krishna River flowing through central Telangana past Golconda and Nalgonda.",
+          "source_url": "https://en.wikipedia.org/wiki/Musi_River_(India)"
         },
         {
           "name": "Ogan River",
@@ -18760,15 +18746,15 @@
           "source_url": "https://en.wikipedia.org/wiki/Ngaju_people"
         },
         {
-          "name": "Kahayan River",
+          "name": "Kapuas River",
           "disambiguation_note": null,
-          "localisation_stem": "Kahayan",
+          "localisation_stem": "Kapuas",
           "category": "hydronym",
           "feature_subtype": "river",
-          "relationship": "Parallel river immediately west of the Kapuas Murung.",
+          "relationship": "Major Borneo river system (namesake of Kapuas).",
           "language_variants": [
             {
-              "form": "Sungai Kahayan",
+              "form": "Sungai Kapuas",
               "native_script": null,
               "language": "Indonesian",
               "language_code": "ind",
@@ -18776,15 +18762,15 @@
             }
           ],
           "earliest_attestation_year": null,
-          "earliest_attestation_note": "Major river of Central Kalimantan flowing south into the Java Sea.",
+          "earliest_attestation_note": "Longest river of Borneo and Indonesia, draining West Kalimantan to the Karimata Strait.",
           "attestation_basis": "indigenous_pre_literate",
           "valid_for_bookmarks": {
             "867": true,
             "1066": true,
             "1178": true
           },
-          "etymology_notes": "River of Central Kalimantan.",
-          "source_url": "https://en.wikipedia.org/wiki/Kahayan_River"
+          "etymology_notes": "Great river of West Kalimantan.",
+          "source_url": "https://en.wikipedia.org/wiki/Kapuas_River"
         },
         {
           "name": "Barito River",
@@ -22760,31 +22746,31 @@
           "source_url": "https://en.wikipedia.org/wiki/Ngaju_people"
         },
         {
-          "name": "Sampit River",
+          "name": "Seruyan River",
           "disambiguation_note": null,
-          "localisation_stem": "Sampit",
+          "localisation_stem": "Seruyan",
           "category": "hydronym",
           "feature_subtype": "river",
-          "relationship": "Neighboring river immediately east of Seruyan.",
+          "relationship": "Major Central Kalimantan river (namesake of Seruyan).",
           "language_variants": [
             {
-              "form": "Sungai Sampit",
+              "form": "Sungai Seruyan",
               "native_script": null,
               "language": "Indonesian",
               "language_code": "ind",
               "notes": "Indonesian hydronym"
             }
           ],
-          "earliest_attestation_year": 1365,
-          "earliest_attestation_note": "Sampit (Sampit) attested in the 1365 CE Nagarakretagama.",
+          "earliest_attestation_year": null,
+          "earliest_attestation_note": "River of Central Kalimantan flowing into the Java Sea.",
           "attestation_basis": "indigenous_pre_literate",
           "valid_for_bookmarks": {
             "867": true,
             "1066": true,
             "1178": true
           },
-          "etymology_notes": "River of Central Kalimantan draining into Sampit Bay on the Java Sea.",
-          "source_url": "https://en.wikipedia.org/wiki/Sampit_River"
+          "etymology_notes": "River of southern Borneo.",
+          "source_url": "https://en.wikipedia.org/wiki/Seruyan_River"
         },
         {
           "name": "Katingan River",

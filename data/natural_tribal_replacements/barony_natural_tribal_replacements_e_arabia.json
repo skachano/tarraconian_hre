@@ -789,6 +789,33 @@
           "source_url": "https://en.wikipedia.org/wiki/Ghassanids"
         },
         {
+          "name": "Zarqa River",
+          "disambiguation_note": null,
+          "localisation_stem": "Zarqa",
+          "category": "hydronym",
+          "feature_subtype": "river",
+          "relationship": "Major tributary of the lower Jordan River flowing through Zarqa (biblical Jabbok).",
+          "language_variants": [
+            {
+              "form": "Nahr az-Zarqāʾ",
+              "native_script": "نهر الزرقاء",
+              "language": "Arabic",
+              "language_code": "ara",
+              "notes": "Arabic river name ('blue river')"
+            }
+          ],
+          "earliest_attestation_year": null,
+          "earliest_attestation_note": "Ancient Levantine river (biblical Jabbok; Arabic az-Zarqa).",
+          "attestation_basis": "indigenous_pre_literate",
+          "valid_for_bookmarks": {
+            "867": true,
+            "1066": true,
+            "1178": true
+          },
+          "etymology_notes": "Arabic az-zarqa ('the blue one'), corresponding to ancient Jabbok.",
+          "source_url": "https://en.wikipedia.org/wiki/Zarqa_River"
+        },
+        {
           "name": "Ammon",
           "disambiguation_note": null,
           "localisation_stem": "Ammon",
@@ -821,47 +848,6 @@
           },
           "etymology_notes": "Iron Age Transjordanian kingdom centered on Rabbah (modern Amman).",
           "source_url": "https://en.wikipedia.org/wiki/Ammon"
-        },
-        {
-          "name": "Jordan River",
-          "disambiguation_note": null,
-          "localisation_stem": "Jordan",
-          "category": "hydronym",
-          "feature_subtype": "river",
-          "relationship": "Principal river of the Levant receiving the Zarqa tributary from the east.",
-          "language_variants": [
-            {
-              "form": "Iordánēs",
-              "native_script": "Ἰορδάνης",
-              "language": "Ancient Greek",
-              "language_code": "grc",
-              "notes": "Septuagint and Classical Greek Iordánēs"
-            },
-            {
-              "form": "Iordanes",
-              "native_script": null,
-              "language": "Latin",
-              "language_code": "lat",
-              "notes": "Classical Latin form"
-            },
-            {
-              "form": "Nahr al-Urdunn",
-              "native_script": "نهر الأردن",
-              "language": "Arabic",
-              "language_code": "ara",
-              "notes": "Arabic Nahr al-Urdunn"
-            }
-          ],
-          "earliest_attestation_year": -1200,
-          "earliest_attestation_note": "Attested as Yarden in early Iron Age Levantine texts and Egyptian Papyrus Anastasi I (13th century BCE).",
-          "attestation_basis": "attested_pre_867",
-          "valid_for_bookmarks": {
-            "867": true,
-            "1066": true,
-            "1178": true
-          },
-          "etymology_notes": "From Semitic root y-r-d ('to descend'), referring to its steep descent to the Dead Sea.",
-          "source_url": "https://en.wikipedia.org/wiki/Jordan_River"
         }
       ]
     },
@@ -4141,33 +4127,6 @@
           },
           "etymology_notes": "From Arabic raʾs ('cape/headland'), marking a prominent navigational landmark on the Omani coast.",
           "source_url": "https://en.wikipedia.org/wiki/Ras_Madrakah"
-        },
-        {
-          "name": "Dhofar Mountains",
-          "disambiguation_note": null,
-          "localisation_stem": "Dhofar",
-          "category": "oronym",
-          "feature_subtype": "mountain_range",
-          "relationship": "Coastal mountain range lying southwest of the Duqm littoral.",
-          "language_variants": [
-            {
-              "form": "Jibāl Ẓafār",
-              "native_script": "جبال ظفار",
-              "language": "Arabic",
-              "language_code": "ara",
-              "notes": "Arabic Jibāl Ẓafār"
-            }
-          ],
-          "earliest_attestation_year": 100,
-          "earliest_attestation_note": "Frankincense-producing mountain range attested in the 1st century CE Periplus of the Erythraean Sea.",
-          "attestation_basis": "attested_pre_867",
-          "valid_for_bookmarks": {
-            "867": true,
-            "1066": true,
-            "1178": true
-          },
-          "etymology_notes": "Named after Dhofar (ancient Zafar/Saphar), coastal mountain range of southern Oman.",
-          "source_url": "https://en.wikipedia.org/wiki/Dhofar_Mountains"
         }
       ]
     },
@@ -30907,33 +30866,6 @@
           "source_url": "https://en.wikipedia.org/wiki/Azd"
         },
         {
-          "name": "Dhofar Mountains",
-          "disambiguation_note": null,
-          "localisation_stem": "Dhofar",
-          "category": "oronym",
-          "feature_subtype": "mountain_range",
-          "relationship": "Major mountain range associated with Mahra.",
-          "language_variants": [
-            {
-              "form": "Jibāl Ẓafār",
-              "native_script": "جبال ظفار",
-              "language": "Arabic",
-              "language_code": "ara",
-              "notes": "Medieval Arabic geographies"
-            }
-          ],
-          "earliest_attestation_year": 100,
-          "earliest_attestation_note": "Frankincense-producing mountain range attested in the 1st century CE Periplus of the Erythraean Sea.",
-          "attestation_basis": "attested_pre_867",
-          "valid_for_bookmarks": {
-            "867": true,
-            "1066": true,
-            "1178": true
-          },
-          "etymology_notes": "Coastal mountain range of southern Oman and eastern Mahra.",
-          "source_url": "https://en.wikipedia.org/wiki/Dhofar_Mountains"
-        },
-        {
           "name": "Hadramites",
           "disambiguation_note": null,
           "localisation_stem": "Hadramites",
@@ -30966,6 +30898,33 @@
           },
           "etymology_notes": "Ancient South Arabian people of the Kingdom of Hadhramaut, speakers of the Hadhramautic language.",
           "source_url": "https://en.wikipedia.org/wiki/Hadharem"
+        },
+        {
+          "name": "Hadhramaut Mountains",
+          "disambiguation_note": null,
+          "localisation_stem": "Hadhramaut",
+          "category": "oronym",
+          "feature_subtype": "mountain_range",
+          "relationship": "Coastal mountain escarpment backing Balhaf in southern Yemen.",
+          "language_variants": [
+            {
+              "form": "Jibāl Ḥaḍramawt",
+              "native_script": "جبال حضرموت",
+              "language": "Arabic",
+              "language_code": "ara",
+              "notes": "Arabic mountain range name"
+            }
+          ],
+          "earliest_attestation_year": null,
+          "earliest_attestation_note": "Ancient South Arabian geographic name (Hadhramaut).",
+          "attestation_basis": "indigenous_pre_literate",
+          "valid_for_bookmarks": {
+            "867": true,
+            "1066": true,
+            "1178": true
+          },
+          "etymology_notes": "Named after the ancient South Arabian region of Hadhramaut.",
+          "source_url": "https://en.wikipedia.org/wiki/Hadhramaut_Mountains"
         }
       ]
     },

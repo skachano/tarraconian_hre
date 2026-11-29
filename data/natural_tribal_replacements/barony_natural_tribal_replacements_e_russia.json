@@ -14130,38 +14130,31 @@
           "source_url": "https://en.wikipedia.org/wiki/Vyatichi"
         },
         {
-          "name": "Protva",
+          "name": "Nara",
           "disambiguation_note": null,
-          "localisation_stem": "Protva",
+          "localisation_stem": "Nara",
           "category": "hydronym",
           "feature_subtype": "river",
-          "relationship": "Major left tributary of the Oka west of Naro-Fominsk.",
+          "relationship": "Oka tributary flowing directly through Naro-Fominsk.",
           "language_variants": [
             {
-              "form": "Protva",
-              "native_script": "Протва",
+              "form": "Nara",
+              "native_script": "Нара",
               "language": "Russian",
               "language_code": "rus",
               "notes": "Modern Russian hydronym."
-            },
-            {
-              "form": "Porotva",
-              "native_script": "Поротва",
-              "language": "Old East Slavic",
-              "language_code": "orv",
-              "notes": "Attested in 12th-century chronicles (Porotva)."
             }
           ],
-          "earliest_attestation_year": 1147,
-          "earliest_attestation_note": "1147 CE in the Hypatian Chronicle (as Porotva).",
+          "earliest_attestation_year": 1339,
+          "earliest_attestation_note": "14th century CE in Muscovite princely wills and charters.",
           "attestation_basis": "indigenous_pre_literate",
           "valid_for_bookmarks": {
             "867": true,
             "1066": true,
             "1178": true
           },
-          "etymology_notes": "From Baltic *prata / *parta ('ford, crossing').",
-          "source_url": "https://en.wikipedia.org/wiki/Protva"
+          "etymology_notes": "From Baltic *nara ('stream, current', cf. Lithuanian naras).",
+          "source_url": "https://en.wikipedia.org/wiki/Nara_(Oka)"
         },
         {
           "name": "Pakhra",
@@ -31090,6 +31083,47 @@
           "source_url": "https://en.wikipedia.org/wiki/Dregoviches"
         },
         {
+          "name": "Sluch",
+          "disambiguation_note": "Belarus",
+          "localisation_stem": "Sluch",
+          "category": "hydronym",
+          "feature_subtype": "river",
+          "relationship": "Major river flowing directly through Slutsk (its namesake river, a left tributary of the Pripyat).",
+          "language_variants": [
+            {
+              "form": "Sluch",
+              "native_script": "Случ",
+              "language": "Belarusian",
+              "language_code": "bel",
+              "notes": "Modern Belarusian form"
+            },
+            {
+              "form": "Sluch",
+              "native_script": "Случь",
+              "language": "Russian",
+              "language_code": "rus",
+              "notes": "Modern Russian form"
+            },
+            {
+              "form": "Sluch",
+              "native_script": "Случь",
+              "language": "Old East Slavic",
+              "language_code": "orv",
+              "notes": "Old East Slavic hydronym (cf. Sluchesk, 1116 CE)"
+            }
+          ],
+          "earliest_attestation_year": 1116,
+          "earliest_attestation_note": "Associated with the 12th-century CE settlement of Slutsk (attested 1116 CE as Sluchesk).",
+          "attestation_basis": "indigenous_pre_literate",
+          "valid_for_bookmarks": {
+            "867": true,
+            "1066": true,
+            "1178": true
+          },
+          "etymology_notes": "Derived from Proto-Slavic *sъlǫčь ('bend, curve').",
+          "source_url": "https://en.wikipedia.org/wiki/Sluch_(Belarus)"
+        },
+        {
           "name": "Ptsich",
           "disambiguation_note": null,
           "localisation_stem": "Ptsich",
@@ -31122,54 +31156,6 @@
           },
           "etymology_notes": "Linked to Slavic *pъtica ('bird') or Baltic hydronymic roots.",
           "source_url": "https://en.wikipedia.org/wiki/Ptsich"
-        },
-        {
-          "name": "Pripyat",
-          "disambiguation_note": null,
-          "localisation_stem": "Pripyat",
-          "category": "hydronym",
-          "feature_subtype": "river",
-          "relationship": "Major natural feature associated with Slutsk (Dregovich town in the Pripyat and Ptsich basin).",
-          "language_variants": [
-            {
-              "form": "Prypyats",
-              "native_script": "Прыпяц",
-              "language": "Belarusian",
-              "language_code": "bel",
-              "notes": "Modern Belarusian form"
-            },
-            {
-              "form": "Pryp'yat",
-              "native_script": "Прип'ят",
-              "language": "Ukrainian",
-              "language_code": "ukr",
-              "notes": "Modern Ukrainian form"
-            },
-            {
-              "form": "Pripyat",
-              "native_script": "Припят",
-              "language": "Russian",
-              "language_code": "rus",
-              "notes": "Modern Russian form"
-            },
-            {
-              "form": "Pripětĭ",
-              "native_script": "Припѣть",
-              "language": "Old East Slavic",
-              "language_code": "orv",
-              "notes": "Primary Chronicle form"
-            }
-          ],
-          "earliest_attestation_year": 1113,
-          "earliest_attestation_note": "Attested in the Primary Chronicle (compiled c. 1113 CE) as Pripet.",
-          "attestation_basis": "indigenous_pre_literate",
-          "valid_for_bookmarks": {
-            "867": true,
-            "1066": true,
-            "1178": true
-          },
-          "etymology_notes": "Often derived from Proto-Slavic *pripętь ('sandy shore' or 'tributary/extension').",
-          "source_url": "https://en.wikipedia.org/wiki/Pripyat_(river)"
         }
       ]
     },

@@ -259,6 +259,40 @@
           "source_url": "https://en.wikipedia.org/wiki/Kurds"
         },
         {
+          "name": "Afrin River",
+          "disambiguation_note": null,
+          "localisation_stem": "Afrin",
+          "category": "hydronym",
+          "feature_subtype": "river",
+          "relationship": "Tributary of the Orontes River flowing directly through Afrin (Tall Afrin).",
+          "language_variants": [
+            {
+              "form": "Nahr ʿIfrīn",
+              "native_script": "نهر عفرين",
+              "language": "Arabic",
+              "language_code": "ara",
+              "notes": "Arabic river name"
+            },
+            {
+              "form": "Efrîn",
+              "native_script": null,
+              "language": "Kurdish",
+              "language_code": "kur",
+              "notes": "Kurdish river name"
+            }
+          ],
+          "earliest_attestation_year": null,
+          "earliest_attestation_note": "Ancient northern Syrian river (Assyrian Apre).",
+          "attestation_basis": "indigenous_pre_literate",
+          "valid_for_bookmarks": {
+            "867": true,
+            "1066": true,
+            "1178": true
+          },
+          "etymology_notes": "Ancient northern Syrian hydronym (attested as Apre in Assyrian records).",
+          "source_url": "https://en.wikipedia.org/wiki/Afrin_River"
+        },
+        {
           "name": "Kurd Mountains",
           "disambiguation_note": null,
           "localisation_stem": "Kurd",
@@ -291,54 +325,6 @@
           },
           "etymology_notes": "Limestone mountain massif in northwestern Syria bordering the Afrin valley.",
           "source_url": "https://en.wikipedia.org/wiki/Kurd_Mountains"
-        },
-        {
-          "name": "Orontes River",
-          "disambiguation_note": null,
-          "localisation_stem": "Orontes",
-          "category": "hydronym",
-          "feature_subtype": "river",
-          "relationship": "Major river associated with the Aleppo landscape around Tall Afrin.",
-          "language_variants": [
-            {
-              "form": "Al-ʿĀṣī",
-              "native_script": "العاصي",
-              "language": "Arabic",
-              "language_code": "ara",
-              "notes": "Arabic name ('the rebel', flowing north)"
-            },
-            {
-              "form": "Orontēs",
-              "native_script": "Ὀροντης",
-              "language": "Ancient Greek",
-              "language_code": "grc",
-              "notes": "Classical Greek hydronym"
-            },
-            {
-              "form": "Orontes",
-              "native_script": null,
-              "language": "Latin",
-              "language_code": "lat",
-              "notes": "Classical Latin hydronym"
-            },
-            {
-              "form": "ʿĀṣī",
-              "native_script": null,
-              "language": "Syriac",
-              "language_code": "syc",
-              "notes": "Syriac form"
-            }
-          ],
-          "earliest_attestation_year": -853,
-          "earliest_attestation_note": "Attested as Arantu in Assyrian inscriptions of Shalmaneser III (853 BCE).",
-          "attestation_basis": "attested_pre_867",
-          "valid_for_bookmarks": {
-            "867": true,
-            "1066": true,
-            "1178": true
-          },
-          "etymology_notes": "Major river of western Syria; Greek Orontes derives from Assyrian Arantu, while Arabic al-Asi means 'rebellious'.",
-          "source_url": "https://en.wikipedia.org/wiki/Orontes_River"
         }
       ]
     },

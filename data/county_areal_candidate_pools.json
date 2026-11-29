@@ -17,7 +17,7 @@
     "total_counties": 3476,
     "counties_with_areal_candidates": 3005,
     "counties_without_ntr_candidates": 471,
-    "total_deduplicated_candidates": 15754,
+    "total_deduplicated_candidates": 15752,
     "top_ranked_category_distribution": {
       "tribe": 2035,
       "hydronym": 486,
@@ -4664,8 +4664,8 @@
           ]
         },
         {
-          "localisation_stem": "Kahayan",
-          "name": "Kahayan River",
+          "localisation_stem": "Kapuas",
+          "name": "Kapuas River",
           "category": "hydronym",
           "feature_subtypes": [
             "river"
@@ -4679,12 +4679,12 @@
           "language_variants": [
             {
               "iso": "ind",
-              "form": "Sungai Kahayan",
+              "form": "Sungai Kapuas",
               "native_script": null
             }
           ],
           "etymology_notes": [
-            "River of Central Kalimantan."
+            "Great river of West Kalimantan."
           ]
         },
         {
@@ -8563,8 +8563,8 @@
           ]
         },
         {
-          "localisation_stem": "Sampit",
-          "name": "Sampit River",
+          "localisation_stem": "Seruyan",
+          "name": "Seruyan River",
           "category": "hydronym",
           "feature_subtypes": [
             "river"
@@ -8578,12 +8578,12 @@
           "language_variants": [
             {
               "iso": "ind",
-              "form": "Sungai Sampit",
+              "form": "Sungai Seruyan",
               "native_script": null
             }
           ],
           "etymology_notes": [
-            "River of Central Kalimantan draining into Sampit Bay on the Java Sea."
+            "River of southern Borneo."
           ]
         }
       ]
@@ -16650,8 +16650,8 @@
           ]
         },
         {
-          "localisation_stem": "Langat",
-          "name": "Langat River",
+          "localisation_stem": "Klang",
+          "name": "Klang River",
           "category": "hydronym",
           "feature_subtypes": [
             "river"
@@ -16665,12 +16665,12 @@
           "language_variants": [
             {
               "iso": "msa",
-              "form": "Sungai Langat",
+              "form": "Sungai Klang",
               "native_script": null
             }
           ],
           "etymology_notes": [
-            "River rising at Mount Nuang in the Titiwangsa Range and flowing past Jugra to the Malacca Strait."
+            "Indigenous Malay/Mon-Khmer hydronym of Selangor."
           ]
         },
         {
@@ -16730,10 +16730,10 @@
     },
     "c_MAL_gelanggi": {
       "county": "c_MAL_gelanggi",
-      "total_valid_867_candidates": 10,
+      "total_valid_867_candidates": 11,
       "best_by_category": {
         "tribe": "Jakun",
-        "hydronym": "Strait of Malacca",
+        "hydronym": "Tembeling",
         "oronym": "Tahan",
         "topographic_feature": "Tioman"
       },
@@ -16761,46 +16761,6 @@
           ],
           "etymology_notes": [
             "Indigenous Proto-Malay people of the interior forests and river basins of Pahang and Johor."
-          ]
-        },
-        {
-          "localisation_stem": "Strait of Malacca",
-          "name": "Strait of Malacca",
-          "category": "hydronym",
-          "feature_subtypes": [
-            "strait"
-          ],
-          "barony_mention_count": 2,
-          "includes_capital_barony": false,
-          "areal_score": 4.0,
-          "source_baronies": [
-            "b_MAL_Kundur",
-            "b_MAL_Muar"
-          ],
-          "language_variants": [
-            {
-              "iso": "msa",
-              "form": "Selat Melaka",
-              "native_script": null
-            },
-            {
-              "iso": "ind",
-              "form": "Selat Malaka",
-              "native_script": null
-            },
-            {
-              "iso": "zho",
-              "form": "Máliùjiǎ Hǎixiá",
-              "native_script": "麻六甲海峽"
-            },
-            {
-              "iso": "ara",
-              "form": "Maḍīq Malaqā",
-              "native_script": "مضيق ملقا"
-            }
-          ],
-          "etymology_notes": [
-            "Strategic maritime strait separating Sumatra from the Malay Peninsula."
           ]
         },
         {
@@ -16930,6 +16890,30 @@
           ]
         },
         {
+          "localisation_stem": "Muar",
+          "name": "Muar River",
+          "category": "hydronym",
+          "feature_subtypes": [
+            "river"
+          ],
+          "barony_mention_count": 1,
+          "includes_capital_barony": false,
+          "areal_score": 2.5,
+          "source_baronies": [
+            "b_MAL_Muar"
+          ],
+          "language_variants": [
+            {
+              "iso": "msa",
+              "form": "Sungai Muar",
+              "native_script": null
+            }
+          ],
+          "etymology_notes": [
+            "Major river of northwestern Johor linked to the Penarikan portage to Pahang."
+          ]
+        },
+        {
           "localisation_stem": "Rompin",
           "name": "Rompin River",
           "category": "hydronym",
@@ -16985,6 +16969,45 @@
           ],
           "etymology_notes": [
             "Strait between the southern tip of the Malay Peninsula and the Riau Archipelago. Onomastic note: Sanskrit-derived name ('Siṃhapura')."
+          ]
+        },
+        {
+          "localisation_stem": "Strait of Malacca",
+          "name": "Strait of Malacca",
+          "category": "hydronym",
+          "feature_subtypes": [
+            "strait"
+          ],
+          "barony_mention_count": 1,
+          "includes_capital_barony": false,
+          "areal_score": 2.5,
+          "source_baronies": [
+            "b_MAL_Kundur"
+          ],
+          "language_variants": [
+            {
+              "iso": "msa",
+              "form": "Selat Melaka",
+              "native_script": null
+            },
+            {
+              "iso": "ind",
+              "form": "Selat Malaka",
+              "native_script": null
+            },
+            {
+              "iso": "zho",
+              "form": "Máliùjiǎ Hǎixiá",
+              "native_script": "麻六甲海峽"
+            },
+            {
+              "iso": "ara",
+              "form": "Maḍīq Malaqā",
+              "native_script": "مضيق ملقا"
+            }
+          ],
+          "etymology_notes": [
+            "Strategic maritime strait separating Sumatra from the Malay Peninsula."
           ]
         },
         {
@@ -24817,10 +24840,10 @@
     },
     "c_SUM_palembang": {
       "county": "c_SUM_palembang",
-      "total_valid_867_candidates": 7,
+      "total_valid_867_candidates": 8,
       "best_by_category": {
         "tribe": "Malays",
-        "hydronym": "Lematang",
+        "hydronym": "Ogan",
         "oronym": "Dempo"
       },
       "candidates": [
@@ -24869,37 +24892,6 @@
           ],
           "etymology_notes": [
             "Austronesian maritime people of the Malay Peninsula, eastern Sumatra, and coastal Borneo, linked to the ancient Melayu kingdom. Onomastic note: Malay endonym ('Orang Melayu')."
-          ]
-        },
-        {
-          "localisation_stem": "Lematang",
-          "name": "Lematang River",
-          "category": "hydronym",
-          "feature_subtypes": [
-            "river"
-          ],
-          "barony_mention_count": 2,
-          "includes_capital_barony": false,
-          "areal_score": 4.0,
-          "source_baronies": [
-            "b_SUM_Baros",
-            "b_SUM_Musi"
-          ],
-          "language_variants": [
-            {
-              "iso": "ind",
-              "form": "Sungai Lematang",
-              "native_script": null
-            },
-            {
-              "iso": "msa",
-              "form": "Batang Lematang",
-              "native_script": null
-            }
-          ],
-          "etymology_notes": [
-            "Major tributary of the Musi River flowing down from the Pasemah highlands.",
-            "River of South Sumatra rising near Mount Dempo."
           ]
         },
         {
@@ -25002,6 +24994,64 @@
           ],
           "etymology_notes": [
             "Southern tributary of the Musi River in South Sumatra."
+          ]
+        },
+        {
+          "localisation_stem": "Lematang",
+          "name": "Lematang River",
+          "category": "hydronym",
+          "feature_subtypes": [
+            "river"
+          ],
+          "barony_mention_count": 1,
+          "includes_capital_barony": false,
+          "areal_score": 2.5,
+          "source_baronies": [
+            "b_SUM_Baros"
+          ],
+          "language_variants": [
+            {
+              "iso": "ind",
+              "form": "Sungai Lematang",
+              "native_script": null
+            },
+            {
+              "iso": "msa",
+              "form": "Batang Lematang",
+              "native_script": null
+            }
+          ],
+          "etymology_notes": [
+            "Major tributary of the Musi River flowing down from the Pasemah highlands."
+          ]
+        },
+        {
+          "localisation_stem": "Musi",
+          "name": "Musi River",
+          "category": "hydronym",
+          "feature_subtypes": [
+            "river"
+          ],
+          "barony_mention_count": 1,
+          "includes_capital_barony": false,
+          "areal_score": 2.5,
+          "source_baronies": [
+            "b_SUM_Musi"
+          ],
+          "language_variants": [
+            {
+              "iso": "tel",
+              "form": "Musi",
+              "native_script": null
+            },
+            {
+              "iso": "san",
+              "form": "Muchukunda",
+              "native_script": null
+            }
+          ],
+          "etymology_notes": [
+            "Tributary of the Krishna River flowing through central Telangana past Golconda and Nalgonda."
           ]
         },
         {
@@ -43992,7 +44042,7 @@
       "total_valid_867_candidates": 6,
       "best_by_category": {
         "tribe": "Kurds",
-        "hydronym": "Orontes",
+        "hydronym": "Afrin",
         "oronym": "Kurd"
       },
       "candidates": [
@@ -44070,8 +44120,8 @@
           ]
         },
         {
-          "localisation_stem": "Orontes",
-          "name": "Orontes River",
+          "localisation_stem": "Afrin",
+          "name": "Afrin River",
           "category": "hydronym",
           "feature_subtypes": [
             "river"
@@ -44085,27 +44135,17 @@
           "language_variants": [
             {
               "iso": "ara",
-              "form": "Al-ʿĀṣī",
-              "native_script": "العاصي"
+              "form": "Nahr ʿIfrīn",
+              "native_script": "نهر عفرين"
             },
             {
-              "iso": "grc",
-              "form": "Orontēs",
-              "native_script": "Ὀροντης"
-            },
-            {
-              "iso": "lat",
-              "form": "Orontes",
-              "native_script": null
-            },
-            {
-              "iso": "syc",
-              "form": "ʿĀṣī",
+              "iso": "kur",
+              "form": "Efrîn",
               "native_script": null
             }
           ],
           "etymology_notes": [
-            "Major river of western Syria; Greek Orontes derives from Assyrian Arantu, while Arabic al-Asi means 'rebellious'."
+            "Ancient northern Syrian hydronym (attested as Apre in Assyrian records)."
           ]
         },
         {
@@ -64762,31 +64802,6 @@
           ]
         },
         {
-          "localisation_stem": "Taman",
-          "name": "Taman Peninsula",
-          "category": "topographic_feature",
-          "feature_subtypes": [
-            "coastal_feature"
-          ],
-          "barony_mention_count": 2,
-          "includes_capital_barony": true,
-          "areal_score": 3.75,
-          "source_baronies": [
-            "b_azov",
-            "b_yergolyk"
-          ],
-          "language_variants": [
-            {
-              "iso": "rus",
-              "form": "Tamanskiy poluostrov",
-              "native_script": "Таманский полуостров"
-            }
-          ],
-          "etymology_notes": [
-            "Peninsula between the Black Sea and Sea of Azov bordering the Kerch Strait."
-          ]
-        },
-        {
           "localisation_stem": "Khazars",
           "name": "Khazars",
           "category": "tribe",
@@ -64875,45 +64890,6 @@
           ]
         },
         {
-          "localisation_stem": "Kerch",
-          "name": "Kerch Strait",
-          "category": "hydronym",
-          "feature_subtypes": [
-            "strait"
-          ],
-          "barony_mention_count": 1,
-          "includes_capital_barony": false,
-          "areal_score": 2.5,
-          "source_baronies": [
-            "b_yergolyk"
-          ],
-          "language_variants": [
-            {
-              "iso": "rus",
-              "form": "Kerchenskiy proliv",
-              "native_script": "Керченский пролив"
-            },
-            {
-              "iso": "ukr",
-              "form": "Kerchenska protoka",
-              "native_script": "Керченска протока"
-            },
-            {
-              "iso": "grc",
-              "form": "Bósporos Kimmérios",
-              "native_script": "Βόσπορος Κιμμέριος"
-            },
-            {
-              "iso": "lat",
-              "form": "Bosporus Cimmerius",
-              "native_script": null
-            }
-          ],
-          "etymology_notes": [
-            "Strait connecting the Black Sea and Sea of Azov; anciently Cimmerian Bosporus."
-          ]
-        },
-        {
           "localisation_stem": "Kuban",
           "name": "Kuban River",
           "category": "hydronym",
@@ -64958,6 +64934,30 @@
           ]
         },
         {
+          "localisation_stem": "Manych",
+          "name": "Manych River",
+          "category": "hydronym",
+          "feature_subtypes": [
+            "river"
+          ],
+          "barony_mention_count": 1,
+          "includes_capital_barony": false,
+          "areal_score": 2.5,
+          "source_baronies": [
+            "b_yergolyk"
+          ],
+          "language_variants": [
+            {
+              "iso": "rus",
+              "form": "Manych",
+              "native_script": "Маныч"
+            }
+          ],
+          "etymology_notes": [
+            "Left tributary of the Don in the Kuma–Manych Depression; from Turkic *manïč ('bitter, salty')."
+          ]
+        },
+        {
           "localisation_stem": "Yeya",
           "name": "Yeya River",
           "category": "hydronym",
@@ -64979,6 +64979,30 @@
           ],
           "etymology_notes": [
             "Steppe river flowing into the Sea of Azov; possibly from Nogai/Turkic *yäyä ('broad, shallow')."
+          ]
+        },
+        {
+          "localisation_stem": "Taman",
+          "name": "Taman Peninsula",
+          "category": "topographic_feature",
+          "feature_subtypes": [
+            "coastal_feature"
+          ],
+          "barony_mention_count": 1,
+          "includes_capital_barony": true,
+          "areal_score": 2.25,
+          "source_baronies": [
+            "b_azov"
+          ],
+          "language_variants": [
+            {
+              "iso": "rus",
+              "form": "Tamanskiy poluostrov",
+              "native_script": "Таманский полуостров"
+            }
+          ],
+          "etymology_notes": [
+            "Peninsula between the Black Sea and Sea of Azov bordering the Kerch Strait."
           ]
         }
       ]
@@ -70305,7 +70329,7 @@
       "best_by_category": {
         "choronym": "Ammon",
         "tribe": "Banu Kalb",
-        "hydronym": "Jordan"
+        "hydronym": "Zarqa"
       },
       "candidates": [
         {
@@ -70454,8 +70478,8 @@
           ]
         },
         {
-          "localisation_stem": "Jordan",
-          "name": "Jordan River",
+          "localisation_stem": "Zarqa",
+          "name": "Zarqa River",
           "category": "hydronym",
           "feature_subtypes": [
             "river"
@@ -70468,23 +70492,13 @@
           ],
           "language_variants": [
             {
-              "iso": "grc",
-              "form": "Iordánēs",
-              "native_script": "Ἰορδάνης"
-            },
-            {
-              "iso": "lat",
-              "form": "Iordanes",
-              "native_script": null
-            },
-            {
               "iso": "ara",
-              "form": "Nahr al-Urdunn",
-              "native_script": "نهر الأردن"
+              "form": "Nahr az-Zarqāʾ",
+              "native_script": "نهر الزرقاء"
             }
           ],
           "etymology_notes": [
-            "From Semitic root y-r-d ('to descend'), referring to its steep descent to the Dead Sea."
+            "Arabic az-zarqa ('the blue one'), corresponding to ancient Jabbok."
           ]
         }
       ]
@@ -144900,11 +144914,10 @@
     },
     "c_duqm": {
       "county": "c_duqm",
-      "total_valid_867_candidates": 5,
+      "total_valid_867_candidates": 4,
       "best_by_category": {
         "tribe": "Azd",
         "choronym": "Rub' al Khali",
-        "oronym": "Dhofar",
         "topographic_feature": "Ras Madrakah"
       },
       "candidates": [
@@ -144960,30 +144973,6 @@
           ],
           "etymology_notes": [
             "Arabic 'The Empty Quarter', the largest contiguous sand desert in the world."
-          ]
-        },
-        {
-          "localisation_stem": "Dhofar",
-          "name": "Dhofar Mountains",
-          "category": "oronym",
-          "feature_subtypes": [
-            "mountain_range"
-          ],
-          "barony_mention_count": 1,
-          "includes_capital_barony": true,
-          "areal_score": 2.75,
-          "source_baronies": [
-            "b_duqm"
-          ],
-          "language_variants": [
-            {
-              "iso": "ara",
-              "form": "Jibāl Ẓafār",
-              "native_script": "جبال ظفار"
-            }
-          ],
-          "etymology_notes": [
-            "Named after Dhofar (ancient Zafar/Saphar), coastal mountain range of southern Oman."
           ]
         },
         {
@@ -149535,7 +149524,7 @@
     },
     "c_em_hepung": {
       "county": "c_em_hepung",
-      "total_valid_867_candidates": 7,
+      "total_valid_867_candidates": 6,
       "best_by_category": {
         "tribe": "Tatars",
         "hydronym": "Kherlen"
@@ -149606,40 +149595,6 @@
           ],
           "etymology_notes": [
             "Major river of eastern Mongolia flowing from the Khentii Mountains to Hulun Lake."
-          ]
-        },
-        {
-          "localisation_stem": "Hulun",
-          "name": "Hulun Lake",
-          "category": "hydronym",
-          "feature_subtypes": [
-            "lake"
-          ],
-          "barony_mention_count": 1,
-          "includes_capital_barony": true,
-          "areal_score": 3.25,
-          "source_baronies": [
-            "b_mong_hepung"
-          ],
-          "language_variants": [
-            {
-              "iso": "mon",
-              "form": "Khölön Nuur",
-              "native_script": "Хөлөн Нуур"
-            },
-            {
-              "iso": "zho",
-              "form": "Hūlún Hú",
-              "native_script": "呼倫湖"
-            },
-            {
-              "iso": "rus",
-              "form": "Dalaynor",
-              "native_script": "Далайнор"
-            }
-          ],
-          "etymology_notes": [
-            "Large steppe lake fed by the Kherlen River in the Tatar-Mongol borderlands."
           ]
         },
         {
@@ -169486,7 +169441,7 @@
       "total_valid_867_candidates": 5,
       "best_by_category": {
         "tribe": "Khasas",
-        "hydronym": "Bhagirathi",
+        "hydronym": "Alaknanda",
         "topographic_feature": "Doon"
       },
       "candidates": [
@@ -169518,32 +169473,6 @@
           ]
         },
         {
-          "localisation_stem": "Bhagirathi",
-          "name": "Bhagirathi River",
-          "category": "hydronym",
-          "feature_subtypes": [
-            "river"
-          ],
-          "barony_mention_count": 3,
-          "includes_capital_barony": true,
-          "areal_score": 6.25,
-          "source_baronies": [
-            "b_devalgarh",
-            "b_srinagar",
-            "b_uttarkashi"
-          ],
-          "language_variants": [
-            {
-              "iso": "san",
-              "form": "Bhāgīrathī",
-              "native_script": "भागीरथी"
-            }
-          ],
-          "etymology_notes": [
-            "Sacred Himalayan source stream of the Ganges rising at Gangotri in Uttarkashi. Onomastic note: Sanskrit 'Bhāgīrathī' (Named after King Bhagiratha)."
-          ]
-        },
-        {
           "localisation_stem": "Alaknanda",
           "name": "Alaknanda River",
           "category": "hydronym",
@@ -169566,6 +169495,31 @@
           ],
           "etymology_notes": [
             "Principal headstream of the Ganges in Garhwal, flowing past Badrinath and Srinagar."
+          ]
+        },
+        {
+          "localisation_stem": "Bhagirathi",
+          "name": "Bhagirathi River",
+          "category": "hydronym",
+          "feature_subtypes": [
+            "river"
+          ],
+          "barony_mention_count": 2,
+          "includes_capital_barony": true,
+          "areal_score": 4.75,
+          "source_baronies": [
+            "b_devalgarh",
+            "b_uttarkashi"
+          ],
+          "language_variants": [
+            {
+              "iso": "san",
+              "form": "Bhāgīrathī",
+              "native_script": "भागीरथी"
+            }
+          ],
+          "etymology_notes": [
+            "Sacred Himalayan source stream of the Ganges rising at Gangotri in Uttarkashi. Onomastic note: Sanskrit 'Bhāgīrathī' (Named after King Bhagiratha)."
           ]
         },
         {
@@ -219667,7 +219621,7 @@
     },
     "c_jiren_suat": {
       "county": "c_jiren_suat",
-      "total_valid_867_candidates": 8,
+      "total_valid_867_candidates": 7,
       "best_by_category": {
         "choronym": "Betpak-Dala",
         "tribe": "Kipchaks",
@@ -219870,35 +219824,6 @@
           ],
           "etymology_notes": [
             "Eastern Iranian nomadic confederations of the Eurasian steppe from the Aral Sea to the Altai."
-          ]
-        },
-        {
-          "localisation_stem": "Nura",
-          "name": "Nura River",
-          "category": "hydronym",
-          "feature_subtypes": [
-            "river"
-          ],
-          "barony_mention_count": 1,
-          "includes_capital_barony": true,
-          "areal_score": 3.25,
-          "source_baronies": [
-            "b_jiren_suat"
-          ],
-          "language_variants": [
-            {
-              "iso": "kaz",
-              "form": "Nura",
-              "native_script": "Нура"
-            },
-            {
-              "iso": "rus",
-              "form": "Nura",
-              "native_script": "Нура"
-            }
-          ],
-          "etymology_notes": [
-            "Steppe river of central Kazakhstan flowing into Lake Tengiz."
           ]
         },
         {
@@ -222124,8 +222049,8 @@
           ]
         },
         {
-          "localisation_stem": "Black Elster",
-          "name": "Black Elster",
+          "localisation_stem": "Dahme",
+          "name": "Dahme",
           "category": "hydronym",
           "feature_subtypes": [
             "river"
@@ -222139,22 +222064,17 @@
           "language_variants": [
             {
               "iso": "deu",
-              "form": "Schwarze Elster",
+              "form": "Dahme",
               "native_script": null
             },
             {
-              "iso": "hsb",
-              "form": "Čorny Halštrow",
-              "native_script": null
-            },
-            {
-              "iso": "dsb",
-              "form": "Carny Halštrow",
+              "iso": "lat",
+              "form": "Dama",
               "native_script": null
             }
           ],
           "etymology_notes": [
-            "Pre-Slavic hydronym *Alstra ('the swift/rushing river'), draining Lusatia into the Elbe."
+            "Left tributary of the Spree flowing north from the Fläming borderlands."
           ]
         }
       ]
@@ -235839,7 +235759,7 @@
       "total_valid_867_candidates": 4,
       "best_by_category": {
         "tribe": "Mansi",
-        "hydronym": "Irtysh",
+        "hydronym": "Konda",
         "choronym": "Yugra"
       },
       "candidates": [
@@ -235874,8 +235794,8 @@
           ]
         },
         {
-          "localisation_stem": "Irtysh",
-          "name": "Irtysh",
+          "localisation_stem": "Konda",
+          "name": "Konda",
           "category": "hydronym",
           "feature_subtypes": [
             "river"
@@ -235890,28 +235810,17 @@
           "language_variants": [
             {
               "iso": "rus",
-              "form": "Irtysh",
-              "native_script": "Иртыш"
+              "form": "Konda",
+              "native_script": "Конда"
             },
             {
-              "iso": "sty",
-              "form": "Ertis",
-              "native_script": "Эртис"
-            },
-            {
-              "iso": "tat",
-              "form": "Irtesh",
-              "native_script": "Иртеш"
-            },
-            {
-              "iso": "kca",
-              "form": "Tangat",
-              "native_script": "Тангат"
+              "iso": "mns",
+              "form": "Khonda",
+              "native_script": "Хонда"
             }
           ],
           "etymology_notes": [
-            "Turkic *ertiş ('crossing/swift').",
-            "From Old Turkic Ertiš, traditionally linked to *er- ('to cross') or Kimek/Ket substrate roots."
+            "From Ob-Ugric (Mansi Xonda / Khanty Xonta), of Uralic origin."
           ]
         },
         {
@@ -235949,8 +235858,8 @@
           ]
         },
         {
-          "localisation_stem": "Konda",
-          "name": "Konda",
+          "localisation_stem": "Irtysh",
+          "name": "Irtysh",
           "category": "hydronym",
           "feature_subtypes": [
             "river"
@@ -235964,17 +235873,22 @@
           "language_variants": [
             {
               "iso": "rus",
-              "form": "Konda",
-              "native_script": "Конда"
+              "form": "Irtysh",
+              "native_script": "Иртыш"
             },
             {
-              "iso": "mns",
-              "form": "Khonda",
-              "native_script": "Хонда"
+              "iso": "tat",
+              "form": "Irtesh",
+              "native_script": "Иртеш"
+            },
+            {
+              "iso": "kca",
+              "form": "Tangat",
+              "native_script": "Тангат"
             }
           ],
           "etymology_notes": [
-            "From Ob-Ugric (Mansi Xonda / Khanty Xonta), of Uralic origin."
+            "From Old Turkic Ertiš, traditionally linked to *er- ('to cross') or Kimek/Ket substrate roots."
           ]
         }
       ]
@@ -247300,7 +247214,7 @@
     },
     "c_khortytsia": {
       "county": "c_khortytsia",
-      "total_valid_867_candidates": 6,
+      "total_valid_867_candidates": 7,
       "best_by_category": {
         "tribe": "Khazars",
         "hydronym": "Sea of Azov",
@@ -247431,33 +247345,32 @@
           ]
         },
         {
-          "localisation_stem": "Oleshky Sands",
-          "name": "Oleshky Sands",
-          "category": "topographic_feature",
+          "localisation_stem": "Berda",
+          "name": "Berda River",
+          "category": "hydronym",
           "feature_subtypes": [
-            "coastal_feature"
+            "river"
           ],
-          "barony_mention_count": 2,
+          "barony_mention_count": 1,
           "includes_capital_barony": false,
-          "areal_score": 3.0,
+          "areal_score": 2.5,
           "source_baronies": [
-            "b_donetsk",
             "b_kutur-ogly"
           ],
           "language_variants": [
             {
               "iso": "ukr",
-              "form": "Oleshkivski pisky",
-              "native_script": "Олешківскі піски"
+              "form": "Berda",
+              "native_script": "Берда"
             },
             {
               "iso": "rus",
-              "form": "Alëshkovskiye peski",
-              "native_script": "Алёшковские пески"
+              "form": "Berda",
+              "native_script": "Берда"
             }
           ],
           "etymology_notes": [
-            "Large sandy expanse on the left bank of the Lower Dnieper."
+            "Steppe hydronym of Turkic or Slavic origin flowing into the Sea of Azov."
           ]
         },
         {
@@ -247516,6 +247429,35 @@
           ],
           "etymology_notes": [
             "Slavic 'Milky River' (translating Turkic Süt Suyu, 'milk water')."
+          ]
+        },
+        {
+          "localisation_stem": "Oleshky Sands",
+          "name": "Oleshky Sands",
+          "category": "topographic_feature",
+          "feature_subtypes": [
+            "coastal_feature"
+          ],
+          "barony_mention_count": 1,
+          "includes_capital_barony": false,
+          "areal_score": 1.5,
+          "source_baronies": [
+            "b_donetsk"
+          ],
+          "language_variants": [
+            {
+              "iso": "ukr",
+              "form": "Oleshkivski pisky",
+              "native_script": "Олешківскі піски"
+            },
+            {
+              "iso": "rus",
+              "form": "Alëshkovskiye peski",
+              "native_script": "Алёшковские пески"
+            }
+          ],
+          "etymology_notes": [
+            "Large sandy expanse on the left bank of the Lower Dnieper."
           ]
         }
       ]
@@ -247986,10 +247928,10 @@
     },
     "c_khumar": {
       "county": "c_khumar",
-      "total_valid_867_candidates": 6,
+      "total_valid_867_candidates": 7,
       "best_by_category": {
         "tribe": "Maeotians",
-        "hydronym": "Don",
+        "hydronym": "Manych",
         "topographic_feature": "Taman"
       },
       "candidates": [
@@ -248068,51 +248010,6 @@
           ]
         },
         {
-          "localisation_stem": "Don",
-          "name": "Don River",
-          "category": "hydronym",
-          "feature_subtypes": [
-            "river"
-          ],
-          "barony_mention_count": 2,
-          "includes_capital_barony": false,
-          "areal_score": 4.0,
-          "source_baronies": [
-            "b_chelbaska",
-            "b_tikhon"
-          ],
-          "language_variants": [
-            {
-              "iso": "rus",
-              "form": "Don",
-              "native_script": "Дон"
-            },
-            {
-              "iso": "ukr",
-              "form": "Don",
-              "native_script": "Дон"
-            },
-            {
-              "iso": "oss",
-              "form": "Don",
-              "native_script": "Дон"
-            },
-            {
-              "iso": "grc",
-              "form": "Tánaïs",
-              "native_script": "Τάναϊς"
-            },
-            {
-              "iso": "lat",
-              "form": "Tanais",
-              "native_script": null
-            }
-          ],
-          "etymology_notes": [
-            "From Scythian/Sarmatian *dānu- ('river, water'), cognate with Ossetian don."
-          ]
-        },
-        {
           "localisation_stem": "Manych",
           "name": "Manych River",
           "category": "hydronym",
@@ -248161,17 +248058,84 @@
           ]
         },
         {
+          "localisation_stem": "Chelbas",
+          "name": "Chelbas River",
+          "category": "hydronym",
+          "feature_subtypes": [
+            "river"
+          ],
+          "barony_mention_count": 1,
+          "includes_capital_barony": false,
+          "areal_score": 2.5,
+          "source_baronies": [
+            "b_chelbaska"
+          ],
+          "language_variants": [
+            {
+              "iso": "rus",
+              "form": "Chelbas",
+              "native_script": "Челбас"
+            }
+          ],
+          "etymology_notes": [
+            "Derived from Turkic chelbasu ('shallow water / bucket of water')."
+          ]
+        },
+        {
+          "localisation_stem": "Don",
+          "name": "Don River",
+          "category": "hydronym",
+          "feature_subtypes": [
+            "river"
+          ],
+          "barony_mention_count": 1,
+          "includes_capital_barony": false,
+          "areal_score": 2.5,
+          "source_baronies": [
+            "b_tikhon"
+          ],
+          "language_variants": [
+            {
+              "iso": "rus",
+              "form": "Don",
+              "native_script": "Дон"
+            },
+            {
+              "iso": "ukr",
+              "form": "Don",
+              "native_script": "Дон"
+            },
+            {
+              "iso": "oss",
+              "form": "Don",
+              "native_script": "Дон"
+            },
+            {
+              "iso": "grc",
+              "form": "Tánaïs",
+              "native_script": "Τάναϊς"
+            },
+            {
+              "iso": "lat",
+              "form": "Tanais",
+              "native_script": null
+            }
+          ],
+          "etymology_notes": [
+            "From Scythian/Sarmatian *dānu- ('river, water'), cognate with Ossetian don."
+          ]
+        },
+        {
           "localisation_stem": "Taman",
           "name": "Taman Peninsula",
           "category": "topographic_feature",
           "feature_subtypes": [
             "coastal_feature"
           ],
-          "barony_mention_count": 2,
+          "barony_mention_count": 1,
           "includes_capital_barony": false,
-          "areal_score": 3.0,
+          "areal_score": 1.5,
           "source_baronies": [
-            "b_chelbaska",
             "b_tikhon"
           ],
           "language_variants": [
@@ -274394,8 +274358,8 @@
           ]
         },
         {
-          "localisation_stem": "Tavda",
-          "name": "Tavda",
+          "localisation_stem": "Tagil",
+          "name": "Tagil",
           "category": "hydronym",
           "feature_subtypes": [
             "river"
@@ -274409,17 +274373,12 @@
           "language_variants": [
             {
               "iso": "rus",
-              "form": "Tavda",
-              "native_script": "Тавда"
-            },
-            {
-              "iso": "mns",
-              "form": "Taut",
-              "native_script": "Таут"
+              "form": "Tagil",
+              "native_script": null
             }
           ],
           "etymology_notes": [
-            "Mansi hydronym."
+            "From Mansi *tagil ('much water' or 'lowland')."
           ]
         },
         {
@@ -280186,8 +280145,8 @@
       "total_valid_867_candidates": 3,
       "best_by_category": {
         "tribe": "Sumpa",
-        "hydronym": "Salween",
-        "oronym": "Nyenchen Tanglha"
+        "oronym": "Nyenchen Tanglha",
+        "hydronym": "Salween"
       },
       "candidates": [
         {
@@ -280222,37 +280181,6 @@
           ]
         },
         {
-          "localisation_stem": "Salween",
-          "name": "Salween River",
-          "category": "hydronym",
-          "feature_subtypes": [
-            "river"
-          ],
-          "barony_mention_count": 3,
-          "includes_capital_barony": true,
-          "areal_score": 6.25,
-          "source_baronies": [
-            "b_codoi",
-            "b_lhari",
-            "b_lingti"
-          ],
-          "language_variants": [
-            {
-              "iso": "bod",
-              "form": "rGyal-mo rNgul-chu",
-              "native_script": "རྒྱལ་མོ རྔུལ་ཆུ"
-            },
-            {
-              "iso": "zho",
-              "form": "Nù Jiāng",
-              "native_script": "怒江"
-            }
-          ],
-          "etymology_notes": [
-            "Major trans-Himalayan river rising in Nagqu and flowing through Qamdo. Onomastic note: Tibetan name meaning 'Queen Silver River' ('rGyal-mo rNgul-chu')."
-          ]
-        },
-        {
           "localisation_stem": "Nyenchen Tanglha",
           "name": "Nyenchen Tanglha Mountains",
           "category": "oronym",
@@ -280281,6 +280209,36 @@
           ],
           "etymology_notes": [
             "Range stretching from Namtso and Lhasa eastwards to Nyingchi and Qamdo."
+          ]
+        },
+        {
+          "localisation_stem": "Salween",
+          "name": "Salween River",
+          "category": "hydronym",
+          "feature_subtypes": [
+            "river"
+          ],
+          "barony_mention_count": 2,
+          "includes_capital_barony": true,
+          "areal_score": 4.75,
+          "source_baronies": [
+            "b_lhari",
+            "b_lingti"
+          ],
+          "language_variants": [
+            {
+              "iso": "bod",
+              "form": "rGyal-mo rNgul-chu",
+              "native_script": "རྒྱལ་མོ རྔུལ་ཆུ"
+            },
+            {
+              "iso": "zho",
+              "form": "Nù Jiāng",
+              "native_script": "怒江"
+            }
+          ],
+          "etymology_notes": [
+            "Major trans-Himalayan river rising in Nagqu and flowing through Qamdo. Onomastic note: Tibetan name meaning 'Queen Silver River' ('rGyal-mo rNgul-chu')."
           ]
         }
       ]
@@ -295717,7 +295675,7 @@
     },
     "c_mahra": {
       "county": "c_mahra",
-      "total_valid_867_candidates": 4,
+      "total_valid_867_candidates": 5,
       "best_by_category": {
         "tribe": "Azd",
         "oronym": "Dhofar",
@@ -295755,31 +295713,6 @@
           ]
         },
         {
-          "localisation_stem": "Dhofar",
-          "name": "Dhofar Mountains",
-          "category": "oronym",
-          "feature_subtypes": [
-            "mountain_range"
-          ],
-          "barony_mention_count": 2,
-          "includes_capital_barony": false,
-          "areal_score": 3.5,
-          "source_baronies": [
-            "b_balhaf",
-            "b_mukalla"
-          ],
-          "language_variants": [
-            {
-              "iso": "ara",
-              "form": "Jibāl Ẓafār",
-              "native_script": "جبال ظفار"
-            }
-          ],
-          "etymology_notes": [
-            "Coastal mountain range of southern Oman and eastern Mahra."
-          ]
-        },
-        {
           "localisation_stem": "Hadramites",
           "name": "Hadramites",
           "category": "tribe",
@@ -295806,6 +295739,54 @@
           ],
           "etymology_notes": [
             "Ancient South Arabian people of the Kingdom of Hadhramaut, speakers of the Hadhramautic language."
+          ]
+        },
+        {
+          "localisation_stem": "Dhofar",
+          "name": "Dhofar Mountains",
+          "category": "oronym",
+          "feature_subtypes": [
+            "mountain_range"
+          ],
+          "barony_mention_count": 1,
+          "includes_capital_barony": false,
+          "areal_score": 2.0,
+          "source_baronies": [
+            "b_mukalla"
+          ],
+          "language_variants": [
+            {
+              "iso": "ara",
+              "form": "Jibāl Ẓafār",
+              "native_script": "جبال ظفار"
+            }
+          ],
+          "etymology_notes": [
+            "Coastal mountain range of southern Oman and eastern Mahra."
+          ]
+        },
+        {
+          "localisation_stem": "Hadhramaut",
+          "name": "Hadhramaut Mountains",
+          "category": "oronym",
+          "feature_subtypes": [
+            "mountain_range"
+          ],
+          "barony_mention_count": 1,
+          "includes_capital_barony": false,
+          "areal_score": 2.0,
+          "source_baronies": [
+            "b_balhaf"
+          ],
+          "language_variants": [
+            {
+              "iso": "ara",
+              "form": "Jibāl Ḥaḍramawt",
+              "native_script": "جبال حضرموت"
+            }
+          ],
+          "etymology_notes": [
+            "Named after the ancient South Arabian region of Hadhramaut."
           ]
         },
         {
@@ -303025,8 +303006,8 @@
           ]
         },
         {
-          "localisation_stem": "Volga",
-          "name": "Volga",
+          "localisation_stem": "Vetluga",
+          "name": "Vetluga",
           "category": "hydronym",
           "feature_subtypes": [
             "river"
@@ -303040,32 +303021,17 @@
           "language_variants": [
             {
               "iso": "rus",
-              "form": "Volga",
-              "native_script": null
+              "form": "Vetluga",
+              "native_script": "Ветлуга"
             },
             {
-              "iso": "tat",
-              "form": "İdel",
-              "native_script": null
-            },
-            {
-              "iso": "chv",
-              "form": "Atăl",
-              "native_script": null
-            },
-            {
-              "iso": "chm",
-              "form": "Jul",
-              "native_script": null
-            },
-            {
-              "iso": "lat",
-              "form": "Rha",
-              "native_script": null
+              "iso": "mhr",
+              "form": "Vütla",
+              "native_script": "Вüтла"
             }
           ],
           "etymology_notes": [
-            "Slavic Volga from Proto-Slavic *vьlga ('wetness, moisture'); Turkic İdel/Atăl from *Ätil ('great river')."
+            "From Mari Вӱтла (Vütla), from vüt ('water') + -la suffix."
           ]
         },
         {
@@ -315577,10 +315543,10 @@
     },
     "c_moskva": {
       "county": "c_moskva",
-      "total_valid_867_candidates": 11,
+      "total_valid_867_candidates": 10,
       "best_by_category": {
         "tribe": "Vyatichi",
-        "hydronym": "Oka"
+        "hydronym": "Nara"
       },
       "candidates": [
         {
@@ -315618,6 +315584,31 @@
           ],
           "etymology_notes": [
             "Derived in the Primary Chronicle from the legendary eponymous ancestor Vyatko, likely from Proto-Slavic *vęt- ('greater, more')."
+          ]
+        },
+        {
+          "localisation_stem": "Nara",
+          "name": "Nara",
+          "category": "hydronym",
+          "feature_subtypes": [
+            "river"
+          ],
+          "barony_mention_count": 2,
+          "includes_capital_barony": false,
+          "areal_score": 4.0,
+          "source_baronies": [
+            "b_naro-fominsk",
+            "b_serpukhov"
+          ],
+          "language_variants": [
+            {
+              "iso": "rus",
+              "form": "Nara",
+              "native_script": "Нара"
+            }
+          ],
+          "etymology_notes": [
+            "From Baltic *nara ('stream, current', cf. Lithuanian naras)."
           ]
         },
         {
@@ -315767,30 +315758,6 @@
           ]
         },
         {
-          "localisation_stem": "Nara",
-          "name": "Nara",
-          "category": "hydronym",
-          "feature_subtypes": [
-            "river"
-          ],
-          "barony_mention_count": 1,
-          "includes_capital_barony": false,
-          "areal_score": 2.5,
-          "source_baronies": [
-            "b_serpukhov"
-          ],
-          "language_variants": [
-            {
-              "iso": "rus",
-              "form": "Nara",
-              "native_script": "Нара"
-            }
-          ],
-          "etymology_notes": [
-            "From Baltic *nara ('stream, current', cf. Lithuanian naras)."
-          ]
-        },
-        {
           "localisation_stem": "Osyotr",
           "name": "Osyotr",
           "category": "hydronym",
@@ -315836,35 +315803,6 @@
           ],
           "etymology_notes": [
             "Of Volga-Finnic (Meryan) substrate origin, with the -ra hydronymic suffix."
-          ]
-        },
-        {
-          "localisation_stem": "Protva",
-          "name": "Protva",
-          "category": "hydronym",
-          "feature_subtypes": [
-            "river"
-          ],
-          "barony_mention_count": 1,
-          "includes_capital_barony": false,
-          "areal_score": 2.5,
-          "source_baronies": [
-            "b_naro-fominsk"
-          ],
-          "language_variants": [
-            {
-              "iso": "rus",
-              "form": "Protva",
-              "native_script": "Протва"
-            },
-            {
-              "iso": "orv",
-              "form": "Porotva",
-              "native_script": "Поротва"
-            }
-          ],
-          "etymology_notes": [
-            "From Baltic *prata / *parta ('ford, crossing')."
           ]
         },
         {
@@ -355950,8 +355888,8 @@
           ]
         },
         {
-          "localisation_stem": "Kiiminkijoki",
-          "name": "Kiiminkijoki",
+          "localisation_stem": "Iijoki",
+          "name": "Iijoki",
           "category": "hydronym",
           "feature_subtypes": [
             "river"
@@ -355965,12 +355903,17 @@
           "language_variants": [
             {
               "iso": "fin",
-              "form": "Kiiminkijoki",
+              "form": "Iijoki",
+              "native_script": null
+            },
+            {
+              "iso": "swe",
+              "form": "Ijo älv",
               "native_script": null
             }
           ],
           "etymology_notes": [
-            "From *Kiiminki* (possibly Finnish *kiima*, \"mating display\" or Sámi substrate) + *joki* (\"river\")."
+            "Major river of North Ostrobothnia; Ii derives from Sámi *idja ('night') or *ijje."
           ]
         },
         {
@@ -403774,7 +403717,7 @@
     },
     "c_serdosk": {
       "county": "c_serdosk",
-      "total_valid_867_candidates": 5,
+      "total_valid_867_candidates": 4,
       "best_by_category": {
         "hydronym": "Khopyor",
         "tribe": "Khazars"
@@ -403881,30 +403824,6 @@
           ],
           "etymology_notes": [
             "Volga-Finnic peoples (Erzya and Moksha); ethnonym possibly from Iranian *martiya ('man')."
-          ]
-        },
-        {
-          "localisation_stem": "Tsna",
-          "name": "Tsna River",
-          "category": "hydronym",
-          "feature_subtypes": [
-            "river"
-          ],
-          "barony_mention_count": 1,
-          "includes_capital_barony": true,
-          "areal_score": 3.25,
-          "source_baronies": [
-            "b_serdosk"
-          ],
-          "language_variants": [
-            {
-              "iso": "rus",
-              "form": "Tsna",
-              "native_script": "Цна"
-            }
-          ],
-          "etymology_notes": [
-            "Left tributary of the Moksha; from Baltic/Slavic *tьsna ('right/dark river')."
           ]
         },
         {
@@ -419672,7 +419591,7 @@
       "total_valid_867_candidates": 5,
       "best_by_category": {
         "tribe": "Dregoviches",
-        "hydronym": "Pripyat"
+        "hydronym": "Sluch"
       },
       "candidates": [
         {
@@ -419717,18 +419636,52 @@
           ]
         },
         {
+          "localisation_stem": "Sluch",
+          "name": "Sluch",
+          "category": "hydronym",
+          "feature_subtypes": [
+            "river"
+          ],
+          "barony_mention_count": 2,
+          "includes_capital_barony": true,
+          "areal_score": 4.75,
+          "source_baronies": [
+            "b_mikashevichy",
+            "b_slutsk"
+          ],
+          "language_variants": [
+            {
+              "iso": "bel",
+              "form": "Sluch",
+              "native_script": "Случ"
+            },
+            {
+              "iso": "rus",
+              "form": "Sluch",
+              "native_script": "Случ"
+            },
+            {
+              "iso": "orv",
+              "form": "Sluch",
+              "native_script": "Случь"
+            }
+          ],
+          "etymology_notes": [
+            "Derived from Proto-Slavic *sъlǫčь ('bend, curve')."
+          ]
+        },
+        {
           "localisation_stem": "Pripyat",
           "name": "Pripyat",
           "category": "hydronym",
           "feature_subtypes": [
             "river"
           ],
-          "barony_mention_count": 3,
-          "includes_capital_barony": true,
-          "areal_score": 6.25,
+          "barony_mention_count": 2,
+          "includes_capital_barony": false,
+          "areal_score": 4.0,
           "source_baronies": [
             "b_mikashevichy",
-            "b_slutsk",
             "b_zhytkavichy"
           ],
           "language_variants": [
@@ -419813,35 +419766,6 @@
           ],
           "etymology_notes": [
             "East Slavic chervonoye ('reddish'), referring to peat-stained waters."
-          ]
-        },
-        {
-          "localisation_stem": "Sluch",
-          "name": "Sluch",
-          "category": "hydronym",
-          "feature_subtypes": [
-            "river"
-          ],
-          "barony_mention_count": 1,
-          "includes_capital_barony": false,
-          "areal_score": 2.5,
-          "source_baronies": [
-            "b_mikashevichy"
-          ],
-          "language_variants": [
-            {
-              "iso": "bel",
-              "form": "Sluch",
-              "native_script": "Случ"
-            },
-            {
-              "iso": "rus",
-              "form": "Sluch",
-              "native_script": "Случ"
-            }
-          ],
-          "etymology_notes": [
-            "Derived from Proto-Slavic *sъlǫčь ('bend, curve')."
           ]
         }
       ]
@@ -446031,11 +445955,10 @@
     },
     "c_tekar": {
       "county": "c_tekar",
-      "total_valid_867_candidates": 4,
+      "total_valid_867_candidates": 3,
       "best_by_category": {
         "choronym": "Saryarka",
         "tribe": "Kipchaks",
-        "hydronym": "Irtysh",
         "oronym": "Tarbagatai"
       },
       "candidates": [
@@ -446106,40 +446029,6 @@
           ],
           "etymology_notes": [
             "Turkic ethnonym of the western steppe confederation; later associated with Desht-i Qipchaq."
-          ]
-        },
-        {
-          "localisation_stem": "Irtysh",
-          "name": "Irtysh",
-          "category": "hydronym",
-          "feature_subtypes": [
-            "river"
-          ],
-          "barony_mention_count": 1,
-          "includes_capital_barony": true,
-          "areal_score": 3.25,
-          "source_baronies": [
-            "b_tekar"
-          ],
-          "language_variants": [
-            {
-              "iso": "kaz",
-              "form": "Ertis",
-              "native_script": "Эртіс"
-            },
-            {
-              "iso": "otk",
-              "form": "Ertiš",
-              "native_script": null
-            },
-            {
-              "iso": "rus",
-              "form": "Irtysh",
-              "native_script": "Иртыш"
-            }
-          ],
-          "etymology_notes": [
-            "Major river rising in the Altai Mountains and flowing northwest across eastern Kazakhstan."
           ]
         },
         {
@@ -472019,7 +471908,7 @@
     },
     "c_uman": {
       "county": "c_uman",
-      "total_valid_867_candidates": 6,
+      "total_valid_867_candidates": 5,
       "best_by_category": {
         "hydronym": "Dnieper",
         "tribe": "Kipchaks",
@@ -472177,35 +472066,6 @@
           ],
           "etymology_notes": [
             "Iranian steppe confederation; etymology often linked to Old Iranian *sar- ('to rule/move') or *saoromata."
-          ]
-        },
-        {
-          "localisation_stem": "Ros",
-          "name": "Ros",
-          "category": "hydronym",
-          "feature_subtypes": [
-            "river"
-          ],
-          "barony_mention_count": 1,
-          "includes_capital_barony": false,
-          "areal_score": 2.5,
-          "source_baronies": [
-            "b_uman"
-          ],
-          "language_variants": [
-            {
-              "iso": "ukr",
-              "form": "Ros",
-              "native_script": "Рос"
-            },
-            {
-              "iso": "rus",
-              "form": "Ros",
-              "native_script": "Рос"
-            }
-          ],
-          "etymology_notes": [
-            "Right tributary of the Dnieper; possibly from Old Slavic *rъsь ('moisture') or Iranian."
           ]
         },
         {

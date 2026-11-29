@@ -115009,6 +115009,40 @@
       },
       "replacement_candidates": [
         {
+          "name": "Dahme",
+          "disambiguation_note": null,
+          "localisation_stem": "Dahme",
+          "category": "hydronym",
+          "feature_subtype": "river",
+          "relationship": "Spree tributary flowing directly through Dahme.",
+          "language_variants": [
+            {
+              "form": "Dahme",
+              "native_script": null,
+              "language": "German",
+              "language_code": "deu",
+              "notes": "Standard German name"
+            },
+            {
+              "form": "Dama",
+              "native_script": null,
+              "language": "Latin",
+              "language_code": "lat",
+              "notes": "Medieval Latinized form"
+            }
+          ],
+          "earliest_attestation_year": 1186,
+          "earliest_attestation_note": "Attested in late 12th-century Brandenburg charters",
+          "attestation_basis": "indigenous_pre_literate",
+          "valid_for_bookmarks": {
+            "867": true,
+            "1066": true,
+            "1178": true
+          },
+          "etymology_notes": "Left tributary of the Spree flowing north from the Fläming borderlands.",
+          "source_url": "https://en.wikipedia.org/wiki/Dahme_(river)"
+        },
+        {
           "name": "Elbe",
           "disambiguation_note": null,
           "localisation_stem": "Elbe",
@@ -115048,47 +115082,6 @@
           },
           "etymology_notes": "From Proto-Germanic *Albiz ('river/white stream'), IE *albʰós.",
           "source_url": "https://en.wikipedia.org/wiki/Elbe"
-        },
-        {
-          "name": "Black Elster",
-          "disambiguation_note": null,
-          "localisation_stem": "Black Elster",
-          "category": "hydronym",
-          "feature_subtype": "river",
-          "relationship": "River draining the Lusatian plains south of the barony.",
-          "language_variants": [
-            {
-              "form": "Schwarze Elster",
-              "native_script": null,
-              "language": "German",
-              "language_code": "deu",
-              "notes": "Standard German name"
-            },
-            {
-              "form": "Čorny Halštrow",
-              "native_script": null,
-              "language": "Upper Sorbian",
-              "language_code": "hsb",
-              "notes": "Upper Sorbian name"
-            },
-            {
-              "form": "Carny Halštrow",
-              "native_script": null,
-              "language": "Lower Sorbian",
-              "language_code": "dsb",
-              "notes": "Lower Sorbian name"
-            }
-          ],
-          "earliest_attestation_year": 1202,
-          "earliest_attestation_note": "Attested in early 13th-century Saxon–Lusatian charters",
-          "attestation_basis": "indigenous_pre_literate",
-          "valid_for_bookmarks": {
-            "867": true,
-            "1066": true,
-            "1178": true
-          },
-          "etymology_notes": "Pre-Slavic hydronym *Alstra ('the swift/rushing river'), draining Lusatia into the Elbe.",
-          "source_url": "https://en.wikipedia.org/wiki/Black_Elster"
         },
         {
           "name": "Sorbs",

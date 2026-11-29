@@ -4,9 +4,10 @@ scripts/sync_counties_v2.py
 
 Stage C5 Synchronization Script:
 Synchronizes data/county_resolutions_v2.json into:
-  - data/ck3_counties.geojson & docs/data/ck3_counties.geojson
-  - data/ck3_title_tree.json & docs/data/ck3_title_tree.json
-  - docs/data/county_resolutions_v2.json
+  - data/ck3_counties.geojson
+  - data/ck3_title_tree.json
+
+Run scripts/build_webapp.py afterwards to package updated datasets into docs/data/.
 
 Preserves existing structural fields, duchy/kingdom/empire fields, colors, and
 any existing non-empty c_hanzi where v2 does not supply a replacement Hanzi.
@@ -14,11 +15,9 @@ any existing non-empty c_hanzi where v2 does not supply a replacement Hanzi.
 
 import json
 import os
-import shutil
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "data")
-DOCS_DATA_DIR = os.path.join(ROOT, "docs", "data")
 
 
 def load_json(path):
@@ -61,7 +60,6 @@ def main():
         updated_gj += 1
 
     save_json(gj_path, gj, compact=True)
-    shutil.copy2(gj_path, os.path.join(DOCS_DATA_DIR, "ck3_counties.geojson"))
 
     # 2. Sync into data/ck3_title_tree.json
     tree_path = os.path.join(DATA_DIR, "ck3_title_tree.json")
@@ -86,14 +84,10 @@ def main():
                     updated_tree += 1
 
     save_json(tree_path, tree, compact=False)
-    shutil.copy2(tree_path, os.path.join(DOCS_DATA_DIR, "ck3_title_tree.json"))
 
-    # 3. Mirror county_resolutions_v2.json to docs/data/
-    shutil.copy2(v2_path, os.path.join(DOCS_DATA_DIR, "county_resolutions_v2.json"))
-
-    print(f"Synced {updated_gj} counties to ck3_counties.geojson (data/ + docs/data/).")
-    print(f"Synced {updated_tree} counties to ck3_title_tree.json (data/ + docs/data/).")
-    print("Mirrored county_resolutions_v2.json to docs/data/.")
+    print(f"Synced {updated_gj} counties to data/ck3_counties.geojson.")
+    print(f"Synced {updated_tree} counties to data/ck3_title_tree.json.")
+    print("Run scripts/build_webapp.py to package updated datasets into docs/data/.")
 
 
 if __name__ == "__main__":

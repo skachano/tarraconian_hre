@@ -14815,38 +14815,38 @@
           "source_url": "https://en.wikipedia.org/wiki/Mansi_people"
         },
         {
-          "name": "Irtysh",
+          "name": "Konda",
           "disambiguation_note": null,
-          "localisation_stem": "Irtysh",
+          "localisation_stem": "Konda",
           "category": "hydronym",
           "feature_subtype": "river",
-          "relationship": "Principal tributary of the Ob draining the West Siberian plain.",
+          "relationship": "Major river flowing directly through Kondinskoye (namesake of Konda).",
           "language_variants": [
             {
-              "form": "Irtysh",
-              "native_script": "Иртыш",
+              "form": "Konda",
+              "native_script": "Конда",
               "language": "Russian",
               "language_code": "rus",
-              "notes": null
+              "notes": "Russian hydronym."
             },
             {
-              "form": "Ertis",
-              "native_script": "Эртис",
-              "language": "Siberian Tatar",
-              "language_code": "sty",
-              "notes": null
+              "form": "Khonda",
+              "native_script": "Хонда",
+              "language": "Mansi",
+              "language_code": "mns",
+              "notes": "Mansi hydronym."
             }
           ],
-          "earliest_attestation_year": 720,
-          "earliest_attestation_note": "Attested as Ertiš in the 8th-century CE Old Turkic Tonyukuk inscription.",
-          "attestation_basis": "attested_pre_867",
+          "earliest_attestation_year": 1483,
+          "earliest_attestation_note": "1483 CE in Russian chronicles (Yugra expedition of Fyodor Kurbsky).",
+          "attestation_basis": "indigenous_pre_literate",
           "valid_for_bookmarks": {
             "867": true,
             "1066": true,
             "1178": true
           },
-          "etymology_notes": "Turkic *ertiş ('crossing/swift').",
-          "source_url": "https://en.wikipedia.org/wiki/Irtysh"
+          "etymology_notes": "From Ob-Ugric (Mansi Xonda / Khanty Xonta), of Uralic origin.",
+          "source_url": "https://en.wikipedia.org/wiki/Konda_(river)"
         },
         {
           "name": "Yugra",
@@ -15860,38 +15860,31 @@
           "source_url": "https://en.wikipedia.org/wiki/Mansi_people"
         },
         {
-          "name": "Tavda",
+          "name": "Tagil",
           "disambiguation_note": null,
-          "localisation_stem": "Tavda",
+          "localisation_stem": "Tagil",
           "category": "hydronym",
           "feature_subtype": "river",
-          "relationship": "Left-bank tributary of the Tobol draining the eastern Ural foothills.",
+          "relationship": "Major river of the Tura basin flowing directly through Tagil.",
           "language_variants": [
             {
-              "form": "Tavda",
-              "native_script": "Тавда",
+              "form": "Tagil",
+              "native_script": null,
               "language": "Russian",
               "language_code": "rus",
-              "notes": null
-            },
-            {
-              "form": "Taut",
-              "native_script": "Таут",
-              "language": "Mansi",
-              "language_code": "mns",
-              "notes": null
+              "notes": "Russian Тагил."
             }
           ],
-          "earliest_attestation_year": 1580,
-          "earliest_attestation_note": "Attested in Siberian chronicles.",
+          "earliest_attestation_year": 1581,
+          "earliest_attestation_note": "Late 16th century CE (1581 CE) in Russian Siberian Chronicles.",
           "attestation_basis": "indigenous_pre_literate",
           "valid_for_bookmarks": {
             "867": true,
             "1066": true,
             "1178": true
           },
-          "etymology_notes": "Mansi hydronym.",
-          "source_url": "https://en.wikipedia.org/wiki/Tavda_(river)"
+          "etymology_notes": "From Mansi *tagil ('much water' or 'lowland').",
+          "source_url": "https://en.wikipedia.org/wiki/Tagil"
         },
         {
           "name": "Neyva",
