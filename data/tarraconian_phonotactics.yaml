@@ -10,7 +10,7 @@
 #              scripts/pipeline_stage6_disambiguation.py (disambiguation gate),
 #              tests/test_data_integrity.py (regression suite)
 
-schema_version: "2.0.0"
+schema_version: "2.1.0"
 standard: "1194 Chancellery Standard"
 source_guides:
   - "tarraconian_linguistics_guide.md"
@@ -27,7 +27,7 @@ inventory:
     long: ["â", "ê", "î", "ô", "û"]
     umlaut: ["ä", "ö", "ü"]
     diaeresis: ["ï", "ë"]
-    diphthongs: ["ei", "ai", "ay", "ou", "au", "eu", "iu", "îe", "ie", "oe"]
+    diphthongs: ["ei", "ai", "ay", "oi", "ou", "au", "eu", "öu", "iu", "îe", "ie", "oe"]
 
   # Ordered longest-first for greedy Grapheme-to-Phoneme (G2P) tokenization
   grapheme_to_phoneme:
@@ -43,15 +43,17 @@ inventory:
     - { grapheme: "ny",   phoneme: "ɲ",  kind: "C" }
     - { grapheme: "nh",   phoneme: "ɲ",  kind: "C" }
     - { grapheme: "lj",   phoneme: "ʎ",  kind: "C" }
-    - { grapheme: "ll",   phoneme: "ʎ",  kind: "C" }
-    - { grapheme: "ff",   phoneme: "f",  kind: "C" }
+    # Note: 'll' and 'ff' tokenize as geminate [l,l] / [f,f] (closing the preceding syllable);
+    # palatal lateral [ʎ] is exclusively spelled 'lj' per § 2.2.
     - { grapheme: "tg",   phoneme: "dʒ", kind: "C" }   # Old Catalan substrate variant
     - { grapheme: "ei",   phoneme: "ɛɪ", kind: "V", weight: 2 }
     - { grapheme: "ai",   phoneme: "aɪ", kind: "V", weight: 2 }
     - { grapheme: "ay",   phoneme: "aɪ", kind: "V", weight: 2 }
-    - { grapheme: "ou",   phoneme: "ɔʊ", kind: "V", weight: 2 }
-    - { grapheme: "au",   phoneme: "ɔʊ", kind: "V", weight: 2 }
-    - { grapheme: "eu",   phoneme: "ɔʏ", kind: "V", weight: 2 }
+    - { grapheme: "oi",   phoneme: "ɔɪ", kind: "V", weight: 2 }   # 12th-c. Old French (Blois, Loire)
+    - { grapheme: "ou",   phoneme: "ɔʊ", kind: "V", weight: 2 }   # Native MHG diphthong
+    - { grapheme: "au",   phoneme: "aʊ", kind: "V", weight: 2 }   # Romance / Arabic / foreign diphthong
+    - { grapheme: "öu",   phoneme: "øʏ", kind: "V", weight: 2 }   # 12th-c. MHG umlauted ou
+    - { grapheme: "eu",   phoneme: "øʏ", kind: "V", weight: 2 }   # Pre-ENHG umlauted diphthong (not NHG ɔʏ)
     - { grapheme: "iu",   phoneme: "yː", kind: "V", weight: 2 }
     - { grapheme: "îe",   phoneme: "iː", kind: "V", weight: 2 }
     - { grapheme: "ie",   phoneme: "iə", kind: "V", weight: 2 }
@@ -62,8 +64,8 @@ inventory:
     - { grapheme: "ô",    phoneme: "oː", kind: "V", weight: 2 }
     - { grapheme: "û",    phoneme: "uː", kind: "V", weight: 2 }
     - { grapheme: "ä",    phoneme: "ɛ",  kind: "V", weight: 1 }
-    - { grapheme: "ö",    phoneme: "øː", kind: "V", weight: 2 }
-    - { grapheme: "ü",    phoneme: "yː", kind: "V", weight: 2 }
+    - { grapheme: "ö",    phoneme: "œ",  kind: "V", weight: 1 }   # Lengthened to øː in open syllables in G2P
+    - { grapheme: "ü",    phoneme: "ʏ",  kind: "V", weight: 1 }   # Lengthened to yː in open syllables in G2P
     - { grapheme: "ï",    phoneme: "i",  kind: "V", weight: 1 }
     - { grapheme: "ë",    phoneme: "e",  kind: "V", weight: 1 }
     - { grapheme: "a",    phoneme: "a",  kind: "V", weight: 1 }
@@ -101,6 +103,7 @@ inventory:
     t: 1
     d: 1
     k: 1
+    kw: 1
     ɡ: 1
     ts: 2
     dz: 2
@@ -259,8 +262,21 @@ morphology:
     - "zelle"
     - "brunn"
     - "bache"
+    - "bâch"
     - "bühil"
+    - "bucht"
     - "flôz"
+    - "gouwe"
+    - "gouw"
+    - "kôg"
+    - "mêr"
+    - "spitz"
+    - "stede"
+    - "tôrn"
+    - "torn"
+    - "wal"
+    - "werder"
+    - "wîler"
     - "dorf"
     - "vurt"
     - "furt"
@@ -312,17 +328,42 @@ morphology:
     - "veit"
     - "wîe"
 
+  # Short Sino-only suffixes gated to Sinosphere contexts to avoid false splits on non-Sino stems
+  sinosphere_only_suffixes:
+    - "hê"
+    - "hû"
+    - "hai"
+    - "ling"
+    - "fêng"
+    - "guân"
+    - "dâo"
+    - "kôu"
+    - "wân"
+    - "pô"
+    - "yâng"
+    - "tscho"
+
   compound_prefixes:
+    - "Mittel"
     - "Nider"
     - "Ober"
     - "Hilich"
     - "Hilig"
     - "Swartz"
     - "Klein"
+    - "Schön"
+    - "Schôn"
+    - "Breit"
     - "Grôz"
+    - "Hôch"
+    - "Grün"
+    - "Kalt"
+    - "Lang"
     - "Zant"
     - "Nord"
     - "West"
+    - "Wîz"
+    - "Rôt"
     - "Ôst"
     - "Sût"
     - "Alt"
@@ -357,7 +398,6 @@ syllable_template:
     - ["x", "r"]
     - ["x", "l"]
     - ["ʃ", "r"]
-    - ["ʃ", "t"]
     - ["s", "f"]
     # Unshifted MHG sibilant + sonorant / stop (Rule 1.2) & Norse sv-
     - ["s", "w"]
@@ -388,7 +428,6 @@ syllable_template:
     - ["ɡ", "n"]
     - ["k", "v"]
     - ["x", "w"]
-    - ["t", "b"]
     # Classical Greek / Welsh / Thai / Tibetan orthographic aspirate digraphs
     - ["t", "h"]
     - ["t", "h", "r"]
@@ -396,13 +435,10 @@ syllable_template:
     - ["p", "h", "r"]
     - ["r", "h"]
     - ["l", "h"]
-    # Old English / Old Norse / Slovak / Dalmatian / Burmese initial h + sonorant & Croatian slj-
+    # Sinosphere / Korean / Dalmatian / OE initial h + glide & Croatian slj-
+    # (9th-c. OHG/ON hl-/hr-/hn-/hv- were already lost in High German by 1194)
     - ["h", "w"]
-    - ["h", "v"]
-    - ["h", "r"]
-    - ["h", "l"]
     - ["h", "j"]
-    - ["h", "n"]
     - ["s", "ʎ"]
     # Catalan / Romance / Nordic palatalized onsets
     - ["p", "j"]
@@ -569,6 +605,16 @@ rules:
     severity: "error"
     guide_ref: "§ 3 Rule 1.3 & 5.2"
     description: "Word-final voiced '-dsch' is strictly illicit (must devoice to '-tsch')."
+  L2_FINAL_VOICED_DZ:
+    layer: "L2_positional"
+    severity: "error"
+    guide_ref: "§ 3 Rule 1.3 & 5.2"
+    description: "Word-final voiced '-dz' violates universal Auslautverhärtung (must devoice to '-tz')."
+  L2_FINAL_VOICED_V:
+    layer: "L2_positional"
+    severity: "warning"
+    guide_ref: "§ 3 Rule 1.3 & 5.2"
+    description: "Word-final voiced '-v' (outside Slavic '-ov/-ev/-av') violates Auslautverhärtung (devoice to '-f')."
   L2_FINAL_TS_NOT_TZ:
     layer: "L2_positional"
     severity: "error"
@@ -594,6 +640,11 @@ rules:
     severity: "error"
     guide_ref: "§ 3 Rule 1.2"
     description: "Initial 'pf-' reflects Upper German shift; Rhine-Moselle preserves unshifted 'p-'."
+  L2_MEDIAL_UPPER_GERMAN_PF:
+    layer: "L2_positional"
+    severity: "warning"
+    guide_ref: "§ 3 Rule 1.2"
+    description: "Medial/final '-mpf'/'-lpf' reflects Upper German shift; Moselle-Franconian preserves unshifted '-mp'/'-lp'."
   L2_FOREIGN_KH:
     layer: "L2_positional"
     severity: "error"
@@ -646,13 +697,23 @@ rules:
     severity: "warning"
     guide_ref: "§ 3 Rule 5.3"
     description: "Unsegmented medial consonant cluster exceeding 4 phonemes across a single stem."
+  L3_CODA_SONORITY_VIOLATION:
+    layer: "L3_syllable_cluster"
+    severity: "warning"
+    guide_ref: "§ 3 Rule 5.2"
+    description: "Word-final coda violates falling Sonority Sequencing Principle or German coronal-appendix constraints."
+  L3_SYLLABLE_CONTACT:
+    layer: "L3_syllable_cluster"
+    severity: "warning"
+    guide_ref: "§ 3 Rule 5.3"
+    description: "Unsegmented medial syllable boundary violates the Syllable Contact Law (steep sonority rise across coda->onset)."
 
   # --- Layer 4: Metrical, Prosodic & Stratum Consistency ---
   L4_STRESS_TO_WEIGHT:
     layer: "L4_metrical_stratum"
     severity: "warning"
     guide_ref: "§ 3 Rule 6.1"
-    description: "Primary stressed open syllable contains a short vowel instead of a long vowel or diphthong."
+    description: "Monosyllabic open lexical stem violates the 1194 MHG Bimoraic Minimal Word constraint (disyllabic resolved trochees CV.CV remain licit pre-OSL)."
   L4_FINAL_UNREDUCED_A:
     layer: "L4_metrical_stratum"
     severity: "warning"
@@ -700,6 +761,13 @@ exemptions:
       - "fênix"
     L2_FINAL_VOICED_D: []
     L2_FINAL_VOICED_G: []
+    L3_ILLICIT_ONSET_CLUSTER:
+      # Pre-regeneration attested stems in barony_resolutions_v2.json (remove after Stage 5 rerun)
+      - "tbilisi"
+      - "schtip"
+      - "hristina"
+      - "hron"
+      - "hrôlf"
     L4_FINAL_UNREDUCED_A:
       - "gênua"
       - "futa"

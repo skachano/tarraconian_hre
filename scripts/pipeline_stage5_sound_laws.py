@@ -71,17 +71,17 @@ EXOTIC_CHAR_MAP: dict[str, str] = {
     "ǧ": "g", "Ǧ": "G", "ė": "e", "Ė": "E",
     # Indic IAST
     "ṇ": "n", "Ṇ": "N", "ṅ": "ng", "Ṅ": "Ng", "ṃ": "m", "Ṃ": "M", "ṁ": "m", "Ṁ": "M",
-    "ṛ": "r", "Ṛ": "R", "ṝ": "r", "ḷ": "l", "ẏ": "j", "Ẏ": "J", "ś": "sch", "Ś": "Sch", "ṣ": "sch", "Ṣ": "Sch",
+    "ṛ": "r", "Ṛ": "R", "ṝ": "r", "ḷ": "l", "ẏ": "j", "Ẏ": "J", "ś": "sch", "Ś": "Sch",
     "ṓ": "ô", "Ṓ": "Ô",
     # Vietnamese
     "đ": "d", "Đ": "D", "ư": "ü", "Ư": "Ü", "ơ": "ö", "Ơ": "Ö",
     "ả": "a", "Ả": "A", "ạ": "a", "Ạ": "A", "ằ": "a", "ắ": "a", "ẳ": "a", "ẵ": "a", "ặ": "a",
     "ầ": "â", "ấ": "â", "ẩ": "â", "ẫ": "â", "ậ": "â",
     "ề": "ê", "ế": "ê", "ể": "ê", "ễ": "ê", "ệ": "ê",
-    "ỉ": "i", "ị": "i", "ỏ": "o", "ọ": "o",
+    "ỉ": "i", "ỏ": "o",
     "ồ": "ô", "ố": "ô", "ổ": "ô", "ỗ": "ô", "ộ": "ô",
     "ờ": "ö", "ớ": "ö", "ở": "ö", "ỡ": "ö", "ợ": "ö",
-    "ủ": "u", "ụ": "u", "ừ": "ü", "ứ": "ü", "ử": "ü", "ữ": "ü", "ự": "ü",
+    "ủ": "u", "ừ": "ü", "ứ": "ü", "ử": "ü", "ữ": "ü", "ự": "ü",
     "ỷ": "i", "ỵ": "i", "ỹ": "i",
     # Semitic / Nigerian / Yoruba / Kurdish underdots & breves
     "ọ": "o", "Ọ": "O", "ẹ": "e", "Ẹ": "E", "ị": "i", "Ị": "I", "ụ": "u", "Ụ": "U",
@@ -114,6 +114,9 @@ def pre_normalize_for_chancellery(s: str, is_sinosphere: bool = False, macro_fam
     # Disambiguate Bosnian/Croatian Đ (Dsch) vs Vietnamese Đ (D)
     if macro_family == "south_slavic":
         out = out.replace("đ", "dsch").replace("Đ", "Dsch")
+    # Disambiguate Indic retroflex ṣ ([ʂ] -> sch) vs Semitic emphatic ṣ ([sˤ] -> s)
+    if macro_family in {"indo_aryan", "dravidian", "indic"}:
+        out = out.replace("ṣ", "sch").replace("Ṣ", "Sch")
 
     # Apply explicit EXOTIC_CHAR_MAP
     out = "".join(EXOTIC_CHAR_MAP.get(ch, ch) for ch in out)
@@ -183,6 +186,8 @@ def _apply_segment_orthography(
         w = re.sub(r"^[Ss]chv", lambda m: "Sw" if m.group(0)[0].isupper() else "sw", w)
     elif re.match(r"^[Pp]f", w):
         w = re.sub(r"^[Pp]f", lambda m: "P" if m.group(0)[0].isupper() else "p", w)
+    # Moselle-Franconian preserves unshifted medial -mp/-lp (vs Upper German -mpf/-lpf)
+    w = re.sub(r"([ml])pf", r"\1p", w, flags=re.I)
 
     # Simplify Czech/Polish intrusive 'Scht-' before r/p/i-clusters where German uses St-/Sp-
     if re.match(r"^[Ss]cht(?:r|et)", w) or re.match(r"^[Ss]chp", w) or re.match(r"^[Ss]chtiav", w):
@@ -204,6 +209,11 @@ def _apply_segment_orthography(
         w = ("B" if w[0].isupper() else "b") + w[2:]
     elif re.match(r"^[Rr]t[sz]", w):
         w = ("Z" if w[0].isupper() else "z") + w[3:]
+
+    # 9th-c. OHG loss of initial h- before l/r/n/v (hl-/hr-/hn-/hv- -> l-/r-/n-/w-)
+    if re.match(r"^[Hh]([lrnv])", w):
+        c2 = "w" if w[1].lower() == "v" else w[1].lower()
+        w = (c2.upper() if w[0].isupper() else c2) + w[2:]
 
     # Forbidden initial velar nasal *#ŋ (Rule 5.1) -> Ing-
     if re.match(r"^[Nn]g", w):
@@ -287,13 +297,15 @@ def _apply_segment_orthography(
         else:
             w = w[0] + "e" + w[1:]
 
-    # Devoice remaining word-final affricate & obstruents, then repair syllabic codas
+    # Devoice remaining word-final affricates & obstruents, then repair syllabic codas
     w = re.sub(r"dsch$", "tsch", w)
+    w = re.sub(r"dz$", "tz", w)
     w = re.sub(r"b$", "p", w)
     w = re.sub(r"d$", "t", w)
     w = re.sub(r"(?<!n)(?<!t)g$", "ch", w)
     w = re.sub(r"(?<=[aeiouâêîôûäöüy])k$", "ch", w, flags=re.I)
     w = re.sub(r"(?<!c)ts$", "tz", w)
+    w = re.sub(r"(?<![oeaOEA])v$", "f", w)
     w = re.sub(r"trc?h$", "terch", w)
     # Epenthesis on final obstruent + liquid (excluding diphthong -awr/-awel)
     w = re.sub(r"([bcdfgkpqtvz])([lr])$", r"\1e\2", w)

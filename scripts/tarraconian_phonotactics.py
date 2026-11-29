@@ -222,6 +222,9 @@ class MorphemeSegmenter:
             key=len,
             reverse=True,
         )
+        self.sino_only_suffixes: set[str] = {
+            s.lower() for s in morph.get("sinosphere_only_suffixes", [])
+        }
         self.prefixes: list[str] = sorted(
             {p.lower() for p in morph["compound_prefixes"]},
             key=len,
@@ -241,7 +244,7 @@ class MorphemeSegmenter:
     def tokenize(self, cleaned_title: str) -> list[str]:
         return [tok for tok in re.split(r"[\s\-]+", cleaned_title) if tok]
 
-    def segment_compound(self, token: str) -> list[str]:
+    def segment_compound(self, token: str, *, is_sinosphere: bool = False) -> list[str]:
         """
         Recursively peel known productive Tarraconian prefixes/suffixes so
         compound seams (e.g., Grôz+hâven, Ôst+sachsen) are visible to rules.
@@ -255,15 +258,18 @@ class MorphemeSegmenter:
             if low.startswith(pref) and len(token) - len(pref) >= 3:
                 left = token[: len(pref)]
                 right = token[len(pref) :]
-                return [left] + self.segment_compound(right)
+                return [left] + self.segment_compound(right, is_sinosphere=is_sinosphere)
 
         for suf in self.suffixes:
-            if low.endswith(suf) and len(token) - len(suf) >= 2:
+            if suf in self.sino_only_suffixes and not is_sinosphere:
+                continue
+            min_stem = 3 if (len(suf) <= 3 and not is_sinosphere and not suf.startswith(("h", "s"))) else 2
+            if low.endswith(suf) and len(token) - len(suf) >= min_stem:
                 stem = token[: len(token) - len(suf)]
                 tail = token[len(token) - len(suf) :]
                 if tail.lower().startswith("h") and stem.lower().endswith("sc"):
                     continue
-                return self.segment_compound(stem) + [tail]
+                return self.segment_compound(stem, is_sinosphere=is_sinosphere) + [tail]
 
         return [token]
 
@@ -283,9 +289,15 @@ class PhonologyEngine:
         self.permitted_complex_onsets: set[tuple[str, ...]] = {
             tuple(o) for o in tmpl["permitted_complex_onsets"]
         }
+        # True medial muta cum liquida (stop / labiodental fricative + liquid)
+        # Medial st/sp/sk/gn/sl are heterosyllabic (e.g. Cas.tel, Os.ke) per Guide § 5.
         self._muta_liquida: set[tuple[str, str]] = {
-            (o[0], o[1]) for o in self.permitted_complex_onsets if len(o) == 2
+            ("p", "r"), ("b", "r"), ("t", "r"), ("d", "r"), ("k", "r"), ("ɡ", "r"),
+            ("p", "l"), ("b", "l"), ("k", "l"), ("ɡ", "l"),
+            ("f", "r"), ("f", "l"), ("v", "r"), ("v", "l"),
         }
+        self._coronal_appendix: set[str] = {"s", "t", "ts", "ʃ", "tʃ"}
+        self._ambisyllabic_digraphs: set[str] = {"ch", "tz"}
 
     def to_phonemes(self, morpheme: str) -> list[Phoneme]:
         s = morpheme.lower().replace("'", "")
@@ -320,10 +332,29 @@ class PhonologyEngine:
                 g = entry["grapheme"]
                 if s.startswith(g, i):
                     sym = entry["phoneme"]
+                    weight = int(entry.get("weight", 0))
                     # Palatal allophone ç after front vowel
-                    if g == "ch" and out and out[-1].kind == "V" and out[-1].symbol in {"ɪ", "iː", "i", "ɛ", "eː", "e", "yː", "øː", "aɪ", "ɛɪ", "ɔʏ"}:
+                    if g == "ch" and out and out[-1].kind == "V" and out[-1].symbol in {"ɪ", "iː", "i", "ɛ", "eː", "e", "ʏ", "yː", "œ", "øː", "aɪ", "ɛɪ", "øʏ", "ɔɪ"}:
                         sym = "ç"
-                    out.append(Phoneme(g, sym, entry["kind"], int(entry.get("weight", 0))))
+                    # Native MHG initial v- before liquid or in Franconian vurt/velt/veste -> [f]
+                    elif g == "v" and i == 0 and (
+                        (i + 1 < n and s[i + 1] in "rl")
+                        or s in {"vurt", "velt", "veste", "van"}
+                    ):
+                        sym = "f"
+                    # Short vs. long ö / ü: closed syllable (2+ following consonants) stays short [œ]/[ʏ] (weight 1);
+                    # open syllable or single final consonant lengthens to [øː]/[yː] (weight 2) per Guide § 2.1.
+                    elif g in {"ö", "ü"}:
+                        rest = s[i + 1 :]
+                        c_run = 0
+                        for ch in rest:
+                            if ch in all_vowels:
+                                break
+                            c_run += 1
+                        if c_run <= 1:
+                            sym = "øː" if g == "ö" else "yː"
+                            weight = 2
+                    out.append(Phoneme(g, sym, entry["kind"], weight))
                     i += len(g)
                     matched = True
                     break
@@ -362,10 +393,20 @@ class PhonologyEngine:
                 else:
                     breaks.add(v2 - 1)
 
+        # Track MHG post-vocalic ambisyllabic ch/tz after short vowels (closes preceding syllable)
+        ambisyllabic_at: set[int] = set()
+        for k in range(len(v_indices) - 1):
+            v1 = v_indices[k]
+            v2 = v_indices[k + 1]
+            if v2 - v1 == 2 and phonemes[v1].weight == 1 and phonemes[v1 + 1].grapheme in self._ambisyllabic_digraphs:
+                ambisyllabic_at.add(v1 + 1)
+
         syllables: list[Syllable] = []
         chunk: list[Phoneme] = []
         for idx, ph in enumerate(phonemes):
             if idx in breaks and chunk:
+                if idx in ambisyllabic_at:
+                    chunk.append(ph)
                 syllables.append(self._build_syllable(chunk))
                 chunk = []
             chunk.append(ph)
@@ -572,7 +613,7 @@ class TarraconianPhonotacticsValidator:
             if low_tok in self.segmenter.particles:
                 continue
 
-            morphemes = self.segmenter.segment_compound(token)
+            morphemes = self.segmenter.segment_compound(token, is_sinosphere=(ctx.is_sinosphere or ctx.pipeline_track.startswith('Track_S')))
 
             for morph in morphemes:
                 self._check_l1_morpheme(token, morph, ctx, violations)
@@ -630,6 +671,9 @@ class TarraconianPhonotacticsValidator:
         if "kh" in low:
             self._add(out, self._make_violation("L2_FOREIGN_KH", token, morph, ctx, suggestion="Use 'ch'."))
 
+        if re.search(r"[ml]pf", low):
+            self._add(out, self._make_violation("L2_MEDIAL_UPPER_GERMAN_PF", token, morph, ctx, suggestion="Preserve Moselle-Franconian unshifted '-mp'/'-lp'."))
+
     def _check_l2_boundaries(
         self, token: str, morphemes: list[str], ctx: ValidationContext, out: list[Violation]
     ) -> None:
@@ -660,6 +704,8 @@ class TarraconianPhonotacticsValidator:
 
         if low.endswith("dsch"):
             self._add(out, self._make_violation("L2_FINAL_VOICED_DSCH", token, last_m, ctx, suggestion="Devoice to '-tsch'."))
+        elif low.endswith("dz"):
+            self._add(out, self._make_violation("L2_FINAL_VOICED_DZ", token, last_m, ctx, suggestion="Devoice to '-tz'."))
         elif low.endswith("b"):
             self._add(out, self._make_violation("L2_FINAL_VOICED_B", token, last_m, ctx, suggestion="Devoice to '-p'."))
         elif low.endswith("d"):
@@ -669,11 +715,16 @@ class TarraconianPhonotacticsValidator:
         elif re.search(r"[sz]k$", low):
             self._add(out, self._make_violation("L2_SLAVIC_SK_CODA", token, last_m, ctx, suggestion="Resolve to '-tzich' or '-bsch'."))
         elif re.search(r"[aeiouâêîôûäöüy]k$", low):
-            self._add(out, self._make_violation("L2_FINAL_POSTVOCALIC_K", token, last_m, ctx, suggestion="Shift post-vocalic '-k' to '-ch'."))
+            # Post-989 non-Germanic loans did not undergo the 5th-8th c. Second Sound Shift automatically
+            is_foreign_loan = bool(ctx.macro_family) and ctx.macro_family.lower() not in {"germanic", "west_germanic", "high_german", "franconian"}
+            sev_k = "warning" if is_foreign_loan else "error"
+            self._add(out, self._make_violation("L2_FINAL_POSTVOCALIC_K", token, last_m, ctx, suggestion="Shift post-vocalic '-k' to '-ch' on native/nativized stems.", severity_override=sev_k))
         elif re.search(r"ts$", low) and not low.endswith("tsch"):
             self._add(out, self._make_violation("L2_FINAL_TS_NOT_TZ", token, last_m, ctx, suggestion="Spell final [ts] as '-tz'."))
         elif re.search(r"[oea]v$", low):
             self._add(out, self._make_violation("L2_SLAVIC_OV_CODA", token, last_m, ctx, suggestion="Vocalize to '-ouwe'/'-euwe'."))
+        elif re.search(r"[^oea]v$", low):
+            self._add(out, self._make_violation("L2_FINAL_VOICED_V", token, last_m, ctx, suggestion="Devoice final '-v' to '-f'."))
 
     # --- Layer 3: Syllable Structure & Sonority ---
     def _check_l3_syllables(
@@ -738,6 +789,32 @@ class TarraconianPhonotacticsValidator:
                         detail=f"Final coda {[p.symbol for p in coda]} exceeds C0^{self.max_coda}# template.",
                     ),
                 )
+            elif len(coda) >= 2 and not any(v.token == token and v.rule_id == "L3_FINAL_SYLLABIC_LIQUID" for v in out):
+                # Enforce falling Sonority Sequencing Principle + German coronal appendix (s, t, ts, ʃ, tʃ)
+                core = list(coda)
+                while len(core) > 1 and core[-1].symbol in self.phonology._coronal_appendix:
+                    core.pop()
+                ssp_bad = False
+                if len(coda) == 4 and len(core) > 2:
+                    ssp_bad = True
+                else:
+                    for idx_c in range(len(core) - 1):
+                        s1 = self.phonology.sonority.get(core[idx_c].symbol, 0)
+                        s2 = self.phonology.sonority.get(core[idx_c + 1].symbol, 0)
+                        if s2 > s1:
+                            ssp_bad = True
+                            break
+                if ssp_bad:
+                    self._add(
+                        out,
+                        self._make_violation(
+                            "L3_CODA_SONORITY_VIOLATION",
+                            token,
+                            morphemes[-1],
+                            ctx,
+                            detail=f"Final coda {[p.symbol for p in coda]} violates falling sonority / coronal-appendix template.",
+                        ),
+                    )
 
         for morph in morphemes:
             phs = self.phonology.to_phonemes(morph)
@@ -750,6 +827,28 @@ class TarraconianPhonotacticsValidator:
                         break
                 else:
                     run = 0
+            # Enforce Syllable Contact Law across unsegmented medial boundaries (avoid steep stop->liquid/glide rise)
+            m_syls = self.phonology.syllabify(phs)
+            for idx_s in range(len(m_syls) - 1):
+                coda_s = m_syls[idx_s].coda
+                onset_next = m_syls[idx_s + 1].onset
+                if coda_s and onset_next:
+                    c_sym = coda_s[-1].symbol
+                    o_sym = onset_next[0].symbol
+                    s_coda = self.phonology.sonority.get(c_sym, 0)
+                    s_onset = self.phonology.sonority.get(o_sym, 0)
+                    if s_coda > 0 and s_onset - s_coda >= 4 and o_sym not in {"j", "w"}:
+                        self._add(
+                            out,
+                            self._make_violation(
+                                "L3_SYLLABLE_CONTACT",
+                                token,
+                                morph,
+                                ctx,
+                                detail=f"Medial contact '{c_sym}.{o_sym}' violates Syllable Contact Law (sonority {s_coda}->{s_onset}).",
+                            ),
+                        )
+                        break
 
     # --- Layer 4: Metrical & Stratum Consistency ---
     def _check_l4_metrical_and_stratum(
@@ -758,9 +857,10 @@ class TarraconianPhonotacticsValidator:
         root = morphemes[0]
         phs = self.phonology.to_phonemes(root)
         syls = self.phonology.syllabify(phs)
-        if len(syls) >= 2:
-            stress_idx = self.phonology.predict_primary_stress_index(syls, root)
-            stressed = syls[stress_idx]
+        # 1194 pre-OSL MHG metrical law: disyllabic resolved trochees (ˈL L, e.g. Raben, Hilige) are licit;
+        # monosyllabic open lexical stems (ˈL) violate the Germanic Bimoraic Minimal Word constraint.
+        if len(syls) == 1 and len(morphemes) == 1:
+            stressed = syls[0]
             if stressed.is_open and stressed.morae < 2:
                 self._add(
                     out,
@@ -769,7 +869,7 @@ class TarraconianPhonotacticsValidator:
                         token,
                         root,
                         ctx,
-                        detail=f"Primary stressed open syllable '{stressed.render()}' is monomoraic (Rule 6.1 expects circumflex long vowel or closed coda).",
+                        detail=f"Monosyllabic open stem '{stressed.render()}' is monomoraic (1194 Minimal Word expects circumflex long vowel or coda).",
                     ),
                 )
 

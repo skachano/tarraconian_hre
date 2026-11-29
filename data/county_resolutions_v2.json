@@ -16,7 +16,7 @@
     },
     "adjacent_collisions_remaining": 0,
     "intra_duchy_collision_groups_remaining": 0,
-    "phonotactic_failures_remaining": 0,
+    "phonotactic_failures_remaining": 1,
     "ipa_coverage": "3476/3476",
     "adj_coverage": "3476/3476"
   },
@@ -398,7 +398,7 @@
       "name": "Stüttegouwe",
       "c_tarr_direct": "Fudschouhat",
       "c_tarr_hist": "Stüttegouwe",
-      "c_ipa": "[ˈstyː.tɛ.ɣɔʊ.wə]",
+      "c_ipa": "[ˈstʏ.tɛ.ɣɔʊ.wə]",
       "c_adj": "Stüttegouwer",
       "c_hanzi": "扶州",
       "hierarchy": {
@@ -522,7 +522,7 @@
       "name": "Festgouwe",
       "c_tarr_direct": "Dingdschou",
       "c_tarr_hist": "Festgouwe",
-      "c_ipa": "[ˈfɛst.ɡɔʊ.wə]",
+      "c_ipa": "[ˈfɛs.dʒɔʊ.wə]",
       "c_adj": "Festgouwer",
       "c_hanzi": "定州",
       "hierarchy": {
@@ -708,7 +708,7 @@
       "name": "Suîfênhêberch",
       "c_tarr_direct": "Suîfênhêhat",
       "c_tarr_hist": "Suîfênhêberch",
-      "c_ipa": "[ˈsʊ.iː.feːn.heː.bɛrx]",
+      "c_ipa": "[ˈsʊ.iː.feː.ɲeː.bɛrx]",
       "c_adj": "Suîfênhêberchisch",
       "c_hanzi": "綏芬河",
       "hierarchy": {
@@ -925,7 +925,7 @@
       "name": "Rechtgouwe",
       "c_tarr_direct": "Dschengdschou",
       "c_tarr_hist": "Rechtgouwe",
-      "c_ipa": "[ˈrɛçt.ɡɔʊ.wə]",
+      "c_ipa": "[ˈrɛç.dʒɔʊ.wə]",
       "c_adj": "Rechtgouwisch",
       "c_hanzi": "正州",
       "hierarchy": {
@@ -1049,7 +1049,7 @@
       "name": "Tschâgânhûsê",
       "c_tarr_direct": "Sumoschui",
       "c_tarr_hist": "Tschâgânhûsê",
-      "c_ipa": "[tʃaː.ɣaːn.huː.ˈzeː]",
+      "c_ipa": "[tʃaː.ɣaː.ɲuː.ˈzeː]",
       "c_adj": "Tschâgânhûsêisch",
       "c_hanzi": "粟末水",
       "hierarchy": {
@@ -2421,7 +2421,7 @@
       "name": "Tatamailautempel",
       "c_tarr_direct": "Candi Tatamailau",
       "c_tarr_hist": "Tatamailautempel",
-      "c_ipa": "[ta.ta.maɪ.lɔʊ.tɛm.ˈpəl]",
+      "c_ipa": "[ta.ta.maɪ.laʊ.tɛm.ˈpəl]",
       "c_adj": "Tatamailautempelisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -3041,7 +3041,7 @@
       "name": "Schîlâmulûnhêwerc",
       "c_tarr_direct": "Schîlâmulûnhêdschen",
       "c_tarr_hist": "Schîlâmulûnhêwerc",
-      "c_ipa": "[ˈʃiː.laː.mʊ.luːn.heː.wɛrk]",
+      "c_ipa": "[ˈʃiː.laː.mʊ.luː.ɲeː.wɛrk]",
       "c_adj": "Schîlâmulûnhêwercer",
       "c_hanzi": "西拉木倫河",
       "hierarchy": {
@@ -4188,7 +4188,7 @@
       "name": "Samtoy",
       "c_tarr_direct": "Samtoy",
       "c_tarr_hist": "Samtoy",
-      "c_ipa": "[sam.ˈtɔʏ]",
+      "c_ipa": "[ˈsam.tøʏ]",
       "c_adj": "Samtoyisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -4843,7 +4843,7 @@
       "name": "Minangkabau",
       "c_tarr_direct": "Minangkabau",
       "c_tarr_hist": "Minangkabau",
-      "c_ipa": "[mɪ.na.ŋka.ˈbɔʊ]",
+      "c_ipa": "[ˈmɪ.na.ŋka.baʊ]",
       "c_adj": "Minangkabausch",
       "c_hanzi": "",
       "hierarchy": {
@@ -5029,7 +5029,7 @@
       "name": "Leuser",
       "c_tarr_direct": "Leuser",
       "c_tarr_hist": "Leuser",
-      "c_ipa": "[ˈlɔʏ.zər]",
+      "c_ipa": "[ˈløʏ.zər]",
       "c_adj": "Leuser",
       "c_hanzi": "",
       "hierarchy": {
@@ -5246,7 +5246,7 @@
       "name": "Suschenhat",
       "c_tarr_direct": "Suschenhat",
       "c_tarr_hist": "Suschenhat",
-      "c_ipa": "[sʊ.ʃɛn.ˈhat]",
+      "c_ipa": "[sʊ.ʃɛ.ˈɲat]",
       "c_adj": "Suschenhater",
       "c_hanzi": "肅慎",
       "hierarchy": {
@@ -8017,7 +8017,7 @@
       "name": "Antiochia at Taurum",
       "c_tarr_direct": "Antiochia at Taurum",
       "c_tarr_hist": "Antiochia at Taurum",
-      "c_ipa": "[ˈan.tɪ.ɔ.xɪ.a at ˈtɔʊ.rʊm]",
+      "c_ipa": "[ˈan.tɪ.ɔ.xɪ.a at ˈtaʊ.rʊm]",
       "c_adj": "Antiochia at Taurumer",
       "c_hanzi": "",
       "hierarchy": {
@@ -11334,7 +11334,7 @@
       "name": "Ulîtaustein",
       "c_tarr_direct": "Ulîtaukaya",
       "c_tarr_hist": "Ulîtaustein",
-      "c_ipa": "[ʊ.liː.tɔʊs.ˈtɛɪn]",
+      "c_ipa": "[ʊ.liː.taʊs.ˈtɛɪn]",
       "c_adj": "Ulîtausteiner",
       "c_hanzi": "",
       "hierarchy": {
@@ -11427,7 +11427,7 @@
       "name": "Meginhardeswich",
       "c_tarr_direct": "Meginhardeswich",
       "c_tarr_hist": "Meginhardeswich",
-      "c_ipa": "[ˈmɛ.ɣɪn.har.dɛs.wɪç]",
+      "c_ipa": "[ˈmɛ.ɣɪ.ɲar.dɛs.wɪç]",
       "c_adj": "Meginhardeswicher",
       "c_hanzi": "",
       "hierarchy": {
@@ -12459,7 +12459,7 @@
       "name": "Augsburch",
       "c_tarr_direct": "Augsburch",
       "c_tarr_hist": "Augsburch",
-      "c_ipa": "[ˈɔʊɡs.bʊrx]",
+      "c_ipa": "[ˈaʊɡs.bʊrx]",
       "c_adj": "Augsburcher",
       "c_hanzi": "",
       "hierarchy": {
@@ -12490,7 +12490,7 @@
       "name": "Aunis",
       "c_tarr_direct": "Aunis",
       "c_tarr_hist": "Aunis",
-      "c_ipa": "[ˈɔʊ.nɪs]",
+      "c_ipa": "[ˈaʊ.nɪs]",
       "c_adj": "Aunisisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -12521,7 +12521,7 @@
       "name": "Austfirdirberch",
       "c_tarr_direct": "Austfirdirfell",
       "c_tarr_hist": "Austfirdirberch",
-      "c_ipa": "[ˈɔʊst.fɪr.dɪr.bɛrx]",
+      "c_ipa": "[ˈaʊst.fɪr.dɪr.bɛrx]",
       "c_adj": "Austfirdirberchisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -12552,7 +12552,7 @@
       "name": "Auvergne",
       "c_tarr_direct": "Auvergne",
       "c_tarr_hist": "Auvergne",
-      "c_ipa": "[ɔʊ.ˈvɛrɡ.nə]",
+      "c_ipa": "[aʊ.ˈvɛrɡ.nə]",
       "c_adj": "Auvergnisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -14703,7 +14703,7 @@
       "name": "Kauschikî",
       "c_tarr_direct": "Kauschikî",
       "c_tarr_hist": "Kauschikî",
-      "c_ipa": "[kɔʊ.ʃɪ.ˈkiː]",
+      "c_ipa": "[kaʊ.ʃɪ.ˈkiː]",
       "c_adj": "Kauschikîer",
       "c_hanzi": "",
       "hierarchy": {
@@ -15296,7 +15296,7 @@
       "name": "Barnaulveste",
       "c_tarr_direct": "Barnaulhisar",
       "c_tarr_hist": "Barnaulveste",
-      "c_ipa": "[bar.nɔʊl.ˈvɛs.tə]",
+      "c_ipa": "[bar.naʊl.ˈvɛs.tə]",
       "c_adj": "Barnaulvester",
       "c_hanzi": "",
       "hierarchy": {
@@ -18621,7 +18621,7 @@
       "name": "Bordeaux",
       "c_tarr_direct": "Bordeaux",
       "c_tarr_hist": "Bordeaux",
-      "c_ipa": "[bɔr.dɛ.ˈɔʊks]",
+      "c_ipa": "[ˈbɔr.dɛ.aʊks]",
       "c_adj": "Bordeauxer",
       "c_hanzi": "",
       "hierarchy": {
@@ -18652,7 +18652,7 @@
       "name": "Bornholm",
       "c_tarr_direct": "Bornholm",
       "c_tarr_hist": "Bornholm",
-      "c_ipa": "[ˈbɔrn.hɔlm]",
+      "c_ipa": "[ˈbɔr.ɲɔlm]",
       "c_adj": "Bornholmisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -21876,7 +21876,7 @@
       "name": "Daubrawastein",
       "c_tarr_direct": "Daubrawastein",
       "c_tarr_hist": "Daubrawastein",
-      "c_ipa": "[dɔʊ.bra.was.ˈtɛɪn]",
+      "c_ipa": "[daʊ.bra.was.ˈtɛɪn]",
       "c_adj": "Daubrawasteiner",
       "c_hanzi": "",
       "hierarchy": {
@@ -22717,7 +22717,7 @@
       "name": "Dichau",
       "c_tarr_direct": "Dichau",
       "c_tarr_hist": "Dichau",
-      "c_ipa": "[dɪ.ˈçɔʊ]",
+      "c_ipa": "[ˈdɪ.çaʊ]",
       "c_adj": "Dichauer",
       "c_hanzi": "",
       "hierarchy": {
@@ -23403,7 +23403,7 @@
       "name": "Tschikoyburch",
       "c_tarr_direct": "Tschikoybalgas",
       "c_tarr_hist": "Tschikoyburch",
-      "c_ipa": "[ˈtʃɪ.kɔʏ.bʊrx]",
+      "c_ipa": "[ˈtʃɪ.køʏ.bʊrx]",
       "c_adj": "Tschikoyburcher",
       "c_hanzi": "",
       "hierarchy": {
@@ -23934,7 +23934,7 @@
       "name": "Tüdünsburch",
       "c_tarr_direct": "Tüdünchote",
       "c_tarr_hist": "Tüdünsburch",
-      "c_ipa": "[ˈtyː.dyːns.bʊrx]",
+      "c_ipa": "[ˈtyː.dʏns.bʊrx]",
       "c_adj": "Tüdünsburcher",
       "c_hanzi": "",
       "hierarchy": {
@@ -25395,7 +25395,7 @@
       "name": "Dauphineburch",
       "c_tarr_direct": "Tschâtô-Dauphine",
       "c_tarr_hist": "Dauphineburch",
-      "c_ipa": "[ˈdɔʊp.hɪ.nɛ.bʊrx]",
+      "c_ipa": "[ˈdaʊp.hɪ.nɛ.bʊrx]",
       "c_adj": "Dauphineburcher",
       "c_hanzi": "",
       "hierarchy": {
@@ -27073,7 +27073,7 @@
       "name": "Dausar",
       "c_tarr_direct": "Dausar",
       "c_tarr_hist": "Dausar",
-      "c_ipa": "[ˈdɔʊ.zar]",
+      "c_ipa": "[ˈdaʊ.zar]",
       "c_adj": "Dausarer",
       "c_hanzi": "",
       "hierarchy": {
@@ -28127,7 +28127,7 @@
       "name": "Sanhâdschaburch",
       "c_tarr_direct": "Agadir Sanhâdscha",
       "c_tarr_hist": "Sanhâdschaburch",
-      "c_ipa": "[ˈsan.haː.dʒa.bʊrx]",
+      "c_ipa": "[ˈsa.ɲaː.dʒa.bʊrx]",
       "c_adj": "Sanhâdschaburcher",
       "c_hanzi": "",
       "hierarchy": {
@@ -29557,7 +29557,7 @@
       "name": "Dunhuang",
       "c_tarr_direct": "Dunhuang",
       "c_tarr_hist": "Dunhuang",
-      "c_ipa": "[ˈdʊn.hʊ.aŋ]",
+      "c_ipa": "[ˈdʊ.ɲʊ.aŋ]",
       "c_adj": "Dunhuangisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -29650,7 +29650,7 @@
       "name": "Dürn",
       "c_tarr_direct": "Dürn",
       "c_tarr_hist": "Dürn",
-      "c_ipa": "[dyːrn]",
+      "c_ipa": "[dʏrn]",
       "c_adj": "Dürner",
       "c_hanzi": "",
       "hierarchy": {
@@ -30557,7 +30557,7 @@
       "name": "Chölönburch",
       "c_tarr_direct": "Chölöntscheng",
       "c_tarr_hist": "Chölönburch",
-      "c_ipa": "[ˈxøː.løːn.bʊrx]",
+      "c_ipa": "[ˈxøː.lœn.bʊrx]",
       "c_adj": "Chölönburchisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -30712,7 +30712,7 @@
       "name": "Chölönsê",
       "c_tarr_direct": "Chölön",
       "c_tarr_hist": "Chölönsê",
-      "c_ipa": "[xøː.løːn.ˈseː]",
+      "c_ipa": "[xøː.lœn.ˈseː]",
       "c_adj": "Chölönsêer",
       "c_hanzi": "",
       "hierarchy": {
@@ -30743,7 +30743,7 @@
       "name": "Elkanhat",
       "c_tarr_direct": "Elkanhat",
       "c_tarr_hist": "Elkanhat",
-      "c_ipa": "[ɛl.kan.ˈhat]",
+      "c_ipa": "[ɛl.ka.ˈɲat]",
       "c_adj": "Elkanhater",
       "c_hanzi": "",
       "hierarchy": {
@@ -30898,7 +30898,7 @@
       "name": "Esausiberch",
       "c_tarr_direct": "Esausihat",
       "c_tarr_hist": "Esausiberch",
-      "c_ipa": "[ˈɛ.zɔʊ.zɪ.bɛrx]",
+      "c_ipa": "[ˈɛ.zaʊ.zɪ.bɛrx]",
       "c_adj": "Esausibercher",
       "c_hanzi": "",
       "hierarchy": {
@@ -31766,7 +31766,7 @@
       "name": "Euboea",
       "c_tarr_direct": "Euboea",
       "c_tarr_hist": "Euboea",
-      "c_ipa": "[ˈɔʏ.bɔ.ɛ.a]",
+      "c_ipa": "[ˈøʏ.bɔ.ɛ.a]",
       "c_adj": "Euboeasch",
       "c_hanzi": "",
       "hierarchy": {
@@ -32576,7 +32576,7 @@
       "name": "Kasefrogenhisar",
       "c_tarr_direct": "Kasefrogehisar",
       "c_tarr_hist": "Kasefrogenhisar",
-      "c_ipa": "[ˈka.zɛ.frɔ.ɣɛn.hɪ.zar]",
+      "c_ipa": "[ˈka.zɛ.frɔ.ɣɛ.ɲɪ.zar]",
       "c_adj": "Kasefrogenhisarer",
       "c_hanzi": "",
       "hierarchy": {
@@ -33041,7 +33041,7 @@
       "name": "Firaun",
       "c_tarr_direct": "Firaun",
       "c_tarr_hist": "Firaun",
-      "c_ipa": "[fɪ.ˈrɔʊn]",
+      "c_ipa": "[ˈfɪ.raʊn]",
       "c_adj": "Firauner",
       "c_hanzi": "",
       "hierarchy": {
@@ -34812,7 +34812,7 @@
       "name": "Gauda",
       "c_tarr_direct": "Gauda",
       "c_tarr_hist": "Gauda",
-      "c_ipa": "[ˈɡɔʊ.da]",
+      "c_ipa": "[ˈɡaʊ.da]",
       "c_adj": "Gaudasch",
       "c_hanzi": "",
       "hierarchy": {
@@ -34843,7 +34843,7 @@
       "name": "Gauldalberch",
       "c_tarr_direct": "Gauldalrfell",
       "c_tarr_hist": "Gauldalberch",
-      "c_ipa": "[ˈɡɔʊl.dal.bɛrx]",
+      "c_ipa": "[ˈɡaʊl.dal.bɛrx]",
       "c_adj": "Gauldalbercher",
       "c_hanzi": "",
       "hierarchy": {
@@ -36052,7 +36052,7 @@
       "name": "Chünnüburch",
       "c_tarr_direct": "Chünnüchota",
       "c_tarr_hist": "Chünnüburch",
-      "c_ipa": "[ˈxyː.nyː.bʊrx]",
+      "c_ipa": "[ˈxʏ.nyː.bʊrx]",
       "c_adj": "Chünnüburcher",
       "c_hanzi": "",
       "hierarchy": {
@@ -36645,7 +36645,7 @@
       "name": "Bêrenhaven",
       "c_tarr_direct": "Ungdschin",
       "c_tarr_hist": "Bêrenhaven",
-      "c_ipa": "[ˈbeː.rɛn.ha.vən]",
+      "c_ipa": "[ˈbeː.rɛ.ɲa.vən]",
       "c_adj": "Bêrenhavener",
       "c_hanzi": "熊津",
       "hierarchy": {
@@ -36986,7 +36986,7 @@
       "name": "Schöckel",
       "c_tarr_direct": "Schöckel",
       "c_tarr_hist": "Schöckel",
-      "c_ipa": "[ʃøː.ˈkəl]",
+      "c_ipa": "[ʃœ.ˈkəl]",
       "c_adj": "Schöckeler",
       "c_hanzi": "",
       "hierarchy": {
@@ -37203,7 +37203,7 @@
       "name": "Grünningen",
       "c_tarr_direct": "Grünningen",
       "c_tarr_hist": "Grünningen",
-      "c_ipa": "[ˈɡryː.nɪ.ŋɛn]",
+      "c_ipa": "[ˈɡrʏ.nɪ.ŋɛn]",
       "c_adj": "Grünningener",
       "c_hanzi": "",
       "hierarchy": {
@@ -37513,7 +37513,7 @@
       "name": "Weêrkeêrfröuden",
       "c_tarr_direct": "Guile",
       "c_tarr_hist": "Weêrkeêrfröuden",
-      "c_ipa": "[ˈwɛ.eːr.kɛ.eːr.frøː.ʊ.dən]",
+      "c_ipa": "[ˈwɛ.eːr.kɛ.eːr.frøʏ.dən]",
       "c_adj": "Weêrkeêrfröudener",
       "c_hanzi": "归乐",
       "hierarchy": {
@@ -38730,7 +38730,7 @@
       "name": "Luctschauveste",
       "c_tarr_direct": "Luctschaubao",
       "c_tarr_hist": "Luctschauveste",
-      "c_ipa": "[lʊk.tʃɔʊ.ˈvɛs.tə]",
+      "c_ipa": "[lʊk.tʃaʊ.ˈvɛs.tə]",
       "c_adj": "Luctschauvester",
       "c_hanzi": "",
       "hierarchy": {
@@ -39784,7 +39784,7 @@
       "name": "Hauran",
       "c_tarr_direct": "Hauran",
       "c_tarr_hist": "Hauran",
-      "c_ipa": "[hɔʊ.ˈran]",
+      "c_ipa": "[haʊ.ˈran]",
       "c_adj": "Hauranisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -40060,11 +40060,11 @@
     },
     "c_helgum": {
       "county_key": "c_helgum",
-      "name": "Hrôlfswerc",
-      "c_tarr_direct": "Hrôlfrvirki",
-      "c_tarr_hist": "Hrôlfswerc",
-      "c_ipa": "[ˈhroːlfs.wɛrk]",
-      "c_adj": "Hrôlfswercer",
+      "name": "Rôlfswerc",
+      "c_tarr_direct": "Rôlfrvirki",
+      "c_tarr_hist": "Rôlfswerc",
+      "c_ipa": "[ˈroːlfs.wɛrk]",
+      "c_adj": "Rôlfswercer",
       "c_hanzi": "",
       "hierarchy": {
         "county": "c_helgum",
@@ -40685,7 +40685,7 @@
     "c_hlaingbwe": {
       "county_key": "c_hlaingbwe",
       "name": "Wazzerflôz",
-      "c_tarr_direct": "Hlaingbwe",
+      "c_tarr_direct": "Laingbwe",
       "c_tarr_hist": "Wazzerflôz",
       "c_ipa": "[ˈwats.tsɛr.floːts]",
       "c_adj": "Wazzerflôzer",
@@ -42179,7 +42179,7 @@
       "name": "Rigauburch",
       "c_tarr_direct": "Birni Rigau",
       "c_tarr_hist": "Rigauburch",
-      "c_ipa": "[ˈrɪ.ɣɔʊ.bʊrx]",
+      "c_ipa": "[ˈrɪ.ɣaʊ.bʊrx]",
       "c_adj": "Rigauburcher",
       "c_hanzi": "",
       "hierarchy": {
@@ -43481,7 +43481,7 @@
       "name": "Isauria",
       "c_tarr_direct": "Isauria",
       "c_tarr_hist": "Isauria",
-      "c_ipa": "[ˈɪ.zɔʊ.rɪ.a]",
+      "c_ipa": "[ˈɪ.zaʊ.rɪ.a]",
       "c_adj": "Isauriasch",
       "c_hanzi": "",
       "hierarchy": {
@@ -44659,7 +44659,7 @@
       "name": "Dschangyztaustein",
       "c_tarr_direct": "Dschangyztaukaya",
       "c_tarr_hist": "Dschangyztaustein",
-      "c_ipa": "[dʒa.ŋɪts.tɔʊs.ˈtɛɪn]",
+      "c_ipa": "[dʒa.ŋɪts.taʊs.ˈtɛɪn]",
       "c_adj": "Dschangyztausteiner",
       "c_hanzi": "",
       "hierarchy": {
@@ -44845,7 +44845,7 @@
       "name": "Igrem Rigau",
       "c_tarr_direct": "Igrem Rigau",
       "c_tarr_hist": "Igrem Rigau",
-      "c_ipa": "[ˈɪ.ɡrɛm rɪ.ˈɣɔʊ]",
+      "c_ipa": "[ˈɪ.ɡrɛm ˈrɪ.ɣaʊ]",
       "c_adj": "Igrem Rigauer",
       "c_hanzi": "",
       "hierarchy": {
@@ -45248,7 +45248,7 @@
       "name": "Stichtgesont",
       "c_tarr_direct": "Dschiankang",
       "c_tarr_hist": "Stichtgesont",
-      "c_ipa": "[ˈstɪçt.ɡɛ.zɔnt]",
+      "c_ipa": "[ˈstɪç.dʒɛ.zɔnt]",
       "c_adj": "Stichtgesonter",
       "c_hanzi": "建康",
       "hierarchy": {
@@ -45589,7 +45589,7 @@
       "name": "Vödderesêde",
       "c_tarr_direct": "Dschillye",
       "c_tarr_hist": "Vödderesêde",
-      "c_ipa": "[vøː.dɛ.rɛ.ˈzeː.də]",
+      "c_ipa": "[vœ.dɛ.rɛ.ˈzeː.də]",
       "c_adj": "Vödderesêder",
       "c_hanzi": "進禮",
       "hierarchy": {
@@ -47612,7 +47612,7 @@
       "name": "Gaulâ",
       "c_tarr_direct": "Gaulâ",
       "c_tarr_hist": "Gaulâ",
-      "c_ipa": "[ɡɔʊ.ˈlaː]",
+      "c_ipa": "[ɡaʊ.ˈlaː]",
       "c_adj": "Gaulâsch",
       "c_hanzi": "",
       "hierarchy": {
@@ -47736,7 +47736,7 @@
       "name": "Schönstat",
       "c_tarr_direct": "Kallipel",
       "c_tarr_hist": "Schönstat",
-      "c_ipa": "[ˈʃøːn.stat]",
+      "c_ipa": "[ˈʃœn.stat]",
       "c_adj": "Schönstater",
       "c_hanzi": "",
       "hierarchy": {
@@ -47767,7 +47767,7 @@
       "name": "Schönhâven",
       "c_tarr_direct": "Kalos Limen",
       "c_tarr_hist": "Schönhâven",
-      "c_ipa": "[ˈʃøːn.haː.vən]",
+      "c_ipa": "[ˈʃøː.ɲaː.vən]",
       "c_adj": "Schönhâvener",
       "c_hanzi": "",
       "hierarchy": {
@@ -47953,7 +47953,7 @@
       "name": "Wölzer Tauern",
       "c_tarr_direct": "Wölzer Tauern",
       "c_tarr_hist": "Wölzer Tauern",
-      "c_ipa": "[ˈwøːl.tsɛr ˈtɔʊ.ɛrn]",
+      "c_ipa": "[ˈwøːl.tsɛr ˈtaʊ.ɛrn]",
       "c_adj": "Wölzer Tauerner",
       "c_hanzi": "",
       "hierarchy": {
@@ -49941,7 +49941,7 @@
       "name": "Kauthara",
       "c_tarr_direct": "Kauthara",
       "c_tarr_hist": "Kauthara",
-      "c_ipa": "[ˈkɔʊt.ha.ra]",
+      "c_ipa": "[ˈkaʊt.ha.ra]",
       "c_adj": "Kautharaer",
       "c_hanzi": "",
       "hierarchy": {
@@ -50344,7 +50344,7 @@
       "name": "Tamrautempel",
       "c_tarr_direct": "Candi Tamrau",
       "c_tarr_hist": "Tamrautempel",
-      "c_ipa": "[tam.rɔʊ.tɛm.ˈpəl]",
+      "c_ipa": "[tam.raʊ.tɛm.ˈpəl]",
       "c_adj": "Tamrautempelisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -50468,7 +50468,7 @@
       "name": "Panticapaeum",
       "c_tarr_direct": "Panticapaeum",
       "c_tarr_hist": "Panticapaeum",
-      "c_ipa": "[pan.tɪ.ka.pa.ˈɔʏm]",
+      "c_ipa": "[ˈpan.tɪ.ka.pa.øʏm]",
       "c_adj": "Panticapaeumer",
       "c_hanzi": "",
       "hierarchy": {
@@ -51088,7 +51088,7 @@
       "name": "Jüschnibugburch",
       "c_tarr_direct": "Juschnyybugkermen",
       "c_tarr_hist": "Jüschnibugburch",
-      "c_ipa": "[ˈjyːʃ.nɪ.bʊɡ.bʊrx]",
+      "c_ipa": "[ˈjʏʃ.nɪ.bʊɡ.bʊrx]",
       "c_adj": "Jüschnibugburcher",
       "c_hanzi": "",
       "hierarchy": {
@@ -51274,7 +51274,7 @@
       "name": "Chünnüburch",
       "c_tarr_direct": "Chünnübalgas",
       "c_tarr_hist": "Chünnüburch",
-      "c_ipa": "[ˈxyː.nyː.bʊrx]",
+      "c_ipa": "[ˈxʏ.nyː.bʊrx]",
       "c_adj": "Chünnüburcher",
       "c_hanzi": "",
       "hierarchy": {
@@ -52328,7 +52328,7 @@
       "name": "Eufrosyneburch",
       "c_tarr_direct": "Euphrosynepils",
       "c_tarr_hist": "Eufrosyneburch",
-      "c_ipa": "[ˈɔʏ.frɔ.zɪ.nɛ.bʊrx]",
+      "c_ipa": "[ˈøʏ.frɔ.zɪ.nɛ.bʊrx]",
       "c_adj": "Eufrosyneburcher",
       "c_hanzi": "",
       "hierarchy": {
@@ -52421,7 +52421,7 @@
       "name": "Seckauer Tauern",
       "c_tarr_direct": "Seckauer Tauern",
       "c_tarr_hist": "Seckauer Tauern",
-      "c_ipa": "[ˈsɛ.kɔʊ.ɛr ˈtɔʊ.ɛrn]",
+      "c_ipa": "[ˈsɛ.kaʊ.ɛr ˈtaʊ.ɛrn]",
       "c_adj": "Seckauer Tauerner",
       "c_hanzi": "",
       "hierarchy": {
@@ -52638,7 +52638,7 @@
       "name": "Latgalpilis",
       "c_tarr_direct": "Latgalpilis",
       "c_tarr_hist": "Latgalpilis",
-      "c_ipa": "[ˈlat.ɡal.pɪ.lɪs]",
+      "c_ipa": "[ˈla.dʒal.pɪ.lɪs]",
       "c_adj": "Latgalpiliser",
       "c_hanzi": "",
       "hierarchy": {
@@ -56223,7 +56223,7 @@
       "name": "Gaude",
       "c_tarr_direct": "Gaude",
       "c_tarr_hist": "Gaude",
-      "c_ipa": "[ˈɡɔʊ.də]",
+      "c_ipa": "[ˈɡaʊ.də]",
       "c_adj": "Gauder",
       "c_hanzi": "",
       "hierarchy": {
@@ -57254,7 +57254,7 @@
       "name": "Leuchtenburch",
       "c_tarr_direct": "Leuchtenburch",
       "c_tarr_hist": "Leuchtenburch",
-      "c_ipa": "[ˈlɔʏx.tən.bʊrx]",
+      "c_ipa": "[ˈløʏx.tən.bʊrx]",
       "c_adj": "Leuchtenburcher",
       "c_hanzi": "",
       "hierarchy": {
@@ -58064,7 +58064,7 @@
       "name": "Linlitgowwal",
       "c_tarr_direct": "Rât Linlitgow",
       "c_tarr_hist": "Linlitgowwal",
-      "c_ipa": "[ˈlɪn.lɪt.ɡɔw.wal]",
+      "c_ipa": "[ˈlɪn.lɪ.dʒɔw.wal]",
       "c_adj": "Linlitgowwalisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -59246,7 +59246,7 @@
       "name": "Günthersmarch",
       "c_tarr_direct": "Günthermarch",
       "c_tarr_hist": "Günthersmarch",
-      "c_ipa": "[ˈɡyːnt.hɛrs.marx]",
+      "c_ipa": "[ˈɡʏnt.hɛrs.marx]",
       "c_adj": "Günthersmarcher",
       "c_hanzi": "",
       "hierarchy": {
@@ -59525,7 +59525,7 @@
       "name": "Elmanau",
       "c_tarr_direct": "Elmanau",
       "c_tarr_hist": "Elmanau",
-      "c_ipa": "[ɛl.ma.ˈnɔʊ]",
+      "c_ipa": "[ˈɛl.ma.naʊ]",
       "c_adj": "Elmanauer",
       "c_hanzi": "",
       "hierarchy": {
@@ -60052,7 +60052,7 @@
       "name": "Allergrôzstganc",
       "c_tarr_direct": "Taihângdschen",
       "c_tarr_hist": "Allergrôzstganc",
-      "c_ipa": "[ˈal.lɛr.ɡroːtst.ɡaŋk]",
+      "c_ipa": "[ˈal.lɛr.ɡroːts.dʒaŋk]",
       "c_adj": "Allergrôzstgancer",
       "c_hanzi": "太行",
       "hierarchy": {
@@ -61734,7 +61734,7 @@
       "name": "Üstirtstein",
       "c_tarr_direct": "Üstirtkaya",
       "c_tarr_hist": "Üstirtstein",
-      "c_ipa": "[yːs.tɪrts.ˈtɛɪn]",
+      "c_ipa": "[ʏs.tɪrts.ˈtɛɪn]",
       "c_adj": "Üstirtsteiner",
       "c_hanzi": "",
       "hierarchy": {
@@ -62994,7 +62994,7 @@
       "name": "Mauburch",
       "c_tarr_direct": "Birni Mau",
       "c_tarr_hist": "Mauburch",
-      "c_ipa": "[ˈmɔʊ.bʊrx]",
+      "c_ipa": "[ˈmaʊ.bʊrx]",
       "c_adj": "Mauburcher",
       "c_hanzi": "",
       "hierarchy": {
@@ -64234,7 +64234,7 @@
       "name": "Küddowwart",
       "c_tarr_direct": "Küddowör",
       "c_tarr_hist": "Küddowwart",
-      "c_ipa": "[ˈkyː.dɔw.wart]",
+      "c_ipa": "[ˈkʏ.dɔw.wart]",
       "c_adj": "Küddowwarter",
       "c_hanzi": "",
       "hierarchy": {
@@ -65102,7 +65102,7 @@
       "name": "Mönchstein",
       "c_tarr_direct": "Mönchat",
       "c_tarr_hist": "Mönchstein",
-      "c_ipa": "[møːnx.ˈstɛɪn]",
+      "c_ipa": "[mœnx.ˈstɛɪn]",
       "c_adj": "Mönchsteiner",
       "c_hanzi": "",
       "hierarchy": {
@@ -65133,7 +65133,7 @@
       "name": "Iske-Augûste",
       "c_tarr_direct": "Iske-Augûste",
       "c_tarr_hist": "Iske-Augûste",
-      "c_ipa": "[ˈɪs.kə ɔʊ.ˈɣuːs.tə]",
+      "c_ipa": "[ˈɪs.kə aʊ.ˈɣuːs.tə]",
       "c_adj": "Iske-Augûstisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -66408,7 +66408,7 @@
       "name": "Mürtzuschlach",
       "c_tarr_direct": "Mürtzuschlach",
       "c_tarr_hist": "Mürtzuschlach",
-      "c_ipa": "[ˈmyːr.tsʊʃ.lax]",
+      "c_ipa": "[ˈmʏr.tsʊʃ.lax]",
       "c_adj": "Mürtzuschlacher",
       "c_hanzi": "",
       "hierarchy": {
@@ -67338,7 +67338,7 @@
       "name": "Truongtschau",
       "c_tarr_direct": "Truongtschau",
       "c_tarr_hist": "Truongtschau",
-      "c_ipa": "[trʊ.ɔŋ.ˈtʃɔʊ]",
+      "c_ipa": "[ˈtrʊ.ɔŋ.tʃaʊ]",
       "c_adj": "Truongtschauer",
       "c_hanzi": "",
       "hierarchy": {
@@ -67400,7 +67400,7 @@
       "name": "Namastaustein",
       "c_tarr_direct": "Namastaukaya",
       "c_tarr_hist": "Namastaustein",
-      "c_ipa": "[na.mas.tɔʊs.ˈtɛɪn]",
+      "c_ipa": "[na.mas.taʊs.ˈtɛɪn]",
       "c_adj": "Namastausteiner",
       "c_hanzi": "",
       "hierarchy": {
@@ -67586,7 +67586,7 @@
       "name": "Mörte",
       "c_tarr_direct": "Mörte",
       "c_tarr_hist": "Mörte",
-      "c_ipa": "[ˈmøːr.tə]",
+      "c_ipa": "[ˈmœr.tə]",
       "c_adj": "Mörter",
       "c_hanzi": "",
       "hierarchy": {
@@ -68644,7 +68644,7 @@
       "name": "Negeuwe",
       "c_tarr_direct": "Negeuwe",
       "c_tarr_hist": "Negeuwe",
-      "c_ipa": "[nɛ.ˈɣɔʏ.wə]",
+      "c_ipa": "[nɛ.ˈɣøʏ.wə]",
       "c_adj": "Negeuwisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -68892,7 +68892,7 @@
       "name": "Hoantschau",
       "c_tarr_direct": "Hoantschau",
       "c_tarr_hist": "Hoantschau",
-      "c_ipa": "[hɔ.an.ˈtʃɔʊ]",
+      "c_ipa": "[ˈhɔ.an.tʃaʊ]",
       "c_adj": "Hoantschauer",
       "c_hanzi": "",
       "hierarchy": {
@@ -71246,9 +71246,9 @@
     "c_onsthia": {
       "county_key": "c_onsthia",
       "name": "Rôtgersburch",
-      "c_tarr_direct": "Hrôdgeirrborch",
+      "c_tarr_direct": "Rôdgeirrborch",
       "c_tarr_hist": "Rôtgersburch",
-      "c_ipa": "[ˈroːt.ɡɛrs.bʊrx]",
+      "c_ipa": "[ˈroː.dʒɛrs.bʊrx]",
       "c_adj": "Rôtgersburcher",
       "c_hanzi": "",
       "hierarchy": {
@@ -71527,7 +71527,7 @@
       "name": "Reutburch",
       "c_tarr_direct": "Tschetate Reut",
       "c_tarr_hist": "Reutburch",
-      "c_ipa": "[ˈrɔʏt.bʊrx]",
+      "c_ipa": "[ˈrøʏt.bʊrx]",
       "c_adj": "Reutburcher",
       "c_hanzi": "",
       "hierarchy": {
@@ -71868,7 +71868,7 @@
       "name": "Flôzbrücke",
       "c_tarr_direct": "Osnabrück",
       "c_tarr_hist": "Flôzbrücke",
-      "c_ipa": "[floːts.ˈbryː.kə]",
+      "c_ipa": "[floːts.ˈbrʏ.kə]",
       "c_adj": "Flôzbrücker",
       "c_hanzi": "",
       "hierarchy": {
@@ -73081,7 +73081,7 @@
       "name": "Passau",
       "c_tarr_direct": "Passau",
       "c_tarr_hist": "Passau",
-      "c_ipa": "[pa.ˈsɔʊ]",
+      "c_ipa": "[ˈpa.saʊ]",
       "c_adj": "Passauer",
       "c_hanzi": "",
       "hierarchy": {
@@ -73143,7 +73143,7 @@
       "name": "Augustîncastel",
       "c_tarr_direct": "Castel Augustine",
       "c_tarr_hist": "Augustîncastel",
-      "c_ipa": "[ɔʊ.ɣʊs.tiː.ŋkas.ˈtɛl]",
+      "c_ipa": "[aʊ.ɣʊs.tiː.ŋkas.ˈtɛl]",
       "c_adj": "Augustîncasteler",
       "c_hanzi": "",
       "hierarchy": {
@@ -73457,7 +73457,7 @@
       "name": "Aberdaugledau",
       "c_tarr_direct": "Aberdaugledau",
       "c_tarr_hist": "Aberdaugledau",
-      "c_ipa": "[a.bɛr.dɔʊ.ɡlɛ.ˈdɔʊ]",
+      "c_ipa": "[ˈa.bɛr.daʊ.ɡlɛ.daʊ]",
       "c_adj": "Aberdaugledausch",
       "c_hanzi": "",
       "hierarchy": {
@@ -75073,7 +75073,7 @@
       "name": "Moldauwart",
       "c_tarr_direct": "Moldauwart",
       "c_tarr_hist": "Moldauwart",
-      "c_ipa": "[ˈmɔl.dɔʊ.wart]",
+      "c_ipa": "[ˈmɔl.daʊ.wart]",
       "c_adj": "Moldauwarter",
       "c_hanzi": "",
       "hierarchy": {
@@ -81281,7 +81281,7 @@
       "name": "Manaung Kyun",
       "c_tarr_direct": "Manaung Kyun",
       "c_tarr_hist": "Manaung Kyun",
-      "c_ipa": "[ma.ˈnɔʊŋ kjʊn]",
+      "c_ipa": "[ˈma.naʊŋ kjʊn]",
       "c_adj": "Manaung Kyuner",
       "c_hanzi": "",
       "hierarchy": {
@@ -81529,7 +81529,7 @@
       "name": "Santgouwe",
       "c_tarr_direct": "Wadi Daoura",
       "c_tarr_hist": "Santgouwe",
-      "c_ipa": "[ˈsant.ɡɔʊ.wə]",
+      "c_ipa": "[ˈsan.dʒɔʊ.wə]",
       "c_adj": "Santgouwer",
       "c_hanzi": "",
       "hierarchy": {
@@ -84013,7 +84013,7 @@
       "name": "Kökschetaustein",
       "c_tarr_direct": "Kökschetaukaya",
       "c_tarr_hist": "Kökschetaustein",
-      "c_ipa": "[køːk.ʃɛ.tɔʊs.ˈtɛɪn]",
+      "c_ipa": "[kœk.ʃɛ.taʊs.ˈtɛɪn]",
       "c_adj": "Kökschetausteiner",
       "c_hanzi": "",
       "hierarchy": {
@@ -85567,7 +85567,7 @@
       "name": "Leuwenstat",
       "c_tarr_direct": "Simhapura",
       "c_tarr_hist": "Leuwenstat",
-      "c_ipa": "[ˈlɔʏ.wən.stat]",
+      "c_ipa": "[ˈløʏ.wən.stat]",
       "c_adj": "Leuwenstater",
       "c_hanzi": "",
       "hierarchy": {
@@ -85846,7 +85846,7 @@
       "name": "Sittaung",
       "c_tarr_direct": "Sittaung",
       "c_tarr_hist": "Sittaung",
-      "c_ipa": "[sɪ.ˈtɔʊŋ]",
+      "c_ipa": "[ˈsɪ.taʊŋ]",
       "c_adj": "Sittaunger",
       "c_hanzi": "",
       "hierarchy": {
@@ -87954,7 +87954,7 @@
       "name": "Tarceu",
       "c_tarr_direct": "Tarceu",
       "c_tarr_hist": "Tarceu",
-      "c_ipa": "[tar.ˈtsɔʏ]",
+      "c_ipa": "[ˈtar.tsøʏ]",
       "c_adj": "Tarceuer",
       "c_hanzi": "",
       "hierarchy": {
@@ -88605,7 +88605,7 @@
       "name": "Suntgouwe",
       "c_tarr_direct": "Suntgouwe",
       "c_tarr_hist": "Suntgouwe",
-      "c_ipa": "[ˈsʊnt.ɡɔʊ.wə]",
+      "c_ipa": "[ˈsʊn.dʒɔʊ.wə]",
       "c_adj": "Suntgouwisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -89380,7 +89380,7 @@
       "name": "Agatürskö",
       "c_tarr_direct": "Agatürskö",
       "c_tarr_hist": "Agatürskö",
-      "c_ipa": "[ˈa.ɣa.tyːr.skøː]",
+      "c_ipa": "[ˈa.ɣa.tʏr.skøː]",
       "c_adj": "Agatürsköisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -89535,7 +89535,7 @@
       "name": "Buzeului",
       "c_tarr_direct": "Buzeului",
       "c_tarr_hist": "Buzeului",
-      "c_ipa": "[ˈbʊ.tsɔʏ.lʊ.ɪ]",
+      "c_ipa": "[ˈbʊ.tsøʏ.lʊ.ɪ]",
       "c_adj": "Buzeuluier",
       "c_hanzi": "",
       "hierarchy": {
@@ -91364,7 +91364,7 @@
       "name": "Alataustein",
       "c_tarr_direct": "Alataukaya",
       "c_tarr_hist": "Alataustein",
-      "c_ipa": "[a.la.tɔʊs.ˈtɛɪn]",
+      "c_ipa": "[a.la.taʊs.ˈtɛɪn]",
       "c_adj": "Alatausteiner",
       "c_hanzi": "",
       "hierarchy": {
@@ -92484,7 +92484,7 @@
       "name": "Bilauktaung",
       "c_tarr_direct": "Bilauktaung",
       "c_tarr_hist": "Bilauktaung",
-      "c_ipa": "[bɪ.lɔʊk.ˈtɔʊŋ]",
+      "c_ipa": "[ˈbɪ.laʊk.taʊŋ]",
       "c_adj": "Bilauktaunger",
       "c_hanzi": "",
       "hierarchy": {
@@ -93577,7 +93577,7 @@
       "name": "Janhustein",
       "c_tarr_direct": "Janhukaya",
       "c_tarr_hist": "Janhustein",
-      "c_ipa": "[jan.hʊs.ˈtɛɪn]",
+      "c_ipa": "[ja.ɲʊs.ˈtɛɪn]",
       "c_adj": "Janhusteinisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -94728,7 +94728,7 @@
       "name": "Leukarist",
       "c_tarr_direct": "Leukarist",
       "c_tarr_hist": "Leukarist",
-      "c_ipa": "[ˈlɔʏ.ka.rɪst]",
+      "c_ipa": "[ˈløʏ.ka.rɪst]",
       "c_adj": "Leukarister",
       "c_hanzi": "",
       "hierarchy": {
@@ -94945,7 +94945,7 @@
       "name": "Hiligfürstbühil",
       "c_tarr_direct": "Trincomalee",
       "c_tarr_hist": "Hiligfürstbühil",
-      "c_ipa": "[ˈhɪ.lɪɡ.fyːrst.byː.hɪl]",
+      "c_ipa": "[ˈhɪ.lɪɡ.fʏrst.byː.hɪl]",
       "c_adj": "Hiligfürstbühiler",
       "c_hanzi": "",
       "hierarchy": {
@@ -95131,7 +95131,7 @@
       "name": "Tzambagarau",
       "c_tarr_direct": "Tzambagarau",
       "c_tarr_hist": "Tzambagarau",
-      "c_ipa": "[tsam.ba.ɣa.ˈrɔʊ]",
+      "c_ipa": "[ˈtsam.ba.ɣa.raʊ]",
       "c_adj": "Tzambagarauer",
       "c_hanzi": "",
       "hierarchy": {
@@ -96592,7 +96592,7 @@
       "name": "Tschâkayânhû",
       "c_tarr_direct": "Tschâkayânhû",
       "c_tarr_hist": "Tschâkayânhû",
-      "c_ipa": "[tʃaː.ka.jaːn.ˈhuː]",
+      "c_ipa": "[tʃaː.ka.jaː.ˈɲuː]",
       "c_adj": "Tschâkayânhûer",
       "c_hanzi": "茶卡鹽湖",
       "hierarchy": {
@@ -96623,7 +96623,7 @@
       "name": "Jüswerc",
       "c_tarr_direct": "Judschen",
       "c_tarr_hist": "Jüswerc",
-      "c_ipa": "[ˈjyːs.wɛrk]",
+      "c_ipa": "[ˈjʏs.wɛrk]",
       "c_adj": "Jüswercer",
       "c_hanzi": "俁",
       "hierarchy": {
@@ -96933,7 +96933,7 @@
       "name": "Ulytaustein",
       "c_tarr_direct": "Ulytaukaya",
       "c_tarr_hist": "Ulytaustein",
-      "c_ipa": "[ʊ.lɪ.tɔʊs.ˈtɛɪn]",
+      "c_ipa": "[ʊ.lɪ.taʊs.ˈtɛɪn]",
       "c_adj": "Ulytausteiner",
       "c_hanzi": "",
       "hierarchy": {
@@ -97305,7 +97305,7 @@
       "name": "Uraltau",
       "c_tarr_direct": "Uraltau",
       "c_tarr_hist": "Uraltau",
-      "c_ipa": "[ʊ.ral.ˈtɔʊ]",
+      "c_ipa": "[ˈʊ.ral.taʊ]",
       "c_adj": "Uraltausch",
       "c_hanzi": "",
       "hierarchy": {
@@ -97832,7 +97832,7 @@
       "name": "Uzboy",
       "c_tarr_direct": "Uzboy",
       "c_tarr_hist": "Uzboy",
-      "c_ipa": "[ʊts.ˈbɔʏ]",
+      "c_ipa": "[ˈʊts.bøʏ]",
       "c_adj": "Uzboyisch",
       "c_hanzi": "",
       "hierarchy": {
@@ -98917,7 +98917,7 @@
       "name": "Pautalîe",
       "c_tarr_direct": "Pautalîe",
       "c_tarr_hist": "Pautalîe",
-      "c_ipa": "[pɔʊ.ta.ˈliː.ɛ]",
+      "c_ipa": "[paʊ.ta.ˈliː.ɛ]",
       "c_adj": "Pautalîer",
       "c_hanzi": "",
       "hierarchy": {
@@ -99940,7 +99940,7 @@
       "name": "Viseu",
       "c_tarr_direct": "Viseu",
       "c_tarr_hist": "Viseu",
-      "c_ipa": "[vɪ.ˈzɔʏ]",
+      "c_ipa": "[ˈvɪ.zøʏ]",
       "c_adj": "Viseuer",
       "c_hanzi": "",
       "hierarchy": {
@@ -102296,7 +102296,7 @@
       "name": "Ebeneveitgouwe",
       "c_tarr_direct": "Pjôngwon-Gun",
       "c_tarr_hist": "Ebeneveitgouwe",
-      "c_ipa": "[ˈɛ.bɛ.nɛ.vɛɪt.ɡɔʊ.wə]",
+      "c_ipa": "[ˈɛ.bɛ.nɛ.vɛɪ.dʒɔʊ.wə]",
       "c_adj": "Ebeneveitgouwer",
       "c_hanzi": "平原郡",
       "hierarchy": {
@@ -106121,7 +106121,7 @@
       "name": "Andautonîe",
       "c_tarr_direct": "Andautonîe",
       "c_tarr_hist": "Andautonîe",
-      "c_ipa": "[an.dɔʊ.tɔ.ˈniː.ɛ]",
+      "c_ipa": "[an.daʊ.tɔ.ˈniː.ɛ]",
       "c_adj": "Andautonîer",
       "c_hanzi": "",
       "hierarchy": {

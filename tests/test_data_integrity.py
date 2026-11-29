@@ -2512,7 +2512,7 @@ class TestTarraconianPhonotacticsSpec:
         )
 
         val = TarraconianPhonotacticsValidator()
-        assert val.spec["schema_version"] == "2.0.0"
+        assert val.spec["schema_version"] == "2.1.0"
 
         # Clean valid Tarraconian names & compound boundaries
         for good in (
@@ -2567,6 +2567,57 @@ class TestTarraconianPhonotacticsSpec:
         assert report["baronies_with_errors"] == 0, (
             f"Found errors: {report['rule_counts']} / {report['samples']}"
         )
+
+    def test_v21_linguistic_and_historical_refinements(self):
+        import sys
+        sys.path.insert(0, str(REPO_DIR / "scripts"))
+        from tarraconian_phonotactics import TarraconianPhonotacticsValidator, ValidationContext
+        from pipeline_stage5_sound_laws import pre_normalize_for_chancellery
+        from resolve_barony_titles import generate_tarraconian_ipa
+
+        val = TarraconianPhonotacticsValidator()
+
+        # 1. True muta cum liquida + geminate ll/ff + ambisyllabic ch/tz syllabification
+        castel_syls = [s.render() for s in val.phonology.syllabify(val.phonology.to_phonemes("Castel"))]
+        assert castel_syls == ["kas", "tɛl"], f"Expected heterosyllabic Cas.tel, got {castel_syls}"
+        muller_syls = [s.render() for s in val.phonology.syllabify(val.phonology.to_phonemes("Muller"))]
+        assert muller_syls == ["mʊl", "lɛr"], f"Expected geminate Mul.ler, got {muller_syls}"
+        blois_syls = val.phonology.syllabify(val.phonology.to_phonemes("Blois"))
+        assert len(blois_syls) == 1 and blois_syls[0].nucleus.symbol == "ɔɪ"
+
+        # 2. Short vs. long ö/ü, au vs. ou, pre-ENHG eu/öu, and native MHG v-
+        fuerst = val.phonology.to_phonemes("Fürst")
+        assert any(p.symbol == "ʏ" and p.weight == 1 for p in fuerst), f"Fürst should have short ʏ: {fuerst}"
+        droes = val.phonology.to_phonemes("Drös")
+        assert any(p.symbol == "øː" and p.weight == 2 for p in droes), f"Drös should have long øː: {droes}"
+        assert any(p.symbol == "aʊ" for p in val.phonology.to_phonemes("Kaukas"))
+        assert any(p.symbol == "ɔʊ" for p in val.phonology.to_phonemes("Troppouwe"))
+        assert any(p.symbol == "øʏ" for p in val.phonology.to_phonemes("Heuwe"))
+        assert val.phonology.to_phonemes("Vurt")[0].symbol == "f"
+
+        # 3. New L2/L3 rules: final -dz (error), final -v (warning), medial -mpf (warning),
+        #    post-989 foreign -k softening, coda SSP + coronal appendix, Syllable Contact, Minimal Word
+        assert "L2_FINAL_VOICED_DZ" in {v.rule_id for v in val.validate("Berdz", include_warnings=False)}
+        assert "L2_FINAL_VOICED_V" in {v.rule_id for v in val.validate("Blîv", include_warnings=True)}
+        assert "L2_MEDIAL_UPPER_GERMAN_PF" in {v.rule_id for v in val.validate("Stämpfel", include_warnings=True)}
+        foreign_k = val.validate("Terek", ValidationContext(macro_family="turkic"), include_warnings=True)
+        assert any(v.rule_id == "L2_FINAL_POSTVOCALIC_K" and v.severity == "warning" for v in foreign_k)
+        assert "L3_CODA_SONORITY_VIOLATION" in {v.rule_id for v in val.validate("Tamr", include_warnings=True)}
+        assert not any(v.rule_id == "L3_CODA_SONORITY_VIOLATION" for v in val.validate("Herbst", include_warnings=True))
+        assert "L3_SYLLABLE_CONTACT" in {v.rule_id for v in val.validate("Katlo", include_warnings=True)}
+        # Pre-OSL disyllabic trochee (Raben) passes; open monomoraic monosyllable (Ba) warns
+        assert not any(v.rule_id == "L4_STRESS_TO_WEIGHT" for v in val.validate("Raben", include_warnings=True))
+        assert "L4_STRESS_TO_WEIGHT" in {v.rule_id for v in val.validate("Ba", include_warnings=True)}
+        # L4_FINAL_UNREDUCED_A intentionally preserved unchanged
+        assert "L4_FINAL_UNREDUCED_A" in {v.rule_id for v in val.validate("Karimata", include_warnings=True)}
+
+        # 4. Stage 5 Indic vs. Semitic ṣ disambiguation & IPA sync
+        assert pre_normalize_for_chancellery("Rāṣṭra", macro_family="indo_aryan") == "Raschtra"
+        assert pre_normalize_for_chancellery("Baṣra", macro_family="arabic") == "Basra"
+        assert "ʏ" in generate_tarraconian_ipa("Fürst")
+        assert "øː" in generate_tarraconian_ipa("Drös")
+        assert "dʒ" in generate_tarraconian_ipa("Sitges")
+        assert "ɲ" in generate_tarraconian_ipa("Armanhac")
 
 
 class TestOldFrenchToTarraconianRevision:

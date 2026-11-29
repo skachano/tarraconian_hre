@@ -303,7 +303,7 @@ def generate_tarraconian_ipa(name: str) -> str:
     res = re.sub(r"y", "i", res)
     
     # Convert foreign diacritics / non-Tarraconian orthography
-    res = res.replace("š", "sch").replace("ž", "dsch").replace("č", "tsch")
+    res = res.replace("š", "sch").replace("ž", "sch").replace("č", "tsch")
     res = res.replace("ð", "d").replace("þ", "t")
     res = res.replace("æ", "e").replace("ä", "e").replace("å", "o").replace("ë", "e").replace("ï", "i")
     res = res.replace("ñ", "nj").replace("ý", "î")
@@ -320,7 +320,7 @@ def generate_tarraconian_ipa(name: str) -> str:
     res = res.replace("aî", "a.iː").replace("aû", "a.uː").replace("eî", "e.iː")
     
     # Chancellery consonants & clusters (FIRST, before c -> k)
-    res = re.sub(r"dsch", "dʒ", res)
+    res = re.sub(r"dsch|tg", "dʒ", res)
     res = re.sub(r"tsch", "tʃ", res)
     res = re.sub(r"sch", "ʃ", res)
     
@@ -332,20 +332,24 @@ def generate_tarraconian_ipa(name: str) -> str:
     res = re.sub(r"c(?=[eiêîy])", "ts", res)
     res = res.replace("c", "k")
     
-    # Palatal nj / ny / lj (leave plain double ll in French/German names as [l])
-    res = re.sub(r"nj|ny", "ɲ", res)
+    # Palatal nj / ny / nh (before vowel) / lj (leave plain double ll in French/German names as [l])
+    res = re.sub(r"nj|ny|nh(?=[aeiouâêîôûäöü])", "ɲ", res)
     res = re.sub(r"lj", "ʎ", res)
     
-    # Long vowels (from circumflexes)
+    # Long vowels (from circumflexes) and quantity-sensitive ö / ü (short [œ]/[ʏ] in closed syllables)
     res = res.replace("â", "aː").replace("ê", "eː").replace("î", "iː").replace("ô", "oː").replace("û", "uː")
+    res = re.sub(r"öu", "øʏ", res)
+    res = re.sub(r"ö(?=[bdfɡkmnprstvwxzʃçʎɲ]{2})", "œ", res)
+    res = re.sub(r"ü(?=[bdfɡkmnprstvwxzʃçʎɲ]{2})", "ʏ", res)
     res = res.replace("ö", "øː").replace("ü", "yː")
     
-    # Diphthongs: ei is [ɛɪ] (native MHG), ai is [aɪ], oi is [ɔɪ], ou/au is [ɔʊ], eu is [ɔʏ]
+    # Diphthongs: ei [ɛɪ] (MHG), ai [aɪ], oi [ɔɪ], ou [ɔʊ] (MHG), au [aʊ] (Romance/foreign), eu [øʏ] (pre-ENHG)
     res = re.sub(r"ei", "ɛɪ", res)
     res = re.sub(r"ai", "aɪ", res)
     res = re.sub(r"oi", "ɔɪ", res)
-    res = re.sub(r"ou|au", "ɔʊ", res)
-    res = re.sub(r"eu", "ɔʏ", res)
+    res = re.sub(r"ou", "ɔʊ", res)
+    res = re.sub(r"au", "aʊ", res)
+    res = re.sub(r"eu", "øʏ", res)
     
     # z / tz -> ts
     res = re.sub(r"\bz", "ts", res)
@@ -369,7 +373,7 @@ def generate_tarraconian_ipa(name: str) -> str:
     # Reduced vowel [ə] in unstressed Germanic inflectional endings (-en, -er, -el, -e)
     # Only in multisyllabic words (must be preceded by a vowel in the stem)
     # But preserve stressed Romance -el, -et, -at, -on, -an
-    v_regex = r"(?:[aːeːiːoːuːøːyːaɛɪɔʊʏœə]|aɪ|ɛɪ|ɔɪ|ɔʊ|ɔʏ)"
+    v_regex = r"(?:[aːeːiːoːuːøːyːaɛɪɔʊʏœə]|aɪ|ɛɪ|ɔɪ|ɔʊ|aʊ|øʏ|ɔʏ)"
     C_SET = r"[bdfɡɣkmnprstvwxzʒʃçʎɲ]"
     res = re.sub(f"({v_regex}{C_SET}*?)({C_SET})ɛn\\b", r"\1\2ən", res)
     res = re.sub(f"({v_regex}{C_SET}*?)({C_SET})ɛr\\b", r"\1\2ər", res)
@@ -400,7 +404,7 @@ def generate_tarraconian_ipa(name: str) -> str:
         if not w:
             return ""
         
-        vowel_phones = ["aː", "eː", "iː", "oː", "uː", "øː", "yː", "aɪ", "ɛɪ", "ɔɪ", "ɔʊ", "ɔʏ", "a", "ɛ", "ɪ", "ɔ", "ʊ", "ʏ", "œ", "ə"]
+        vowel_phones = ["aː", "eː", "iː", "oː", "uː", "øː", "yː", "aɪ", "ɛɪ", "ɔɪ", "ɔʊ", "aʊ", "øʏ", "ɔʏ", "a", "ɛ", "ɪ", "ɔ", "ʊ", "ʏ", "œ", "ə"]
         consonant_phones = [
             "dʒ", "tʃ", "ts", "ʃ", "ç", "x", "ŋk", "ŋ",
             "b", "d", "ɡ", "ɣ", "p", "t", "k", "f", "v", "s", "z", "h",

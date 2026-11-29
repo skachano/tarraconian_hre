@@ -47,7 +47,8 @@ Tarraconian scribes write their Moselle-Franconian High German using a blend of 
 | **ei** | `[ɛɪ]` | Native Middle High German falling diphthong. | **Keiser** `[ˈkɛɪ.zər]` ("Emperor"), **Heidelberch** `[ˈhɛɪ.dɛl.bɛrx]` |
 | **ai / ay** | `[aɪ]` | Open closing diphthong; standard in Romance/Catalan, Arabic, Greek, Asian, Celtic, Steppe, and southern Germanic loans and names. | **Kaisarêe** `[kaɪ.za.ˈreː.ə]`, **Bôhai** `[boː.ˈhaɪ]`, **Znaim** `[tsnaɪm]`, **Baidha** `[ˈbaɪ.ða]` |
 | **oi** | `[ɔɪ]` | Rounded closing diphthong retained in 12th-century Old French loans. | **Blois** `[blɔɪs]` ("Blois"), **Loire** `[ˈlɔɪ.rə]` ("Loire") |
-| **ou / au** | `[ɔʊ]` | Rounded back diphthong in MHG roots and Occitan/Slavic loans; often followed by glide `-w-` (`-ouwe`). Note: 12th-c. Old French *ou* (`[u]`) maps directly to **`u`** (**Burbôn**), while vocalized *au / eau* maps to **`ô`** (**Tschômont**, **Môs**). | **Troppouwe** `[ˈtrɔ.pɔʊ.wə]` ("Opava"), **Jaroslouwe** `[ja.rɔ.ˈslɔʊ.wə]` |
+| **ou / au** | `[ɔʊ]` / `[aʊ]` | Native MHG **`ou`** `[ɔʊ]` (often with glide `-w-`, `-ouwe`); Romance, Arabic, and foreign **`au`** `[aʊ]`. Note: 12th-c. Old French *ou* (`[u]`) maps directly to **`u`** (**Burbôn**), while vocalized *au / eau* maps to **`ô`** (**Tschômont**, **Môs**). | **Troppouwe** `[ˈtrɔ.pɔʊ.wə]` ("Opava"), **Jaroslouwe** `[ja.rɔ.ˈslɔʊ.wə]` |
+| **öu / eu** | `[øʏ]` | 12th-century MHG umlauted diphthong (pre-ENHG; has not yet lowered to modern German `[ɔʏ]`). | **Heuwe / Höuwe** `[ˈhøʏ.wə]` |
 | **îe / ie** | `[iː.ə]` or `[iə]` | Centering diphthong `[iə]` in German roots; disyllabic `[iː.ə]` in Romance/Greek `-ia` endings. | **Bastîe** `[bas.ˈtiː.ə]` ("Bastia"), **Veguerîe** `[vɛ.ɣə.ˈriː.ə]` ("Magistracy") |
 
 ---
@@ -85,12 +86,12 @@ Tarraconian scribes write their Moselle-Franconian High German using a blend of 
 
 ### Rule 1: The Rhine-Moselle Franconian Consonant Profile
 Because Tarraconian descends from **Lothringian** (`name_list_franconian`), it follows the **West Central German (Moselle/Rhine Franconian)** branch of the High German Consonant Shift:
-1. **Shifted *t* $\rightarrow$ *z/ss* and *k* $\rightarrow$ *ch*:** Post-vocalic *-k* becomes `-ch` (*Rîch*), and initial/post-consonantal *t-* becomes `z-` / `tz` (*Zips*, *Mênz*). This shift applies systematically to foreign post-vocalic velar stops (*Baalbek* $\rightarrow$ **Bâlbech**, *Mělník* $\rightarrow$ **Melnîch**, *Ak* $\rightarrow$ **Ach**, *Arkalyk* $\rightarrow$ **Arkalîch**, *Terek* $\rightarrow$ **Terech**).
+1. **Shifted *t* $\rightarrow$ *z/ss* and *k* $\rightarrow$ *ch*:** Inherited Germanic post-vocalic *-k* shifted to `-ch` (*Rîch*, *Bâch*), and initial/post-consonantal *t-* shifted to `z-` / `tz` (*Zips*, *Mênz*). Because the Second Sound Shift had ceased to be productive by 989, post-989 non-Germanic loans may retain `-k` (softened to a warning in validation) unless nativized by chancellery habit (*Mělník* $\rightarrow$ **Melnîch**).
 2. **Unshifted *p*, *d*, and Initial *sw- / sl- / sm-*:** Unlike Bavarian or Swabian, Tarraconian keeps initial `p-` unshifted (**Palz** "Palace/Pfalz", **Port** "Harbor"), retains `d-` where Upper German has *t-* (**Dat** "The", **Dorf** "Village", **Nider-** "Lower"), and preserves Middle High German `sw-`, `sl-`, `sm-` (**Swâben**, **Slêswîch**, **Smalkalden**, **Swînvurt**) without New High German *Schw-/Schl-/Schm-* spellings.
 3. **Final Devoicing (*Auslautverhärtung*) + Catalan `-ch`:** Both Middle High German and Old Catalan systematically devoice word-final obstruents across all etymological strata:
    * Word-final `-g` and `-k` merge into **`-ch`** (`[x ~ ç]`): *Burg* $\rightarrow$ **Burch** `[bʊrx]`, *Berg* $\rightarrow$ **Berch** `[bɛrç]`, *Mark* + Catalan *Marca* $\rightarrow$ **March** `[marx]`, *Baalbek* $\rightarrow$ **Bâlbech**, *Mělník* $\rightarrow$ **Melnîch**.
    * Word-final `-d` and `-b` devoice to **`-t`** and **`-p`**: *Land* $\rightarrow$ **Lant** (**Dütschlant**, **Engellant**, **Vrîslant**), *Ohrid* $\rightarrow$ **Ochrît**, *Baghdad* $\rightarrow$ **Bagdât**, *Gwened* $\rightarrow$ **Gwenet**, *Ḥalab* $\rightarrow$ **Halep**, *Gharb* $\rightarrow$ **Gârp**.
-   * Word-final affricates devoice to **`-tsch`** (`[tʃ]`): word-final voiced `*-dsch` is **strictly illicit** and must devoice to voiceless **`-tsch`** (*Najd* $\rightarrow$ **Netsch**, *Aflaj* $\rightarrow$ **Falâtsch**).
+   * Word-final affricates and fricatives devoice: word-final voiced `*-dsch` and `*-dz` are **strictly illicit** and must devoice to **`-tsch`** (`[tʃ]`) and **`-tz`** (`[ts]`) (*Najd* $\rightarrow$ **Netsch**, *Aflaj* $\rightarrow$ **Falâtsch**); non-Slavic word-final `-v` devoices to **`-f`**.
    * Foreign word-final `-ov / -ev / -av` vocalizes to the MHG diphthongal suffix **`-ouwe`** (`[ɔʊ.wə]`): *Opava* $\rightarrow$ **Troppouwe**, *Moskva* $\rightarrow$ **Moskouwe**, *Rostov* $\rightarrow$ **Rostouwe**, *Azov* $\rightarrow$ **Asouwe**, *Preslav* $\rightarrow$ **Preslouwe**.
 
 ### Rule 2: Dual-Substrate Apocope & Final Vowel Reduction
@@ -188,11 +189,11 @@ Tarraconian balances Middle High German cluster tolerance with Occitano-Romance 
 ### Rule 6: Word Stress & Metrical Phonotactics
 In Tarraconian, phonotactics and metrical prosody are intrinsically linked:
 
-1. **The Stress-to-Weight Condition (Quantity Sensitivity):**
-   Stressed syllables in Tarraconian must be **bimoraic** ($\mu\mu$):
-   $$\sigma_{\text{stressed}} \ge \mu\mu \implies [CVː] \quad\text{or}\quad [CVC]$$
-   * Stressed open syllables **must** contain a long vowel or diphthong (**Prâge** `[ˈpraː.ɣə]`, **Spîre** `[ˈʃpiː.rə]`, **Keiser** `[ˈkɛɪ.zər]`). A stressed short open vowel ($*C\acute{V}$) is illicit.
-   * Stressed short vowels must be closed by a coda consonant (**March** `[ˈmarx]`, **Kent** `[ˈkɛnt]`, **Batsch** `[ˈbatʃ]`).
+1. **The 1194 Bimoraic Trochee & Minimal Word Condition (Pre-OSL Quantity Sensitivity):**
+   Because German Open-Syllable Lengthening (*Dehnung in offener Tonsilbe*) had not yet completed in 1194, Tarraconian follows the classical Middle High German **bimoraic foot** ($\mu\mu$) constraint:
+   $$\text{Foot}_{\text{stressed}} \ge \mu\mu \implies (\acute{H}) \; [CVː / CVC] \quad\text{or resolved trochee}\quad (\acute{L}\,L) \; [\acute{C}V.CV]$$
+   * **Minimal Word:** A monosyllabic open lexical stem cannot be monomoraic ($*\#CV\#$ is illicit); it must carry a long vowel/diphthong or a closing coda (**March** `[ˈmarx]`, **Kent** `[ˈkɛnt]`, **Batsch** `[ˈbatʃ]`).
+   * **Pre-OSL Resolved Trochees:** Disyllabic stems with a short stressed open syllable (**Raben** `[ˈra.bən]`, **Bedevort** `[ˈbɛ.də.vɔrt]`, **Hilige** `[ˈhɪ.lɪ.ɣə]`) remain grammatical in 1194, while post-vocalic `ll`, `ff`, `ch`, and `tz` close the preceding stressed syllable ambisyllabically.
 
 2. **The Weight-to-Stress Principle (Stress Magnetism):**
    Heavy syllables containing long vowels (**`â, ê, î, ô, û`**) or heavy diphthongs (`ou`, `ei`, `ai`) attract primary or secondary stress:
