@@ -97,6 +97,15 @@ from .latin import (
     is_latinized_classical_token,
     is_true_latin_stem,
 )
+from .mainland_sea import (
+    MAINLAND_SEA_ISOS,
+    MON_KHMER_ISOS,
+    TAI_ISOS,
+    adapt_mon_khmer_to_tarraconian,
+    adapt_mon_khmer_word,
+    adapt_tai_to_tarraconian,
+    adapt_tai_word,
+)
 from .romance_mediterranean import (
     EASTERN_ROMANCE_ISOS,
     IBERO_ISOS,
@@ -258,6 +267,10 @@ def resolve_historical_decoder(
                 return ("austronesian_12c", adapt_malayic_to_tarraconian, adapt_malayic_word)
             if iso in PHILIPPINE_ISOS:
                 return ("austronesian_12c", adapt_philippine_to_tarraconian, adapt_philippine_word)
+            if iso in TAI_ISOS:
+                return ("tai_12c", adapt_tai_to_tarraconian, adapt_tai_word)
+            if iso in MON_KHMER_ISOS:
+                return ("mon_khmer_12c", adapt_mon_khmer_to_tarraconian, adapt_mon_khmer_word)
         return None
 
     if is_byzantine_greek_stem(rec, trans_family):
@@ -378,6 +391,11 @@ def resolve_historical_decoder(
         return ("austronesian_12c", adapt_malayic_to_tarraconian, adapt_malayic_word)
     if iso in PHILIPPINE_ISOS:
         return ("austronesian_12c", adapt_philippine_to_tarraconian, adapt_philippine_word)
+    # Wave 5: Mainland SE Asia (Early Tai & Angkorian Mon-Khmer)
+    if iso in TAI_ISOS:
+        return ("tai_12c", adapt_tai_to_tarraconian, adapt_tai_word)
+    if iso in MON_KHMER_ISOS:
+        return ("mon_khmer_12c", adapt_mon_khmer_to_tarraconian, adapt_mon_khmer_word)
     return None
 
 

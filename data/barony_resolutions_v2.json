@@ -13,9 +13,9 @@
       "adjacent_county_disambiguated": 49,
       "baronies_with_neighbor_flags": 635,
       "intra_county_disambiguated": 547,
-      "method:step1_ntr_candidate_rank_1": 63,
+      "method:step1_ntr_candidate_rank_1": 62,
       "method:step1_ntr_candidate_rank_2": 341,
-      "method:step1_ntr_candidate_rank_3": 80,
+      "method:step1_ntr_candidate_rank_3": 81,
       "method:step2_holding_generic": 62,
       "method:step3_centroid_direction_NE": 1
     }
@@ -26331,10 +26331,10 @@
     "b_THAI_Chumpon": {
       "barony_key": "b_THAI_Chumpon",
       "is_occupied": true,
-      "name": "Thai",
-      "b_tarr_direct": "Thai",
-      "b_tarr_hist": "Thai",
-      "b_ipa": "[thaɪ]",
+      "name": "Tai",
+      "b_tarr_direct": "Tai",
+      "b_tarr_hist": "Tai",
+      "b_ipa": "[taɪ]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -26351,11 +26351,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Thai (tai) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Thai",
+      "phonological_pathway": "Thai (tai) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Tai",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Thai (Early Tai, phonetic adaptation)",
+      "b_origin": "Tai (source: Thai [Early Tai], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_THAI_Gerbi": {
@@ -26541,10 +26541,10 @@
     "b_THAI_Na_Rang": {
       "barony_key": "b_THAI_Na_Rang",
       "is_occupied": true,
-      "name": "Thaiwîe",
-      "b_tarr_direct": "That Thai",
-      "b_tarr_hist": "Thaiwîe",
-      "b_ipa": "[thaɪ.ˈwiː.ɛ]",
+      "name": "Taiwîe",
+      "b_tarr_direct": "Tat Tai",
+      "b_tarr_hist": "Taiwîe",
+      "b_ipa": "[taɪ.ˈwiː.ɛ]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -26561,11 +26561,11 @@
         "archetype": "mercantile_civic"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "That Thai -> [Hybrid Generic Calque: Thai + -wîe] -> Thaiwîe",
+      "phonological_pathway": "That Thai -> [Hybrid Generic Calque: Tai + -wîe] -> Taiwîe",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Thaiwîe (source: Thai [Early Tai], hybrid generic calque)",
+      "b_origin": "Taiwîe (source: Thai [Early Tai], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Agibuti (Tai); resolved as post-867 newly chartered foundation."
     },
     "b_THAI_Phetchaburi": {
@@ -50600,10 +50600,10 @@
     "b_ayuthia": {
       "barony_key": "b_ayuthia",
       "is_occupied": true,
-      "name": "Tschao Phraya",
-      "b_tarr_direct": "Tschao Phraya",
-      "b_tarr_hist": "Tschao Phraya",
-      "b_ipa": "[ˈtʃa.ɔ ˈphra.ja]",
+      "name": "Tschao Praya",
+      "b_tarr_direct": "Tschao Praya",
+      "b_tarr_hist": "Tschao Praya",
+      "b_ipa": "[ˈtʃa.ɔ ˈpra.ja]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -50620,11 +50620,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Chao Phraya (tai) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Tschao Phraya",
+      "phonological_pathway": "Chao Phraya (tai) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Tschao Praya",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Tschao Phraya (source: Chao Phraya [Early Tai], phonetic adaptation)",
+      "b_origin": "Tschao Praya (source: Chao Phraya [Early Tai], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_az-dhafra": {
@@ -55889,15 +55889,15 @@
     "b_bangkok": {
       "barony_key": "b_bangkok",
       "is_occupied": true,
-      "name": "Phrayatempel",
-      "b_tarr_direct": "Tschao Phraya",
-      "b_tarr_hist": "Phrayatempel",
-      "b_ipa": "[phra.ja.tɛm.ˈpəl]",
+      "name": "Tatschintempel",
+      "b_tarr_direct": "Ta Tschin",
+      "b_tarr_hist": "Tatschintempel",
+      "b_ipa": "[ta.tʃɪn.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
       "pipeline_track": "Track_B_ntr_restitution",
-      "source_origin": "natural_tribal_replacements_867:hydronym:Mae Nam Chao Phraya",
+      "source_origin": "natural_tribal_replacements_867:hydronym:Mae Nam Tha Chin",
       "source_language_code": "tai",
       "coinage_culture": "tai",
       "substrate_culture": "tai",
@@ -55909,17 +55909,17 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Chao Phraya (tai) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Tschao Phraya",
+      "phonological_pathway": "Chao Phraya (tai) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Tschao Praya",
       "disambiguation_applied": {
         "scope": "intra_county",
-        "method": "step1_ntr_candidate_rank_1",
-        "original_tarr_hist": "Tschao Phraya",
-        "resolved_tarr_hist": "Phrayatempel",
-        "ntr_rank_used": 1
+        "method": "step1_ntr_candidate_rank_3",
+        "original_tarr_hist": "Tschao Praya",
+        "resolved_tarr_hist": "Tatschintempel",
+        "ntr_rank_used": 3
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Phrayatempel (source: Chao Phraya [Early Tai], phonetic adaptation) [intra-county rank 1 NTR candidate: Tschao Phraya -> Phrayatempel]",
+      "b_origin": "Tatschintempel (source: Tha Chin [Early Tai], phonetic adaptation) [intra-county rank 3 NTR candidate: Tschao Praya -> Tatschintempel]",
       "b_anachronism": ""
     },
     "b_bangor": {
@@ -59527,7 +59527,7 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Prasat Phnomsamkos -> [Hybrid Generic Calque: Phnom Samkos + -tempel] -> Phnomsamkostempel",
+      "phonological_pathway": "Prasat Phnomsamkos -> [Hybrid Generic Calque: Penom Samkos + -tempel] -> Penomsamkostempel",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
@@ -65926,10 +65926,10 @@
     "b_binh_dai": {
       "barony_key": "b_binh_dai",
       "is_occupied": true,
-      "name": "Kamputschea Krom",
-      "b_tarr_direct": "Kamputschea Krom",
-      "b_tarr_hist": "Kamputschea Krom",
-      "b_ipa": "[ˈkam.pʊ.tʃɛ.a krɔm]",
+      "name": "Kambudscha Krom",
+      "b_tarr_direct": "Kambudscha Krom",
+      "b_tarr_hist": "Kambudscha Krom",
+      "b_ipa": "[ˈkam.bʊ.dʒa krɔm]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -65946,11 +65946,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Kampuchea Krom (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Kamputschea Krom",
+      "phonological_pathway": "Kampuchea Krom (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Kambudscha Krom",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Kamputschea Krom (source: Kampuchea Krom [Khmer], phonetic adaptation)",
+      "b_origin": "Kambudscha Krom (source: Kampuchea Krom [Khmer], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_binh_long": {
@@ -76555,10 +76555,10 @@
     "b_canasapura": {
       "barony_key": "b_canasapura",
       "is_occupied": true,
-      "name": "Canasapura",
-      "b_tarr_direct": "Canasapura",
-      "b_tarr_hist": "Canasapura",
-      "b_ipa": "[ˈka.na.za.pʊ.ra]",
+      "name": "Tschanasapura",
+      "b_tarr_direct": "Tschanasapura",
+      "b_tarr_hist": "Tschanasapura",
+      "b_ipa": "[ˈtʃa.na.za.pʊ.ra]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -76575,11 +76575,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Canasapura (mon) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Canasapura",
+      "phonological_pathway": "Canasapura (mon) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Tschanasapura",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Canasapura (Mon Khmer, phonetic adaptation)",
+      "b_origin": "Tschanasapura (source: Canasapura [Mon Khmer], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_canavese": {
@@ -83166,7 +83166,7 @@
       "barony_key": "b_chiang_khaeng",
       "is_occupied": true,
       "name": "Luwîe",
-      "b_tarr_direct": "That Lu",
+      "b_tarr_direct": "Tat Lu",
       "b_tarr_hist": "Luwîe",
       "b_ipa": "[lʊ.ˈwiː.ɛ]",
       "b_hanzi": "",
@@ -83196,7 +83196,7 @@
       "barony_key": "b_chiang_klang",
       "is_occupied": true,
       "name": "Chawîe",
-      "b_tarr_direct": "That cha",
+      "b_tarr_direct": "Tat cha",
       "b_tarr_hist": "Chawîe",
       "b_ipa": "[xa.ˈwiː.ɛ]",
       "b_hanzi": "",
@@ -83215,7 +83215,7 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "That Kha -> [Hybrid Generic Calque: Kha + -wîe] -> Khawîe",
+      "phonological_pathway": "That Kha -> [Hybrid Generic Calque: Cha + -wîe] -> Chawîe",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
@@ -84243,10 +84243,10 @@
     "b_choam_khsant": {
       "barony_key": "b_choam_khsant",
       "is_occupied": true,
-      "name": "Saen",
-      "b_tarr_direct": "Saen",
-      "b_tarr_hist": "Saen",
-      "b_ipa": "[ˈsa.ɛn]",
+      "name": "Sän",
+      "b_tarr_direct": "Sän",
+      "b_tarr_hist": "Sän",
+      "b_ipa": "[sɛn]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -84263,11 +84263,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Saen (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Saen",
+      "phonological_pathway": "Saen (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Sän",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Saen (Khmer, phonetic adaptation)",
+      "b_origin": "Sän (source: Saen [Khmer], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_choklema": {
@@ -84304,7 +84304,7 @@
       "barony_key": "b_chom_thong",
       "is_occupied": true,
       "name": "Angkawîe",
-      "b_tarr_direct": "That Angka",
+      "b_tarr_direct": "Tat Angka",
       "b_tarr_hist": "Angkawîe",
       "b_ipa": "[a.ŋka.ˈwiː.ɛ]",
       "b_hanzi": "",
@@ -98694,10 +98694,10 @@
     "b_dinh_tuong": {
       "barony_key": "b_dinh_tuong",
       "is_occupied": true,
-      "name": "Vealphoktempel",
-      "b_tarr_direct": "Prasat Vealphoch",
-      "b_tarr_hist": "Vealphoktempel",
-      "b_ipa": "[vɛ.alp.hɔk.tɛm.ˈpəl]",
+      "name": "Vealpoktempel",
+      "b_tarr_direct": "Prasat Vealpoch",
+      "b_tarr_hist": "Vealpoktempel",
+      "b_ipa": "[vɛ.al.pɔk.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -98714,11 +98714,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Prasat Vealphok -> [Hybrid Generic Calque: Veal Phok + -tempel] -> Vealphoktempel",
+      "phonological_pathway": "Prasat Vealphok -> [Hybrid Generic Calque: Veal Pok + -tempel] -> Vealpoktempel",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Vealphoktempel (source: Veal Phok [Khmer], hybrid generic calque)",
+      "b_origin": "Vealpoktempel (source: Veal Phok [Khmer], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Ranaviravarman (Khmer); resolved as post-867 newly chartered foundation."
     },
     "b_diouboye": {
@@ -100309,10 +100309,10 @@
     "b_dong_si_mahosot": {
       "barony_key": "b_dong_si_mahosot",
       "is_occupied": true,
-      "name": "Sankamphaeng",
-      "b_tarr_direct": "Sankamphaeng",
-      "b_tarr_hist": "Sankamphaeng",
-      "b_ipa": "[ˈsa.ŋkamp.ha.ɛŋ]",
+      "name": "Sankampäng",
+      "b_tarr_direct": "Sankampäng",
+      "b_tarr_hist": "Sankampäng",
+      "b_ipa": "[ˈsa.ŋkam.pɛŋ]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -100329,11 +100329,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "semantic_rupture_phonetic",
-      "phonological_pathway": "Sankamphaeng (Tai-Khmer) -> [Rupture >=50y via khmer (southeast_asian_to_tarraconian)] -> Sankamphaeng",
+      "phonological_pathway": "Sankamphaeng (Tai-Khmer) -> [Rupture >=50y via khmer (southeast_asian_to_tarraconian)] -> Sankampäng",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Sankamphaeng (Early Tai, historical phonetic mediation)",
+      "b_origin": "Sankampäng (source: Sankamphaeng [Early Tai], historical phonetic mediation)",
       "b_anachronism": ""
     },
     "b_dongan": {
@@ -137408,7 +137408,7 @@
       "barony_key": "b_hot",
       "is_occupied": true,
       "name": "Pingwîe",
-      "b_tarr_direct": "That Ping",
+      "b_tarr_direct": "Tat Ping",
       "b_tarr_hist": "Pingwîe",
       "b_ipa": "[pɪŋ.ˈwiː.ɛ]",
       "b_hanzi": "",
@@ -142856,10 +142856,10 @@
     "b_indrapura_khmer": {
       "barony_key": "b_indrapura_khmer",
       "is_occupied": true,
-      "name": "Veal Phoch",
-      "b_tarr_direct": "Veal Phoch",
-      "b_tarr_hist": "Veal Phoch",
-      "b_ipa": "[ˈvɛ.al phɔx]",
+      "name": "Veal Poch",
+      "b_tarr_direct": "Veal Poch",
+      "b_tarr_hist": "Veal Poch",
+      "b_ipa": "[ˈvɛ.al pɔx]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -142876,11 +142876,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Veal Phok (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Veal Phok",
+      "phonological_pathway": "Veal Phok (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Veal Pok",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Veal Phoch (source: Veal Phok [Khmer], phonetic adaptation)",
+      "b_origin": "Veal Poch (source: Veal Phok [Khmer], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_indrasthana": {
@@ -156997,7 +156997,7 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Phnom Aural (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Phnom Aural",
+      "phonological_pathway": "Phnom Aural (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Penom Aural",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
@@ -163843,7 +163843,7 @@
       "barony_key": "b_keng_tung",
       "is_occupied": true,
       "name": "Thanthôngburch",
-      "b_tarr_direct": "Tschiang Thanthông",
+      "b_tarr_direct": "Tschiang Tantông",
       "b_tarr_hist": "Thanthôngburch",
       "b_ipa": "[ˈthant.hoːŋ.bʊrx]",
       "b_hanzi": "",
@@ -166694,10 +166694,10 @@
     "b_khon_kaen": {
       "barony_key": "b_khon_kaen",
       "is_occupied": true,
-      "name": "Phongstat",
-      "b_tarr_direct": "Krong Phong",
-      "b_tarr_hist": "Phongstat",
-      "b_ipa": "[ˈphɔŋ.stat]",
+      "name": "Pongstat",
+      "b_tarr_direct": "Krong Pong",
+      "b_tarr_hist": "Pongstat",
+      "b_ipa": "[ˈpɔŋ.stat]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -166714,11 +166714,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Krong Phong -> [Hybrid Generic Calque: Phong + -stat] -> Phongstat",
+      "phonological_pathway": "Krong Phong -> [Hybrid Generic Calque: Pong + -stat] -> Pongstat",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Phongstat (source: Phong [Early Tai], hybrid generic calque)",
+      "b_origin": "Pongstat (source: Phong [Early Tai], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Santilaksmi (Khmer); resolved as post-867 newly chartered foundation."
     },
     "b_khoper": {
@@ -166784,10 +166784,10 @@
     "b_khorat": {
       "barony_key": "b_khorat",
       "is_occupied": true,
-      "name": "Canasapura",
-      "b_tarr_direct": "Canasapura",
-      "b_tarr_hist": "Canasapura",
-      "b_ipa": "[ˈka.na.za.pʊ.ra]",
+      "name": "Tschanasapura",
+      "b_tarr_direct": "Tschanasapura",
+      "b_tarr_hist": "Tschanasapura",
+      "b_ipa": "[ˈtʃa.na.za.pʊ.ra]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -166804,11 +166804,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "semantic_rupture_phonetic",
-      "phonological_pathway": "Canasapura (Tai-Khmer) -> [Rupture >=50y via khmer (southeast_asian_to_tarraconian)] -> Canasapura",
+      "phonological_pathway": "Canasapura (Tai-Khmer) -> [Rupture >=50y via khmer (southeast_asian_to_tarraconian)] -> Tschanasapura",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Canasapura (Bo Ika inscription (K. 400, Face A, dated 7th century CE by George Cœdès) at Mueang Sema, historical phonetic mediation)",
+      "b_origin": "Tschanasapura (source: Canasapura [Bo Ika inscription (K. 400, Face A, dated 7th century CE by George Cœdès) at Mueang Sema], historical phonetic mediation)",
       "b_anachronism": ""
     },
     "b_khoridol_saridag": {
@@ -168190,17 +168190,17 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Veal Phok (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Veal Phok",
+      "phonological_pathway": "Veal Phok (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Veal Pok",
       "disambiguation_applied": {
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_2",
-        "original_tarr_hist": "Veal Phoch",
+        "original_tarr_hist": "Veal Poch",
         "resolved_tarr_hist": "Tiêntempel",
         "ntr_rank_used": 2
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Tiêntempel (source: Tiền [Khmer], phonetic adaptation) [intra-county rank 2 NTR candidate: Veal Phoch -> Tiêntempel]",
+      "b_origin": "Tiêntempel (source: Tiền [Khmer], phonetic adaptation) [intra-county rank 2 NTR candidate: Veal Poch -> Tiêntempel]",
       "b_anachronism": ""
     },
     "b_kien_xuong": {
@@ -198301,10 +198301,10 @@
     "b_mae_hong_son": {
       "barony_key": "b_mae_hong_son",
       "is_occupied": true,
-      "name": "Mae Hong Son",
-      "b_tarr_direct": "Mae Hong Son",
-      "b_tarr_hist": "Mae Hong Son",
-      "b_ipa": "[ˈma.ɛ hɔŋ sɔn]",
+      "name": "Mä Hong Son",
+      "b_tarr_direct": "Mä Hong Son",
+      "b_tarr_hist": "Mä Hong Son",
+      "b_ipa": "[mɛ hɔŋ sɔn]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -198321,11 +198321,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Mae Hong Son (karen) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Mae Hong Son",
+      "phonological_pathway": "Mae Hong Son (karen) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Mä Hong Son",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Mae Hong Son (Early Tai, phonetic adaptation)",
+      "b_origin": "Mä Hong Son (source: Mae Hong Son [Early Tai], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_mae_sot": {
@@ -198729,7 +198729,7 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Phnom Chisor (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Phnom Tschisor",
+      "phonological_pathway": "Phnom Chisor (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Penom Tschisor",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
@@ -211372,7 +211372,7 @@
       "barony_key": "b_moeng_phong",
       "is_occupied": true,
       "name": "Loilawîe",
-      "b_tarr_direct": "That Loila",
+      "b_tarr_direct": "Tat Loila",
       "b_tarr_hist": "Loilawîe",
       "b_ipa": "[lɔɪ.la.ˈwiː.ɛ]",
       "b_hanzi": "",
@@ -212518,7 +212518,7 @@
         "archetype": "mercantile_civic"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Mueang Khong -> [Hybrid Generic Calque: Khong + -stat] -> Khongstat",
+      "phonological_pathway": "Mueang Khong -> [Hybrid Generic Calque: Chong + -stat] -> Chongstat",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
@@ -212710,7 +212710,7 @@
       "barony_key": "b_mongnai",
       "is_occupied": true,
       "name": "Taiyaiwîe",
-      "b_tarr_direct": "That Taiyai",
+      "b_tarr_direct": "Tat Taiyai",
       "b_tarr_hist": "Taiyaiwîe",
       "b_ipa": "[taɪ.jaɪ.ˈwiː.ɛ]",
       "b_hanzi": "",
@@ -215539,10 +215539,10 @@
     "b_muang_ngoi": {
       "barony_key": "b_muang_ngoi",
       "is_occupied": true,
-      "name": "Phouloueywîe",
-      "b_tarr_direct": "That Phoulouey",
-      "b_tarr_hist": "Phouloueywîe",
-      "b_ipa": "[phɔʊ.lɔʊ.ɛɪ.ˈwiː.ɛ]",
+      "name": "Pouloueywîe",
+      "b_tarr_direct": "Tat Poulouey",
+      "b_tarr_hist": "Pouloueywîe",
+      "b_ipa": "[pɔʊ.lɔʊ.ɛɪ.ˈwiː.ɛ]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -215559,11 +215559,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "That Phoulouey -> [Hybrid Generic Calque: Phou Louey + -wîe] -> Phouloueywîe",
+      "phonological_pathway": "That Phoulouey -> [Hybrid Generic Calque: Pou Louey + -wîe] -> Pouloueywîe",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Phouloueywîe (source: Phou Louey [Early Tai], hybrid generic calque)",
+      "b_origin": "Pouloueywîe (source: Phou Louey [Early Tai], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Rawi (Tai); resolved as post-867 newly chartered foundation."
     },
     "b_muang_sing": {
@@ -215615,7 +215615,7 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Wat Khan -> [Hybrid Generic Calque: Khan + -tempel] -> Khantempel",
+      "phonological_pathway": "Wat Khan -> [Hybrid Generic Calque: Chan + -tempel] -> Chantempel",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
@@ -215655,10 +215655,10 @@
     "b_muang_u": {
       "barony_key": "b_muang_u",
       "is_occupied": true,
-      "name": "Thatempel",
-      "b_tarr_direct": "Tha",
-      "b_tarr_hist": "Thatempel",
-      "b_ipa": "[tha.tɛm.ˈpəl]",
+      "name": "Tatempel",
+      "b_tarr_direct": "Ta",
+      "b_tarr_hist": "Tatempel",
+      "b_ipa": "[ta.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -215680,12 +215680,12 @@
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_2",
         "original_tarr_hist": "Loilatempel",
-        "resolved_tarr_hist": "Thatempel",
+        "resolved_tarr_hist": "Tatempel",
         "ntr_rank_used": 2
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Thatempel (source: Tha [Early Tai], hybrid generic calque) [intra-county rank 2 NTR candidate: Loilatempel -> Thatempel]",
+      "b_origin": "Tatempel (source: Tha [Early Tai], hybrid generic calque) [intra-county rank 2 NTR candidate: Loilatempel -> Tatempel]",
       "b_anachronism": "Post-867 feudalization (native feudalization) under coinage ruler Kokiat (Tai-Mon); resolved as post-867 feudal foundation."
     },
     "b_muaskar": {
@@ -215910,7 +215910,7 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Khiao (Tai-Mon) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Khiao",
+      "phonological_pathway": "Khiao (Tai-Mon) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Chiao",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
@@ -215920,10 +215920,10 @@
     "b_mueang_sing": {
       "barony_key": "b_mueang_sing",
       "is_occupied": true,
-      "name": "Chwae Noi",
-      "b_tarr_direct": "Chwae Noi",
-      "b_tarr_hist": "Chwae Noi",
-      "b_ipa": "[ˈxwa.ɛ nɔɪ]",
+      "name": "Kwä Noi",
+      "b_tarr_direct": "Kwä Noi",
+      "b_tarr_hist": "Kwä Noi",
+      "b_ipa": "[kwɛ nɔɪ]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -215940,18 +215940,18 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Khwae Noi (tai) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Khwae Noi",
+      "phonological_pathway": "Khwae Noi (tai) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Kwä Noi",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Chwae Noi (source: Khwae Noi [Early Tai], phonetic adaptation)",
+      "b_origin": "Kwä Noi (source: Khwae Noi [Early Tai], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_mueang_tak": {
       "barony_key": "b_mueang_tak",
       "is_occupied": true,
       "name": "Tschaitempel",
-      "b_tarr_direct": "Thanon Thong Tschai",
+      "b_tarr_direct": "Tanon Tong Tschai",
       "b_tarr_hist": "Tschaitempel",
       "b_ipa": "[tʃaɪ.tɛm.ˈpəl]",
       "b_hanzi": "",
@@ -220782,10 +220782,10 @@
     "b_nan": {
       "barony_key": "b_nan",
       "is_occupied": true,
-      "name": "Phrabangwîe",
-      "b_tarr_direct": "That Phrabang",
-      "b_tarr_hist": "Phrabangwîe",
-      "b_ipa": "[phra.baŋ.ˈwiː.ɛ]",
+      "name": "Prabangwîe",
+      "b_tarr_direct": "Tat Prabang",
+      "b_tarr_hist": "Prabangwîe",
+      "b_ipa": "[pra.baŋ.ˈwiː.ɛ]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -220802,11 +220802,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "That Phrabang -> [Hybrid Generic Calque: Luang Phrabang + -wîe] -> Phrabangwîe",
+      "phonological_pathway": "That Phrabang -> [Hybrid Generic Calque: Luang Prabang + -wîe] -> Prabangwîe",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Phrabangwîe (source: Luang Phrabang [Early Tai], hybrid generic calque)",
+      "b_origin": "Prabangwîe (source: Luang Phrabang [Early Tai], hybrid generic calque)",
       "b_anachronism": "Post-867 feudalization (native feudalization) under coinage ruler Saifon (Tai); resolved as post-867 feudal foundation."
     },
     "b_nanbin": {
@@ -227309,10 +227309,10 @@
     "b_nong_bua_lam_phu": {
       "barony_key": "b_nong_bua_lam_phu",
       "is_occupied": true,
-      "name": "Phong",
-      "b_tarr_direct": "Phong",
-      "b_tarr_hist": "Phong",
-      "b_ipa": "[phɔŋ]",
+      "name": "Pong",
+      "b_tarr_direct": "Pong",
+      "b_tarr_hist": "Pong",
+      "b_ipa": "[pɔŋ]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -227329,11 +227329,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Phong (mon) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Phong",
+      "phonological_pathway": "Phong (mon) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Pong",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Phong (Early Tai, phonetic adaptation)",
+      "b_origin": "Pong (source: Phong [Early Tai], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_nong_khai": {
@@ -236527,10 +236527,10 @@
     "b_pak_beng": {
       "barony_key": "b_pak_beng",
       "is_occupied": true,
-      "name": "Thawîe",
-      "b_tarr_direct": "That Tha",
-      "b_tarr_hist": "Thawîe",
-      "b_ipa": "[tha.ˈwiː.ɛ]",
+      "name": "Tawîe",
+      "b_tarr_direct": "Tat Ta",
+      "b_tarr_hist": "Tawîe",
+      "b_ipa": "[ta.ˈwiː.ɛ]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -236547,11 +236547,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "That Tha -> [Hybrid Generic Calque: Tha + -wîe] -> Thawîe",
+      "phonological_pathway": "That Tha -> [Hybrid Generic Calque: Ta + -wîe] -> Tawîe",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Thawîe (source: Tha [Early Tai], hybrid generic calque)",
+      "b_origin": "Tawîe (source: Tha [Early Tai], hybrid generic calque)",
       "b_anachronism": "Post-867 feudalization (native feudalization) under coinage ruler Loetchai (Tai); resolved as post-867 feudal foundation."
     },
     "b_pakala": {
@@ -245744,10 +245744,10 @@
     "b_preah_khan": {
       "barony_key": "b_preah_khan",
       "is_occupied": true,
-      "name": "Saenhâven",
-      "b_tarr_direct": "Kompong Saen",
-      "b_tarr_hist": "Saenhâven",
-      "b_ipa": "[ˈsa.ɛ.ɲaː.vən]",
+      "name": "Sänhâven",
+      "b_tarr_direct": "Kompong Sän",
+      "b_tarr_hist": "Sänhâven",
+      "b_ipa": "[ˈsɛ.ɲaː.vən]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -245764,11 +245764,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Kompong Saen -> [Hybrid Generic Calque: Saen + -hâven] -> Saenhâven",
+      "phonological_pathway": "Kompong Saen -> [Hybrid Generic Calque: Sän + -hâven] -> Sänhâven",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Saenhâven (source: Saen [Khmer], hybrid generic calque)",
+      "b_origin": "Sänhâven (source: Saen [Khmer], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Sikhavrahma (Khmer); resolved as post-867 newly chartered foundation."
     },
     "b_prechistenskaya": {
@@ -262886,7 +262886,7 @@
         "archetype": "mercantile_civic"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Mueang Khan -> [Hybrid Generic Calque: Khan + -stat] -> Khanstat",
+      "phonological_pathway": "Mueang Khan -> [Hybrid Generic Calque: Chan + -stat] -> Chanstat",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
@@ -263106,10 +263106,10 @@
     "b_sakhon_nakhon": {
       "barony_key": "b_sakhon_nakhon",
       "is_occupied": true,
-      "name": "Prasat Phan",
-      "b_tarr_direct": "Prasat Phan",
-      "b_tarr_hist": "Prasat Phan",
-      "b_ipa": "[pra.ˈzat phan]",
+      "name": "Prasat Pan",
+      "b_tarr_direct": "Prasat Pan",
+      "b_tarr_hist": "Prasat Pan",
+      "b_ipa": "[pra.ˈzat pan]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -263126,11 +263126,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "semantic_rupture_phonetic",
-      "phonological_pathway": "Prasat Phan -> [semantic_rupture_phonetic: sinosphere_1154_to_tarraconian] -> Prasat Phan",
+      "phonological_pathway": "Prasat Phan -> [semantic_rupture_phonetic: sinosphere_1154_to_tarraconian] -> Prasat Pan",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Prasat Phan (source: Phan [Early Tai], historical phonetic mediation)",
+      "b_origin": "Prasat Pan (source: Phan [Early Tai], historical phonetic mediation)",
       "b_anachronism": ""
     },
     "b_sakmara": {
@@ -281926,10 +281926,10 @@
     "b_soc_trang": {
       "barony_key": "b_soc_trang",
       "is_occupied": true,
-      "name": "Bassac",
-      "b_tarr_direct": "Bassac",
-      "b_tarr_hist": "Bassac",
-      "b_ipa": "[ˈba.sak]",
+      "name": "Bassatsch",
+      "b_tarr_direct": "Bassatsch",
+      "b_tarr_hist": "Bassatsch",
+      "b_ipa": "[ˈba.satʃ]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -281946,18 +281946,18 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Bassac (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Bassac",
+      "phonological_pathway": "Bassac (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Bassatsch",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_thanh_phu",
           "county": "c_binh_dai",
-          "name": "Bassac"
+          "name": "Bassatsch"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Bassac (Khmer, phonetic adaptation)",
+      "b_origin": "Bassatsch (source: Bassac [Khmer], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_sochaczew": {
@@ -284927,10 +284927,10 @@
     "b_sri_thep": {
       "barony_key": "b_sri_thep",
       "is_occupied": true,
-      "name": "Schri Thep",
-      "b_tarr_direct": "Schri Thep",
-      "b_tarr_hist": "Schri Thep",
-      "b_ipa": "[ʃrɪ thɛp]",
+      "name": "Schri Tep",
+      "b_tarr_direct": "Schri Tep",
+      "b_tarr_hist": "Schri Tep",
+      "b_ipa": "[ʃrɪ tɛp]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -284947,11 +284947,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Sri Thep (tai) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Sri Thep",
+      "phonological_pathway": "Sri Thep (tai) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Sri Tep",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Schri Thep (source: Sri Thep [Tai], phonetic adaptation)",
+      "b_origin": "Schri Tep (source: Sri Thep [Tai], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_srideb": {
@@ -299461,10 +299461,10 @@
     "b_thanh_phu": {
       "barony_key": "b_thanh_phu",
       "is_occupied": true,
-      "name": "Bassac",
-      "b_tarr_direct": "Bassac",
-      "b_tarr_hist": "Bassac",
-      "b_ipa": "[ˈba.sak]",
+      "name": "Bassatsch",
+      "b_tarr_direct": "Bassatsch",
+      "b_tarr_hist": "Bassatsch",
+      "b_ipa": "[ˈba.satʃ]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -299481,18 +299481,18 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Bassac (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Bassac",
+      "phonological_pathway": "Bassac (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Bassatsch",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_soc_trang",
           "county": "c_ca_mau",
-          "name": "Bassac"
+          "name": "Bassatsch"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Bassac (Khmer, phonetic adaptation)",
+      "b_origin": "Bassatsch (source: Bassac [Khmer], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_thap_chumphon": {
@@ -306102,7 +306102,7 @@
       "barony_key": "b_trat",
       "is_occupied": true,
       "name": "Kohkutwîe",
-      "b_tarr_direct": "That Kohkut",
+      "b_tarr_direct": "Tat Kohkut",
       "b_tarr_hist": "Kohkutwîe",
       "b_ipa": "[kɔh.kʊt.ˈwiː.ɛ]",
       "b_hanzi": "",
@@ -310591,10 +310591,10 @@
     "b_u_thong": {
       "barony_key": "b_u_thong",
       "is_occupied": true,
-      "name": "Thatschinburch",
-      "b_tarr_direct": "Tha Tschin",
-      "b_tarr_hist": "Thatschinburch",
-      "b_ipa": "[ˈtha.tʃɪn.bʊrx]",
+      "name": "Tatschinburch",
+      "b_tarr_direct": "Ta Tschin",
+      "b_tarr_hist": "Tatschinburch",
+      "b_ipa": "[ˈta.tʃɪn.bʊrx]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -310611,17 +310611,17 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Chao Phraya (tai) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Tschao Phraya",
+      "phonological_pathway": "Chao Phraya (tai) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Tschao Praya",
       "disambiguation_applied": {
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_3",
-        "original_tarr_hist": "Tschao Phraya",
-        "resolved_tarr_hist": "Thatschinburch",
+        "original_tarr_hist": "Tschao Praya",
+        "resolved_tarr_hist": "Tatschinburch",
         "ntr_rank_used": 3
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Thatschinburch (source: Tha Chin [Early Tai], phonetic adaptation) [intra-county rank 3 NTR candidate: Tschao Phraya -> Thatschinburch]",
+      "b_origin": "Tatschinburch (source: Tha Chin [Early Tai], phonetic adaptation) [intra-county rank 3 NTR candidate: Tschao Praya -> Tatschinburch]",
       "b_anachronism": ""
     },
     "b_uba_KAZ": {
@@ -315267,15 +315267,15 @@
     "b_uthai_thani": {
       "barony_key": "b_uthai_thani",
       "is_occupied": true,
-      "name": "Thatschintempel",
-      "b_tarr_direct": "Tha Tschin",
-      "b_tarr_hist": "Thatschintempel",
-      "b_ipa": "[tha.tʃɪn.tɛm.ˈpəl]",
+      "name": "Tschaoprayatempel",
+      "b_tarr_direct": "Tschao Praya",
+      "b_tarr_hist": "Tschaoprayatempel",
+      "b_ipa": "[tʃa.ɔ.pra.ja.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
       "pipeline_track": "Track_B_ntr_restitution",
-      "source_origin": "natural_tribal_replacements_867:hydronym:Mae Nam Tha Chin",
+      "source_origin": "natural_tribal_replacements_867:hydronym:Mae Nam Chao Phraya",
       "source_language_code": "tai",
       "coinage_culture": "tai",
       "substrate_culture": "tai",
@@ -315287,17 +315287,17 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Chao Phraya (tai) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Tschao Phraya",
+      "phonological_pathway": "Chao Phraya (tai) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Tschao Praya",
       "disambiguation_applied": {
         "scope": "adjacent_county",
-        "method": "step1_ntr_candidate_rank_3",
-        "original_tarr_hist": "Tschao Phraya",
-        "resolved_tarr_hist": "Thatschintempel",
-        "ntr_rank_used": 3
+        "method": "step1_ntr_candidate_rank_1",
+        "original_tarr_hist": "Tschao Praya",
+        "resolved_tarr_hist": "Tschaoprayatempel",
+        "ntr_rank_used": 1
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Thatschintempel (source: Tha Chin [Early Tai], phonetic adaptation) [cross-border neighbor rank 3 NTR candidate: Tschao Phraya -> Thatschintempel]",
+      "b_origin": "Tschaoprayatempel (source: Chao Phraya [Early Tai], phonetic adaptation) [cross-border neighbor rank 1 NTR candidate: Tschao Praya -> Tschaoprayatempel]",
       "b_anachronism": ""
     },
     "b_utrecth": {

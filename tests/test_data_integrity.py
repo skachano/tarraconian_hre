@@ -3827,3 +3827,23 @@ class TestWave5AustronesianPhonology:
         }
         for bk, exp in expected.items():
             assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"
+
+
+class TestWave5MainlandSEAPhonology:
+    """Validates Wave 5 12th-century Mainland SE Asian decoders (Early Tai & Angkorian Mon-Khmer)."""
+
+    def test_wave5_mainland_sea_resolutions(self):
+        baronies = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))["baronies"]
+        expected = {
+            "b_THAI_Chumpon": "Tai",
+            "b_THAI_Na_Rang": "Taiwîe",
+            "b_ayuthia": "Tschao Praya",
+            "b_bangkok": "Tatschintempel",
+            "b_dong_si_mahosot": "Sankampäng",
+            "b_binh_dai": "Kambudscha Krom",
+            "b_canasapura": "Tschanasapura",
+            "b_choam_khsant": "Sän",
+            "b_dinh_tuong": "Vealpoktempel",
+        }
+        for bk, exp in expected.items():
+            assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"

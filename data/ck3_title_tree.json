@@ -39433,18 +39433,18 @@
         "duchies": {
           "d_mukdahan": {
             "key": "d_mukdahan",
-            "tarr": "Canasapura",
-            "ipa": "[ˈka.na.za.pʊ.ra]",
+            "tarr": "Tschanasapura",
+            "ipa": "[ˈtʃa.na.za.pʊ.ra]",
             "origin": "Mukdahan",
             "anachronism": "",
             "color": "#16717a",
             "counties": {
               "c_canasha": {
                 "key": "c_canasha",
-                "tarr": "Canasapura",
-                "tarr_direct": "Canasapura",
-                "tarr_hist": "Canasapura",
-                "ipa": "[ˈka.na.za.pʊ.ra]",
+                "tarr": "Tschanasapura",
+                "tarr_direct": "Tschanasapura",
+                "tarr_hist": "Tschanasapura",
+                "ipa": "[ˈtʃa.na.za.pʊ.ra]",
                 "origin": "Canasha",
                 "anachronism": "Short stem of pre-867 capital b_canasapura (Canasapura).",
                 "color": "#16717a",
@@ -39453,7 +39453,7 @@
                   "b_phimai",
                   "b_chaiyaphum"
                 ],
-                "adj": "Canasapuraer",
+                "adj": "Tschanasapuraer",
                 "track": "Track_C_Cap"
               },
               "c_ku_kaeo": {
@@ -39527,9 +39527,9 @@
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Canasapura",
-            "tarr_direct": "Canasapura",
-            "adj": "Canasapuraer",
+            "tarr_hist": "Tschanasapura",
+            "tarr_direct": "Tschanasapura",
+            "adj": "Tschanasapuraer",
             "track": "Track_D_Cap",
             "rank_frame": "Erzbisdom",
             "rationale": "Duchy capital building county c_canasha (Canasapura) is pre-867 anchored while eponymous county c_mukdahan is post-867; promote pre-867 capital Canasapura."
@@ -39648,10 +39648,10 @@
               },
               "c_dong_si_mahosot": {
                 "key": "c_dong_si_mahosot",
-                "tarr": "Sankamphaeng",
-                "tarr_direct": "Sankamphaeng",
-                "tarr_hist": "Sankamphaeng",
-                "ipa": "[ˈsa.ŋkamp.ha.ɛŋ]",
+                "tarr": "Sankampäng",
+                "tarr_direct": "Sankampäng",
+                "tarr_hist": "Sankampäng",
+                "ipa": "[ˈsa.ŋkam.pɛŋ]",
                 "origin": "Dong Si Mahosot",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_dong_si_mahosot.",
                 "color": "#3069a8",
@@ -39660,15 +39660,15 @@
                   "b_surin",
                   "b_khorat"
                 ],
-                "adj": "Sankamphaenger",
+                "adj": "Sankampänger",
                 "track": "Track_C_Cap"
               },
               "c_prea_vihear": {
                 "key": "c_prea_vihear",
-                "tarr": "Saen",
+                "tarr": "Sän",
                 "tarr_direct": "Dangrech",
-                "tarr_hist": "Saen",
-                "ipa": "[ˈsa.ɛn]",
+                "tarr_hist": "Sän",
+                "ipa": "[sɛn]",
                 "origin": "Prea Vihear",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_prea_vihear.",
                 "color": "#b84f18",
@@ -39678,7 +39678,7 @@
                   "b_choam_khsant",
                   "b_si_sa_ket"
                 ],
-                "adj": "Saener",
+                "adj": "Säner",
                 "track": "Track_C_Cap"
               },
               "c_sambhupura": {
@@ -39821,10 +39821,10 @@
               },
               "c_binh_dai": {
                 "key": "c_binh_dai",
-                "tarr": "Kamputschea Krom",
-                "tarr_direct": "Kamputschea Krom",
-                "tarr_hist": "Kamputschea Krom",
-                "ipa": "[ˈkam.pʊ.tʃɛ.a krɔm]",
+                "tarr": "Kambudscha Krom",
+                "tarr_direct": "Kambudscha Krom",
+                "tarr_hist": "Kambudscha Krom",
+                "ipa": "[ˈkam.bʊ.dʒa krɔm]",
                 "origin": "Binh Dai",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_binh_dai.",
                 "color": "#c28b23",
@@ -39833,7 +39833,7 @@
                   "b_ba_tri",
                   "b_thanh_phu"
                 ],
-                "adj": "Kamputschea Kromer",
+                "adj": "Kambudscha Kromer",
                 "track": "Track_C_Cap"
               },
               "c_ca_mau": {
@@ -64389,10 +64389,10 @@
               },
               "c_mae_hong_son": {
                 "key": "c_mae_hong_son",
-                "tarr": "Mae Hong Son",
-                "tarr_direct": "Mae Hong Son",
-                "tarr_hist": "Mae Hong Son",
-                "ipa": "[ˈma.ɛ hɔŋ sɔn]",
+                "tarr": "Mä Hong Son",
+                "tarr_direct": "Mä Hong Son",
+                "tarr_hist": "Mä Hong Son",
+                "ipa": "[mɛ hɔŋ sɔn]",
                 "origin": "Mae Hong Son",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_mae_hong_son.",
                 "color": "#b84f18",
@@ -64401,7 +64401,7 @@
                   "b_pai",
                   "b_karen"
                 ],
-                "adj": "Mae Hong Soner",
+                "adj": "Mä Hong Soner",
                 "track": "Track_C_Cap"
               }
             },
@@ -64491,7 +64491,7 @@
               "c_chiang_khaeng": {
                 "key": "c_chiang_khaeng",
                 "tarr": "Luwîe",
-                "tarr_direct": "That Lu",
+                "tarr_direct": "Tat Lu",
                 "tarr_hist": "Luwîe",
                 "ipa": "[lʊ.ˈwiː.ɛ]",
                 "origin": "Chiang Khaeng",
@@ -64525,10 +64525,10 @@
               },
               "c_nan_asia": {
                 "key": "c_nan_asia",
-                "tarr": "Phrabangwîe",
-                "tarr_direct": "That Phrabang",
-                "tarr_hist": "Phrabangwîe",
-                "ipa": "[phra.baŋ.ˈwiː.ɛ]",
+                "tarr": "Prabangwîe",
+                "tarr_direct": "Tat Prabang",
+                "tarr_hist": "Prabangwîe",
+                "ipa": "[pra.baŋ.ˈwiː.ɛ]",
                 "origin": "Nan",
                 "anachronism": "Suffix-qualified alias of capital b_nan.",
                 "color": "#16717a",
@@ -64537,7 +64537,7 @@
                   "b_muang_thong",
                   "b_chiang_klang"
                 ],
-                "adj": "Phrabangwîer",
+                "adj": "Prabangwîer",
                 "track": "Track_C_Cap"
               },
               "c_ngoenyang": {
@@ -64901,7 +64901,7 @@
               "c_mongnai": {
                 "key": "c_mongnai",
                 "tarr": "Taiyaiwîe",
-                "tarr_direct": "That Taiyai",
+                "tarr_direct": "Tat Taiyai",
                 "tarr_hist": "Taiyaiwîe",
                 "ipa": "[taɪ.jaɪ.ˈwiː.ɛ]",
                 "origin": "Mongnai",
@@ -64935,7 +64935,7 @@
               }
             },
             "tarr_hist": "Taiyaiwîe",
-            "tarr_direct": "That Taiyai",
+            "tarr_direct": "Tat Taiyai",
             "adj": "Taiyaiwîer",
             "track": "Track_D_Cap",
             "rank_frame": "Erzbisdom",
