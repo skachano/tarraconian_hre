@@ -318,7 +318,7 @@ def build_iso_search_tiers(
 # (unmasks non-German substrates tagged gmh/goh under Tarraconian/Germanic coinage)
 # ---------------------------------------------------------------------------
 PRE867_VANILLA_EXONYM_OVERRIDES: dict[str, tuple[str, str, str]] = {
-    "b_kiev": ("Kijew", "orv", "Old East Slavic"),
+    "b_kiev": ("Kîouwe", "orv", "Old East Slavic"),
     "b_daquqa": ("Dakuka", "ara", "Arabic"),
     "b_clogher": ("Clochar", "sga", "Old Irish"),
     "b_derry": ("Daire", "sga", "Old Irish"),

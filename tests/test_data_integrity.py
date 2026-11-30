@@ -3899,7 +3899,7 @@ class TestPre867VanillaSubstrateOverrides:
     def test_pre867_vanilla_unmasked_exonyms(self):
         baronies = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))["baronies"]
         expected = {
-            "b_kiev": ("Kijew", "orv"),
+            "b_kiev": ("Kîouwe", "orv"),
             "b_daquqa": ("Dakuka", "ara"),
             "b_clogher": ("Clochar", "sga"),
             "b_derry": ("Daire", "sga"),
