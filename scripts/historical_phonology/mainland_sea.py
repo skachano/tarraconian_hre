@@ -15,7 +15,7 @@ from .common import (
 )
 
 TAI_ISOS: set[str] = {"tai", "shn"}
-MON_KHMER_ISOS: set[str] = {"khm", "mnw"}
+MON_KHMER_ISOS: set[str] = {"khm", "okz", "mnw"}
 MAINLAND_SEA_ISOS: set[str] = TAI_ISOS | MON_KHMER_ISOS
 
 _MSEA_EXEMPT: set[str] = SHARED_NON_NATIVE_TOKENS | {

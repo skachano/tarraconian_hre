@@ -2440,7 +2440,7 @@ class TestBaronyCoinageAndContext:
         assert baronies["b_ak-taylak"]["b_tarr_hist"] == "Achburch"
         assert baronies["b_zhaltyr"]["b_tarr_hist"] == "Dschaltyrtübe"
         assert baronies["b_BOR_Sibu"]["b_tarr_hist"] == "Irantempel"
-        assert baronies["b_calw"]["b_tarr_hist"] == "Swartzwalt"
+        assert baronies["b_calw"]["b_tarr_hist"] == "Swarschwalt"
         assert baronies["b_beichtinen"]["b_tarr_hist"] == "Smückeschanze"
         assert baronies["b_al-hadr"]["b_tarr_hist"] == "Al-Hader"
         assert baronies["b_hargeisa"]["b_tarr_hist"] == "Ôgomeschit"
@@ -2699,7 +2699,7 @@ class TestPhase0AndWave1HistoricalPhonology:
         assert baronies["b_constanta"]["b_tarr_hist"] == "Constanta"
         assert baronies["b_akik"]["b_tarr_hist"] == "Mukawwarkirchen"
         assert baronies["b_al-janad"]["b_tarr_hist"] == "Al-Dschanat"
-        assert baronies["b_cherykaw"]["b_tarr_hist"] == "Soschmarct"
+        assert baronies["b_cherykaw"]["b_tarr_hist"] == "Suschimarct"
         assert baronies["b_slonim"]["b_tarr_hist"] == "Scharastat"
 
         # Wave 1A: Spoken Byzantine Greek (12th c. itacism, ou->u, au/eu->av/ev/af/ef, intervocalic b->v, exonyms kept, c->k, th/ph->t/f, -polis->-pel)
@@ -2848,35 +2848,35 @@ class TestWave2CelticAndGermanicPhonology:
             "b_wolverhampton": "Kenec",
             "b_worcester": "Wortschester",
             # North Germanic (incl. Tarraconian-held Norse NTR substrates)
-            "b_aarak": "Byglantzfjortkirchen",
+            "b_aarak": "Byglandsfjörtkirchen",
             "b_aarborte": "Börgefelkirchen",
             "b_arjepluovve": "Pieljekaisewîe",
             "b_arviesjavrrie": "Byskeälfhâven",
-            "b_eynafylki": "Beitkirchen",
+            "b_eynafylki": "Beitzjôrfjörtkirchen",
             "b_falkoping": "Mösseberchstat",
             "b_friskdal": "Tosseberchsklättberch",
             "b_gauldala": "Gauldalberch",
             "b_hedeby": "Sliestorpburch",
-            "b_heiane": "Sirdalsvatnkirchen",
+            "b_heiane": "Sîrudalsvatnkirchen",
             "b_kaddlhutt": "Vitahafhâven",
             "b_laholm": "Loghâven",
             "b_messukyla": "Näsijärviwerc",
-            "b_norwegian_lister": "Fedafjorthâven",
+            "b_norwegian_lister": "Fedjafjörthâven",
             "b_olafsvik": "Breidafjörthâven",
             "b_porvoo": "Svartsôvirki",
             "b_ragunda": "Indalsälfkirchen",
             "b_roskilde": "Îsafjortwerc",
             "b_rounala": "Felsamenberch",
-            "b_ryfylki": "Boknafjortbrücke",
+            "b_ryfylki": "Bôknbrücke",
             "b_sioboradh": "Ângermannaälfhâven",
             "b_sognfylki": "Lûsakaupangberch",
-            "b_stolsheimen": "Nêröyfjortvurt",
+            "b_stolsheimen": "Njardeyjarfjortvurt",
             "b_tunsberg": "Ormsburch",
             "b_varnhem": "Hornborgasjömarct",
             "b_vualtjere": "Malgomajkirchen",
             "b_wigton": "Sulwat",
             # Regression / collateral guards
-            "b_eisenach": "Türingerkirchen",
+            "b_eisenach": "Loibakirchen",
             "b_dumbarton": "Alcluit",
             "b_kinsale": "Seitekirchen",
             "b_thurso": "Tursowal",
@@ -2997,7 +2997,7 @@ class TestWave3SlavicAndMagyarPhonology:
             "b_vyr": "Semimarct",
             "b_boryspil": "Duneprmeschit",
             "b_lyubech": "Dunepraltburch",
-            "b_rusa": "Ilmenostroch",
+            "b_rusa": "Sloweneostroch",
             "b_demiianka": "Demiankaburch",
             "b_kletsk": "Eufrosyneburch",
             "b_lahishyn": "Jaseldastat",
@@ -3241,7 +3241,7 @@ class TestMultiWordBaronyHygiene:
         with open(REPO_DIR / "data" / "barony_resolutions_v2.json", "r", encoding="utf-8") as f:
             baronies = json.load(f)["baronies"]
 
-        assert baronies["b_rusa"]["name"] == "Ilmenostroch"
+        assert baronies["b_rusa"]["name"] == "Sloweneostroch"
         assert " " not in baronies["b_ajlu"]["name"]
         assert baronies["b_aqmescit"]["name"] == "Neâpelcastel"
         assert baronies["b_nako"]["name"] == "Purgyalla"
@@ -3269,7 +3269,7 @@ class TestTribalEthnonymHygiene:
         for bk in cluster:
             assert baronies[bk]["name"] not in {"Dryhawitschyburch", "Dregowitschiburch", "Dryhawitschywerc"}
             assert not baronies[bk].get("neighbor_duplicate_flags"), f"{bk} still has neighbor duplicate flags"
-        assert baronies["b_minsk"]["name"] == "Dryhawitz"
+        assert baronies["b_minsk"]["name"] == "Dregowitz"
 
     def test_zero_neighbor_duplicate_flags_on_tribal_baronies(self):
         with open(REPO_DIR / "data" / "barony_resolutions_v2.json", "r", encoding="utf-8") as f:
@@ -3719,7 +3719,7 @@ class TestWave5ContinentalGermanicPhonology:
         expected_wave5 = {
             "b_kleve": "Rîn",
             "b_essen": "Rûr",
-            "b_freiburg": "Drîsam",
+            "b_freiburg": "Dreisama",
             "b_katzenelnbogen": "Tûnuskirchen",
             "b_kitzbuhel": "Grôzache",
             "b_kamenz": "Lûsitzerkirchen",
@@ -3733,7 +3733,7 @@ class TestWave5ContinentalGermanicPhonology:
             "b_ommen": "Overîselsche Vecht",
             "b_buxtehude": "Êststein",
             "b_emmen": "Bourtangervên",
-            "b_gleichen": "Apfelstetstat",
+            "b_gleichen": "Aplaststat",
             "b_neue_weissenburg": "Nîestat",
             "b_altenburg": "Plîzestat",
         }
@@ -3865,3 +3865,29 @@ class TestWave5RegionalPhonology:
         }
         for bk, exp in expected.items():
             assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"
+
+
+class TestModeBEtymologyAnachronicity:
+    """Validates Mode B remediation: zero Tier 1 + Tier 2 modern national ISO codes in barony v2."""
+
+    def test_no_mode_b_modern_national_isos(self):
+        baronies = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))["baronies"]
+        forbidden = {
+            "ind", "kaz", "amh", "tha", "lao", "tgk", "uig", "zgh",
+            "bos", "mkd", "uzb", "kir", "tuk", "dzo", "mnc", "glv",
+            "gla", "gle", "cmn", "qwe", "man",
+            "deu", "gsw", "bar", "nld", "nds", "fra", "rus", "ukr", "bel",
+            "swe", "nor", "dan", "eng", "zho", "bod", "jpn", "kor", "tur",
+            "ell", "hye", "mya", "khm", "jav", "mon", "bua",
+        }
+        offenders = [
+            (bk, rec.get("source_language_code"))
+            for bk, rec in baronies.items()
+            if (rec.get("source_language_code") or "").lower() in forbidden
+        ]
+        assert not offenders, f"Mode B modern ISO codes remain: {offenders[:10]}"
+        assert baronies["b_babruysk"]["b_tarr_hist"] == "Berezinaburch"
+        assert baronies["b_lahoysk"]["b_tarr_hist"] == "Berezinastein"
+        assert baronies["b_minsk"]["b_tarr_hist"] == "Dregowitz"
+        assert baronies["b_kleve"]["b_tarr_hist"] == "Rîn"
+        assert baronies["b_kleve"]["source_language_code"] == "gmh"

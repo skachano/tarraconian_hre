@@ -171,7 +171,7 @@ def clean_wylie_tibetan(stem: str, iso_code: str | None) -> str:
 
 def clean_ntr_stem_for_compounding(raw_form: str, iso_code: str | None, *, strip_heads: bool = True) -> str:
     """Clean Wylie prefixes, leading geographic classifiers, and trailing qualifiers for Stage 3/6."""
-    s = raw_form.lstrip("*").strip()
+    s = raw_form.lstrip("*").replace("·", "").strip()
     if not s:
         return ""
     s = re.sub(r"^Scythian\s+Neapolis\b", "Skythikê Neápolis", s)
@@ -341,6 +341,32 @@ MODE_A_SAME_CANDIDATE_UPGRADES: dict[str, list[str]] = {
     "gle": ["sga", "mga", "non"],
     "glv": ["sga", "mga", "non"],
     "cmn": ["ltc", "lzh", "och"],
+    # Mode B: Tier 2 modern national stages -> exact medieval vernacular on same NTR candidate
+    "deu": ["goh", "gmh", "osx"],
+    "gsw": ["goh", "gmh"],
+    "bar": ["goh", "gmh"],
+    "nds": ["osx", "goh", "gmh"],
+    "nld": ["odt", "dum", "osx"],
+    "fra": ["fro"],
+    "eng": ["ang"],
+    "swe": ["non"],
+    "nor": ["non"],
+    "dan": ["non"],
+    "rus": ["orv"],
+    "ukr": ["orv"],
+    "bel": ["orv"],
+    "zho": ["ltc", "lzh"],
+    "bod": ["otb"],
+    "jpn": ["ojp"],
+    "kor": ["oko"],
+    "ell": ["grc"],
+    "hye": ["xcl"],
+    "tur": ["otk"],
+    "mya": ["obr"],
+    "khm": ["okz"],
+    "jav": ["kaw"],
+    "mon": ["xng"],
+    "bua": ["xng"],
 }
 
 MODE_A_FALLBACK_NORMALIZATION: dict[str, tuple[str, str]] = {
@@ -363,6 +389,32 @@ MODE_A_FALLBACK_NORMALIZATION: dict[str, tuple[str, str]] = {
     "gle": ("sga", "Goidelic"),
     "glv": ("sga", "Goidelic"),
     "cmn": ("ltc", "Middle Chinese"),
+    # Mode B: Tier 2 modern national stages -> campaign-era ISO & label (raw_source_iso preserved for Stage 4A)
+    "deu": ("gmh", "Middle High German"),
+    "gsw": ("gmh", "Middle High German"),
+    "bar": ("gmh", "Middle High German"),
+    "nld": ("osx", "Old Low Franconian / Saxon"),
+    "nds": ("osx", "Old Saxon"),
+    "fra": ("fro", "Old French"),
+    "eng": ("ang", "Old English"),
+    "swe": ("non", "Old Norse"),
+    "nor": ("non", "Old Norse"),
+    "dan": ("non", "Old Norse"),
+    "rus": ("orv", "Old East Slavic"),
+    "ukr": ("orv", "Old East Slavic"),
+    "bel": ("orv", "Old East Slavic"),
+    "zho": ("ltc", "Middle Chinese"),
+    "bod": ("otb", "Old Tibetan"),
+    "jpn": ("ojp", "Old Japanese"),
+    "kor": ("oko", "Old Korean"),
+    "tur": ("otk", "Old Turkic"),
+    "ell": ("grc", "Medieval Greek"),
+    "hye": ("xcl", "Classical Armenian"),
+    "mya": ("obr", "Old Burmese"),
+    "khm": ("okz", "Old Khmer"),
+    "jav": ("kaw", "Old Javanese"),
+    "mon": ("xng", "Middle Mongolian"),
+    "bua": ("xng", "Middle Mongolian"),
 }
 
 _ANACH_LANG_LABEL_SUBS: list[tuple[re.Pattern[str], str]] = [
@@ -437,6 +489,10 @@ def normalize_mode_a_iso_and_lang(
             "amharic", "thai", "lao", "tajik", "standard moroccan tamazight", "bosnian",
             "macedonian", "dzongkha", "manchu", "scottish gaelic", "irish", "manx",
             "mandarin chinese",
+            "german", "alemannic", "bavarian", "dutch", "low german", "french",
+            "english", "swedish", "norwegian", "danish", "russian", "ukrainian",
+            "belarusian", "chinese", "tibetan", "japanese", "korean", "turkish",
+            "greek", "armenian", "burmese", "khmer", "javanese", "mongolian", "buryat",
         }:
             cur_lang = norm_lang
 
@@ -599,6 +655,7 @@ def score_ntr_candidate(
         "clean_stem": clean_stem,
         "native_script": chosen_native,
         "selected_iso": chosen_iso,
+        "raw_source_iso": _raw_cand_iso,
         "selected_language": chosen_lang,
         "match_tier": match_tier,
         "etymology_notes": cand.get("etymology_notes"),
@@ -709,6 +766,7 @@ def run_stage2() -> dict[str, Any]:
         selected_native: str | None = None
         selected_iso: str | None = None
         selected_lang: str | None = None
+        selected_raw_iso = None
         match_tier = ""
         stem_category = ""
         stem_subtype = ""
@@ -762,6 +820,7 @@ def run_stage2() -> dict[str, Any]:
             selected_form = top["selected_form"]
             selected_native = top["native_script"]
             selected_iso = top["selected_iso"]
+            selected_raw_iso = top.get("raw_source_iso")
             selected_lang = top["selected_language"]
             match_tier = top["match_tier"]
             stem_category = top["category"]
@@ -774,6 +833,7 @@ def run_stage2() -> dict[str, Any]:
                 selected_form = top["selected_form"]
                 selected_native = top["native_script"]
                 selected_iso = top["selected_iso"] or c_info.get("primary_iso")
+                selected_raw_iso = top.get("raw_source_iso")
                 selected_lang = top["selected_language"]
                 match_tier = f"coined_with_ntr_hint:{top['match_tier']}"
                 stem_category = top["category"]
@@ -825,6 +885,7 @@ def run_stage2() -> dict[str, Any]:
             "selected_native_script": selected_native,
             "extracted_hanzi": hanzi_str or None,
             "selected_iso": selected_iso,
+            "raw_source_iso": selected_raw_iso,
             "stem_etymological_iso": stem_etym_iso,
             "selected_language": selected_lang,
             "match_tier": match_tier,
@@ -885,6 +946,7 @@ def run_stage2() -> dict[str, Any]:
             rec["clean_source_stem"] = alt["clean_stem"]
             rec["selected_native_script"] = alt["native_script"]
             rec["selected_iso"] = alt["selected_iso"]
+            rec["raw_source_iso"] = alt.get("raw_source_iso")
             rec["selected_language"] = alt["selected_language"]
             rec["match_tier"] = alt["match_tier"]
             rec["stem_category"] = alt["category"]

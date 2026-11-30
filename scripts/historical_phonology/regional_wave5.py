@@ -16,7 +16,7 @@ from .common import (
     split_glued_tarr_suffix,
 )
 
-MONGOLIC_TUNGUSIC_ISOS: set[str] = {"mon", "bua", "gld", "evn", "juc", "niv"}
+MONGOLIC_TUNGUSIC_ISOS: set[str] = {"mon", "xng", "bua", "gld", "evn", "juc", "niv"}
 URALIC_FINNIC_ISOS: set[str] = {
     "fin", "est", "smi", "sme", "kca", "mns", "udm", "vep", "krl", "urj", "sms",
 }
@@ -26,7 +26,7 @@ BALTIC_CAUCASUS_BALKAN_ISOS: set[str] = CAUCASUS_ISOS | BALTIC_BALKAN_ISOS
 AFRICAN_ISOS: set[str] = {
     "yor", "mnk", "hau", "aka", "swa", "bam", "mos", "snk", "wol", "kau",
     "sus", "bba", "ibo", "ewe", "fon", "ful", "any", "klu", "bin", "zag",
-    "bci", "ssa", "grb", "kpe", "kno", "dyo", "son", "bnt", "nic",
+    "bci", "ssa", "grb", "kpe", "kno", "dyo", "son", "bnt", "nic", "ses",
 }
 
 _REGIONAL_EXEMPT: set[str] = SHARED_NON_NATIVE_TOKENS | {
@@ -163,6 +163,7 @@ def adapt_caucasus_word(token: str) -> str | None:
     s = re.sub(r"kh", lambda m: cap_match(m.group(0), "ch"), s, flags=re.I)
     s = re.sub(r"gh", lambda m: cap_match(m.group(0), "g"), s, flags=re.I)
     s = re.sub(r"(?<!dsch)(?<!d)j", lambda m: cap_match(m.group(0), "dsch"), s, flags=re.I)
+    s = re.sub(r"(?<=[a-zA-Zâêîôûäöü])ts(?!ch)", "tz", s, flags=re.I)
     s = re.sub(r"tschtsch|ttsch", "tsch", s, flags=re.I)
 
     if s == base:

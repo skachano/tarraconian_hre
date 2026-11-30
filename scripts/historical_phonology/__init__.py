@@ -212,6 +212,7 @@ def resolve_historical_decoder(
         return ("gallo_romance_12c", adapt_gallo_romance_to_tarraconian, adapt_gallo_romance_word)
 
     iso = rec.get("selected_iso") or ""
+    raw_iso = rec.get("raw_source_iso") or ""
     cf = (rec.get("coinage_morphology_family") or "").lower()
     tf = (trans_family or "").lower()
 
@@ -259,7 +260,7 @@ def resolve_historical_decoder(
                 return ("turkic_12c", adapt_turkic_to_tarraconian, adapt_turkic_word)
             if iso in IRANIAN_ISOS:
                 return ("iranian_12c", adapt_iranian_to_tarraconian, adapt_iranian_word)
-            if iso in CONTINENTAL_GERMANIC_ISOS:
+            if iso in CONTINENTAL_GERMANIC_ISOS or raw_iso in CONTINENTAL_GERMANIC_ISOS:
                 return ("continental_germanic_12c", adapt_continental_germanic_to_tarraconian, adapt_continental_germanic_word)
             if iso in ARABIC_ISOS:
                 return ("arabic_12c", adapt_arabic_to_tarraconian, adapt_arabic_word)
@@ -389,7 +390,7 @@ def resolve_historical_decoder(
     if _matches_family(IRANIAN_ISOS, "iranian"):
         return ("iranian_12c", adapt_iranian_to_tarraconian, adapt_iranian_word)
     # Wave 5: Continental West Germanic (Modern German/Alemannic/Bavarian/Dutch/Low German -> 12c MHG/Middle Dutch)
-    if iso in CONTINENTAL_GERMANIC_ISOS:
+    if iso in CONTINENTAL_GERMANIC_ISOS or raw_iso in CONTINENTAL_GERMANIC_ISOS:
         return ("continental_germanic_12c", adapt_continental_germanic_to_tarraconian, adapt_continental_germanic_word)
     # Wave 5: Afroasiatic (Arabic, Berber, Ethiopic/Ge'ez, Somali/Oromo/Cushitic)
     if iso in ARABIC_ISOS:

@@ -16,7 +16,7 @@ from .common import (
 )
 
 MALAYIC_NUSANTARA_ISOS: set[str] = {
-    "msa", "jav", "sun", "bjn", "ace", "ban", "bug", "mak", "cjm", "map",
+    "msa", "kaw", "jav", "sun", "min", "bjn", "ace", "ban", "bug", "mak", "cjm", "map",
 }
 PHILIPPINE_ISOS: set[str] = {"tgl", "ceb", "war"}
 AUSTRONESIAN_ISOS: set[str] = MALAYIC_NUSANTARA_ISOS | PHILIPPINE_ISOS

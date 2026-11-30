@@ -15,7 +15,7 @@ from .common import (
 )
 
 TIBETIC_ISOS: set[str] = {"bod", "otb", "lbj"}
-BURMIC_ISOS: set[str] = {"mya", "sit"}
+BURMIC_ISOS: set[str] = {"mya", "obr", "sit"}
 
 _TIBETIC_EXEMPT: set[str] = SHARED_NON_NATIVE_TOKENS | {
     "dangs", "ra", "ma", "pham", "yu", "tscho", "yar", "lung", "zang", "po",
