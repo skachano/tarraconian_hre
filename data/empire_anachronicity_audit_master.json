@@ -36,11 +36,11 @@
       "empire_key": "e_amur",
       "kingdom_count": 2,
       "capital_kingdom": "k_amur",
-      "proposed_name": "Dat Imperi van dem Amûr",
-      "short_stem": "Amûr",
+      "proposed_name": "Dat Imperi van dem Swartzwâter",
+      "short_stem": "Swartzwâter",
       "proposed_track": "Track_E_Sino",
       "imperial_frame": "Dat Imperi van <Land>",
-      "rationale": "Amur-Ainu basin (fixes legacy Bohâi mismatch; Balhae is in e_andong)"
+      "rationale": "Calque of pre-867 Tang Heishui (黑水, Black Water / Heishui Mohe), replacing 17th-c. Russian Amur and misplaced Bohâi"
     },
     "e_anatolia": {
       "empire_key": "e_anatolia",
@@ -116,11 +116,11 @@
       "empire_key": "e_carpathia",
       "kingdom_count": 2,
       "capital_kingdom": "k_moldavia",
-      "proposed_name": "Dat Dâzische Imperi",
-      "short_stem": "Dâzjen",
-      "proposed_track": "Track_E_Choronym",
+      "proposed_name": "Dat Arpâdische Imperi",
+      "short_stem": "Arpâden",
+      "proposed_track": "Track_E_Anchor",
       "imperial_frame": "Dat <Adj> Imperi",
-      "rationale": "Dacia & Tivertsi footprint (Hungary drifted to e_germany; removes post-867 Árpád)"
+      "rationale": "CK3 save-progression dynastic empire created in 885 AD by Árpád (House Árpád) and held continuously until 958 AD"
     },
     "e_caspian-pontic_steppe": {
       "empire_key": "e_caspian-pontic_steppe",
@@ -436,21 +436,21 @@
       "empire_key": "e_wendish_empire",
       "kingdom_count": 2,
       "capital_kingdom": "k_lithuania",
-      "proposed_name": "Dat Baltische Imperi",
-      "short_stem": "Baltikum",
-      "proposed_track": "Track_E_Choronym",
-      "imperial_frame": "Dat <Adj> Imperi",
-      "rationale": "Baltic Empire (Estonia & Lithuania)"
+      "proposed_name": "Dat Imperi van Bêlingen",
+      "short_stem": "Bêlingen",
+      "proposed_track": "Track_E_Anchor",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "CK3 save-progression realm held in 952 AD by Béla of House Árpád upon partition of Árpád II's empire (replacing Paradox misnomer e_wendish_empire and post-1075 Baltic)"
     },
     "e_west_slavia": {
       "empire_key": "e_west_slavia",
       "kingdom_count": 4,
       "capital_kingdom": "k_poland",
-      "proposed_name": "Dat Westslâwische Imperi",
-      "short_stem": "Westslâwen",
+      "proposed_name": "Dat Mêrische Imperi",
+      "short_stem": "Mêren",
       "proposed_track": "Track_E_Choronym",
       "imperial_frame": "Dat <Adj> Imperi",
-      "rationale": "West Slavic empire (Bohemia, Moravia, Poland, Volhynia; replaces opaque Tôtlant)"
+      "rationale": "Pre-867 Great Moravia sovereign realm spanning Moravia, Bohemia, and southern Poland (replacing 19th-c. West-Slavia)"
     },
     "e_yongliang": {
       "empire_key": "e_yongliang",

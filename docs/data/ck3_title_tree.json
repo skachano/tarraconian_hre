@@ -3599,8 +3599,8 @@
   },
   "e_amur": {
     "key": "e_amur",
-    "tarr": "Dat Imperi van dem Amûr",
-    "ipa": "[dat ˈɪm.pɛ.rɪ van dɛm a.ˈmuːr]",
+    "tarr": "Dat Imperi van dem Swartzwâter",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van dɛm ˈswarts.waː.tər]",
     "origin": "Amur",
     "anachronism": "Pre-867 historical sovereign empire of the Amur and Manchuria (Balhae/Bohai), replacing modern Russian/Tungusic river name Amur.",
     "color": "#16717a",
@@ -4473,11 +4473,11 @@
       }
     },
     "hanzi": "阿穆尔",
-    "tarr_hist": "Dat Imperi van dem Amûr",
-    "tarr_direct": "Dat Imperi van dem Amûr",
-    "adj": "Amûrisch",
+    "tarr_hist": "Dat Imperi van dem Swartzwâter",
+    "tarr_direct": "Dat Imperi van dem Swartzwâter",
+    "adj": "Swartzwâterisch",
     "track": "Track_E_Sino",
-    "rationale": "Amur-Ainu basin (fixes legacy Bohâi mismatch; Balhae is in e_andong)"
+    "rationale": "Calque of pre-867 Tang Heishui (黑水, Black Water / Heishui Mohe), replacing 17th-c. Russian Amur and misplaced Bohâi"
   },
   "e_anatolia": {
     "key": "e_anatolia",
@@ -16038,8 +16038,8 @@
   },
   "e_carpathia": {
     "key": "e_carpathia",
-    "tarr": "Dat Dâzische Imperi",
-    "ipa": "[dat daː.ˈtsɪ.ʃə ˈɪm.pɛ.rɪ]",
+    "tarr": "Dat Arpâdische Imperi",
+    "ipa": "[dat ar.paː.ˈdɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Carpathia",
     "anachronism": "Created 885 AD by Árpád (House Árpád) and ruled continuously as the dynastic imperial seat until 958 AD.",
     "color": "#ab3348",
@@ -16807,11 +16807,11 @@
         "rationale": "Pre-867 Tivertsi / Dniester-Prut realm (Moldavia founded ~1346)"
       }
     },
-    "tarr_hist": "Dat Dâzische Imperi",
-    "tarr_direct": "Dat Dâzische Imperi",
-    "adj": "Dâzisch",
-    "track": "Track_E_Choronym",
-    "rationale": "Dacia & Tivertsi footprint (Hungary drifted to e_germany; removes post-867 Árpád)"
+    "tarr_hist": "Dat Arpâdische Imperi",
+    "tarr_direct": "Dat Arpâdische Imperi",
+    "adj": "Arpâdisch",
+    "track": "Track_E_Anchor",
+    "rationale": "CK3 save-progression dynastic empire created in 885 AD by Árpád (House Árpád) and held continuously until 958 AD"
   },
   "e_caspian-pontic_steppe": {
     "key": "e_caspian-pontic_steppe",
@@ -74444,8 +74444,8 @@
   },
   "e_wendish_empire": {
     "key": "e_wendish_empire",
-    "tarr": "Dat Baltische Imperi",
-    "ipa": "[dat bal.ˈtɪ.ʃə ˈɪm.pɛ.rɪ]",
+    "tarr": "Dat Imperi van Bêlingen",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van ˈbeː.lɪ.ŋɛn]",
     "origin": "Baltic Empire",
     "anachronism": "⚠️ Paradox misnomer e_wendish_empire. Held in 952 AD by Béla of House Árpád upon partition of Árpád II's realm.",
     "color": "#ab3348",
@@ -75177,16 +75177,16 @@
         "rationale": "Canonical Tarraconian Lithuania"
       }
     },
-    "tarr_hist": "Dat Baltische Imperi",
-    "tarr_direct": "Dat Baltische Imperi",
-    "adj": "Baltikumisch",
-    "track": "Track_E_Choronym",
-    "rationale": "Baltic Empire (Estonia & Lithuania)"
+    "tarr_hist": "Dat Imperi van Bêlingen",
+    "tarr_direct": "Dat Imperi van Bêlingen",
+    "adj": "Bêlingisch",
+    "track": "Track_E_Anchor",
+    "rationale": "CK3 save-progression realm held in 952 AD by Béla of House Árpád upon partition of Árpád II's empire (replacing Paradox misnomer e_wendish_empire and post-1075 Baltic)"
   },
   "e_west_slavia": {
     "key": "e_west_slavia",
-    "tarr": "Dat Westslâwische Imperi",
-    "ipa": "[dat wɛsts.laː.ˈwɪ.ʃə ˈɪm.pɛ.rɪ]",
+    "tarr": "Dat Mêrische Imperi",
+    "ipa": "[dat meː.ˈrɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "West-Slavia",
     "anachronism": "⚠️ Modern 19th/20th-century historiographical coinage. Held in 952 AD by Boris of House Árpád upon partition of Árpád II's realm.",
     "color": "#c28b23",
@@ -76702,11 +76702,11 @@
         "rationale": "Canonical Tarraconian Poland"
       }
     },
-    "tarr_hist": "Dat Westslâwische Imperi",
-    "tarr_direct": "Dat Westslâwische Imperi",
-    "adj": "Westslâwisch",
+    "tarr_hist": "Dat Mêrische Imperi",
+    "tarr_direct": "Dat Mêrische Imperi",
+    "adj": "Mêrisch",
     "track": "Track_E_Choronym",
-    "rationale": "West Slavic empire (Bohemia, Moravia, Poland, Volhynia; replaces opaque Tôtlant)"
+    "rationale": "Pre-867 Great Moravia sovereign realm spanning Moravia, Bohemia, and southern Poland (replacing 19th-c. West-Slavia)"
   },
   "e_yongliang": {
     "key": "e_yongliang",
