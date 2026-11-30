@@ -359,6 +359,14 @@ def assemble_compound(
         g_clean = g_form.strip()
         if g_clean.endswith("-"):
             return f"{g_clean}{mod}"
+        # Long Tier B prefix-loan rule: drop unbound prefix when combined form >= 5 syllables
+        _LONG_TIER_B_PREFIXES = {
+            "birni", "tata", "ketema", "kalat", "amba", "tizi", "madinat",
+            "gebeya", "marsa", "castell", "tschandi", "mina",
+        }
+        combined_syl = len(re.findall(r"[aeiouyâêîôûäöüïë]+", f"{g_clean}{mod}".lower()))
+        if not is_ruler_eponym and g_clean.lower() in _LONG_TIER_B_PREFIXES and combined_syl >= 5 and " " not in mod and len(re.sub(r"[^A-Za-zÀ-ɏ]", "", mod)) >= 3:
+            return mod
         return f"{g_clean} {mod}".strip()
     else:
         g_clean = g_form.lstrip("-")

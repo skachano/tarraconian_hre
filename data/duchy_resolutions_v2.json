@@ -10,9 +10,9 @@
       "Track_D_Dynamic": 60,
       "Track_D_Sino": 97
     },
-    "disambiguation_applied_total": 3,
+    "disambiguation_applied_total": 4,
     "disambiguation_methods": {
-      "step1_constituent_county": 1,
+      "step1_constituent_county": 2,
       "step2_areal_pool": 2
     },
     "adjacent_duchy_collisions_remaining": 0,
@@ -315,7 +315,7 @@
     "d_BOR_barune": {
       "duchy_key": "d_BOR_barune",
       "name": "Malayutempel",
-      "d_tarr_direct": "Tschandi Malayu",
+      "d_tarr_direct": "Tschandimalayu",
       "d_tarr_hist": "Malayutempel",
       "d_ipa": "[ma.la.jʊ.tɛm.ˈpəl]",
       "d_adj": "Malayutempeler",
@@ -866,7 +866,7 @@
     "d_PHI_butuan": {
       "duchy_key": "d_PHI_butuan",
       "name": "Hilongtempel",
-      "d_tarr_direct": "Kandi Hilong-Hilong",
+      "d_tarr_direct": "Kandihilonghilong",
       "d_tarr_hist": "Hilongtempel",
       "d_ipa": "[hɪ.lɔŋ.tɛm.ˈpəl]",
       "d_adj": "Hilongtempeler",
@@ -982,7 +982,7 @@
     "d_PHI_sandao": {
       "duchy_key": "d_PHI_sandao",
       "name": "Sulutempel",
-      "d_tarr_direct": "Kandi Sulu",
+      "d_tarr_direct": "Kandisulu",
       "d_tarr_hist": "Sulutempel",
       "d_ipa": "[sʊ.lʊ.tɛm.ˈpəl]",
       "d_adj": "Sulutempelisch",
@@ -1823,7 +1823,7 @@
     "d_air": {
       "duchy_key": "d_air",
       "name": "Ayerklûse",
-      "d_tarr_direct": "Tizi Ayer",
+      "d_tarr_direct": "Tiziayer",
       "d_tarr_hist": "Ayerklûse",
       "d_ipa": "[a.jɛr.ˈkluː.zə]",
       "d_adj": "Ayerklûser",
@@ -3156,11 +3156,11 @@
     },
     "d_ashanti": {
       "duchy_key": "d_ashanti",
-      "name": "Birni Akan",
-      "d_tarr_direct": "Birni Akan",
-      "d_tarr_hist": "Birni Akan",
-      "d_ipa": "[ˈbɪr.nɪ a.ˈkan]",
-      "d_adj": "Birni Akanisch",
+      "name": "Birniakan",
+      "d_tarr_direct": "Birniakan",
+      "d_tarr_hist": "Birniakan",
+      "d_ipa": "[bɪr.nɪ.a.ˈkan]",
+      "d_adj": "Birniakanisch",
       "d_hanzi": "",
       "chancellery_rank_frame": "March",
       "hierarchy": {
@@ -3563,7 +3563,7 @@
     "d_baguirmi": {
       "duchy_key": "d_baguirmi",
       "name": "Sârâveste",
-      "d_tarr_direct": "Tata Sârâ",
+      "d_tarr_direct": "Tatasârâ",
       "d_tarr_hist": "Sârâveste",
       "d_ipa": "[saː.raː.ˈvɛs.tə]",
       "d_adj": "Sârâvester",
@@ -3649,11 +3649,11 @@
     },
     "d_baigaur": {
       "duchy_key": "d_baigaur",
-      "name": "U Minh",
-      "d_tarr_direct": "U Minh",
-      "d_tarr_hist": "U Minh",
-      "d_ipa": "[ʊ mɪnh]",
-      "d_adj": "U Minher",
+      "name": "Uminh",
+      "d_tarr_direct": "Uminh",
+      "d_tarr_hist": "Uminh",
+      "d_ipa": "[ˈʊ.mɪnh]",
+      "d_adj": "Uminher",
       "d_hanzi": "",
       "chancellery_rank_frame": "Erzbisdom",
       "hierarchy": {
@@ -3678,11 +3678,11 @@
     },
     "d_bali": {
       "duchy_key": "d_bali",
-      "name": "Dumalistein",
-      "d_tarr_direct": "Amba Dumali",
-      "d_tarr_hist": "Dumalistein",
-      "d_ipa": "[dʊ.ma.lɪs.ˈtɛɪn]",
-      "d_adj": "Dumalisteiner",
+      "name": "Dumali",
+      "d_tarr_direct": "Dumali",
+      "d_tarr_hist": "Dumali",
+      "d_ipa": "[ˈdʊ.ma.lɪ]",
+      "d_adj": "Dumalier",
       "d_hanzi": "",
       "chancellery_rank_frame": "March",
       "hierarchy": {
@@ -4056,7 +4056,7 @@
     "d_bassa": {
       "duchy_key": "d_bassa",
       "name": "Klaoburch",
-      "d_tarr_direct": "Birni Klao",
+      "d_tarr_direct": "Birniklao",
       "d_tarr_hist": "Klaoburch",
       "d_ipa": "[ˈkla.ɔ.bʊrx]",
       "d_adj": "Klaoburcher",
@@ -4287,11 +4287,11 @@
     },
     "d_benin": {
       "duchy_key": "d_benin",
-      "name": "Tata Bini",
-      "d_tarr_direct": "Tata Bini",
-      "d_tarr_hist": "Tata Bini",
-      "d_ipa": "[ˈta.ta ˈbɪ.nɪ]",
-      "d_adj": "Tata Binier",
+      "name": "Tatabini",
+      "d_tarr_direct": "Tatabini",
+      "d_tarr_hist": "Tatabini",
+      "d_ipa": "[ˈta.ta.bɪ.nɪ]",
+      "d_adj": "Tatabinier",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -4896,11 +4896,11 @@
     },
     "d_brong": {
       "duchy_key": "d_brong",
-      "name": "Soninkeburch",
-      "d_tarr_direct": "Birni Soninke",
-      "d_tarr_hist": "Soninkeburch",
-      "d_ipa": "[ˈsɔ.nɪ.ŋkɛ.bʊrx]",
-      "d_adj": "Soninkeburchisch",
+      "name": "Soninke",
+      "d_tarr_direct": "Soninke",
+      "d_tarr_hist": "Soninke",
+      "d_ipa": "[sɔ.ˈnɪ.ŋkɛ]",
+      "d_adj": "Soninkisch",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -6405,7 +6405,7 @@
     "d_dagomba": {
       "duchy_key": "d_dagomba",
       "name": "Zaliveste",
-      "d_tarr_direct": "Tata Zali",
+      "d_tarr_direct": "Tatazali",
       "d_tarr_hist": "Zaliveste",
       "d_ipa": "[tsa.lɪ.ˈvɛs.tə]",
       "d_adj": "Zalivester",
@@ -7217,7 +7217,7 @@
     "d_djolof": {
       "duchy_key": "d_djolof",
       "name": "Sêrêrburch",
-      "d_tarr_direct": "Birni Sêrêr",
+      "d_tarr_direct": "Birnisêrêr",
       "d_tarr_hist": "Sêrêrburch",
       "d_ipa": "[ˈseː.reːr.bʊrx]",
       "d_adj": "Sêrêrburchisch",
@@ -9599,7 +9599,7 @@
     "d_gyaman": {
       "duchy_key": "d_gyaman",
       "name": "Bouraveste",
-      "d_tarr_direct": "Tata Boura",
+      "d_tarr_direct": "Tataboure",
       "d_tarr_hist": "Bouraveste",
       "d_ipa": "[bɔʊ.ra.ˈvɛs.tə]",
       "d_adj": "Bouravestisch",
@@ -10439,11 +10439,11 @@
     },
     "d_huichuan": {
       "duchy_key": "d_huichuan",
-      "name": "Tschang Huitschuan",
-      "d_tarr_direct": "Tschang Huitschuan",
-      "d_tarr_hist": "Tschang Huitschuan",
-      "d_ipa": "[tʃaŋ hʊ.ɪ.tʃʊ.ˈan]",
-      "d_adj": "Tschang Huitschuaner",
+      "name": "Tschanghuitschuan",
+      "d_tarr_direct": "Tschanghuitschuan",
+      "d_tarr_hist": "Tschanghuitschuan",
+      "d_ipa": "[tʃaŋ.hʊ.ɪ.tʃʊ.ˈan]",
+      "d_adj": "Tschanghuitschuaner",
       "d_hanzi": "会川",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -10527,7 +10527,7 @@
     "d_ibadan": {
       "duchy_key": "d_ibadan",
       "name": "Rigauburch",
-      "d_tarr_direct": "Birni Rigau",
+      "d_tarr_direct": "Birnirigau",
       "d_tarr_hist": "Rigauburch",
       "d_ipa": "[ˈrɪ.ɣaʊ.bʊrx]",
       "d_adj": "Rigauburcher",
@@ -10585,7 +10585,7 @@
     "d_ife": {
       "duchy_key": "d_ife",
       "name": "Oschunburch",
-      "d_tarr_direct": "Birni Odôschun",
+      "d_tarr_direct": "Birniodôschun",
       "d_tarr_hist": "Oschunburch",
       "d_ipa": "[ˈɔ.ʃʊn.bʊrx]",
       "d_adj": "Oschunburcher",
@@ -11048,11 +11048,11 @@
     },
     "d_jenne": {
       "duchy_key": "d_jenne",
-      "name": "Igrem Rigau",
-      "d_tarr_direct": "Igrem Rigau",
-      "d_tarr_hist": "Igrem Rigau",
-      "d_ipa": "[ˈɪ.ɡrɛm ˈrɪ.ɣaʊ]",
-      "d_adj": "Igrem Rigauer",
+      "name": "Igremrigau",
+      "d_tarr_direct": "Igremrigau",
+      "d_tarr_hist": "Igremrigau",
+      "d_ipa": "[ˈɪ.ɡrɛm.rɪ.ɣaʊ]",
+      "d_adj": "Igremrigauer",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -11599,11 +11599,11 @@
     },
     "d_kaffa": {
       "duchy_key": "d_kaffa",
-      "name": "Amba Kâfâ",
-      "d_tarr_direct": "Amba Kâfâ",
-      "d_tarr_hist": "Amba Kâfâ",
-      "d_ipa": "[ˈam.ba kaː.ˈfaː]",
-      "d_adj": "Amba Kâfâer",
+      "name": "Ambakâfâ",
+      "d_tarr_direct": "Ambakâfâ",
+      "d_tarr_hist": "Ambakâfâ",
+      "d_ipa": "[am.ba.kaː.ˈfaː]",
+      "d_adj": "Ambakâfâer",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -11831,11 +11831,11 @@
     },
     "d_kano": {
       "duchy_key": "d_kano",
-      "name": "Dutzen Dala",
-      "d_tarr_direct": "Dutzen Dala",
-      "d_tarr_hist": "Dutzen Dala",
-      "d_ipa": "[ˈdʊ.tsən ˈda.la]",
-      "d_adj": "Dutzen Dalaer",
+      "name": "Dutzendale",
+      "d_tarr_direct": "Dutzendale",
+      "d_tarr_hist": "Dutzendale",
+      "d_ipa": "[dʊ.tsən.ˈda.lɛ]",
+      "d_adj": "Dutzendaler",
       "d_hanzi": "",
       "chancellery_rank_frame": "March",
       "hierarchy": {
@@ -12092,11 +12092,11 @@
     },
     "d_kasa": {
       "duchy_key": "d_kasa",
-      "name": "Tata Ecgberht",
-      "d_tarr_direct": "Tata Ecgberht",
-      "d_tarr_hist": "Tata Ecgberht",
-      "d_ipa": "[ˈta.ta ˈɛkɡ.bɛrht]",
-      "d_adj": "Tata Ecgberhter",
+      "name": "Tataecgberht",
+      "d_tarr_direct": "Tataecgberht",
+      "d_tarr_hist": "Tataecgberht",
+      "d_ipa": "[ˈta.ta.ɛkɡ.bɛrht]",
+      "d_adj": "Tataecgberhter",
       "d_hanzi": "",
       "chancellery_rank_frame": "March",
       "hierarchy": {
@@ -12209,7 +12209,7 @@
     "d_katsina": {
       "duchy_key": "d_katsina",
       "name": "Rimawart",
-      "d_tarr_direct": "Ribat Rima",
+      "d_tarr_direct": "Ribatrime",
       "d_tarr_hist": "Rimawart",
       "d_ipa": "[ˈrɪ.ma.wart]",
       "d_adj": "Rimawarter",
@@ -13078,11 +13078,11 @@
     },
     "d_kono": {
       "duchy_key": "d_kono",
-      "name": "Tata Kuranko",
-      "d_tarr_direct": "Tata Kuranko",
-      "d_tarr_hist": "Tata Kuranko",
-      "d_ipa": "[ˈta.ta ˈkʊ.ra.ŋkɔ]",
-      "d_adj": "Tata Kurankoer",
+      "name": "Rokelstat",
+      "d_tarr_direct": "Kuranko",
+      "d_tarr_hist": "Rokelstat",
+      "d_ipa": "[ˈrɔ.kɛl.stat]",
+      "d_adj": "Rokelstater",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -13514,7 +13514,7 @@
     "d_kwararafa": {
       "duchy_key": "d_kwararafa",
       "name": "Yergamburch",
-      "d_tarr_direct": "Kalat Yergam",
+      "d_tarr_direct": "Kalatyergam",
       "d_tarr_hist": "Yergamburch",
       "d_ipa": "[ˈjɛr.ɡam.bʊrx]",
       "d_adj": "Yergamburcher",
@@ -14442,7 +14442,7 @@
     "d_lobi": {
       "duchy_key": "d_lobi",
       "name": "Boboburch",
-      "d_tarr_direct": "Birni Bobo",
+      "d_tarr_direct": "Birnibobo",
       "d_tarr_hist": "Boboburch",
       "d_ipa": "[ˈbɔ.bɔ.bʊrx]",
       "d_adj": "Boboburcher",
@@ -14557,11 +14557,11 @@
     },
     "d_lop_buri": {
       "duchy_key": "d_lop_buri",
-      "name": "Lop Buri",
-      "d_tarr_direct": "Lop Buri",
-      "d_tarr_hist": "Lop Buri",
-      "d_ipa": "[lɔp ˈbʊ.rɪ]",
-      "d_adj": "Lop Burier",
+      "name": "Lopburi",
+      "d_tarr_direct": "Lopburi",
+      "d_tarr_hist": "Lopburi",
+      "d_ipa": "[ˈlɔp.bʊ.rɪ]",
+      "d_adj": "Lopburier",
       "d_hanzi": "",
       "chancellery_rank_frame": "Erzbisdom",
       "hierarchy": {
@@ -15079,11 +15079,11 @@
     },
     "d_mamprusi": {
       "duchy_key": "d_mamprusi",
-      "name": "Birni Kusâs",
-      "d_tarr_direct": "Birni Kusâs",
-      "d_tarr_hist": "Birni Kusâs",
-      "d_ipa": "[ˈbɪr.nɪ kʊ.ˈzaːs]",
-      "d_adj": "Birni Kusâser",
+      "name": "Birnikusâs",
+      "d_tarr_direct": "Birnikusâs",
+      "d_tarr_hist": "Birnikusâs",
+      "d_ipa": "[bɪr.nɪ.kʊ.ˈzaːs]",
+      "d_adj": "Birnikusâser",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -15630,11 +15630,11 @@
     },
     "d_mogadishu": {
       "duchy_key": "d_mogadishu",
-      "name": "Schabêlleburch",
-      "d_tarr_direct": "Ketema Schabêlle",
-      "d_tarr_hist": "Schabêlleburch",
-      "d_ipa": "[ˈʃa.beːl.lɛ.bʊrx]",
-      "d_adj": "Schabêlleburcher",
+      "name": "Hawdstat",
+      "d_tarr_direct": "Schabêlle",
+      "d_tarr_hist": "Hawdstat",
+      "d_ipa": "[ˈhawd.stat]",
+      "d_adj": "Hawdstater",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -15654,7 +15654,11 @@
       "is_imperial_frontier_duchy": false,
       "county_count": 4,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": null,
+      "disambiguation_applied": {
+        "original_name": "Schabêlle",
+        "collided_with": "d_shabelle",
+        "method": "step1_constituent_county:c_hiraab"
+      },
       "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_mogadishu."
     },
     "d_moldova": {
@@ -15689,7 +15693,7 @@
     "d_mombasa": {
       "duchy_key": "d_mombasa",
       "name": "Kalat Tschudâdschâr",
-      "d_tarr_direct": "Kalat Chudayar",
+      "d_tarr_direct": "Kalatchudayar",
       "d_tarr_hist": "Kalat Tschudâdschâr",
       "d_ipa": "[ka.ˈlat tʃʊ.daː.ˈdʒaːr]",
       "d_adj": "Kalat Tschudâdschârer",
@@ -15718,7 +15722,7 @@
     "d_mongnai": {
       "duchy_key": "d_mongnai",
       "name": "Taiyaiwîe",
-      "d_tarr_direct": "Tat Taiyai",
+      "d_tarr_direct": "Tattaiyai",
       "d_tarr_hist": "Taiyaiwîe",
       "d_ipa": "[taɪ.jaɪ.ˈwiː.ɛ]",
       "d_adj": "Taiyaiwîer",
@@ -15775,11 +15779,11 @@
     },
     "d_mora": {
       "duchy_key": "d_mora",
-      "name": "Hisn Afâr",
-      "d_tarr_direct": "Hisn Afâr",
-      "d_tarr_hist": "Hisn Afâr",
-      "d_ipa": "[hɪsn a.ˈfaːr]",
-      "d_adj": "Hisn Afârisch",
+      "name": "Hisnafâr",
+      "d_tarr_direct": "Hisnafâr",
+      "d_tarr_hist": "Hisnafâr",
+      "d_ipa": "[hɪs.na.ˈfaːr]",
+      "d_adj": "Hisnafârisch",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -16529,11 +16533,11 @@
     },
     "d_ngamring": {
       "duchy_key": "d_ngamring",
-      "name": "Yar-Lung Zang-Po",
-      "d_tarr_direct": "Yar-Lung Zang-Po",
-      "d_tarr_hist": "Yar-Lung Zang-Po",
-      "d_ipa": "[jar lʊŋ tsaŋ pɔ]",
-      "d_adj": "Yar-Lung Zang-Posch",
+      "name": "Yarlungzangpo",
+      "d_tarr_direct": "Yarlungzangpo",
+      "d_tarr_hist": "Yarlungzangpo",
+      "d_ipa": "[ˈjar.lʊŋ.tsaŋ.pɔ]",
+      "d_adj": "Yarlungzangposch",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -17660,11 +17664,11 @@
     },
     "d_oyo": {
       "duchy_key": "d_oyo",
-      "name": "Tata Oya",
-      "d_tarr_direct": "Tata Oya",
-      "d_tarr_hist": "Tata Oya",
-      "d_ipa": "[ˈta.ta ˈɔ.ja]",
-      "d_adj": "Tata Oyaer",
+      "name": "Tataoye",
+      "d_tarr_direct": "Tataoye",
+      "d_tarr_hist": "Tataoye",
+      "d_ipa": "[ta.ta.ˈɔ.jɛ]",
+      "d_adj": "Tataoyer",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -19865,7 +19869,7 @@
     "d_savalu": {
       "duchy_key": "d_savalu",
       "name": "Ekone-Otoburch",
-      "d_tarr_direct": "Birni Ekone-Oto",
+      "d_tarr_direct": "Birniekoneoto",
       "d_tarr_hist": "Ekone-Otoburch",
       "d_ipa": "[ɛ.ˈkɔ.nə ˈɔ.tɔ.bʊrx]",
       "d_adj": "Ekone-Otoburcher",
@@ -20213,7 +20217,7 @@
     "d_sharka": {
       "duchy_key": "d_sharka",
       "name": "Thaddêusstein",
-      "d_tarr_direct": "Amba Taddeus",
+      "d_tarr_direct": "Ambataddeus",
       "d_tarr_hist": "Thaddêusstein",
       "d_ipa": "[tha.deː.ʊs.ˈtɛɪn]",
       "d_adj": "Thaddêussteinisch",
@@ -20444,11 +20448,11 @@
     },
     "d_silla": {
       "duchy_key": "d_silla",
-      "name": "Sôninkeburch",
-      "d_tarr_direct": "Birni Sôninke",
-      "d_tarr_hist": "Sôninkeburch",
-      "d_ipa": "[ˈsoː.nɪ.ŋkɛ.bʊrx]",
-      "d_adj": "Sôninkeburcher",
+      "name": "Sôninke",
+      "d_tarr_direct": "Sôninke",
+      "d_tarr_hist": "Sôninke",
+      "d_ipa": "[soː.ˈnɪ.ŋkɛ]",
+      "d_adj": "Sôninker",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -21315,7 +21319,7 @@
     "d_syrte": {
       "duchy_key": "d_syrte",
       "name": "Clephcastel",
-      "d_tarr_direct": "Castel Cleph",
+      "d_tarr_direct": "Castelcleph",
       "d_tarr_hist": "Clephcastel",
       "d_ipa": "[klɛph.kas.ˈtɛl]",
       "d_adj": "Clephcasteler",
@@ -21576,7 +21580,7 @@
     "d_takrur": {
       "duchy_key": "d_takrur",
       "name": "Mâyosenegâlburch",
-      "d_tarr_direct": "Birni Senegâl",
+      "d_tarr_direct": "Senegâl",
       "d_tarr_hist": "Mâyosenegâlburch",
       "d_ipa": "[ˈmaː.jɔ.zɛ.nɛ.ɣaːl.bʊrx]",
       "d_adj": "Mâyosenegâlburcher",
@@ -21866,7 +21870,7 @@
     "d_tengchong": {
       "duchy_key": "d_tengchong",
       "name": "Tapingveste",
-      "d_tarr_direct": "Tschang Taping",
+      "d_tarr_direct": "Tschangtaping",
       "d_tarr_hist": "Tapingveste",
       "d_ipa": "[ta.pɪŋ.ˈvɛs.tə]",
       "d_adj": "Tapingvestisch",
@@ -24389,7 +24393,7 @@
     "d_wagadugu": {
       "duchy_key": "d_wagadugu",
       "name": "Guanburch",
-      "d_tarr_direct": "Birni Guan",
+      "d_tarr_direct": "Birniguan",
       "d_tarr_hist": "Guanburch",
       "d_ipa": "[ˈɡʊ.an.bʊrx]",
       "d_adj": "Guanburcher",
@@ -24562,11 +24566,11 @@
     },
     "d_wenyon": {
       "duchy_key": "d_wenyon",
-      "name": "Birni Nimba",
-      "d_tarr_direct": "Birni Nimba",
-      "d_tarr_hist": "Birni Nimba",
-      "d_ipa": "[ˈbɪr.nɪ ˈnɪm.ba]",
-      "d_adj": "Birni Nimbaer",
+      "name": "Birninimbe",
+      "d_tarr_direct": "Birninimbe",
+      "d_tarr_hist": "Birninimbe",
+      "d_ipa": "[bɪr.nɪ.ˈnɪm.bə]",
+      "d_adj": "Birninimber",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -24881,11 +24885,11 @@
     },
     "d_worodugu": {
       "duchy_key": "d_worodugu",
-      "name": "Woroduguveste",
-      "d_tarr_direct": "Tata Worodugu",
-      "d_tarr_hist": "Woroduguveste",
-      "d_ipa": "[wɔ.rɔ.dʊ.ɣʊ.ˈvɛs.tə]",
-      "d_adj": "Woroduguvester",
+      "name": "Worodugu",
+      "d_tarr_direct": "Worodugu",
+      "d_tarr_hist": "Worodugu",
+      "d_ipa": "[ˈwɔ.rɔ.dʊ.ɣʊ]",
+      "d_adj": "Woroduguer",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -25084,11 +25088,11 @@
     },
     "d_xigaze": {
       "duchy_key": "d_xigaze",
-      "name": "Zanggi Barnanggang",
-      "d_tarr_direct": "Yar-Lung Zang-Po",
-      "d_tarr_hist": "Zanggi Barnanggang",
-      "d_ipa": "[ˈtsaŋ.ɡɪ ˈbar.naŋ.ɡaŋ]",
-      "d_adj": "Zanggi Barnangganger",
+      "name": "Barnanggang",
+      "d_tarr_direct": "Yarlungzangpo",
+      "d_tarr_hist": "Barnanggang",
+      "d_ipa": "[ˈbar.naŋ.ɡaŋ]",
+      "d_adj": "Barnangganger",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -25519,11 +25523,11 @@
     },
     "d_yatenga": {
       "duchy_key": "d_yatenga",
-      "name": "Sôninkeveste",
-      "d_tarr_direct": "Tata Sôninke",
-      "d_tarr_hist": "Sôninkeveste",
-      "d_ipa": "[soː.nɪ.ŋkɛ.ˈvɛs.tə]",
-      "d_adj": "Sôninkevester",
+      "name": "Sôninke",
+      "d_tarr_direct": "Sôninke",
+      "d_tarr_hist": "Sôninke",
+      "d_ipa": "[soː.ˈnɪ.ŋkɛ]",
+      "d_adj": "Sôninker",
       "d_hanzi": "",
       "chancellery_rank_frame": "March",
       "hierarchy": {
@@ -26563,11 +26567,11 @@
     },
     "x_script_1373": {
       "duchy_key": "x_script_1373",
-      "name": "Ketema Ganale",
-      "d_tarr_direct": "Ketema Ganale",
-      "d_tarr_hist": "Ketema Ganale",
-      "d_ipa": "[ˈkɛ.tɛ.ma ɡa.ˈna.lɛ]",
-      "d_adj": "Ketema Ganaler",
+      "name": "Ganale",
+      "d_tarr_direct": "Ganale",
+      "d_tarr_hist": "Ganale",
+      "d_ipa": "[ɡa.ˈna.lɛ]",
+      "d_adj": "Ganaler",
       "d_hanzi": "",
       "chancellery_rank_frame": "March",
       "hierarchy": {
@@ -26588,7 +26592,7 @@
       "county_count": 1,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Dynamic campaign duchy inheriting capital county c_ganale (Ketema Ganale)."
+      "rationale": "Dynamic campaign duchy inheriting capital county c_ganale (Ganale)."
     },
     "x_script_1416": {
       "duchy_key": "x_script_1416",
@@ -26796,7 +26800,7 @@
     "x_script_1782": {
       "duchy_key": "x_script_1782",
       "name": "Bafourveste",
-      "d_tarr_direct": "Igrem Bafour",
+      "d_tarr_direct": "Igrembafour",
       "d_tarr_hist": "Bafourveste",
       "d_ipa": "[ba.fɔʊr.ˈvɛs.tə]",
       "d_adj": "Bafourvester",
@@ -27032,7 +27036,7 @@
     "x_script_2481": {
       "duchy_key": "x_script_2481",
       "name": "Gebaburch",
-      "d_tarr_direct": "Birni Geba",
+      "d_tarr_direct": "Birnigebe",
       "d_tarr_hist": "Gebaburch",
       "d_ipa": "[ˈɡɛ.ba.bʊrx]",
       "d_adj": "Gebaburcher",
@@ -27206,7 +27210,7 @@
     "x_script_2703": {
       "duchy_key": "x_script_2703",
       "name": "Jebbaveste",
-      "d_tarr_direct": "Tata Dschebba",
+      "d_tarr_direct": "Tatadschebbe",
       "d_tarr_hist": "Jebbaveste",
       "d_ipa": "[jɛ.ba.ˈvɛs.tə]",
       "d_adj": "Jebbavester",
@@ -27322,7 +27326,7 @@
     "x_script_3253": {
       "duchy_key": "x_script_3253",
       "name": "Kuotempel",
-      "d_tarr_direct": "Candi Lo-Dschen-Kuo",
+      "d_tarr_direct": "Candilodschenkuo",
       "d_tarr_hist": "Kuotempel",
       "d_ipa": "[kʊ.ɔ.tɛm.ˈpəl]",
       "d_adj": "Kuotempeler",
@@ -27615,11 +27619,11 @@
     },
     "x_script_4597": {
       "duchy_key": "x_script_4597",
-      "name": "Gârrên Bâlê",
-      "d_tarr_direct": "Gârrên Bâlê",
-      "d_tarr_hist": "Gârrên Bâlê",
-      "d_ipa": "[ɡaː.ˈreːn baː.ˈleː]",
-      "d_adj": "Gârrên Bâlêer",
+      "name": "Gârrênbâlê",
+      "d_tarr_direct": "Gârrênbâlê",
+      "d_tarr_hist": "Gârrênbâlê",
+      "d_ipa": "[ɡaː.reːn.baː.ˈleː]",
+      "d_adj": "Gârrênbâlêer",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -27640,7 +27644,7 @@
       "county_count": 1,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Dynamic campaign duchy inheriting capital county c_sharka (Gârrên Bâlê)."
+      "rationale": "Dynamic campaign duchy inheriting capital county c_sharka (Gârrênbâlê)."
     },
     "x_script_4712": {
       "duchy_key": "x_script_4712",
@@ -28022,7 +28026,7 @@
     "x_script_7781": {
       "duchy_key": "x_script_7781",
       "name": "Tamrautempel",
-      "d_tarr_direct": "Tschandi Tamrau",
+      "d_tarr_direct": "Tschanditamrau",
       "d_tarr_hist": "Tamrautempel",
       "d_ipa": "[tam.raʊ.tɛm.ˈpəl]",
       "d_adj": "Tamrautempeler",
@@ -28138,7 +28142,7 @@
     "x_script_9046": {
       "duchy_key": "x_script_9046",
       "name": "Fafantorn",
-      "d_tarr_direct": "Burtsch Fafan",
+      "d_tarr_direct": "Burtschfafan",
       "d_tarr_hist": "Fafantorn",
       "d_ipa": "[ˈfa.fan.tɔrn]",
       "d_adj": "Fafantorner",

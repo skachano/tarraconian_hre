@@ -2328,12 +2328,12 @@ class TestBaronyCoinageAndContext:
         assert baronies["b_chur"]["b_tarr_hist"] == "Chur"
         assert "parent_county_reconciled" not in baronies["b_aachen"]
         assert baronies["b_cork"]["b_tarr_hist"] == "Corcai"
-        assert baronies["b_tralee"]["b_tarr_hist"] == "Caer Cellachân"
+        assert baronies["b_tralee"]["b_tarr_hist"] == "Caercellachân"
         assert baronies["b_beyta"]["b_tarr_hist"] == "Sankaraniburch"
         assert baronies["b_qartajana"]["b_tarr_hist"] == "Nîeport"
         assert baronies["b_EMan_Huligai"]["b_tarr_hist"] == "Hûchânflôz"
         assert baronies["b_ka'abir"]["b_tarr_hist"] == "Hawâkilhâven"
-        assert baronies["b_mansa'l-kharaz"]["b_tarr_hist"] == "Marijaport"
+        assert baronies["b_mansa'l-kharaz"]["b_tarr_hist"] == "Maridscha"
         # Regression checks for quality remediation fixes
         assert baronies["b_kos"]["b_tarr_hist"] == "Kos"
         assert baronies["b_canterbury"]["b_tarr_hist"] == "Canterbury"
@@ -2389,8 +2389,8 @@ class TestBaronyCoinageAndContext:
         assert baronies["b_djanet"]["b_tarr_hist"] == "Adscherklûse"
         assert baronies["b_kaole"]["b_tarr_hist"] == "Zanzibarmeschit"
         # Round-6 final micro-polish checks
-        assert baronies["b_carrick"]["b_tarr_hist"] == "Baile Siûr"
-        assert baronies["b_labrang"]["b_tarr_hist"] == "Yar-Lung Zang-Po"
+        assert baronies["b_carrick"]["b_tarr_hist"] == "Bailesiûr"
+        assert baronies["b_labrang"]["b_tarr_hist"] == "Yarlungzangpo"
         assert baronies["b_Liao_Fengzhou3"]["b_tarr_direct"] == "Anningmarch"
         assert baronies["b_yongning"]["b_tarr_direct"] == "Nort-Lingtschiu"
         assert baronies["b_taunggyi_south"]["b_tarr_direct"] == "Pao"
@@ -2694,7 +2694,7 @@ class TestPhase0AndWave1HistoricalPhonology:
 
         # Phase 0: Slavic -ica/-c -> -tz-, Slovak vrchy preserved, Hungarian ő/ű preserved, Arabic/Slavic uncorrupted
         assert baronies["b_banjaluka"]["b_tarr_hist"] == "Tschemernitza"
-        assert baronies["b_bars"]["b_tarr_hist"] == "Stiawnitzer Berge"
+        assert baronies["b_bars"]["b_tarr_hist"] == "Stiawnitzberge"
         assert baronies["b_bekes"]["b_tarr_hist"] == "Köröschör"
         assert baronies["b_constanta"]["b_tarr_hist"] == "Constanta"
         assert baronies["b_akik"]["b_tarr_hist"] == "Mukawwarkirchen"
@@ -2726,7 +2726,7 @@ class TestPhase0AndWave1HistoricalPhonology:
             "b_sinj": "Partenmeschit",
             "b_qalat_ar-rum": "Efrâtês",
             "b_dedoplitskhara": "Kambîsêsveste",
-            "b_wolqayt": "Atagaûburch",
+            "b_wolqayt": "Atagaû",
             "b_arrajan": "Arradschan",
             "b_lezhe": "Lesche",
         }
@@ -2742,7 +2742,7 @@ class TestPhase0AndWave1HistoricalPhonology:
             "b_cagliari": "Caljari",
             "b_cagli": "Calj",
             "b_arezzo": "Aretz",
-            "b_ascoli_piceno": "Pitzênisches Ascoli",
+            "b_ascoli_piceno": "Ascoli",
             "b_omis": "Omisch",
             "b_girona": "Dschirôn",
             "b_foix": "Foisch",
@@ -2755,7 +2755,7 @@ class TestPhase0AndWave1HistoricalPhonology:
             "b_menorca": "Manurka",
             "b_castellane": "Sinake",
             "b_quintanar": "Zigweleburch",
-            "b_sedano": "Kantâbrische Kette",
+            "b_sedano": "Kantâbrien",
             "b_melide": "Ulje",
             "b_bucuresti": "Dâmbovitze",
             "b_calafat": "Dunere",
@@ -2802,29 +2802,29 @@ class TestWave2CelticAndGermanicPhonology:
             # Goidelic Celtic (incl. Tarraconian-held Gaelic NTR substrates)
             "b_adragh": "Iarainnwal",
             "b_ardee": "Nîhâven",
-            "b_armagh": "Art Vacha",
+            "b_armagh": "Artvache",
             "b_badenoch": "Liatcastel",
             "b_biggar": "Dailtuaikirchen",
             "b_clackmannan": "Devanstat",
             "b_gairloch": "Maruivehâven",
             "b_kilcudbrite": "Gallgêlburch",
-            "b_kilkenny": "Kill Werêanail",
+            "b_kilkenny": "Killwerêanail",
             "b_kilmarten": "Dunatwal",
             "b_meneith": "Keiteireinstat",
             "b_penicuick": "Pentlantstein",
-            "b_raphoe": "Râ Vo",
+            "b_raphoe": "Râvo",
             "b_tain": "Avainnmarch",
             "b_the_uists": "Beinnvôrkirchen",
             "b_wigtown": "Bâlûskirchen",
             # Brythonic Celtic
-            "b_caerphilly": "Avon Rymni",
-            "b_cardigan": "Môr Iwerdon",
+            "b_caerphilly": "Avonrymni",
+            "b_cardigan": "Môriwerdon",
             "b_carmarthen": "Caervyrdin",
             "b_cornouailles": "Cornualje",
             "b_corwen": "Rodristat",
             "b_ludlow": "Teveidiatstat",
             "b_pembroke": "Aberdaugledau",
-            "b_shrewsbury": "Dinle Ureconn",
+            "b_shrewsbury": "Dinleureconn",
             "b_treguier": "Trêgier",
             # Late Old / Early Middle English
             "b_ampthill": "Flêtwîch",
@@ -2972,9 +2972,9 @@ class TestWave3SlavicAndMagyarPhonology:
             "b_kromeriz": "Chribystat",
             "b_bethen": "Opolanêtwert",
             "b_opole": "Opole",
-            "b_abauj": "Zemplîner Berge",
+            "b_abauj": "Zemplînberge",
             "b_arva": "Orawa",
-            "b_zolyom": "Stiawnitzer Berge",
+            "b_zolyom": "Stiawnitzberge",
             "b_turoc": "Turôtz",
             # South Slavic
             "b_bihac": "Plêeschiwitza",
@@ -3086,10 +3086,10 @@ class TestWave4SinosphereTurkoIranianAndColonial:
             "b_ochi": "Sahimejamaburch",
             "b_nukanobu": "Zuhohâven",
             # Lý Dynasty Sino-Vietnamese & Middle Vietnamese
-            "b_banh_it": "Fu Kwîwerder",
+            "b_banh_it": "Fukwîwerder",
             "b_bo_chinh": "Njâtlêstat",
-            "b_ma_linh": "Tatsch Han",
-            "b_malithit": "Cam Ranjbucht",
+            "b_ma_linh": "Tatschhan",
+            "b_malithit": "Camranjbucht",
             "b_vijaya": "Côn",
             "b_quang_ngai": "Lîsönwerdertempel",
             # Middle Turkic (q->k, qu->ku, J->Dsch, Deryasi->flôz, -mescit->-meschit)
@@ -3121,7 +3121,7 @@ class TestWave4SinosphereTurkoIranianAndColonial:
             "b_nasrabad": "Kale-Challuch",
             "b_dun": "Dschazîre-je Lârach",
             "b_jask": "Rûdchâneh-je Dschâgîn",
-            "b_riqan": "Dschebâl Bârez",
+            "b_riqan": "Dschebâlbârez",
             "b_qazvin": "Kazwin",
             # Colonial Wrapper Hygiene (West Africa, Flanders, Iberia, North Russia)
             "b_accra": "Densumeschit",
@@ -3179,8 +3179,8 @@ class TestWave4SinosphereTurkoIranianAndColonial:
             # SE Asian 3-4 word atlas prefixes trimmed
             "b_maha_sarakham": "Chorat",
             "b_nong_bua": "Chorattempel",
-            "b_ban_pang": "Prasat Chouay",
-            "b_kompong_saom": "Kampong Som",
+            "b_ban_pang": "Prasatchouay",
+            "b_kompong_saom": "Kampongsom",
             "b_mondulkiri": "Annamtempel",
             "b_tribhuvanamaheshvara": "Sap",
             "b_krung_poi_pet": "Mongkol",
@@ -3730,7 +3730,7 @@ class TestWave5ContinentalGermanicPhonology:
             "b_vehringen": "Vêringen",
             "b_amsterdam": "Îe",
             "b_zutphen": "Îsel",
-            "b_ommen": "Ôverîseler Vecht",
+            "b_ommen": "Ôverîsel",
             "b_buxtehude": "Êststein",
             "b_emmen": "Bourtangervên",
             "b_gleichen": "Aplaststat",
@@ -3752,7 +3752,7 @@ class TestWave5AfroasiaticPhonology:
             "b_fatagar": "Tschukkâlâ",
             "b_gurage": "Wantschîribât",
             "b_haylan": "Almadowmeschit",
-            "b_afgooye": "Schabêllestat",
+            "b_afgooye": "Dschubbastat",
             "b_afar": "Ertâlêcastel",
             "b_bada": "Kudâ",
             "b_figuig": "Al-Kusûr",
@@ -3780,9 +3780,9 @@ class TestWave5IndicDravidianPhonology:
             "b_agra": "Tschambalburch",
             "b_amroha": "Pântschâlatempel",
             "b_baroli": "Tschambala",
-            "b_bhanvad": "Katscher Bucht",
+            "b_bhanvad": "Katscherbucht",
             "b_agmahl": "Gangâvurt",
-            "b_dindigul": "Palani Malai",
+            "b_dindigul": "Palani",
             "b_nellore": "Palaverkadu",
             "b_vizhinjam": "Vilindscham",
             "b_burhanpur": "Rikschavat",
@@ -3800,7 +3800,7 @@ class TestWave5TibetoBurmanPhonology:
             "b_ava": "Irâwatî",
             "b_bumangdian": "Irâwatîstat",
             "b_an": "Rachaing",
-            "b_dawei": "Tanangsarî Taungdan",
+            "b_dawei": "Tanangsarî",
             "b_chihpwi": "Dschingpawtempel",
             "b_askole": "Gya-Scher-Brum",
             "b_damquka": "Tangla",
@@ -3818,7 +3818,7 @@ class TestWave5AustronesianPhonology:
         baronies = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))["baronies"]
         expected = {
             "b_JAV_Kawali": "Tschiremai",
-            "b_JAV_Tangaram": "Walungan Tschisadane",
+            "b_JAV_Tangaram": "Tschisadane",
             "b_MAL_Bacan": "Batschantempel",
             "b_SUM_Barat": "Atscheh",
             "b_SUM_Teba": "Kerintschimunde",
@@ -3837,7 +3837,7 @@ class TestWave5MainlandSEAPhonology:
         expected = {
             "b_THAI_Chumpon": "Tai",
             "b_THAI_Na_Rang": "Taiwîe",
-            "b_ayuthia": "Tschao Praya",
+            "b_ayuthia": "Tschaopraye",
             "b_bangkok": "Tatschintempel",
             "b_dong_si_mahosot": "Sankampäng",
             "b_binh_dai": "Nider-Kambudscha",
@@ -3904,7 +3904,7 @@ class TestPre867VanillaSubstrateOverrides:
             "b_clogher": ("Clochar", "sga"),
             "b_derry": ("Daire", "sga"),
             "b_sligo": ("Sligech", "sga"),
-            "b_slemish": ("Slîap Mis", "sga"),
+            "b_slemish": ("Slîapmis", "sga"),
             "b_uisneach": ("Uisnech", "sga"),
             "b_kerkinitis": ("Kerkinitis", "grc"),
             "b_wadeilannen": ("Wadden", "osx"),
@@ -3943,7 +3943,7 @@ class TestPre867VanillaSubstrateOverrides:
         # Verify Stage 4-6 Tarraconian mediation outputs
         assert v2["b_vannes"]["name"] == "Gwenet"
         assert v2["b_rennes"]["name"] == "Roazon"
-        assert v2["b_armagh"]["name"] == "Art Vacha"
+        assert v2["b_armagh"]["name"] == "Artvache"
         assert v2["b_malaga"]["name"] == "Malakah"
 
 
@@ -3957,17 +3957,17 @@ class TestMultiwordAdjectivalResolver:
 
         expected_translated = {
             # Class A: Relational / Toponymic / Ethnonymic Adjectives
-            "b_bars": "Stiawnitzer Berge",
-            "b_zolyom": "Stiawnitzer Berge",
-            "b_abauj": "Zemplîner Berge",
-            "b_deggendorf": "Beierischer Walt",
-            "b_ommen": "Ôverîseler Vecht",
-            "b_sedano": "Kantâbrische Kette",
-            "b_ferrol": "Ârtabrische Küste",
-            "b_lonigo": "Berîker Hügil",
-            "b_jalu": "Lîbische Wûste",
-            "b_comana_pontica": "Pontische Komâne",
-            "b_ascoli_piceno": "Pitzênisches Ascoli",
+            "b_bars": "Stiawnitzberge",
+            "b_zolyom": "Stiawnitzberge",
+            "b_abauj": "Zemplînberge",
+            "b_deggendorf": "Beierwalt",
+            "b_ommen": "Ôverîsel",
+            "b_sedano": "Kantâbrien",
+            "b_ferrol": "Ârtabrien",
+            "b_lonigo": "Berîke",
+            "b_jalu": "Lîbien",
+            "b_comana_pontica": "Komâne",
+            "b_ascoli_piceno": "Ascoli",
             # Class B1: Qualitative / Color / Size / Directional Adj + Generic Noun
             "b_kran": "Altberch",
             "b_preslav": "Altberch",
@@ -3985,7 +3985,7 @@ class TestMultiwordAdjectivalResolver:
             "b_rudnik": "West-Morawa",
             "b_vranje": "Sût-Morawa",
             "b_hradec-nad-moravici": "Nider-Jesenîch",
-            "b_bayreuth": "Rôter Main",
+            "b_bayreuth": "Rôtmain",
             "b_sullum": "Grôz-Katabatmus",
             "b_binh_dai": "Nider-Kambudscha",
             "b_mueang_sing": "Klein-Kwä",
@@ -3994,11 +3994,11 @@ class TestMultiwordAdjectivalResolver:
             "b_kovai": "Grôz-Kantschi",
             "b_senkadagalapura": "Grôz-Sandflôz",
             # Class C (Tier 1/2): Genitive / Possessive Constructs
-            "b_tsageri": "Letschkumer Kamm",
-            "b_bhanvad": "Katscher Bucht",
-            "b_kanthakota": "Katscher Bucht",
-            "b_lakhota": "Katscher Bucht",
-            "b_kamboika": "Kambâter Bucht",
+            "b_tsageri": "Letschkumkamm",
+            "b_bhanvad": "Katscherbucht",
+            "b_kanthakota": "Katscherbucht",
+            "b_lakhota": "Katscherbucht",
+            "b_kamboika": "Kambâtbucht",
             "b_campulung": "Marctflôz",
             "b_achit_nuur": "Atschitsê",
             # Multi-word Rule 3 -> Single-Word Tarraconian-Conformant
@@ -4016,16 +4016,16 @@ class TestMultiwordAdjectivalResolver:
 
         # Procedure 2 Tier 3 (Semantic Rupture >= 50y) preserved phonetically
         expected_tier3_phonetic = {
-            "b_feldkirchen": "Gurktaler Alpen",
-            "b_knittelfeld": "Seckauer Tûren",
-            "b_luarca": "Mar Cantâbricu",
-            "b_betanzos": "Coste Ârtabre",
-            "b_monterrei": "Matziz Galaic",
+            "b_feldkirchen": "Gurktal",
+            "b_knittelfeld": "Seckautûren",
+            "b_luarca": "Cantâbricu",
+            "b_betanzos": "Costeârtabre",
+            "b_monterrei": "Matzizgalaic",
             "b_saburkhawasht": "Dez-e Sîâh",
-            "b_launceston": "Gôn Brenn",
-            "b_kilmallock": "Tre Riavach",
+            "b_launceston": "Gônbrenn",
+            "b_kilmallock": "Treriavach",
             "b_izurum": "Bizkaiko Golkoa",
-            "b_buipe": "Birni Swartz-Volta",
+            "b_buipe": "Swartz-Volta",
         }
         for bk, exp in expected_tier3_phonetic.items():
             assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"

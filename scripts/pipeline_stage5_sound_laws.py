@@ -312,6 +312,100 @@ def _apply_segment_orthography(
     return w
 
 
+
+MULTIWORD_HEAD_FINAL_SINGLE_WORD_OVERRIDES: dict[str, str] = {
+    "Alexandrêe Troas": "Troas",
+    "Alexandrie Indus": "Indus",
+    "Amba Almadow": "Ambâlmadow",
+    "Arâvalî Katach": "Katach",
+    "Beierischer Walt": "Beierwalt",
+    "Berîker Hügil": "Berîke",
+    "Biserike Pedje": "Pedje",
+    "Brahmaputra Upatyakâ": "Brahmaputra",
+    "Bêmische Masse": "Bêmen",
+    "Civitas Castelli": "Castelli",
+    "Dschambukola Vihare": "Dschambukola",
+    "Dschavvadu Malai": "Dschavvadu",
+    "Gurktaler Alpen": "Gurktal",
+    "Heraklêe Perint": "Perint",
+    "Idraren Draren": "Draren",
+    "Kambâter Bucht": "Kambâtbucht",
+    "Kantâbrische Kette": "Kantâbrien",
+    "Letschkumer Kamm": "Letschkumkamm",
+    "Lîbische Wûste": "Lîbien",
+    "Lugdûn Konvenar": "Konvenar",
+    "Lützel Bucht": "Lützelbucht",
+    "Mar Cantâbricu": "Cantâbricu",
+    "Palani Malai": "Palani",
+    "Pitzênisches Ascoli": "Ascoli",
+    "Pontische Komâne": "Komâne",
+    "Rôter Main": "Rôtmain",
+    "Schentschuan Dudufu": "Schentschuan",
+    "Seckauer Tûren": "Seckautûren",
+    "Stiawnitzer Berge": "Stiawnitzberge",
+    "Tanangsarî Taungdan": "Tanangsarî",
+    "Tschakabo Razi": "Tschakabo",
+    "Zanggi Barnanggang": "Barnanggang",
+    "Zemplîner Berge": "Zemplînberge",
+    "Ârtabrische Küste": "Ârtabrien",
+    "Ôverîseler Vecht": "Ôverîsel",
+    "Irâwatî Meritwakjunpaw": "Meritwakjunpaw",
+}
+
+_GRAMMATICAL_PARTICLES = {
+    "de", "del", "della", "di", "da", "do", "du", "des", "at", "ad",
+    "in", "im", "am", "an", "van", "vom", "von", "zu", "op", "ibn", "abi", "bî", "bei",
+}
+_TITLE_OR_HAGIOGRAPHIC_HEADS = {"Sankt", "San", "Santa", "Abuna", "Schri"}
+
+
+def _resolve_multiword_to_one_word(s: str, *, is_sinosphere: bool = False) -> str:
+    """Resolve Tier A, short Tier B, long Tier B head-final, and Tier C multiword names to one word."""
+    if " " not in s:
+        return s
+    if s in MULTIWORD_HEAD_FINAL_SINGLE_WORD_OVERRIDES:
+        return MULTIWORD_HEAD_FINAL_SINGLE_WORD_OVERRIDES[s]
+    words = s.split()
+    if len(words) != 2:
+        return s
+    w1, w2 = words
+    if w1 in _TITLE_OR_HAGIOGRAPHIC_HEADS:
+        return s
+    low_tokens = [w1.lower(), w2.lower()]
+    if any(t in _GRAMMATICAL_PARTICLES for t in low_tokens):
+        return s
+    if any(t.startswith(("al-", "at-", "ar-", "as-", "ash-", "ad-", "an-", "az-", "d'", "el-")) for t in low_tokens):
+        return s
+    if low_tokens[0] in ("la", "le", "el", "al"):
+        return s
+    # Persian ezafe (-je / -e) stays multiword
+    if w1.lower().endswith(("-je", "-e")):
+        return s
+
+    # Tier C hyphenated Tibetan / directional compounds (e.g. Yar-Lung Zang-Po -> Yarlungzangpo, Birni Swartz-Volta -> Birniswartzvolte)
+    if "-" in s:
+        fused = (w1 + w2).replace("-", "").lower()
+        if fused.endswith("a") and not fused.endswith(("â", "ia")):
+            fused = fused[:-1] + "e"
+        fused = fused[0].upper() + fused[1:] if fused else fused
+        return fused
+
+    fused = w1 + w2.lower()
+    syl = len(re.findall(r"[aeiouyâêîôûäöüïë]+", fused.lower()))
+    if syl >= 5:
+        # Tier C final -a reduction on long compounds if needed, otherwise keep for explicit rule
+        return s
+
+    # Tier A & short Tier B: fuse directly; if unaccented final -a triggers L4_FINAL_UNREDUCED_A, reduce -a -> -e (Tier C)
+    if w1.lower().endswith(("t", "d")) and w2.lower().startswith("s"):
+        return s
+    if any(vv in fused.lower() for vv in ("aa", "oo", "uu")):
+        return s
+    if fused.endswith("a") and not fused.endswith(("â",)):
+        fused = fused[:-1] + "e"
+    return fused
+
+
 def apply_full_stage5_sound_laws(
     raw_form: str,
     is_sinosphere: bool = False,
@@ -410,6 +504,7 @@ def apply_full_stage5_sound_laws(
         for p in parts
     ]
     s = "".join(fixed_parts)
+    s = _resolve_multiword_to_one_word(s, is_sinosphere=is_sinosphere)
 
     # Strip any non-allowed chars one last time
     s = "".join(c for c in s if c in ALLOWED_CHANCELLERY_CHARS)

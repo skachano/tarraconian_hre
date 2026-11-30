@@ -109,7 +109,7 @@ NTR_HEADWORD_RE = re.compile(
     r"Dary[āa]cheh?-?ye|Dasht-?e|R[ūu]d-?e|K[ūu]h-?e|"
     r"Nahr\s+al-|Nahr|W[āa]d[īi]|Bahr\s+al-|Bahr|Jabal|Jib[āa]l|Khal[īi]j|Munkhafa[dḍ]|"
     r"Qatork[ūu]hi|Vodii|Puszcza|Fforest|Fadamar|"
-    r"Laut|Dagat|Sungai|Bukit|Gunung|Pegunungan|Pergunungan|Pagunungan|Banjaran|Kepulauan|Semenanjung|Danau|Selat|Pulau|Teluk|Tanjung|Kuala|Muara|Suku|Urang|Bundok|"
+    r"Laut|Dagat|Sungai|Bukit|Gunung|Gunuang|Walungan|Segara|Dabera|Dabra|Isole|Pegunungan|Pergunungan|Pagunungan|Banjaran|Kepulauan|Semenanjung|Danau|Selat|Pulau|Teluk|Tanjung|Kuala|Muara|Suku|Urang|Bundok|"
     r"Boeung|Stueng|Tonle|Mae|Nam|Doi|Phu|Khao|"
     r"Webi|Kogin|Mto|Odo|Ilog|Asif|Adrar|Mun[țt]ii|Muntzii|"
     r"Loch(?:\s+(?:na|an|a['’]))?|Glen|Strath|Port|Plain\s+of|Gulf\s+of|Bay\s+of|Bight\s+of|Strait\s+of|Lake|Mount|Mountain|River|Island|Inner|"
