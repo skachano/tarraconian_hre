@@ -106,6 +106,24 @@ from .mainland_sea import (
     adapt_tai_to_tarraconian,
     adapt_tai_word,
 )
+from .regional_wave5 import (
+    AFRICAN_ISOS,
+    BALTIC_BALKAN_ISOS,
+    BALTIC_CAUCASUS_BALKAN_ISOS,
+    CAUCASUS_ISOS,
+    MONGOLIC_TUNGUSIC_ISOS,
+    URALIC_FINNIC_ISOS,
+    adapt_african_to_tarraconian,
+    adapt_african_word,
+    adapt_baltic_caucasus_to_tarraconian,
+    adapt_baltic_caucasus_word,
+    adapt_caucasus_to_tarraconian,
+    adapt_caucasus_word,
+    adapt_mongolic_tungusic_to_tarraconian,
+    adapt_mongolic_tungusic_word,
+    adapt_uralic_finnic_to_tarraconian,
+    adapt_uralic_finnic_word,
+)
 from .romance_mediterranean import (
     EASTERN_ROMANCE_ISOS,
     IBERO_ISOS,
@@ -271,6 +289,16 @@ def resolve_historical_decoder(
                 return ("tai_12c", adapt_tai_to_tarraconian, adapt_tai_word)
             if iso in MON_KHMER_ISOS:
                 return ("mon_khmer_12c", adapt_mon_khmer_to_tarraconian, adapt_mon_khmer_word)
+            if iso in MONGOLIC_TUNGUSIC_ISOS:
+                return ("mongolic_tungusic_12c", adapt_mongolic_tungusic_to_tarraconian, adapt_mongolic_tungusic_word)
+            if iso in URALIC_FINNIC_ISOS:
+                return ("uralic_finnic_12c", adapt_uralic_finnic_to_tarraconian, adapt_uralic_finnic_word)
+            if iso in CAUCASUS_ISOS:
+                return ("baltic_caucasus_12c", adapt_caucasus_to_tarraconian, adapt_caucasus_word)
+            if iso in BALTIC_BALKAN_ISOS:
+                return ("baltic_caucasus_12c", adapt_baltic_caucasus_to_tarraconian, adapt_baltic_caucasus_word)
+            if iso in AFRICAN_ISOS:
+                return ("african_12c", adapt_african_to_tarraconian, adapt_african_word)
         return None
 
     if is_byzantine_greek_stem(rec, trans_family):
@@ -396,6 +424,17 @@ def resolve_historical_decoder(
         return ("tai_12c", adapt_tai_to_tarraconian, adapt_tai_word)
     if iso in MON_KHMER_ISOS:
         return ("mon_khmer_12c", adapt_mon_khmer_to_tarraconian, adapt_mon_khmer_word)
+    # Wave 5: Remaining regional families (Mongolic/Tungusic, Uralic/Finnic, Baltic/Caucasus, African)
+    if iso in MONGOLIC_TUNGUSIC_ISOS:
+        return ("mongolic_tungusic_12c", adapt_mongolic_tungusic_to_tarraconian, adapt_mongolic_tungusic_word)
+    if iso in URALIC_FINNIC_ISOS:
+        return ("uralic_finnic_12c", adapt_uralic_finnic_to_tarraconian, adapt_uralic_finnic_word)
+    if iso in CAUCASUS_ISOS:
+        return ("baltic_caucasus_12c", adapt_caucasus_to_tarraconian, adapt_caucasus_word)
+    if iso in BALTIC_BALKAN_ISOS:
+        return ("baltic_caucasus_12c", adapt_baltic_caucasus_to_tarraconian, adapt_baltic_caucasus_word)
+    if iso in AFRICAN_ISOS:
+        return ("african_12c", adapt_african_to_tarraconian, adapt_african_word)
     return None
 
 

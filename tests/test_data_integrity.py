@@ -3847,3 +3847,21 @@ class TestWave5MainlandSEAPhonology:
         }
         for bk, exp in expected.items():
             assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"
+
+
+class TestWave5RegionalPhonology:
+    """Validates Wave 5 regional decoders (Mongolic/Tungusic, Uralic/Finnic, Baltic/Caucasus, African)."""
+
+    def test_wave5_regional_resolutions(self):
+        baronies = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))["baronies"]
+        expected = {
+            "b_baghras": "Bagras",
+            "b_jugha": "Dschuga",
+            "b_bichvinta": "Bitschvinta",
+            "b_jahkamakke": "Jôhkômôhkkeburch",
+            "b_achit_nuur": "Atschit Nûr",
+            "b_burqin": "Burkinburch",
+            "b_mtskheta": "Metzcheta",
+        }
+        for bk, exp in expected.items():
+            assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"
