@@ -16,6 +16,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # carries a barony/city suffix (-burch, -char, -stein, -tôr), or reflects
 # a post-867 dynastic/urban anachronism.
 WAVE1_OVERRIDES = {
+    "k_borgu": ("Barîba", "Track_K_Choronym", "Pre-867 Bariba/Batonu middle-Niger realm (Borgu Kisra tradition is post-867)"),
+    "k_gyalrong": ("Sumpa", "Track_K_Choronym", "Pre-867 Sumpa / eastern Tibetan realm (rGyal-rong is post-imperial)"),
+    "k_leon": ("Astûrjen", "Track_K_Choronym", "Pre-867 Kingdom of Asturias (Kingdom of Leon formed in 910)"),
+    "k_valencia": ("Aragôn", "Track_K_Anchor", "Pre-867 Aragon/eastern Iberia macro-kingdom (County of Aragon from 802)"),
     "k_adal": ("Seîle", "Track_K_Choronym", "Pre-867 Zeila / Avalites coast (Adal Sultanate is 14th-15th c.)"),
     "k_badajoz": ("Lusitânjen", "Track_K_Choronym", "Classical Lusitania covering southern Portugal & Extremadura (avoiding river Yâna / post-867 Badajoz)"),
     "k_dali": ("Nandschao", "Track_K_Sino", "Pre-867 Nanzhao kingdom (Dali is post-937)"),

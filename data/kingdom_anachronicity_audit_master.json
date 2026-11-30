@@ -320,11 +320,11 @@
       "slug_match_class": "exact_capital_duchy",
       "duchy_count": 2,
       "capital_duchy": "d_borgu",
-      "capital_duchy_v2_name": "Borgu",
-      "verdict": "inherit_capital_duchy",
-      "proposed_stem": "Borgu",
-      "proposed_track": "Track_K_Cap",
-      "rationale": "Inherits capital duchy d_borgu (Borgu)"
+      "capital_duchy_v2_name": "Barîba",
+      "verdict": "override_macro_choronym",
+      "proposed_stem": "Barîba",
+      "proposed_track": "Track_K_Choronym",
+      "rationale": "Pre-867 Bariba/Batonu middle-Niger realm (Borgu Kisra tradition is post-867)"
     },
     "k_brittany": {
       "kingdom_key": "k_brittany",
@@ -524,7 +524,7 @@
       "slug_match_class": "exact_capital_duchy",
       "duchy_count": 5,
       "capital_duchy": "d_darfur",
-      "capital_duchy_v2_name": "Darfur",
+      "capital_duchy_v2_name": "Dâdschû",
       "verdict": "override_macro_choronym",
       "proposed_stem": "Dâdschû",
       "proposed_track": "Track_K_Choronym",
@@ -872,11 +872,11 @@
       "slug_match_class": "exact_capital_duchy",
       "duchy_count": 5,
       "capital_duchy": "d_gyalrong",
-      "capital_duchy_v2_name": "Gyalrong",
-      "verdict": "inherit_capital_duchy",
-      "proposed_stem": "Gyalrong",
-      "proposed_track": "Track_K_Cap",
-      "rationale": "Inherits capital duchy d_gyalrong (Gyalrong)"
+      "capital_duchy_v2_name": "Sumpa",
+      "verdict": "override_macro_choronym",
+      "proposed_stem": "Sumpa",
+      "proposed_track": "Track_K_Choronym",
+      "rationale": "Pre-867 Sumpa / eastern Tibetan realm (rGyal-rong is post-imperial)"
     },
     "k_hausaland": {
       "kingdom_key": "k_hausaland",
@@ -1329,10 +1329,10 @@
       "duchy_count": 2,
       "capital_duchy": "d_leon",
       "capital_duchy_v2_name": "Leôn",
-      "verdict": "inherit_capital_duchy",
-      "proposed_stem": "Leôn",
-      "proposed_track": "Track_K_Cap",
-      "rationale": "Inherits capital duchy d_leon (Leôn)"
+      "verdict": "override_macro_choronym",
+      "proposed_stem": "Astûrjen",
+      "proposed_track": "Track_K_Choronym",
+      "rationale": "Pre-867 Kingdom of Asturias (Kingdom of Leon formed in 910)"
     },
     "k_lhomon": {
       "kingdom_key": "k_lhomon",
@@ -1952,7 +1952,7 @@
       "slug_match_class": "exact_capital_duchy",
       "duchy_count": 9,
       "capital_duchy": "d_saryarka",
-      "capital_duchy_v2_name": "Saryarka",
+      "capital_duchy_v2_name": "Irtîsch",
       "verdict": "override_macro_choronym",
       "proposed_stem": "Irtîsch",
       "proposed_track": "Track_K_Choronym",
@@ -2265,10 +2265,10 @@
       "duchy_count": 4,
       "capital_duchy": "d_valencia",
       "capital_duchy_v2_name": "Valencia",
-      "verdict": "inherit_capital_duchy",
-      "proposed_stem": "Valencia",
-      "proposed_track": "Track_K_Cap",
-      "rationale": "Inherits capital duchy d_valencia (Valencia)"
+      "verdict": "override_macro_choronym",
+      "proposed_stem": "Aragôn",
+      "proposed_track": "Track_K_Anchor",
+      "rationale": "Pre-867 Aragon/eastern Iberia macro-kingdom (County of Aragon from 802)"
     },
     "k_venice": {
       "kingdom_key": "k_venice",
@@ -2444,7 +2444,7 @@
       "slug_match_class": "exact_capital_duchy",
       "duchy_count": 7,
       "capital_duchy": "d_zhetysu",
-      "capital_duchy_v2_name": "Dschetysu",
+      "capital_duchy_v2_name": "Karluklant",
       "verdict": "override_macro_choronym",
       "proposed_stem": "Karluklant",
       "proposed_track": "Track_K_Choronym",

@@ -28326,8 +28326,8 @@
       },
       "k_leon": {
         "key": "k_leon",
-        "tarr": "Leôn",
-        "ipa": "[lɛ.ˈoːn]",
+        "tarr": "Astûrjen",
+        "ipa": "[ˈas.tuːr.jɛn]",
         "origin": "León",
         "anachronism": "",
         "color": "#ab3348",
@@ -28488,12 +28488,12 @@
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_leon."
           }
         },
-        "tarr_hist": "Leôn",
-        "tarr_direct": "Leôn",
-        "adj": "Leônsch",
-        "track": "Track_K_Cap",
+        "tarr_hist": "Astûrjen",
+        "tarr_direct": "Astûrjen",
+        "adj": "Astûrisch",
+        "track": "Track_K_Choronym",
         "rank_frame": "Könichrîch",
-        "rationale": "Inherits capital duchy d_leon (Leôn)"
+        "rationale": "Pre-867 Kingdom of Asturias (Kingdom of Leon formed in 910)"
       },
       "k_lotharingia": {
         "key": "k_lotharingia",
@@ -30580,8 +30580,8 @@
       },
       "k_valencia": {
         "key": "k_valencia",
-        "tarr": "Valencia",
-        "ipa": "[ˈva.lɛn.tsɪ.a]",
+        "tarr": "Aragôn",
+        "ipa": "[a.ra.ˈɣoːn]",
         "origin": "Valencia",
         "anachronism": "",
         "color": "#16717a",
@@ -30970,12 +30970,12 @@
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_valencia."
           }
         },
-        "tarr_hist": "Valencia",
-        "tarr_direct": "Valencia",
-        "adj": "Valenciasch",
-        "track": "Track_K_Cap",
+        "tarr_hist": "Aragôn",
+        "tarr_direct": "Aragôn",
+        "adj": "Aragônsch",
+        "track": "Track_K_Anchor",
         "rank_frame": "Könichrîch",
-        "rationale": "Inherits capital duchy d_valencia (Valencia)"
+        "rationale": "Pre-867 Aragon/eastern Iberia macro-kingdom (County of Aragon from 802)"
       },
       "x_script_3965": {
         "key": "x_script_3965",
@@ -32782,16 +32782,16 @@
       },
       "k_borgu": {
         "key": "k_borgu",
-        "tarr": "Borgu",
-        "ipa": "[ˈbɔr.ɡʊ]",
+        "tarr": "Barîba",
+        "ipa": "[ˈba.riː.ba]",
         "origin": "Borgu",
         "anachronism": "",
         "color": "#3069a8",
         "duchies": {
           "d_borgu": {
             "key": "d_borgu",
-            "tarr": "Borgu",
-            "ipa": "[ˈbɔr.ɡʊ]",
+            "tarr": "Barîba",
+            "ipa": "[ˈba.riː.ba]",
             "origin": "Borgu",
             "anachronism": "",
             "color": "#3069a8",
@@ -32883,9 +32883,9 @@
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Borgu",
-            "tarr_direct": "Borgu",
-            "adj": "Borgusch",
+            "tarr_hist": "Barîba",
+            "tarr_direct": "Barîba",
+            "adj": "Barîbasch",
             "track": "Track_D_Choronym",
             "rank_frame": "Gubernat",
             "rationale": "Traditional Bariba/Borgu middle-Niger region."
@@ -32975,12 +32975,12 @@
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_savalu."
           }
         },
-        "tarr_hist": "Borgu",
-        "tarr_direct": "Borgu",
-        "adj": "Borgusch",
-        "track": "Track_K_Cap",
+        "tarr_hist": "Barîba",
+        "tarr_direct": "Barîba",
+        "adj": "Barîbasch",
+        "track": "Track_K_Choronym",
         "rank_frame": "Könichrîch",
-        "rationale": "Inherits capital duchy d_borgu (Borgu)"
+        "rationale": "Pre-867 Bariba/Batonu middle-Niger realm (Borgu Kisra tradition is post-867)"
       },
       "k_guinea": {
         "key": "k_guinea",
@@ -39967,8 +39967,8 @@
         "duchies": {
           "d_darfur": {
             "key": "d_darfur",
-            "tarr": "Darfur",
-            "ipa": "[dar.ˈfʊr]",
+            "tarr": "Dâdschû",
+            "ipa": "[daː.ˈdʒuː]",
             "origin": "Tûrre (in-game: Dárfúr)",
             "anachronism": "Anachronistic foundation evaluated in 1122 Imperial Chancellery audit.",
             "color": "#ab3348",
@@ -40029,9 +40029,9 @@
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Darfur",
-            "tarr_direct": "Darfur",
-            "adj": "Darfurisch",
+            "tarr_hist": "Dâdschû",
+            "tarr_direct": "Dâdschû",
+            "adj": "Dâdschûsch",
             "track": "Track_D_Choronym",
             "rank_frame": "Gubernat",
             "rationale": "Indigenous Fur / Jebel Marra highland territory."
@@ -67048,8 +67048,8 @@
           },
           "d_saryarka": {
             "key": "d_saryarka",
-            "tarr": "Saryarka",
-            "ipa": "[ˈsar.jar.ka]",
+            "tarr": "Irtîsch",
+            "ipa": "[ɪr.ˈtiːʃ]",
             "origin": "Qarasaryarka",
             "anachronism": "",
             "color": "#c28b23",
@@ -67122,9 +67122,9 @@
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Saryarka",
-            "tarr_direct": "Saryarka",
-            "adj": "Saryarkasch",
+            "tarr_hist": "Irtîsch",
+            "tarr_direct": "Irtîsch",
+            "adj": "Irtîschisch",
             "track": "Track_D_Choronym",
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 historical province/region Saryarka across e_tartaria."
@@ -67613,8 +67613,8 @@
           },
           "d_zhetysu": {
             "key": "d_zhetysu",
-            "tarr": "Dschetysu",
-            "ipa": "[ˈdʒɛ.tɪ.zʊ]",
+            "tarr": "Karluklant",
+            "ipa": "[ˈkar.lʊ.klant]",
             "origin": "Zhetysu",
             "anachronism": "",
             "color": "#c28b23",
@@ -67724,9 +67724,9 @@
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Dschetysu",
-            "tarr_direct": "Dschetysu",
-            "adj": "Dschetysusch",
+            "tarr_hist": "Karluklant",
+            "tarr_direct": "Karluklant",
+            "adj": "Karluklantsch",
             "track": "Track_D_Choronym",
             "rank_frame": "March",
             "rationale": "Pre-867 historical province/region Zhetysu across e_tartaria."
@@ -68696,8 +68696,8 @@
       },
       "k_gyalrong": {
         "key": "k_gyalrong",
-        "tarr": "Gyalrong",
-        "ipa": "[ˈɡjal.rɔŋ]",
+        "tarr": "Sumpa",
+        "ipa": "[ˈsʊm.pa]",
         "origin": "Gyalrong",
         "anachronism": "",
         "color": "#16717a",
@@ -68945,8 +68945,8 @@
           },
           "d_gyalrong": {
             "key": "d_gyalrong",
-            "tarr": "Gyalrong",
-            "ipa": "[ˈɡjal.rɔŋ]",
+            "tarr": "Sumpa",
+            "ipa": "[ˈsʊm.pa]",
             "origin": "Gyalrong",
             "anachronism": "",
             "color": "#16717a",
@@ -69040,9 +69040,9 @@
                 "hanzi": "岷山"
               }
             },
-            "tarr_hist": "Gyalrong",
-            "tarr_direct": "Gyalrong",
-            "adj": "Gyalrongisch",
+            "tarr_hist": "Sumpa",
+            "tarr_direct": "Sumpa",
+            "adj": "Sumpasch",
             "track": "Track_D_Choronym",
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 historical province/region Gyalrong across e_tibet."
@@ -69117,12 +69117,12 @@
             "rationale": "Modern PRC Tibetan autonomous prefecture (Huangnan); inherit capital county v2."
           }
         },
-        "tarr_hist": "Gyalrong",
-        "tarr_direct": "Gyalrong",
-        "adj": "Gyalrongisch",
-        "track": "Track_K_Cap",
+        "tarr_hist": "Sumpa",
+        "tarr_direct": "Sumpa",
+        "adj": "Sumpasch",
+        "track": "Track_K_Choronym",
         "rank_frame": "Könichrîch",
-        "rationale": "Inherits capital duchy d_gyalrong (Gyalrong)"
+        "rationale": "Pre-867 Sumpa / eastern Tibetan realm (rGyal-rong is post-imperial)"
       },
       "k_kham": {
         "key": "k_kham",

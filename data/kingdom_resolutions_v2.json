@@ -4,9 +4,9 @@
     "pipeline": "Tarraconian Kingdom Naming Pipeline v2 (Stages K0-K4)",
     "total_kingdoms": 213,
     "track_counts": {
-      "Track_K_Anchor": 30,
-      "Track_K_Cap": 34,
-      "Track_K_Choronym": 111,
+      "Track_K_Anchor": 31,
+      "Track_K_Cap": 30,
+      "Track_K_Choronym": 114,
       "Track_K_Sino": 38
     },
     "disambiguation_applied_total": 0,
@@ -773,11 +773,11 @@
     },
     "k_borgu": {
       "kingdom_key": "k_borgu",
-      "name": "Borgu",
-      "k_tarr_direct": "Borgu",
-      "k_tarr_hist": "Borgu",
-      "k_ipa": "[ˈbɔr.ɡʊ]",
-      "k_adj": "Borgusch",
+      "name": "Barîba",
+      "k_tarr_direct": "Barîba",
+      "k_tarr_hist": "Barîba",
+      "k_ipa": "[ˈba.riː.ba]",
+      "k_adj": "Barîbasch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -787,9 +787,9 @@
       "capital_duchy": "d_borgu",
       "capital_county": "c_nikki",
       "slug_match_class": "exact_capital_duchy",
-      "kingdom_track": "Track_K_Cap",
-      "source_ref": "duchy_v2_capital:d_borgu",
-      "decoder_tag": "inherited_duchy_v2",
+      "kingdom_track": "Track_K_Choronym",
+      "source_ref": "kingdom_audit:override_macro_choronym",
+      "decoder_tag": "stage_k3_direct",
       "dominant_coinage_culture": "Hausa-Mashriqi",
       "dominant_substrate_culture": "Yorubo-Guani-Gur",
       "dominant_transmission_culture": "Yorubo-Guani-Gur",
@@ -798,7 +798,7 @@
       "county_count": 9,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Inherits capital duchy d_borgu (Borgu)"
+      "rationale": "Pre-867 Bariba/Batonu middle-Niger realm (Borgu Kisra tradition is post-867)"
     },
     "k_brittany": {
       "kingdom_key": "k_brittany",
@@ -2107,11 +2107,11 @@
     },
     "k_gyalrong": {
       "kingdom_key": "k_gyalrong",
-      "name": "Gyalrong",
-      "k_tarr_direct": "Gyalrong",
-      "k_tarr_hist": "Gyalrong",
-      "k_ipa": "[ˈɡjal.rɔŋ]",
-      "k_adj": "Gyalrongisch",
+      "name": "Sumpa",
+      "k_tarr_direct": "Sumpa",
+      "k_tarr_hist": "Sumpa",
+      "k_ipa": "[ˈsʊm.pa]",
+      "k_adj": "Sumpasch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -2121,9 +2121,9 @@
       "capital_duchy": "d_gyalrong",
       "capital_county": "c_barkam",
       "slug_match_class": "exact_capital_duchy",
-      "kingdom_track": "Track_K_Cap",
-      "source_ref": "duchy_v2_capital:d_gyalrong",
-      "decoder_tag": "inherited_duchy_v2",
+      "kingdom_track": "Track_K_Choronym",
+      "source_ref": "kingdom_audit:override_macro_choronym",
+      "decoder_tag": "stage_k3_direct",
       "dominant_coinage_culture": "han",
       "dominant_substrate_culture": "bodpa",
       "dominant_transmission_culture": "han",
@@ -2132,7 +2132,7 @@
       "county_count": 19,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Inherits capital duchy d_gyalrong (Gyalrong)"
+      "rationale": "Pre-867 Sumpa / eastern Tibetan realm (rGyal-rong is post-imperial)"
     },
     "k_hausaland": {
       "kingdom_key": "k_hausaland",
@@ -3209,11 +3209,11 @@
     },
     "k_leon": {
       "kingdom_key": "k_leon",
-      "name": "Leôn",
-      "k_tarr_direct": "Leôn",
-      "k_tarr_hist": "Leôn",
-      "k_ipa": "[lɛ.ˈoːn]",
-      "k_adj": "Leônsch",
+      "name": "Astûrjen",
+      "k_tarr_direct": "Astûrjen",
+      "k_tarr_hist": "Astûrjen",
+      "k_ipa": "[ˈas.tuːr.jɛn]",
+      "k_adj": "Astûrisch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -3223,9 +3223,9 @@
       "capital_duchy": "d_leon",
       "capital_county": "c_leon",
       "slug_match_class": "exact_capital_duchy",
-      "kingdom_track": "Track_K_Cap",
-      "source_ref": "duchy_v2_capital:d_leon",
-      "decoder_tag": "inherited_duchy_v2",
+      "kingdom_track": "Track_K_Choronym",
+      "source_ref": "kingdom_audit:override_macro_choronym",
+      "decoder_tag": "stage_k3_direct",
       "dominant_coinage_culture": "asturleonese",
       "dominant_substrate_culture": "asturleonese",
       "dominant_transmission_culture": "castilian",
@@ -3234,7 +3234,7 @@
       "county_count": 7,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Inherits capital duchy d_leon (Leôn)"
+      "rationale": "Pre-867 Kingdom of Asturias (Kingdom of Leon formed in 910)"
     },
     "k_lhomon": {
       "kingdom_key": "k_lhomon",
@@ -5471,11 +5471,11 @@
     },
     "k_valencia": {
       "kingdom_key": "k_valencia",
-      "name": "Valencia",
-      "k_tarr_direct": "Valencia",
-      "k_tarr_hist": "Valencia",
-      "k_ipa": "[ˈva.lɛn.tsɪ.a]",
-      "k_adj": "Valenciasch",
+      "name": "Aragôn",
+      "k_tarr_direct": "Aragôn",
+      "k_tarr_hist": "Aragôn",
+      "k_ipa": "[a.ra.ˈɣoːn]",
+      "k_adj": "Aragônsch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -5485,9 +5485,9 @@
       "capital_duchy": "d_valencia",
       "capital_county": "c_valencia",
       "slug_match_class": "exact_capital_duchy",
-      "kingdom_track": "Track_K_Cap",
-      "source_ref": "duchy_v2_capital:d_valencia",
-      "decoder_tag": "inherited_duchy_v2",
+      "kingdom_track": "Track_K_Anchor",
+      "source_ref": "kingdom_audit:override_macro_choronym",
+      "decoder_tag": "stage_k3_direct",
       "dominant_coinage_culture": "levantine",
       "dominant_substrate_culture": "levantine",
       "dominant_transmission_culture": "levantine",
@@ -5496,7 +5496,7 @@
       "county_count": 19,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Inherits capital duchy d_valencia (Valencia)"
+      "rationale": "Pre-867 Aragon/eastern Iberia macro-kingdom (County of Aragon from 802)"
     },
     "k_venice": {
       "kingdom_key": "k_venice",
