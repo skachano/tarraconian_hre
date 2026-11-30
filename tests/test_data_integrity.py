@@ -3891,3 +3891,26 @@ class TestModeBEtymologyAnachronicity:
         assert baronies["b_minsk"]["b_tarr_hist"] == "Dregowitz"
         assert baronies["b_kleve"]["b_tarr_hist"] == "Rîn"
         assert baronies["b_kleve"]["source_language_code"] == "gmh"
+
+
+class TestPre867VanillaSubstrateOverrides:
+    """Validates targeted pre867_attested_vanilla substrate-ISO and exonym overrides."""
+
+    def test_pre867_vanilla_unmasked_exonyms(self):
+        baronies = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))["baronies"]
+        expected = {
+            "b_kiev": ("Kijewveste", "orv"),
+            "b_daquqa": ("Dakuka", "ara"),
+            "b_clogher": ("Clochar", "sga"),
+            "b_derry": ("Daire", "sga"),
+            "b_sligo": ("Sligech", "sga"),
+            "b_slemish": ("Slîap Mis", "sga"),
+            "b_uisneach": ("Uisnech", "sga"),
+            "b_kerkinitis": ("Kerkinitisburch", "grc"),
+            "b_wadeilannen": ("Wadden", "osx"),
+            "b_faustinopolis": ("Faustinopolis", "grc"),
+            "b_sagalassus": ("Sagalassos", "grc"),
+        }
+        for bk, (exp_name, exp_iso) in expected.items():
+            assert baronies[bk]["b_tarr_hist"] == exp_name, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp_name}"
+            assert baronies[bk]["source_language_code"] == exp_iso, f"{bk}: got {baronies[bk]['source_language_code']} != {exp_iso}"

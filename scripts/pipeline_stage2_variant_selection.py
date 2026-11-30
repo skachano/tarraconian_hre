@@ -312,6 +312,91 @@ def build_iso_search_tiers(
 
 
 
+
+# ---------------------------------------------------------------------------
+# Targeted pre867_attested_vanilla Substrate-ISO & Exonym Overrides
+# (unmasks non-German substrates tagged gmh/goh under Tarraconian/Germanic coinage)
+# ---------------------------------------------------------------------------
+PRE867_VANILLA_EXONYM_OVERRIDES: dict[str, tuple[str, str, str]] = {
+    "b_kiev": ("Kijew", "orv", "Old East Slavic"),
+    "b_daquqa": ("Dakuka", "ara", "Arabic"),
+    "b_clogher": ("Clochar", "sga", "Old Irish"),
+    "b_derry": ("Daire", "sga", "Old Irish"),
+    "b_sligo": ("Sligech", "sga", "Old Irish"),
+    "b_slemish": ("Slîab Mis", "sga", "Old Irish"),
+    "b_uisneach": ("Uisnech", "sga", "Old Irish"),
+    "b_lomond": ("Lomond", "sga", "Goidelic"),
+    "b_kerkinitis": ("Kerkinitis", "grc", "Medieval Greek"),
+    "b_wadeilannen": ("Wadden", "osx", "Old Saxon / Frisian"),
+    "b_mondonedo": ("Mondonjedo", "glg", "Galician"),
+    "b_chalus": ("Châlus", "oci", "Occitan"),
+    "b_uses": ("Uzès", "oci", "Occitan"),
+    "b_asciano": ("Asciano", "ita", "Italian"),
+    "b_chiusi": ("Chiusi", "ita", "Italian"),
+    "b_faustinopolis": ("Faustinopolis", "grc", "Medieval Greek"),
+    "b_podandus": ("Podandos", "grc", "Medieval Greek"),
+    "b_sagalassus": ("Sagalassos", "grc", "Medieval Greek"),
+    "b_comitanassus": ("Komitanassos", "grc", "Medieval Greek"),
+    "b_selinus": ("Selinûs", "grc", "Medieval Greek"),
+}
+
+PRE867_VANILLA_SUBSTRATE_ISO_OVERRIDES: dict[str, tuple[str, str]] = {
+    "b_armaxa": ("grc", "Medieval Greek"),
+    "b_carissa": ("grc", "Medieval Greek"),
+    "b_ecobrogis": ("grc", "Medieval Greek"),
+    "b_garsaura": ("grc", "Medieval Greek"),
+    "b_herpha": ("grc", "Medieval Greek"),
+    "b_hiskampis": ("grc", "Medieval Greek"),
+    "b_kalos_limen": ("grc", "Medieval Greek"),
+    "b_labin": ("grc", "Medieval Greek"),
+    "b_latakia": ("grc", "Medieval Greek"),
+    "b_limyra": ("grc", "Medieval Greek"),
+    "b_mat": ("grc", "Medieval Greek"),
+    "b_myra": ("grc", "Medieval Greek"),
+    "b_papira": ("grc", "Medieval Greek"),
+    "b_side": ("grc", "Medieval Greek"),
+    "b_soanda": ("grc", "Medieval Greek"),
+    "b_vindia": ("grc", "Medieval Greek"),
+    "b_zagora": ("grc", "Medieval Greek"),
+    "b_zeila_CHA": ("grc", "Medieval Greek"),
+    "b_aube": ("fro", "Old French"),
+    "b_belley": ("frp", "Arpitan"),
+    "b_briancon": ("fro", "Old French"),
+    "b_chablis": ("fro", "Old French"),
+    "b_die": ("fro", "Old French"),
+    "b_gap": ("fro", "Old French"),
+    "b_loudun": ("fro", "Old French"),
+    "b_perche": ("fro", "Old French"),
+    "b_pombia": ("ita", "Italian"),
+    "b_romans": ("fro", "Old French"),
+    "b_romigny": ("fro", "Old French"),
+    "b_salins": ("fro", "Old French"),
+    "b_tourraine": ("fro", "Old French"),
+    "b_lessinia": ("ita", "Italian"),
+    "b_malamacco": ("ita", "Italian"),
+    "b_berga": ("ara", "Arabic"),
+    "b_wadi_ghamid": ("ara", "Arabic"),
+    "b_dai": ("ber", "Berber"),
+    "b_nakur": ("ber", "Berber"),
+    "b_sabiba": ("ber", "Berber"),
+    "b_walila": ("ber", "Berber"),
+    "b_watit": ("ber", "Berber"),
+    "b_fesensac": ("eus", "Basque"),
+    "b_fronsac": ("eus", "Basque"),
+    "b_tursan": ("eus", "Basque"),
+    "b_nektesi": ("xcl", "Classical Armenian"),
+    "b_ujarma": ("xcl", "Classical Armenian"),
+    "b_izborsk": ("orv", "Old East Slavic"),
+    "b_ladoga": ("orv", "Old East Slavic"),
+    "b_murom": ("urj", "Uralic"),
+    "b_scaptopara": ("grc", "Medieval Greek"),
+    "b_simancas": ("spa", "Ibero-Romance"),
+    "b_trujillo": ("spa", "Ibero-Romance"),
+    "b_vigo": ("glg", "Galician"),
+    "b_waram": ("ful", "Fula"),
+    "b_lyme": ("ang", "Old English"),
+}
+
 # ---------------------------------------------------------------------------
 # Mode A: Post-1194 Etymology Anachronicity Remediation
 # ---------------------------------------------------------------------------
@@ -782,6 +867,11 @@ def run_stage2() -> dict[str, Any]:
                 selected_native = mor_cjk
             selected_iso = anchor_info.get("primary_iso") or (audit_morphemes[0].get("language_code") if audit_morphemes else None)
             selected_lang = anchor_info.get("ck3_language")
+            if stem_source == "pre867_attested_vanilla":
+                if bk in PRE867_VANILLA_EXONYM_OVERRIDES:
+                    selected_form, selected_iso, selected_lang = PRE867_VANILLA_EXONYM_OVERRIDES[bk]
+                elif bk in PRE867_VANILLA_SUBSTRATE_ISO_OVERRIDES:
+                    selected_iso, selected_lang = PRE867_VANILLA_SUBSTRATE_ISO_OVERRIDES[bk]
             match_tier = "pre867_attested_anchor"
             npn = audit_rec.get("natural_proper_name") or {}
             stem_category = npn.get("type") or ("eponym" if audit_rec.get("eponym") else "attested_historical")
