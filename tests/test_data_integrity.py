@@ -290,7 +290,7 @@ class TestCountiesGeoJSON:
 
         assert "c_byzantion" in by_key
         byz = by_key["c_byzantion"]
-        assert byz.get("tarr_hist") == 'Constantinople'
+        assert byz.get("tarr_hist") == 'Konstantinupel'
         assert byz["empire"] == "e_macedonia"
         assert byz["e_tarr"] == "Dat Imperi van Bizantjen"
         assert byz["kingdom"] == "k_thessalonika"

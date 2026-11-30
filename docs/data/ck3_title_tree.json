@@ -2110,18 +2110,18 @@
           },
           "d_alexandria": {
             "key": "d_alexandria",
-            "tarr": "Alexandria",
-            "ipa": "[ˈa.lɛk.san.drɪ.a]",
+            "tarr": "Al-Iskandariyya",
+            "ipa": "[al ˈɪs.kan.da.rɪ.ɪ.ja]",
             "origin": "Alexandria",
             "anachronism": "",
             "color": "#ab3348",
             "counties": {
               "c_alexandria": {
                 "key": "c_alexandria",
-                "tarr": "Alexandria",
-                "tarr_direct": "Alexandria",
-                "tarr_hist": "Alexandria",
-                "ipa": "[ˈa.lɛk.san.drɪ.a]",
+                "tarr": "Al-Iskandariyya",
+                "tarr_direct": "Al-Iskandariyya",
+                "tarr_hist": "Al-Iskandariyya",
+                "ipa": "[al ˈɪs.kan.da.rɪ.ɪ.ja]",
                 "origin": "Alexandria",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_alexandria.",
                 "color": "#ab3348",
@@ -2130,7 +2130,7 @@
                   "b_al-hamam",
                   "b_wadi_natrun"
                 ],
-                "adj": "Alexandriaer",
+                "adj": "Al-Iskandariyyaer",
                 "track": "Track_C_Cap"
               },
               "c_siwa": {
@@ -2168,9 +2168,9 @@
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Alexandria",
-            "tarr_direct": "Alexandria",
-            "adj": "Alexandriaer",
+            "tarr_hist": "Al-Iskandariyya",
+            "tarr_direct": "Al-Iskandariyya",
+            "adj": "Al-Iskandariyyaer",
             "track": "Track_D_Cap",
             "rank_frame": "March",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_alexandria."
@@ -2285,10 +2285,10 @@
               },
               "c_giza": {
                 "key": "c_giza",
-                "tarr": "Gizeh",
-                "tarr_direct": "Gizeh",
-                "tarr_hist": "Gizeh",
-                "ipa": "[ˈɡɪ.tsɛh]",
+                "tarr": "Al-Dschiza",
+                "tarr_direct": "Al-Dschiza",
+                "tarr_hist": "Al-Dschiza",
+                "ipa": "[al ˈdʒɪ.tsa]",
                 "origin": "Giza",
                 "anachronism": "Spelling variant of pre-867 capital b_gizeh.",
                 "color": "#16717a",
@@ -2297,7 +2297,7 @@
                   "b_abu_ghalib",
                   "b_busir"
                 ],
-                "adj": "Gizeher",
+                "adj": "Al-Dschizaer",
                 "track": "Track_C_Cap"
               }
             },
@@ -2962,10 +2962,10 @@
               },
               "c_tangiers": {
                 "key": "c_tangiers",
-                "tarr": "Tangier",
-                "tarr_direct": "Tangier",
-                "tarr_hist": "Tangier",
-                "ipa": "[ta.ŋɪ.ˈɛr]",
+                "tarr": "Tandschah",
+                "tarr_direct": "Tandschah",
+                "tarr_hist": "Tandschah",
+                "ipa": "[ˈtan.dʒah]",
                 "origin": "Tangiers",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_tangiers.",
                 "color": "#3069a8",
@@ -2975,7 +2975,7 @@
                   "b_kasr_al-kabir",
                   "b_tahlit"
                 ],
-                "adj": "Tangier",
+                "adj": "Tandschaher",
                 "track": "Track_C_Cap"
               }
             },
@@ -8977,10 +8977,10 @@
             "counties": {
               "c_acre": {
                 "key": "c_acre",
-                "tarr": "Acre",
-                "tarr_direct": "Acre",
-                "tarr_hist": "Acre",
-                "ipa": "[ˈa.krə]",
+                "tarr": "Akka",
+                "tarr_direct": "Akka",
+                "tarr_hist": "Akka",
+                "ipa": "[ˈa.ka]",
                 "origin": "Tîr (in-game: Acre)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_acre.",
                 "color": "#3069a8",
@@ -8988,7 +8988,7 @@
                   "b_acre",
                   "b_tyre"
                 ],
-                "adj": "Acrer",
+                "adj": "Akkaer",
                 "track": "Track_C_Cap"
               },
               "c_irbid": {
@@ -14625,10 +14625,10 @@
             "counties": {
               "c_famagusta": {
                 "key": "c_famagusta",
-                "tarr": "Famagusta",
-                "tarr_direct": "Famagusta",
-                "tarr_hist": "Famagusta",
-                "ipa": "[ˈfa.ma.ɣʊs.ta]",
+                "tarr": "Ammochost",
+                "tarr_direct": "Ammochost",
+                "tarr_hist": "Ammochost",
+                "ipa": "[ˈa.mɔ.xɔst]",
                 "origin": "Ammochôst (in-game: Famagusta)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_famagusta.",
                 "color": "#b84f18",
@@ -14637,15 +14637,15 @@
                   "b_cerynia",
                   "b_soli_CYP"
                 ],
-                "adj": "Famagustaer",
+                "adj": "Ammochoster",
                 "track": "Track_C_Cap"
               },
               "c_nicosia": {
                 "key": "c_nicosia",
-                "tarr": "Nicosia",
-                "tarr_direct": "Nicosia",
-                "tarr_hist": "Nicosia",
-                "ipa": "[ˈnɪ.kɔ.zɪ.a]",
+                "tarr": "Lefkosia",
+                "tarr_direct": "Lefkosia",
+                "tarr_hist": "Lefkosia",
+                "ipa": "[ˈlɛf.kɔ.zɪ.a]",
                 "origin": "Leukosîe (in-game: Nicosia)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_nicosia.",
                 "color": "#3b824a",
@@ -14654,7 +14654,7 @@
                   "b_limisol",
                   "b_paphos"
                 ],
-                "adj": "Nicosiaer",
+                "adj": "Lefkosiaer",
                 "track": "Track_C_Cap"
               }
             },
@@ -14691,10 +14691,10 @@
             "counties": {
               "c_chandax": {
                 "key": "c_chandax",
-                "tarr": "Iraklio",
-                "tarr_direct": "Iraklio",
-                "tarr_hist": "Iraklio",
-                "ipa": "[ˈɪ.ra.klɪ.ɔ]",
+                "tarr": "Chandax",
+                "tarr_direct": "Chandax",
+                "tarr_hist": "Chandax",
+                "ipa": "[ˈxan.daks]",
                 "origin": "Chandâx (in-game: Chandax)",
                 "anachronism": "Arab/Byzantine name of pre-867 capital b_iraklio (Heraklion / Chandax).",
                 "color": "#ab3348",
@@ -14703,7 +14703,7 @@
                   "b_agiosnikolaos",
                   "b_ierapetra"
                 ],
-                "adj": "Iraklioer",
+                "adj": "Chandaxer",
                 "track": "Track_C_Cap"
               },
               "c_chania": {
@@ -15857,10 +15857,10 @@
               },
               "c_lecce": {
                 "key": "c_lecce",
-                "tarr": "Lecce",
-                "tarr_direct": "Lecce",
-                "tarr_hist": "Lecce",
-                "ipa": "[ˈlɛk.tsə]",
+                "tarr": "Luppia",
+                "tarr_direct": "Luppia",
+                "tarr_hist": "Luppia",
+                "ipa": "[ˈlʊ.pɪ.a]",
                 "origin": "Letsche (Lecce",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_lecce.",
                 "color": "#ab3348",
@@ -15869,7 +15869,7 @@
                   "b_brindisi",
                   "b_orlanto"
                 ],
-                "adj": "Leccer",
+                "adj": "Luppiaer",
                 "track": "Track_C_Cap"
               }
             },
@@ -21290,10 +21290,10 @@
               },
               "c_brugge": {
                 "key": "c_brugge",
-                "tarr": "Bruges",
-                "tarr_direct": "Bruges",
-                "tarr_hist": "Bruges",
-                "ipa": "[ˈbrʊ.ɣɛs]",
+                "tarr": "Brugge",
+                "tarr_direct": "Brugge",
+                "tarr_hist": "Brugge",
+                "ipa": "[ˈbrʊɡ.ɡə]",
                 "origin": "Brugge",
                 "anachronism": "Dutch orthographic variant of pre-867 capital b_bruges.",
                 "color": "#3b824a",
@@ -21302,7 +21302,7 @@
                   "b_gent",
                   "b_roeselare"
                 ],
-                "adj": "Brugeser",
+                "adj": "Brugger",
                 "track": "Track_C_Cap"
               },
               "c_guines": {
@@ -21408,10 +21408,10 @@
               },
               "c_bordeaux": {
                 "key": "c_bordeaux",
-                "tarr": "Bordeaux",
-                "tarr_direct": "Bordeaux",
-                "tarr_hist": "Bordeaux",
-                "ipa": "[ˈbɔr.dɛ.aʊks]",
+                "tarr": "Bordeu",
+                "tarr_direct": "Bordeu",
+                "tarr_hist": "Bordeu",
+                "ipa": "[ˈbɔr.døʏ]",
                 "origin": "Bordeaux",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_bordeaux.",
                 "color": "#16717a",
@@ -21421,7 +21421,7 @@
                   "b_blaye",
                   "b_fronsac"
                 ],
-                "adj": "Bordeauxer",
+                "adj": "Bordeuer",
                 "track": "Track_C_Cap"
               },
               "c_labourd": {
@@ -21492,10 +21492,10 @@
               },
               "c_beziers": {
                 "key": "c_beziers",
-                "tarr": "Bêziers",
-                "tarr_direct": "Bêziers",
-                "tarr_hist": "Bêziers",
-                "ipa": "[ˈbeː.tsɪ.ɛrs]",
+                "tarr": "Besiers",
+                "tarr_direct": "Besiers",
+                "tarr_hist": "Besiers",
+                "ipa": "[ˈbɛ.zɪ.ɛrs]",
                 "origin": "Béziers",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_beziers.",
                 "color": "#3b824a",
@@ -21504,15 +21504,15 @@
                   "b_lodeve",
                   "b_agde"
                 ],
-                "adj": "Bêzierser",
+                "adj": "Besierser",
                 "track": "Track_C_Cap"
               },
               "c_carcassonne": {
                 "key": "c_carcassonne",
-                "tarr": "Carcassonne",
-                "tarr_direct": "Carcassonne",
-                "tarr_hist": "Carcassonne",
-                "ipa": "[kar.ka.ˈsɔ.nə]",
+                "tarr": "Carcassôn",
+                "tarr_direct": "Carcassôn",
+                "tarr_hist": "Carcassôn",
+                "ipa": "[kar.ka.ˈsoːn]",
                 "origin": "Carcassonne",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_carcassonne.",
                 "color": "#ab3348",
@@ -21521,7 +21521,7 @@
                   "b_limoux",
                   "b_narbonne"
                 ],
-                "adj": "Carcassonner",
+                "adj": "Carcassôner",
                 "track": "Track_C_Cap"
               },
               "c_foix": {
@@ -21719,8 +21719,8 @@
           },
           "d_orleans": {
             "key": "d_orleans",
-            "tarr": "Orlêans",
-            "ipa": "[ˈɔr.leː.ans]",
+            "tarr": "Orliens",
+            "ipa": "[ˈɔr.lɪ.ɛns]",
             "origin": "Orleans",
             "anachronism": "",
             "color": "#b84f18",
@@ -21762,10 +21762,10 @@
               },
               "c_orleans": {
                 "key": "c_orleans",
-                "tarr": "Orlêans",
-                "tarr_direct": "Orlêans",
-                "tarr_hist": "Orlêans",
-                "ipa": "[ˈɔr.leː.ans]",
+                "tarr": "Orliens",
+                "tarr_direct": "Orliens",
+                "tarr_hist": "Orliens",
+                "ipa": "[ˈɔr.lɪ.ɛns]",
                 "origin": "Orléans",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_orleans.",
                 "color": "#c28b23",
@@ -21775,7 +21775,7 @@
                   "b_olivet",
                   "b_vierzon"
                 ],
-                "adj": "Orlêanser",
+                "adj": "Orlienser",
                 "track": "Track_C_Cap"
               },
               "c_sancerre": {
@@ -21812,9 +21812,9 @@
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Orlêans",
-            "tarr_direct": "Orlêans",
-            "adj": "Orlêanser",
+            "tarr_hist": "Orliens",
+            "tarr_direct": "Orliens",
+            "adj": "Orlienser",
             "track": "Track_D_Cap",
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_orleans."
@@ -21907,8 +21907,8 @@
           },
           "d_toulouse": {
             "key": "d_toulouse",
-            "tarr": "Toulouse",
-            "ipa": "[tɔʊ.ˈlɔʊ.zə]",
+            "tarr": "Tolôse",
+            "ipa": "[tɔ.ˈloː.zə]",
             "origin": "Toulouse",
             "anachronism": "",
             "color": "#3b824a",
@@ -21985,10 +21985,10 @@
               },
               "c_toulouse": {
                 "key": "c_toulouse",
-                "tarr": "Toulouse",
-                "tarr_direct": "Toulouse",
-                "tarr_hist": "Toulouse",
-                "ipa": "[tɔʊ.ˈlɔʊ.zə]",
+                "tarr": "Tolôse",
+                "tarr_direct": "Tolôse",
+                "tarr_hist": "Tolôse",
+                "ipa": "[tɔ.ˈloː.zə]",
                 "origin": "Toulouse",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_toulouse.",
                 "color": "#c28b23",
@@ -21998,13 +21998,13 @@
                   "b_castelsarrasin",
                   "b_beaumont_sur_leze"
                 ],
-                "adj": "Toulouser",
+                "adj": "Tolôser",
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Toulouse",
-            "tarr_direct": "Toulouse",
-            "adj": "Toulouser",
+            "tarr_hist": "Tolôse",
+            "tarr_direct": "Tolôse",
+            "adj": "Tolôser",
             "track": "Track_D_Anchor",
             "rank_frame": "Gubernat",
             "rationale": "Both capital c_quercy (Kertzy) and eponymous constituent county c_toulouse (Toulouse) are pre-867 anchored; preserve eponymous duchy seat Toulouse."
@@ -23880,10 +23880,10 @@
               },
               "c_turin": {
                 "key": "c_turin",
-                "tarr": "Türin",
-                "tarr_direct": "Türin",
-                "tarr_hist": "Türin",
-                "ipa": "[tyː.ˈrɪn]",
+                "tarr": "Torino",
+                "tarr_direct": "Torino",
+                "tarr_hist": "Torino",
+                "ipa": "[ˈtɔ.rɪ.nɔ]",
                 "origin": "Turin",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_turin.",
                 "color": "#3069a8",
@@ -23892,7 +23892,7 @@
                   "b_chieri",
                   "b_santhia"
                 ],
-                "adj": "Türiner",
+                "adj": "Torinoer",
                 "track": "Track_C_Cap"
               }
             },
@@ -28755,10 +28755,10 @@
               },
               "c_cologne": {
                 "key": "c_cologne",
-                "tarr": "Cologne",
-                "tarr_direct": "Cologne",
-                "tarr_hist": "Cologne",
-                "ipa": "[kɔ.ˈlɔɡ.nə]",
+                "tarr": "Kölne",
+                "tarr_direct": "Kölne",
+                "tarr_hist": "Kölne",
+                "ipa": "[ˈkøːl.nɛ]",
                 "origin": "Cologne",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_cologne.",
                 "color": "#783884",
@@ -28768,7 +28768,7 @@
                   "b_neuss",
                   "b_nauenahr"
                 ],
-                "adj": "Cologner",
+                "adj": "Kölner",
                 "track": "Track_C_Cap"
               },
               "c_dortmund": {
@@ -29701,10 +29701,10 @@
             "counties": {
               "c_roma": {
                 "key": "c_roma",
-                "tarr": "Rome",
-                "tarr_direct": "Rome",
-                "tarr_hist": "Rome",
-                "ipa": "[ˈrɔ.mə]",
+                "tarr": "Rôme",
+                "tarr_direct": "Rôme",
+                "tarr_hist": "Rôme",
+                "ipa": "[ˈroː.mə]",
                 "origin": "Roma",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_roma.",
                 "color": "#3b824a",
@@ -29716,7 +29716,7 @@
                   "b_paterno",
                   "b_farfa"
                 ],
-                "adj": "Romer",
+                "adj": "Rômer",
                 "track": "Track_C_Cap"
               },
               "c_tivoli": {
@@ -31104,10 +31104,10 @@
               },
               "c_cambray": {
                 "key": "c_cambray",
-                "tarr": "Cambrai",
-                "tarr_direct": "Cambrai",
-                "tarr_hist": "Cambrai",
-                "ipa": "[kam.ˈbraɪ]",
+                "tarr": "Kamerîch",
+                "tarr_direct": "Kamerîch",
+                "tarr_hist": "Kamerîch",
+                "ipa": "[ka.mɛ.ˈriːç]",
                 "origin": "Cambray",
                 "anachronism": "Orthographic variant of pre-867 capital b_cambrai.",
                 "color": "#3069a8",
@@ -31116,7 +31116,7 @@
                   "b_malboden",
                   "b_valenciennes"
                 ],
-                "adj": "Cambraier",
+                "adj": "Kamerîcher",
                 "track": "Track_C_Cap"
               },
               "c_hainaut": {
@@ -35695,10 +35695,10 @@
               },
               "c_treviso": {
                 "key": "c_treviso",
-                "tarr": "Treviso",
-                "tarr_direct": "Treviso",
-                "tarr_hist": "Treviso",
-                "ipa": "[ˈtrɛ.vɪ.zɔ]",
+                "tarr": "Tarvîs",
+                "tarr_direct": "Tarvîs",
+                "tarr_hist": "Tarvîs",
+                "ipa": "[tar.ˈviːs]",
                 "origin": "Treviso",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_treviso.",
                 "color": "#16717a",
@@ -35707,7 +35707,7 @@
                   "b_ceneta",
                   "b_vicenza"
                 ],
-                "adj": "Trevisoer",
+                "adj": "Tarvîser",
                 "track": "Track_C_Cap"
               },
               "c_verona": {
@@ -45707,17 +45707,17 @@
               },
               "c_byzantion": {
                 "key": "c_byzantion",
-                "tarr": "Constantinople",
-                "tarr_direct": "Constantinople",
-                "tarr_hist": "Constantinople",
-                "ipa": "[kɔn.stan.tɪ.ˈnɔ.plɛ]",
+                "tarr": "Konstantinupel",
+                "tarr_direct": "Konstantinupel",
+                "tarr_hist": "Konstantinupel",
+                "ipa": "[kɔn.stan.tɪ.nʊ.ˈpəl]",
                 "origin": "Bîsantz (in-game: Byzantion)",
                 "anachronism": "Classical name of pre-867 imperial capital b_constantinople.",
                 "color": "#3069a8",
                 "baronies": [
                   "b_constantinople"
                 ],
-                "adj": "Constantinopler",
+                "adj": "Konstantinupeler",
                 "track": "Track_C_Cap"
               },
               "c_kalliopolis": {
@@ -45967,8 +45967,8 @@
           },
           "d_kroumerie": {
             "key": "d_kroumerie",
-            "tarr": "Constantine",
-            "ipa": "[kɔn.stan.ˈtɪ.nə]",
+            "tarr": "Kusantinah",
+            "ipa": "[ˈkʊ.zan.tɪ.nah]",
             "origin": "Kroumerie",
             "anachronism": "",
             "color": "#b84f18",
@@ -45992,10 +45992,10 @@
               },
               "c_constantine": {
                 "key": "c_constantine",
-                "tarr": "Constantine",
-                "tarr_direct": "Constantine",
-                "tarr_hist": "Constantine",
-                "ipa": "[kɔn.stan.ˈtɪ.nə]",
+                "tarr": "Kusantinah",
+                "tarr_direct": "Kusantinah",
+                "tarr_hist": "Kusantinah",
+                "ipa": "[ˈkʊ.zan.tɪ.nah]",
                 "origin": "Constantine",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_constantine.",
                 "color": "#3b824a",
@@ -46006,13 +46006,13 @@
                   "b_tifash",
                   "b_taburshiq"
                 ],
-                "adj": "Constantiner",
+                "adj": "Kusantinaher",
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Constantine",
-            "tarr_direct": "Constantine",
-            "adj": "Constantinisch",
+            "tarr_hist": "Kusantinah",
+            "tarr_direct": "Kusantinah",
+            "adj": "Kusantinahisch",
             "track": "Track_D_Cap",
             "rank_frame": "Gubernat",
             "rationale": "19th-c. French colonial tribal name (Kroumirie); promote Roman capital Constantine."
@@ -52714,8 +52714,8 @@
           },
           "d_damascus": {
             "key": "d_damascus",
-            "tarr": "Damascus",
-            "ipa": "[ˈda.mas.kʊs]",
+            "tarr": "Dimaschk",
+            "ipa": "[ˈdɪ.maʃk]",
             "origin": "Damascus",
             "anachronism": "",
             "color": "#b84f18",
@@ -52739,10 +52739,10 @@
               },
               "c_damascus": {
                 "key": "c_damascus",
-                "tarr": "Damascus",
-                "tarr_direct": "Damascus",
-                "tarr_hist": "Damascus",
-                "ipa": "[ˈda.mas.kʊs]",
+                "tarr": "Dimaschk",
+                "tarr_direct": "Dimaschk",
+                "tarr_hist": "Dimaschk",
+                "ipa": "[ˈdɪ.maʃk]",
                 "origin": "Damascus",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_damascus.",
                 "color": "#c28b23",
@@ -52752,7 +52752,7 @@
                   "b_darayya",
                   "b_zurra"
                 ],
-                "adj": "Damascuser",
+                "adj": "Dimaschker",
                 "track": "Track_C_Cap"
               },
               "c_hauran": {
@@ -52790,17 +52790,17 @@
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Damascus",
-            "tarr_direct": "Damascus",
-            "adj": "Damascuser",
+            "tarr_hist": "Dimaschk",
+            "tarr_direct": "Dimaschk",
+            "adj": "Dimaschker",
             "track": "Track_D_Cap",
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_damascus."
           },
           "d_edessa": {
             "key": "d_edessa",
-            "tarr": "Edessa",
-            "ipa": "[ˈɛ.dɛ.sa]",
+            "tarr": "Ar-Ruha",
+            "ipa": "[ar ˈrʊ.ha]",
             "origin": "Edessa",
             "anachronism": "",
             "color": "#ab3348",
@@ -52825,10 +52825,10 @@
               },
               "c_edessa": {
                 "key": "c_edessa",
-                "tarr": "Edessa",
-                "tarr_direct": "Edessa",
-                "tarr_hist": "Edessa",
-                "ipa": "[ˈɛ.dɛ.sa]",
+                "tarr": "Ar-Ruha",
+                "tarr_direct": "Ar-Ruha",
+                "tarr_hist": "Ar-Ruha",
+                "ipa": "[ar ˈrʊ.ha]",
                 "origin": "Edessa",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_edessa.",
                 "color": "#ab3348",
@@ -52836,7 +52836,7 @@
                   "b_edessa",
                   "b_al-bira"
                 ],
-                "adj": "Edessaer",
+                "adj": "Ar-Ruhaer",
                 "track": "Track_C_Cap"
               },
               "c_marash": {
@@ -52873,9 +52873,9 @@
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Edessa",
-            "tarr_direct": "Edessa",
-            "adj": "Edessaer",
+            "tarr_hist": "Ar-Ruha",
+            "tarr_direct": "Ar-Ruha",
+            "adj": "Ar-Ruhaer",
             "track": "Track_D_Cap",
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_edessa."
