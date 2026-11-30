@@ -5,8 +5,8 @@
     "total_kingdoms": 213,
     "track_counts": {
       "Track_K_Anchor": 30,
-      "Track_K_Cap": 37,
-      "Track_K_Choronym": 108,
+      "Track_K_Cap": 34,
+      "Track_K_Choronym": 111,
       "Track_K_Sino": 38
     },
     "disambiguation_applied_total": 0,
@@ -48,11 +48,11 @@
     },
     "k_adal": {
       "kingdom_key": "k_adal",
-      "name": "Adal",
-      "k_tarr_direct": "Adal",
-      "k_tarr_hist": "Adal",
-      "k_ipa": "[ˈa.dal]",
-      "k_adj": "Adalisch",
+      "name": "Seîle",
+      "k_tarr_direct": "Seîle",
+      "k_tarr_hist": "Seîle",
+      "k_ipa": "[sɛ.ˈiː.lɛ]",
+      "k_adj": "Seîlisch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -73,7 +73,7 @@
       "county_count": 18,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Pre-867 Horn of Africa coastal realm (avoiding barony-seat Ererstein)"
+      "rationale": "Pre-867 Zeila / Avalites coast (Adal Sultanate is 14th-15th c.)"
     },
     "k_africa": {
       "kingdom_key": "k_africa",
@@ -628,11 +628,11 @@
     },
     "k_bengal": {
       "kingdom_key": "k_bengal",
-      "name": "Bengal",
-      "k_tarr_direct": "Bengal",
-      "k_tarr_hist": "Bengal",
-      "k_ipa": "[ˈbɛ.ŋal]",
-      "k_adj": "Bengalisch",
+      "name": "Wanga",
+      "k_tarr_direct": "Wanga",
+      "k_tarr_hist": "Wanga",
+      "k_ipa": "[ˈwa.ŋa]",
+      "k_adj": "Wangasch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -653,15 +653,15 @@
       "county_count": 8,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Bengal / Vanga"
+      "rationale": "Pre-867 classical Vanga (Bengal standardized 13th-14th c.)"
     },
     "k_bihar": {
       "kingdom_key": "k_bihar",
-      "name": "Bihâr",
-      "k_tarr_direct": "Bihâr",
-      "k_tarr_hist": "Bihâr",
-      "k_ipa": "[bɪ.ˈhaːr]",
-      "k_adj": "Bihârisch",
+      "name": "Magada",
+      "k_tarr_direct": "Magada",
+      "k_tarr_hist": "Magada",
+      "k_ipa": "[ˈma.ɣa.da]",
+      "k_adj": "Magadasch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -682,7 +682,7 @@
       "county_count": 23,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Magadha / Bihar"
+      "rationale": "Pre-867 classical Magadha (Bihar is 12th-13th c.)"
     },
     "k_bjarmaland": {
       "kingdom_key": "k_bjarmaland",
@@ -1092,11 +1092,11 @@
     },
     "k_cuman": {
       "kingdom_key": "k_cuman",
-      "name": "Uludâla",
-      "k_tarr_direct": "Uludâla",
-      "k_tarr_hist": "Uludâla",
-      "k_ipa": "[ˈʊ.lʊ.daː.la]",
-      "k_adj": "Uludâlasch",
+      "name": "Sakasteppe",
+      "k_tarr_direct": "Sakasteppe",
+      "k_tarr_hist": "Sakasteppe",
+      "k_ipa": "[sa.kas.ˈtɛ.pə]",
+      "k_adj": "Sakasteppisch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Markgraviât",
       "hierarchy": {
@@ -1117,7 +1117,7 @@
       "county_count": 16,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Central Kazakh steppe (avoiding post-1050 Cuman)"
+      "rationale": "Pre-867 Saka steppe (avoiding post-1050 Cuman and modern Kazakh Uly Dala)"
     },
     "k_cyprus": {
       "kingdom_key": "k_cyprus",
@@ -1266,11 +1266,11 @@
     },
     "k_darfur": {
       "kingdom_key": "k_darfur",
-      "name": "Darfur",
-      "k_tarr_direct": "Darfur",
-      "k_tarr_hist": "Darfur",
-      "k_ipa": "[dar.ˈfʊr]",
-      "k_adj": "Darfurisch",
+      "name": "Dâdschû",
+      "k_tarr_direct": "Dâdschû",
+      "k_tarr_hist": "Dâdschû",
+      "k_ipa": "[daː.ˈdʒuː]",
+      "k_adj": "Dâdschûsch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -1280,9 +1280,9 @@
       "capital_duchy": "d_darfur",
       "capital_county": "c_el_fasher",
       "slug_match_class": "exact_capital_duchy",
-      "kingdom_track": "Track_K_Cap",
-      "source_ref": "duchy_v2_capital:d_darfur",
-      "decoder_tag": "inherited_duchy_v2",
+      "kingdom_track": "Track_K_Choronym",
+      "source_ref": "kingdom_audit:override_macro_choronym",
+      "decoder_tag": "stage_k3_direct",
       "dominant_coinage_culture": "sao",
       "dominant_substrate_culture": "zaghawa",
       "dominant_transmission_culture": "zaghawa",
@@ -1291,7 +1291,7 @@
       "county_count": 16,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Inherits capital duchy d_darfur (Darfur)"
+      "rationale": "Pre-867 Daju polity (Keira Darfur Sultanate is ~1603)"
     },
     "k_daylam": {
       "kingdom_key": "k_daylam",
@@ -1440,11 +1440,11 @@
     },
     "k_dzungaria": {
       "kingdom_key": "k_dzungaria",
-      "name": "Dschungârjen",
-      "k_tarr_direct": "Dschungârjen",
-      "k_tarr_hist": "Dschungârjen",
-      "k_ipa": "[ˈdʒʊ.ŋaːr.jɛn]",
-      "k_adj": "Dschungârisch",
+      "name": "Bêting",
+      "k_tarr_direct": "Bêting",
+      "k_tarr_hist": "Bêting",
+      "k_ipa": "[ˈbeː.tɪŋ]",
+      "k_adj": "Bêtingisch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -1465,7 +1465,7 @@
       "county_count": 25,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Dzungarian basin"
+      "rationale": "Pre-867 Tang Beiting / Beshbalik (Dzungaria is 17th-c. Dzungar Khanate)"
     },
     "k_east_francia": {
       "kingdom_key": "k_east_francia",
@@ -1730,11 +1730,11 @@
     },
     "k_funan": {
       "kingdom_key": "k_funan",
-      "name": "Funan",
-      "k_tarr_direct": "Funan",
-      "k_tarr_hist": "Funan",
-      "k_ipa": "[fʊ.ˈnan]",
-      "k_adj": "Funanisch",
+      "name": "Kambudscha",
+      "k_tarr_direct": "Kambudscha",
+      "k_tarr_hist": "Kambudscha",
+      "k_ipa": "[ˈkam.bʊ.dʒa]",
+      "k_adj": "Kambudschasch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Erzprimat",
       "hierarchy": {
@@ -1755,7 +1755,7 @@
       "county_count": 18,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Pre-867 Funan / Angkor"
+      "rationale": "867 Khmer Kambuja realm (Funan ended in 6th-7th c.)"
     },
     "k_galicia-volhynia": {
       "kingdom_key": "k_galicia-volhynia",
@@ -1962,11 +1962,11 @@
     },
     "k_guge": {
       "kingdom_key": "k_guge",
-      "name": "Guge",
-      "k_tarr_direct": "Guge",
-      "k_tarr_hist": "Guge",
-      "k_ipa": "[ˈɡʊ.ɣə]",
-      "k_adj": "Gugisch",
+      "name": "Schangschung",
+      "k_tarr_direct": "Schangschung",
+      "k_tarr_hist": "Schangschung",
+      "k_ipa": "[ˈʃaŋ.ʃʊŋ]",
+      "k_adj": "Schangschungisch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Markgraviât",
       "hierarchy": {
@@ -1987,15 +1987,15 @@
       "county_count": 15,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Western Tibetan Guge"
+      "rationale": "Pre-867 Zhangzhung (Kingdom of Guge founded 10th c.)"
     },
     "k_guinea": {
       "kingdom_key": "k_guinea",
-      "name": "Gînêa",
-      "k_tarr_direct": "Gînêa",
-      "k_tarr_hist": "Gînêa",
-      "k_ipa": "[ˈɡiː.neː.a]",
-      "k_adj": "Gînêasch",
+      "name": "Krûlant",
+      "k_tarr_direct": "Krûlant",
+      "k_tarr_hist": "Krûlant",
+      "k_ipa": "[ˈkruː.lant]",
+      "k_adj": "Krûlantsch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -2016,7 +2016,7 @@
       "county_count": 21,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "West African Guinea coast"
+      "rationale": "Pre-867 Kru forest coast (Guinea is 14th-15th c. exonym)"
     },
     "k_gujarat": {
       "kingdom_key": "k_gujarat",
@@ -2716,11 +2716,11 @@
     },
     "k_kaabu": {
       "kingdom_key": "k_kaabu",
-      "name": "Senegambîa",
-      "k_tarr_direct": "Senegambîa",
-      "k_tarr_hist": "Senegambîa",
-      "k_ipa": "[ˈsɛ.nɛ.ɣam.biː.a]",
-      "k_adj": "Senegambîasch",
+      "name": "Bainuklant",
+      "k_tarr_direct": "Bainuklant",
+      "k_tarr_hist": "Bainuklant",
+      "k_ipa": "[ˈbaɪ.nʊ.klant]",
+      "k_adj": "Bainuklantsch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -2741,7 +2741,7 @@
       "county_count": 8,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Macro-choronym Senegambia (avoiding barony-calque Castel-Gambia)"
+      "rationale": "Pre-867 Bainuk / Casamance realm (Kaabu is post-13th c., Senegambia is colonial)"
     },
     "k_kabisay-an": {
       "kingdom_key": "k_kabisay-an",
@@ -3760,11 +3760,11 @@
     },
     "k_moldavia": {
       "kingdom_key": "k_moldavia",
-      "name": "Moldau",
-      "k_tarr_direct": "Moldau",
-      "k_tarr_hist": "Moldau",
-      "k_ipa": "[ˈmɔl.daʊ]",
-      "k_adj": "Moldausch",
+      "name": "Tiwerzjen",
+      "k_tarr_direct": "Tiwerzjen",
+      "k_tarr_hist": "Tiwerzjen",
+      "k_ipa": "[ˈtɪ.wɛrts.jɛn]",
+      "k_adj": "Tiwerzisch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -3785,7 +3785,7 @@
       "county_count": 21,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Tarraconian Moldavia"
+      "rationale": "Pre-867 Tivertsi / Dniester-Prut realm (Moldavia founded ~1346)"
     },
     "k_moravia": {
       "kingdom_key": "k_moravia",
@@ -4079,11 +4079,11 @@
     },
     "k_orissa": {
       "kingdom_key": "k_orissa",
-      "name": "Orissa",
-      "k_tarr_direct": "Orissa",
-      "k_tarr_hist": "Orissa",
-      "k_ipa": "[ˈɔ.rɪ.sa]",
-      "k_adj": "Orissasch",
+      "name": "Kalinga",
+      "k_tarr_direct": "Kalinga",
+      "k_tarr_hist": "Kalinga",
+      "k_ipa": "[ˈka.lɪ.ŋa]",
+      "k_adj": "Kalingasch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Erzprimat",
       "hierarchy": {
@@ -4104,7 +4104,7 @@
       "county_count": 16,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Kalinga / Orissa"
+      "rationale": "Pre-867 classical Kalinga (Orissa is later form)"
     },
     "k_otuken": {
       "kingdom_key": "k_otuken",
@@ -4340,11 +4340,11 @@
     },
     "k_punjab": {
       "kingdom_key": "k_punjab",
-      "name": "Pandschâp",
-      "k_tarr_direct": "Pandschâp",
-      "k_tarr_hist": "Pandschâp",
-      "k_ipa": "[pan.ˈdʒaːp]",
-      "k_adj": "Pandschâpisch",
+      "name": "Takkadesa",
+      "k_tarr_direct": "Takkadesa",
+      "k_tarr_hist": "Takkadesa",
+      "k_ipa": "[ˈta.ka.dɛ.za]",
+      "k_adj": "Takkadesasch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -4365,15 +4365,15 @@
       "county_count": 19,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Punjab"
+      "rationale": "Pre-867 Takkadesa (Persian Panj-ab entered use in 11th c.)"
     },
     "k_qara_dala": {
       "kingdom_key": "k_qara_dala",
-      "name": "Karadala",
-      "k_tarr_direct": "Karadala",
-      "k_tarr_hist": "Karadala",
-      "k_ipa": "[ˈka.ra.da.la]",
-      "k_adj": "Karadalasch",
+      "name": "Torgai",
+      "k_tarr_direct": "Torgai",
+      "k_tarr_hist": "Torgai",
+      "k_ipa": "[tɔr.ˈɡaɪ]",
+      "k_adj": "Torgaisch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -4394,7 +4394,7 @@
       "county_count": 15,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Torgay/Qara Dala steppe"
+      "rationale": "Pre-867 Torgay steppe (Qara Dala is modern Kazakh)"
     },
     "k_qianzhong": {
       "kingdom_key": "k_qianzhong",
@@ -4456,11 +4456,11 @@
     },
     "k_rajputana": {
       "kingdom_key": "k_rajputana",
-      "name": "Râdschputâna",
-      "k_tarr_direct": "Râdschputâna",
-      "k_tarr_hist": "Râdschputâna",
-      "k_ipa": "[ˈraːdʒ.pʊ.taː.na]",
-      "k_adj": "Râdschputânasch",
+      "name": "Mâru",
+      "k_tarr_direct": "Mâru",
+      "k_tarr_hist": "Mâru",
+      "k_ipa": "[ˈmaː.rʊ]",
+      "k_adj": "Mârusch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -4481,7 +4481,7 @@
       "county_count": 15,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Rajputana / Maru"
+      "rationale": "Pre-867 classical Maru-desa (Rajputana is late-medieval/Mughal)"
     },
     "k_raole": {
       "kingdom_key": "k_raole",
@@ -4717,11 +4717,11 @@
     },
     "k_saryarka": {
       "kingdom_key": "k_saryarka",
-      "name": "Saryarka",
-      "k_tarr_direct": "Saryarka",
-      "k_tarr_hist": "Saryarka",
-      "k_ipa": "[ˈsar.jar.ka]",
-      "k_adj": "Saryarkasch",
+      "name": "Irtîsch",
+      "k_tarr_direct": "Irtîsch",
+      "k_tarr_hist": "Irtîsch",
+      "k_ipa": "[ɪr.ˈtiːʃ]",
+      "k_adj": "Irtîschisch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -4731,9 +4731,9 @@
       "capital_duchy": "d_saryarka",
       "capital_county": "c_kaska",
       "slug_match_class": "exact_capital_duchy",
-      "kingdom_track": "Track_K_Cap",
-      "source_ref": "duchy_v2_capital:d_saryarka",
-      "decoder_tag": "inherited_duchy_v2",
+      "kingdom_track": "Track_K_Choronym",
+      "source_ref": "kingdom_audit:override_macro_choronym",
+      "decoder_tag": "stage_k3_direct",
       "dominant_coinage_culture": "kirghiz",
       "dominant_substrate_culture": "Tagul",
       "dominant_transmission_culture": "kirghiz",
@@ -4742,7 +4742,7 @@
       "county_count": 32,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Inherits capital duchy d_saryarka (Saryarka)"
+      "rationale": "Pre-867 Irtysh steppe (Saryarka is modern Kazakh)"
     },
     "k_scotland": {
       "kingdom_key": "k_scotland",
@@ -5065,11 +5065,11 @@
     },
     "k_sulawesi": {
       "kingdom_key": "k_sulawesi",
-      "name": "Sulawesi",
-      "k_tarr_direct": "Sulawesi",
-      "k_tarr_hist": "Sulawesi",
-      "k_ipa": "[ˈsʊ.la.wɛ.zɪ]",
-      "k_adj": "Sulawesisch",
+      "name": "Luwu",
+      "k_tarr_direct": "Luwu",
+      "k_tarr_hist": "Luwu",
+      "k_ipa": "[ˈlʊ.wʊ]",
+      "k_adj": "Luwusch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Erzprimat",
       "hierarchy": {
@@ -5090,7 +5090,7 @@
       "county_count": 14,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Sulawesi"
+      "rationale": "Pre-867 Luwu polity (Sulawesi is 16th-c. era name)"
     },
     "k_sweden": {
       "kingdom_key": "k_sweden",
@@ -5268,11 +5268,11 @@
     },
     "k_tanjungnagara": {
       "kingdom_key": "k_tanjungnagara",
-      "name": "Tandschungnagara",
-      "k_tarr_direct": "Tandschungnagara",
-      "k_tarr_hist": "Tandschungnagara",
-      "k_ipa": "[ˈtan.dʒʊŋ.na.ɣa.ra]",
-      "k_adj": "Tandschungnagarasch",
+      "name": "Kutai",
+      "k_tarr_direct": "Kutai",
+      "k_tarr_hist": "Kutai",
+      "k_ipa": "[kʊ.ˈtaɪ]",
+      "k_adj": "Kutaisch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Erzprimat",
       "hierarchy": {
@@ -5293,7 +5293,7 @@
       "county_count": 21,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Borneo / Tanjungnagara"
+      "rationale": "Pre-867 Kutai / Borneo (Tanjungnagara is 14th-c. Majapahit)"
     },
     "k_telingana": {
       "kingdom_key": "k_telingana",
@@ -5790,11 +5790,11 @@
     },
     "k_yorubaland": {
       "kingdom_key": "k_yorubaland",
-      "name": "Jorubalant",
-      "k_tarr_direct": "Jorubalant",
-      "k_tarr_hist": "Jorubalant",
-      "k_ipa": "[ˈjɔ.rʊ.ba.lant]",
-      "k_adj": "Jorubalantsch",
+      "name": "Îfe",
+      "k_tarr_direct": "Îfe",
+      "k_tarr_hist": "Îfe",
+      "k_ipa": "[ˈiː.fə]",
+      "k_adj": "Îfeisch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -5815,7 +5815,7 @@
       "county_count": 14,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Yoruba region"
+      "rationale": "Pre-867 Ile-Ife heartland (pan-ethnic Yoruba is 17th-19th c.)"
     },
     "k_youji": {
       "kingdom_key": "k_youji",
@@ -5906,11 +5906,11 @@
     },
     "k_zhetysu": {
       "kingdom_key": "k_zhetysu",
-      "name": "Dschetysu",
-      "k_tarr_direct": "Dschetysu",
-      "k_tarr_hist": "Dschetysu",
-      "k_ipa": "[ˈdʒɛ.tɪ.zʊ]",
-      "k_adj": "Dschetysusch",
+      "name": "Karluklant",
+      "k_tarr_direct": "Karluklant",
+      "k_tarr_hist": "Karluklant",
+      "k_ipa": "[ˈkar.lʊ.klant]",
+      "k_adj": "Karluklantsch",
       "k_hanzi": "",
       "chancellery_rank_frame": "Könichrîch",
       "hierarchy": {
@@ -5920,9 +5920,9 @@
       "capital_duchy": "d_zhetysu",
       "capital_county": "c_aksuyek",
       "slug_match_class": "exact_capital_duchy",
-      "kingdom_track": "Track_K_Cap",
-      "source_ref": "duchy_v2_capital:d_zhetysu",
-      "decoder_tag": "inherited_duchy_v2",
+      "kingdom_track": "Track_K_Choronym",
+      "source_ref": "kingdom_audit:override_macro_choronym",
+      "decoder_tag": "stage_k3_direct",
       "dominant_coinage_culture": "uyghur",
       "dominant_substrate_culture": "mongol",
       "dominant_transmission_culture": "uyghur",
@@ -5931,7 +5931,7 @@
       "county_count": 26,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Inherits capital duchy d_zhetysu (Dschetysu)"
+      "rationale": "Pre-867 Karluk / Ili realm (Zhetysu is post-15th c. Kazakh)"
     },
     "x_script_2942": {
       "kingdom_key": "x_script_2942",

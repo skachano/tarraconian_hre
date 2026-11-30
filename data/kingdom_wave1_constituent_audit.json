@@ -3,8 +3,8 @@
   "wave": "K1",
   "total_audited": 75,
   "verdict_counts": {
-    "inherit_capital_duchy": 41,
-    "override_macro_choronym": 34
+    "inherit_capital_duchy": 38,
+    "override_macro_choronym": 37
   },
   "kingdoms": {
     "k_adal": {
@@ -15,9 +15,9 @@
       "capital_duchy": "d_adal",
       "capital_duchy_v2_name": "Ererstein",
       "verdict": "override_macro_choronym",
-      "proposed_stem": "Adal",
+      "proposed_stem": "Seîle",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Pre-867 Horn of Africa coastal realm (avoiding barony-seat Ererstein)"
+      "rationale": "Pre-867 Zeila / Avalites coast (Adal Sultanate is 14th-15th c.)"
     },
     "k_amdo": {
       "kingdom_key": "k_amdo",
@@ -170,10 +170,10 @@
       "duchy_count": 5,
       "capital_duchy": "d_darfur",
       "capital_duchy_v2_name": "Darfur",
-      "verdict": "inherit_capital_duchy",
-      "proposed_stem": "Darfur",
-      "proposed_track": "Track_K_Cap",
-      "rationale": "Inherits capital duchy d_darfur (Darfur)"
+      "verdict": "override_macro_choronym",
+      "proposed_stem": "Dâdschû",
+      "proposed_track": "Track_K_Choronym",
+      "rationale": "Pre-867 Daju polity (Keira Darfur Sultanate is ~1603)"
     },
     "k_daylam": {
       "kingdom_key": "k_daylam",
@@ -423,9 +423,9 @@
       "capital_duchy": "d_kaabu",
       "capital_duchy_v2_name": "Castel-Gambia",
       "verdict": "override_macro_choronym",
-      "proposed_stem": "Senegambîa",
+      "proposed_stem": "Bainuklant",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Macro-choronym Senegambia (avoiding barony-calque Castel-Gambia)"
+      "rationale": "Pre-867 Bainuk / Casamance realm (Kaabu is post-13th c., Senegambia is colonial)"
     },
     "k_kanem": {
       "kingdom_key": "k_kanem",
@@ -662,10 +662,10 @@
       "duchy_count": 9,
       "capital_duchy": "d_saryarka",
       "capital_duchy_v2_name": "Saryarka",
-      "verdict": "inherit_capital_duchy",
-      "proposed_stem": "Saryarka",
-      "proposed_track": "Track_K_Cap",
-      "rationale": "Inherits capital duchy d_saryarka (Saryarka)"
+      "verdict": "override_macro_choronym",
+      "proposed_stem": "Irtîsch",
+      "proposed_track": "Track_K_Choronym",
+      "rationale": "Pre-867 Irtysh steppe (Saryarka is modern Kazakh)"
     },
     "k_sibir": {
       "kingdom_key": "k_sibir",
@@ -794,10 +794,10 @@
       "duchy_count": 7,
       "capital_duchy": "d_zhetysu",
       "capital_duchy_v2_name": "Dschetysu",
-      "verdict": "inherit_capital_duchy",
-      "proposed_stem": "Dschetysu",
-      "proposed_track": "Track_K_Cap",
-      "rationale": "Inherits capital duchy d_zhetysu (Dschetysu)"
+      "verdict": "override_macro_choronym",
+      "proposed_stem": "Karluklant",
+      "proposed_track": "Track_K_Choronym",
+      "rationale": "Pre-867 Karluk / Ili realm (Zhetysu is post-15th c. Kazakh)"
     },
     "x_script_2942": {
       "kingdom_key": "x_script_2942",

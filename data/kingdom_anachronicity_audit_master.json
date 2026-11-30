@@ -22,9 +22,9 @@
       "capital_duchy": "d_adal",
       "capital_duchy_v2_name": "Ererstein",
       "verdict": "override_macro_choronym",
-      "proposed_stem": "Adal",
+      "proposed_stem": "Seîle",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Pre-867 Horn of Africa coastal realm (avoiding barony-seat Ererstein)"
+      "rationale": "Pre-867 Zeila / Avalites coast (Adal Sultanate is 14th-15th c.)"
     },
     "k_africa": {
       "kingdom_key": "k_africa",
@@ -262,9 +262,9 @@
       "capital_duchy": "d_vanga",
       "capital_duchy_v2_name": "Vanga",
       "verdict": "curated_macro_choronym",
-      "proposed_stem": "Bengal",
+      "proposed_stem": "Wanga",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Bengal / Vanga"
+      "rationale": "Pre-867 classical Vanga (Bengal standardized 13th-14th c.)"
     },
     "k_bihar": {
       "kingdom_key": "k_bihar",
@@ -274,9 +274,9 @@
       "capital_duchy": "d_gauda",
       "capital_duchy_v2_name": "Gauda",
       "verdict": "curated_macro_choronym",
-      "proposed_stem": "Bihâr",
+      "proposed_stem": "Magada",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Magadha / Bihar"
+      "rationale": "Pre-867 classical Magadha (Bihar is 12th-13th c.)"
     },
     "k_bjarmaland": {
       "kingdom_key": "k_bjarmaland",
@@ -454,9 +454,9 @@
       "capital_duchy": "d_turgay",
       "capital_duchy_v2_name": "Wartburch",
       "verdict": "curated_macro_choronym",
-      "proposed_stem": "Uludâla",
+      "proposed_stem": "Sakasteppe",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Central Kazakh steppe (avoiding post-1050 Cuman)"
+      "rationale": "Pre-867 Saka steppe (avoiding post-1050 Cuman and modern Kazakh Uly Dala)"
     },
     "k_cyprus": {
       "kingdom_key": "k_cyprus",
@@ -525,10 +525,10 @@
       "duchy_count": 5,
       "capital_duchy": "d_darfur",
       "capital_duchy_v2_name": "Darfur",
-      "verdict": "inherit_capital_duchy",
-      "proposed_stem": "Darfur",
-      "proposed_track": "Track_K_Cap",
-      "rationale": "Inherits capital duchy d_darfur (Darfur)"
+      "verdict": "override_macro_choronym",
+      "proposed_stem": "Dâdschû",
+      "proposed_track": "Track_K_Choronym",
+      "rationale": "Pre-867 Daju polity (Keira Darfur Sultanate is ~1603)"
     },
     "k_daylam": {
       "kingdom_key": "k_daylam",
@@ -598,9 +598,9 @@
       "capital_duchy": "d_kara_khoja",
       "capital_duchy_v2_name": "Jandschen",
       "verdict": "curated_macro_choronym",
-      "proposed_stem": "Dschungârjen",
+      "proposed_stem": "Bêting",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Dzungarian basin"
+      "rationale": "Pre-867 Tang Beiting / Beshbalik (Dzungaria is 17th-c. Dzungar Khanate)"
     },
     "k_east_francia": {
       "kingdom_key": "k_east_francia",
@@ -718,9 +718,9 @@
       "capital_duchy": "d_angkor_borey",
       "capital_duchy_v2_name": "Naravaranagara",
       "verdict": "curated_macro_choronym",
-      "proposed_stem": "Funan",
+      "proposed_stem": "Kambudscha",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Pre-867 Funan / Angkor"
+      "rationale": "867 Khmer Kambuja realm (Funan ended in 6th-7th c.)"
     },
     "k_galicia-volhynia": {
       "kingdom_key": "k_galicia-volhynia",
@@ -814,9 +814,9 @@
       "capital_duchy": "d_purang",
       "capital_duchy_v2_name": "Purang",
       "verdict": "curated_macro_choronym",
-      "proposed_stem": "Guge",
+      "proposed_stem": "Schangschung",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Western Tibetan Guge"
+      "rationale": "Pre-867 Zhangzhung (Kingdom of Guge founded 10th c.)"
     },
     "k_guinea": {
       "kingdom_key": "k_guinea",
@@ -826,9 +826,9 @@
       "capital_duchy": "d_kru",
       "capital_duchy_v2_name": "Kru",
       "verdict": "curated_macro_choronym",
-      "proposed_stem": "Gînêa",
+      "proposed_stem": "Krûlant",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "West African Guinea coast"
+      "rationale": "Pre-867 Kru forest coast (Guinea is 14th-15th c. exonym)"
     },
     "k_gujarat": {
       "kingdom_key": "k_gujarat",
@@ -1126,9 +1126,9 @@
       "capital_duchy": "d_kaabu",
       "capital_duchy_v2_name": "Castel-Gambia",
       "verdict": "override_macro_choronym",
-      "proposed_stem": "Senegambîa",
+      "proposed_stem": "Bainuklant",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Macro-choronym Senegambia (avoiding barony-calque Castel-Gambia)"
+      "rationale": "Pre-867 Bainuk / Casamance realm (Kaabu is post-13th c., Senegambia is colonial)"
     },
     "k_kabisay-an": {
       "kingdom_key": "k_kabisay-an",
@@ -1558,9 +1558,9 @@
       "capital_duchy": "d_muntenia",
       "capital_duchy_v2_name": "Dafne",
       "verdict": "curated_macro_choronym",
-      "proposed_stem": "Moldau",
+      "proposed_stem": "Tiwerzjen",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Tarraconian Moldavia"
+      "rationale": "Pre-867 Tivertsi / Dniester-Prut realm (Moldavia founded ~1346)"
     },
     "k_moravia": {
       "kingdom_key": "k_moravia",
@@ -1690,9 +1690,9 @@
       "capital_duchy": "d_tosali",
       "capital_duchy_v2_name": "Tosali",
       "verdict": "curated_macro_choronym",
-      "proposed_stem": "Orissa",
+      "proposed_stem": "Kalinga",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Kalinga / Orissa"
+      "rationale": "Pre-867 classical Kalinga (Orissa is later form)"
     },
     "k_otuken": {
       "kingdom_key": "k_otuken",
@@ -1798,9 +1798,9 @@
       "capital_duchy": "d_lahore",
       "capital_duchy_v2_name": "Pandschâbî",
       "verdict": "curated_macro_choronym",
-      "proposed_stem": "Pandschâp",
+      "proposed_stem": "Takkadesa",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Punjab"
+      "rationale": "Pre-867 Takkadesa (Persian Panj-ab entered use in 11th c.)"
     },
     "k_qara_dala": {
       "kingdom_key": "k_qara_dala",
@@ -1810,9 +1810,9 @@
       "capital_duchy": "d_mugodzhar_hills",
       "capital_duchy_v2_name": "Mugoddschar",
       "verdict": "curated_macro_choronym",
-      "proposed_stem": "Karadala",
+      "proposed_stem": "Torgai",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Torgay/Qara Dala steppe"
+      "rationale": "Pre-867 Torgay steppe (Qara Dala is modern Kazakh)"
     },
     "k_qianzhong": {
       "kingdom_key": "k_qianzhong",
@@ -1846,9 +1846,9 @@
       "capital_duchy": "d_ajmer",
       "capital_duchy_v2_name": "Âdâvale",
       "verdict": "curated_macro_choronym",
-      "proposed_stem": "Râdschputâna",
+      "proposed_stem": "Mâru",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Rajputana / Maru"
+      "rationale": "Pre-867 classical Maru-desa (Rajputana is late-medieval/Mughal)"
     },
     "k_raole": {
       "kingdom_key": "k_raole",
@@ -1953,10 +1953,10 @@
       "duchy_count": 9,
       "capital_duchy": "d_saryarka",
       "capital_duchy_v2_name": "Saryarka",
-      "verdict": "inherit_capital_duchy",
-      "proposed_stem": "Saryarka",
-      "proposed_track": "Track_K_Cap",
-      "rationale": "Inherits capital duchy d_saryarka (Saryarka)"
+      "verdict": "override_macro_choronym",
+      "proposed_stem": "Irtîsch",
+      "proposed_track": "Track_K_Choronym",
+      "rationale": "Pre-867 Irtysh steppe (Saryarka is modern Kazakh)"
     },
     "k_scotland": {
       "kingdom_key": "k_scotland",
@@ -2098,9 +2098,9 @@
       "capital_duchy": "d_SuMa_minahasa",
       "capital_duchy_v2_name": "Minahasa",
       "verdict": "curated_macro_choronym",
-      "proposed_stem": "Sulawesi",
+      "proposed_stem": "Luwu",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Sulawesi"
+      "rationale": "Pre-867 Luwu polity (Sulawesi is 16th-c. era name)"
     },
     "k_sweden": {
       "kingdom_key": "k_sweden",
@@ -2182,9 +2182,9 @@
       "capital_duchy": "d_BOR_tanjungpura",
       "capital_duchy_v2_name": "Tanjungpura",
       "verdict": "curated_macro_choronym",
-      "proposed_stem": "Tandschungnagara",
+      "proposed_stem": "Kutai",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Borneo / Tanjungnagara"
+      "rationale": "Pre-867 Kutai / Borneo (Tanjungnagara is 14th-c. Majapahit)"
     },
     "k_telingana": {
       "kingdom_key": "k_telingana",
@@ -2398,9 +2398,9 @@
       "capital_duchy": "d_oyo",
       "capital_duchy_v2_name": "Tata Oya",
       "verdict": "curated_macro_choronym",
-      "proposed_stem": "Jorubalant",
+      "proposed_stem": "Îfe",
       "proposed_track": "Track_K_Choronym",
-      "rationale": "Yoruba region"
+      "rationale": "Pre-867 Ile-Ife heartland (pan-ethnic Yoruba is 17th-19th c.)"
     },
     "k_youji": {
       "kingdom_key": "k_youji",
@@ -2445,10 +2445,10 @@
       "duchy_count": 7,
       "capital_duchy": "d_zhetysu",
       "capital_duchy_v2_name": "Dschetysu",
-      "verdict": "inherit_capital_duchy",
-      "proposed_stem": "Dschetysu",
-      "proposed_track": "Track_K_Cap",
-      "rationale": "Inherits capital duchy d_zhetysu (Dschetysu)"
+      "verdict": "override_macro_choronym",
+      "proposed_stem": "Karluklant",
+      "proposed_track": "Track_K_Choronym",
+      "rationale": "Pre-867 Karluk / Ili realm (Zhetysu is post-15th c. Kazakh)"
     },
     "x_script_2942": {
       "kingdom_key": "x_script_2942",

@@ -555,8 +555,8 @@
       },
       "k_adal": {
         "key": "k_adal",
-        "tarr": "Adal",
-        "ipa": "[ˈa.dal]",
+        "tarr": "Seîle",
+        "ipa": "[sɛ.ˈiː.lɛ]",
         "origin": "Seîle (in-game: Adal)",
         "anachronism": "Anachronistic foundation evaluated in 1142 Imperial Chancellery audit.",
         "color": "#b84f18",
@@ -980,12 +980,12 @@
             "rationale": "Dynamic campaign duchy inheriting capital county c_fafan (Fafantorn)."
           }
         },
-        "tarr_hist": "Adal",
-        "tarr_direct": "Adal",
-        "adj": "Adalisch",
+        "tarr_hist": "Seîle",
+        "tarr_direct": "Seîle",
+        "adj": "Seîlisch",
         "track": "Track_K_Choronym",
         "rank_frame": "Könichrîch",
-        "rationale": "Pre-867 Horn of Africa coastal realm (avoiding barony-seat Ererstein)"
+        "rationale": "Pre-867 Zeila / Avalites coast (Adal Sultanate is 14th-15th c.)"
       },
       "k_damot": {
         "key": "k_damot",
@@ -11649,8 +11649,8 @@
     "kingdoms": {
       "k_bengal": {
         "key": "k_bengal",
-        "tarr": "Bengal",
-        "ipa": "[ˈbɛ.ŋal]",
+        "tarr": "Wanga",
+        "ipa": "[ˈwa.ŋa]",
         "origin": "Bengal",
         "anachronism": "",
         "color": "#ab3348",
@@ -11827,17 +11827,17 @@
             "rationale": "Pre-867 historical province/region Vanga across e_bengal."
           }
         },
-        "tarr_hist": "Bengal",
-        "tarr_direct": "Bengal",
-        "adj": "Bengalisch",
+        "tarr_hist": "Wanga",
+        "tarr_direct": "Wanga",
+        "adj": "Wangasch",
         "track": "Track_K_Choronym",
         "rank_frame": "Könichrîch",
-        "rationale": "Bengal / Vanga"
+        "rationale": "Pre-867 classical Vanga (Bengal standardized 13th-14th c.)"
       },
       "k_bihar": {
         "key": "k_bihar",
-        "tarr": "Bihâr",
-        "ipa": "[bɪ.ˈhaːr]",
+        "tarr": "Magada",
+        "ipa": "[ˈma.ɣa.da]",
         "origin": "Bihar",
         "anachronism": "",
         "color": "#783884",
@@ -12348,12 +12348,12 @@
             "rationale": "Dynamic campaign duchy inheriting capital county c_munda (Munda)."
           }
         },
-        "tarr_hist": "Bihâr",
-        "tarr_direct": "Bihâr",
-        "adj": "Bihârisch",
+        "tarr_hist": "Magada",
+        "tarr_direct": "Magada",
+        "adj": "Magadasch",
         "track": "Track_K_Choronym",
         "rank_frame": "Könichrîch",
-        "rationale": "Magadha / Bihar"
+        "rationale": "Pre-867 classical Magadha (Bihar is 12th-13th c.)"
       },
       "k_gondwana": {
         "key": "k_gondwana",
@@ -12775,8 +12775,8 @@
       },
       "k_orissa": {
         "key": "k_orissa",
-        "tarr": "Orissa",
-        "ipa": "[ˈɔ.rɪ.sa]",
+        "tarr": "Kalinga",
+        "ipa": "[ˈka.lɪ.ŋa]",
         "origin": "Orissa",
         "anachronism": "",
         "color": "#c28b23",
@@ -13173,12 +13173,12 @@
             "rationale": "Dynamic campaign duchy inheriting capital county c_rayapura (Mahânadîtempel)."
           }
         },
-        "tarr_hist": "Orissa",
-        "tarr_direct": "Orissa",
-        "adj": "Orissasch",
+        "tarr_hist": "Kalinga",
+        "tarr_direct": "Kalinga",
+        "adj": "Kalingasch",
         "track": "Track_K_Choronym",
         "rank_frame": "Erzprimat",
-        "rationale": "Kalinga / Orissa"
+        "rationale": "Pre-867 classical Kalinga (Orissa is later form)"
       }
     }
   },
@@ -16303,8 +16303,8 @@
       },
       "k_moldavia": {
         "key": "k_moldavia",
-        "tarr": "Moldau",
-        "ipa": "[ˈmɔl.daʊ]",
+        "tarr": "Tiwerzjen",
+        "ipa": "[ˈtɪ.wɛrts.jɛn]",
         "origin": "Moldavia",
         "anachronism": "",
         "color": "#783884",
@@ -16744,12 +16744,12 @@
             "rationale": "14th-c. Wallachian regional name; inherit capital county v2 (Dafne)."
           }
         },
-        "tarr_hist": "Moldau",
-        "tarr_direct": "Moldau",
-        "adj": "Moldausch",
+        "tarr_hist": "Tiwerzjen",
+        "tarr_direct": "Tiwerzjen",
+        "adj": "Tiwerzisch",
         "track": "Track_K_Choronym",
         "rank_frame": "Könichrîch",
-        "rationale": "Tarraconian Moldavia"
+        "rationale": "Pre-867 Tivertsi / Dniester-Prut realm (Moldavia founded ~1346)"
       }
     }
   },
@@ -18010,8 +18010,8 @@
       },
       "k_qara_dala": {
         "key": "k_qara_dala",
-        "tarr": "Karadala",
-        "ipa": "[ˈka.ra.da.la]",
+        "tarr": "Torgai",
+        "ipa": "[tɔr.ˈɡaɪ]",
         "origin": "Qara Dala",
         "anachronism": "",
         "color": "#3b824a",
@@ -18344,12 +18344,12 @@
             "rationale": "Pre-867 historical province/region Tobol Ishim across e_caspian-pontic_steppe."
           }
         },
-        "tarr_hist": "Karadala",
-        "tarr_direct": "Karadala",
-        "adj": "Karadalasch",
+        "tarr_hist": "Torgai",
+        "tarr_direct": "Torgai",
+        "adj": "Torgaisch",
         "track": "Track_K_Choronym",
         "rank_frame": "Könichrîch",
-        "rationale": "Torgay/Qara Dala steppe"
+        "rationale": "Pre-867 Torgay steppe (Qara Dala is modern Kazakh)"
       },
       "x_script_5503": {
         "key": "x_script_5503",
@@ -32984,8 +32984,8 @@
       },
       "k_guinea": {
         "key": "k_guinea",
-        "tarr": "Gînêa",
-        "ipa": "[ˈɡiː.neː.a]",
+        "tarr": "Krûlant",
+        "ipa": "[ˈkruː.lant]",
         "origin": "Guinea",
         "anachronism": "",
         "color": "#16717a",
@@ -33447,12 +33447,12 @@
             "rationale": "No duchy_capital_building present (capital c_grebo was a barony-count heuristic); anchor duchy to its eponymous constituent county c_wenyon (Birni Grebo)."
           }
         },
-        "tarr_hist": "Gînêa",
-        "tarr_direct": "Gînêa",
-        "adj": "Gînêasch",
+        "tarr_hist": "Krûlant",
+        "tarr_direct": "Krûlant",
+        "adj": "Krûlantsch",
         "track": "Track_K_Choronym",
         "rank_frame": "Könichrîch",
-        "rationale": "West African Guinea coast"
+        "rationale": "Pre-867 Kru forest coast (Guinea is 14th-15th c. exonym)"
       },
       "k_gur": {
         "key": "k_gur",
@@ -34126,8 +34126,8 @@
       },
       "k_yorubaland": {
         "key": "k_yorubaland",
-        "tarr": "Jorubalant",
-        "ipa": "[ˈjɔ.rʊ.ba.lant]",
+        "tarr": "Îfe",
+        "ipa": "[ˈiː.fə]",
         "origin": "Yorubaland",
         "anachronism": "",
         "color": "#ab3348",
@@ -34451,12 +34451,12 @@
             "rationale": "Dynamic campaign duchy inheriting capital county c_edo (Tata Isekiri)."
           }
         },
-        "tarr_hist": "Jorubalant",
-        "tarr_direct": "Jorubalant",
-        "adj": "Jorubalantsch",
+        "tarr_hist": "Îfe",
+        "tarr_direct": "Îfe",
+        "adj": "Îfeisch",
         "track": "Track_K_Choronym",
         "rank_frame": "Könichrîch",
-        "rationale": "Yoruba region"
+        "rationale": "Pre-867 Ile-Ife heartland (pan-ethnic Yoruba is 17th-19th c.)"
       }
     }
   },
@@ -39510,8 +39510,8 @@
       },
       "k_funan": {
         "key": "k_funan",
-        "tarr": "Funan",
-        "ipa": "[fʊ.ˈnan]",
+        "tarr": "Kambudscha",
+        "ipa": "[ˈkam.bʊ.dʒa]",
         "origin": "Angkor",
         "anachronism": "",
         "color": "#16717a",
@@ -39940,12 +39940,12 @@
             "rationale": "Dynamic campaign duchy inheriting capital county c_koh_ker (Dangrech)."
           }
         },
-        "tarr_hist": "Funan",
-        "tarr_direct": "Funan",
-        "adj": "Funanisch",
+        "tarr_hist": "Kambudscha",
+        "tarr_direct": "Kambudscha",
+        "adj": "Kambudschasch",
         "track": "Track_K_Choronym",
         "rank_frame": "Erzprimat",
-        "rationale": "Pre-867 Funan / Angkor"
+        "rationale": "867 Khmer Kambuja realm (Funan ended in 6th-7th c.)"
       }
     }
   },
@@ -39959,8 +39959,8 @@
     "kingdoms": {
       "k_darfur": {
         "key": "k_darfur",
-        "tarr": "Darfur",
-        "ipa": "[dar.ˈfʊr]",
+        "tarr": "Dâdschû",
+        "ipa": "[daː.ˈdʒuː]",
         "origin": "Dâdschû (in-game: Darfur)",
         "anachronism": "Anachronistic foundation evaluated in 1122 Imperial Chancellery audit.",
         "color": "#ab3348",
@@ -40323,12 +40323,12 @@
             "rationale": "Dynamic campaign duchy inheriting capital county c_east_darfur (Schirmwart)."
           }
         },
-        "tarr_hist": "Darfur",
-        "tarr_direct": "Darfur",
-        "adj": "Darfurisch",
-        "track": "Track_K_Cap",
+        "tarr_hist": "Dâdschû",
+        "tarr_direct": "Dâdschû",
+        "adj": "Dâdschûsch",
+        "track": "Track_K_Choronym",
         "rank_frame": "Könichrîch",
-        "rationale": "Inherits capital duchy d_darfur (Darfur)"
+        "rationale": "Pre-867 Daju polity (Keira Darfur Sultanate is ~1603)"
       },
       "k_hausaland": {
         "key": "k_hausaland",
@@ -47568,8 +47568,8 @@
       },
       "k_kaabu": {
         "key": "k_kaabu",
-        "tarr": "Senegambîa",
-        "ipa": "[ˈsɛ.nɛ.ɣam.biː.a]",
+        "tarr": "Bainuklant",
+        "ipa": "[ˈbaɪ.nʊ.klant]",
         "origin": "Kaabu",
         "anachronism": "",
         "color": "#783884",
@@ -47778,12 +47778,12 @@
             "rationale": "Dynamic campaign duchy inheriting capital county c_kaabu (Gebaburch)."
           }
         },
-        "tarr_hist": "Senegambîa",
-        "tarr_direct": "Senegambîa",
-        "adj": "Senegambîasch",
+        "tarr_hist": "Bainuklant",
+        "tarr_direct": "Bainuklant",
+        "adj": "Bainuklantsch",
         "track": "Track_K_Choronym",
         "rank_frame": "Könichrîch",
-        "rationale": "Macro-choronym Senegambia (avoiding barony-calque Castel-Gambia)"
+        "rationale": "Pre-867 Bainuk / Casamance realm (Kaabu is post-13th c., Senegambia is colonial)"
       },
       "k_mali": {
         "key": "k_mali",
@@ -52069,8 +52069,8 @@
       },
       "k_sulawesi": {
         "key": "k_sulawesi",
-        "tarr": "Sulawesi",
-        "ipa": "[ˈsʊ.la.wɛ.zɪ]",
+        "tarr": "Luwu",
+        "ipa": "[ˈlʊ.wʊ]",
         "origin": "Sulawesi",
         "anachronism": "",
         "color": "#783884",
@@ -52397,12 +52397,12 @@
             "rationale": "Dynamic campaign duchy inheriting capital county c_SuMa_luwu (Luwu)."
           }
         },
-        "tarr_hist": "Sulawesi",
-        "tarr_direct": "Sulawesi",
-        "adj": "Sulawesisch",
+        "tarr_hist": "Luwu",
+        "tarr_direct": "Luwu",
+        "adj": "Luwusch",
         "track": "Track_K_Choronym",
         "rank_frame": "Erzprimat",
-        "rationale": "Sulawesi"
+        "rationale": "Pre-867 Luwu polity (Sulawesi is 16th-c. era name)"
       }
     }
   },
@@ -56206,8 +56206,8 @@
       },
       "k_punjab": {
         "key": "k_punjab",
-        "tarr": "Pandschâp",
-        "ipa": "[pan.ˈdʒaːp]",
+        "tarr": "Takkadesa",
+        "ipa": "[ˈta.ka.dɛ.za]",
         "origin": "Punjab",
         "anachronism": "",
         "color": "#3069a8",
@@ -56606,17 +56606,17 @@
             "rationale": "Dynamic campaign duchy inheriting capital county c_dipalpur (Satlutsch)."
           }
         },
-        "tarr_hist": "Pandschâp",
-        "tarr_direct": "Pandschâp",
-        "adj": "Pandschâpisch",
+        "tarr_hist": "Takkadesa",
+        "tarr_direct": "Takkadesa",
+        "adj": "Takkadesasch",
         "track": "Track_K_Choronym",
         "rank_frame": "Könichrîch",
-        "rationale": "Punjab"
+        "rationale": "Pre-867 Takkadesa (Persian Panj-ab entered use in 11th c.)"
       },
       "k_rajputana": {
         "key": "k_rajputana",
-        "tarr": "Râdschputâna",
-        "ipa": "[ˈraːdʒ.pʊ.taː.na]",
+        "tarr": "Mâru",
+        "ipa": "[ˈmaː.rʊ]",
         "origin": "Rajputana",
         "anachronism": "",
         "color": "#16717a",
@@ -56963,12 +56963,12 @@
             "rationale": "Dynamic campaign duchy inheriting capital county c_nagauda (Lûnî)."
           }
         },
-        "tarr_hist": "Râdschputâna",
-        "tarr_direct": "Râdschputâna",
-        "adj": "Râdschputânasch",
+        "tarr_hist": "Mâru",
+        "tarr_direct": "Mâru",
+        "adj": "Mârusch",
         "track": "Track_K_Choronym",
         "rank_frame": "Könichrîch",
-        "rationale": "Rajputana / Maru"
+        "rationale": "Pre-867 classical Maru-desa (Rajputana is late-medieval/Mughal)"
       },
       "k_sindh": {
         "key": "k_sindh",
@@ -63435,8 +63435,8 @@
       },
       "k_tanjungnagara": {
         "key": "k_tanjungnagara",
-        "tarr": "Tandschungnagara",
-        "ipa": "[ˈtan.dʒʊŋ.na.ɣa.ra]",
+        "tarr": "Kutai",
+        "ipa": "[kʊ.ˈtaɪ]",
         "origin": "Tanjungnagara",
         "anachronism": "",
         "color": "#b84f18",
@@ -63880,12 +63880,12 @@
             "rationale": "Early medieval West Borneo kingdom Tanjungpura."
           }
         },
-        "tarr_hist": "Tandschungnagara",
-        "tarr_direct": "Tandschungnagara",
-        "adj": "Tandschungnagarasch",
+        "tarr_hist": "Kutai",
+        "tarr_direct": "Kutai",
+        "adj": "Kutaisch",
         "track": "Track_K_Choronym",
         "rank_frame": "Erzprimat",
-        "rationale": "Borneo / Tanjungnagara"
+        "rationale": "Pre-867 Kutai / Borneo (Tanjungnagara is 14th-c. Majapahit)"
       },
       "k_yavakadvipa": {
         "key": "k_yavakadvipa",
@@ -65368,8 +65368,8 @@
     "kingdoms": {
       "k_cuman": {
         "key": "k_cuman",
-        "tarr": "Uludâla",
-        "ipa": "[ˈʊ.lʊ.daː.la]",
+        "tarr": "Sakasteppe",
+        "ipa": "[sa.kas.ˈtɛ.pə]",
         "origin": "Uly Dala",
         "anachronism": "",
         "color": "#783884",
@@ -65715,17 +65715,17 @@
             "rationale": "No duchy_capital_building present (capital c_tumar was a barony-count heuristic); anchor duchy to its eponymous constituent county c_turgay (Wartburch)."
           }
         },
-        "tarr_hist": "Uludâla",
-        "tarr_direct": "Uludâla",
-        "adj": "Uludâlasch",
+        "tarr_hist": "Sakasteppe",
+        "tarr_direct": "Sakasteppe",
+        "adj": "Sakasteppisch",
         "track": "Track_K_Choronym",
         "rank_frame": "Markgraviât",
-        "rationale": "Central Kazakh steppe (avoiding post-1050 Cuman)"
+        "rationale": "Pre-867 Saka steppe (avoiding post-1050 Cuman and modern Kazakh Uly Dala)"
       },
       "k_dzungaria": {
         "key": "k_dzungaria",
-        "tarr": "Dschungârjen",
-        "ipa": "[ˈdʒʊ.ŋaːr.jɛn]",
+        "tarr": "Bêting",
+        "ipa": "[ˈbeː.tɪŋ]",
         "origin": "Dzungaria",
         "anachronism": "",
         "color": "#b84f18",
@@ -66267,12 +66267,12 @@
             "rationale": "Post-11th-c. Naiman confederation; inherit capital county v2."
           }
         },
-        "tarr_hist": "Dschungârjen",
-        "tarr_direct": "Dschungârjen",
-        "adj": "Dschungârisch",
+        "tarr_hist": "Bêting",
+        "tarr_direct": "Bêting",
+        "adj": "Bêtingisch",
         "track": "Track_K_Choronym",
         "rank_frame": "Könichrîch",
-        "rationale": "Dzungarian basin"
+        "rationale": "Pre-867 Tang Beiting / Beshbalik (Dzungaria is 17th-c. Dzungar Khanate)"
       },
       "k_kipchak": {
         "key": "k_kipchak",
@@ -66512,8 +66512,8 @@
       },
       "k_saryarka": {
         "key": "k_saryarka",
-        "tarr": "Saryarka",
-        "ipa": "[ˈsar.jar.ka]",
+        "tarr": "Irtîsch",
+        "ipa": "[ɪr.ˈtiːʃ]",
         "origin": "Saryarka",
         "anachronism": "",
         "color": "#b84f18",
@@ -67194,17 +67194,17 @@
             "rationale": "No duchy_capital_building present (capital c_arkalyk was a barony-count heuristic); anchor duchy to its eponymous constituent county c_tokumbay (Kîptschakveste)."
           }
         },
-        "tarr_hist": "Saryarka",
-        "tarr_direct": "Saryarka",
-        "adj": "Saryarkasch",
-        "track": "Track_K_Cap",
+        "tarr_hist": "Irtîsch",
+        "tarr_direct": "Irtîsch",
+        "adj": "Irtîschisch",
+        "track": "Track_K_Choronym",
         "rank_frame": "Könichrîch",
-        "rationale": "Inherits capital duchy d_saryarka (Saryarka)"
+        "rationale": "Pre-867 Irtysh steppe (Saryarka is modern Kazakh)"
       },
       "k_zhetysu": {
         "key": "k_zhetysu",
-        "tarr": "Dschetysu",
-        "ipa": "[ˈdʒɛ.tɪ.zʊ]",
+        "tarr": "Karluklant",
+        "ipa": "[ˈkar.lʊ.klant]",
         "origin": "Zhetysu",
         "anachronism": "",
         "color": "#16717a",
@@ -67765,12 +67765,12 @@
             "rationale": "Dynamic campaign duchy inheriting capital county c_chuguchak (Emilburch)."
           }
         },
-        "tarr_hist": "Dschetysu",
-        "tarr_direct": "Dschetysu",
-        "adj": "Dschetysusch",
-        "track": "Track_K_Cap",
+        "tarr_hist": "Karluklant",
+        "tarr_direct": "Karluklant",
+        "adj": "Karluklantsch",
+        "track": "Track_K_Choronym",
         "rank_frame": "Könichrîch",
-        "rationale": "Inherits capital duchy d_zhetysu (Dschetysu)"
+        "rationale": "Pre-867 Karluk / Ili realm (Zhetysu is post-15th c. Kazakh)"
       }
     }
   },
@@ -68380,8 +68380,8 @@
       },
       "k_guge": {
         "key": "k_guge",
-        "tarr": "Guge",
-        "ipa": "[ˈɡʊ.ɣə]",
+        "tarr": "Schangschung",
+        "ipa": "[ˈʃaŋ.ʃʊŋ]",
         "origin": "Gugé",
         "anachronism": "",
         "color": "#783884",
@@ -68687,12 +68687,12 @@
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_purang."
           }
         },
-        "tarr_hist": "Guge",
-        "tarr_direct": "Guge",
-        "adj": "Gugisch",
+        "tarr_hist": "Schangschung",
+        "tarr_direct": "Schangschung",
+        "adj": "Schangschungisch",
         "track": "Track_K_Choronym",
         "rank_frame": "Markgraviât",
-        "rationale": "Western Tibetan Guge"
+        "rationale": "Pre-867 Zhangzhung (Kingdom of Guge founded 10th c.)"
       },
       "k_gyalrong": {
         "key": "k_gyalrong",

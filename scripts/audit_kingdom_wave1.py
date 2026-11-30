@@ -16,9 +16,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # carries a barony/city suffix (-burch, -char, -stein, -tôr), or reflects
 # a post-867 dynastic/urban anachronism.
 WAVE1_OVERRIDES = {
-    "k_adal": ("Adal", "Track_K_Choronym", "Pre-867 Horn of Africa coastal realm (avoiding barony-seat Ererstein)"),
+    "k_adal": ("Seîle", "Track_K_Choronym", "Pre-867 Zeila / Avalites coast (Adal Sultanate is 14th-15th c.)"),
     "k_badajoz": ("Lusitânjen", "Track_K_Choronym", "Classical Lusitania covering southern Portugal & Extremadura (avoiding river Yâna / post-867 Badajoz)"),
     "k_dali": ("Nandschao", "Track_K_Sino", "Pre-867 Nanzhao kingdom (Dali is post-937)"),
+    "k_darfur": ("Dâdschû", "Track_K_Choronym", "Pre-867 Daju polity (Keira Darfur Sultanate is ~1603)"),
+    "k_saryarka": ("Irtîsch", "Track_K_Choronym", "Pre-867 Irtysh steppe (Saryarka is modern Kazakh)"),
+    "k_zhetysu": ("Karluklant", "Track_K_Choronym", "Pre-867 Karluk / Ili realm (Zhetysu is post-15th c. Kazakh)"),
     "k_daylam": ("Dêlam", "Track_K_Choronym", "Tarraconian adaptation of Daylam/Dailam"),
     "k_delhi": ("Kuru", "Track_K_Choronym", "Classical Kuru/Indraprastha realm (Delhi is post-867)"),
     "k_finland": ("Vinlant", "Track_K_Anchor", "Canonical Tarraconian Finland/Suomi macro-name"),
@@ -27,7 +30,7 @@ WAVE1_OVERRIDES = {
     "k_henan": ("Henan", "Track_K_Sino", "Classical Chinese Central Plains province"),
     "k_jenne": ("Mâsina", "Track_K_Choronym", "Pre-867 Inland Niger Delta region (avoiding barony-seat Igrem Rigau)"),
     "k_jerusalem": ("Palästîna", "Track_K_Choronym", "Pre-867 classical Palestine (Jerusalem kingdom is Crusader-era)"),
-    "k_kaabu": ("Senegambîa", "Track_K_Choronym", "Macro-choronym Senegambia (avoiding barony-calque Castel-Gambia)"),
+    "k_kaabu": ("Bainuklant", "Track_K_Choronym", "Pre-867 Bainuk / Casamance realm (Kaabu is post-13th c., Senegambia is colonial)"),
     "k_kanem": ("Kanem", "Track_K_Choronym", "Pre-867 Kanem-Bornu macro-choronym (avoiding seat Fathwart)"),
     "k_khotan": ("Chotan", "Track_K_Choronym", "Classical oasis kingdom of Khotan (avoiding city suffix -char)"),
     "k_kong": ("Senûfolant", "Track_K_Choronym", "Pre-867 Senufo ethnonym land (avoiding barony-seat Niniseburch)"),
