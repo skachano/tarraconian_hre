@@ -588,19 +588,19 @@ class TestTitleInfoAndIpa:
         assert cleves["tarr_hist"] == "Rhein"
         assert cleves["tarr_direct"] == "Rhein"
         assert cleves["c_ipa"] == "[rhɛɪn]"
-        assert cleves["k_ipa"] == "[ˈloː.trɪŋ.ən]"
+        assert cleves["k_ipa"] == "[ˈloː.trɪ.ŋɛn]"
         assert "d_ipa" in cleves
         assert "e_ipa" in cleves
 
         polotsk = next(f["properties"] for f in counties_data["features"] if f["properties"]["county"] == "c_polotsk")
-        assert polotsk["k_tarr"] == "Polôtzich"
-        assert polotsk["k_tarr_hist"] == "Polôtzich"
-        assert polotsk["k_tarr_direct"] == "Wîtzrûssen"
+        assert polotsk["k_tarr"] == "Polôtjen"
+        assert polotsk["k_tarr_hist"] == "Polôtjen"
+        assert polotsk["k_tarr_direct"] == "Polôtjen"
 
     def test_title_tree_ipa_and_tarr(self, tree_data):
         germany = tree_data["e_germany"]
         loth = germany["kingdoms"]["k_lotharingia"]
-        assert loth["ipa"] == "[ˈloː.trɪŋ.ən]"
+        assert loth["ipa"] == "[ˈloː.trɪ.ŋɛn]"
         cleves = loth["duchies"]["d_julich"]["counties"]["c_cleves"]
         assert cleves["tarr"] == "Rhein"
         assert cleves["tarr_hist"] == "Rhein"
@@ -609,7 +609,7 @@ class TestTitleInfoAndIpa:
 
         for emp in tree_data.values():
             if "k_france" in emp.get("kingdoms", {}):
-                assert emp["kingdoms"]["k_france"]["ipa"] == "[ˈvraŋk.riːç]"
+                assert emp["kingdoms"]["k_france"]["ipa"] == "[vraŋk.ˈriːç]"
                 break
 
         white_rus = None
@@ -618,9 +618,9 @@ class TestTitleInfoAndIpa:
                 white_rus = emp["kingdoms"]["k_white_rus"]
                 break
         assert white_rus is not None
-        assert white_rus["tarr"] == "Polôtzich"
+        assert white_rus["tarr"] == "Polôtjen"
         assert "Polôtzich" in white_rus["origin"]
-        assert white_rus["ipa"] == "[pɔ.ˈloː.tsɪç]"
+        assert white_rus["ipa"] == "[ˈpɔ.loːt.jɛn]"
 
 
 class TestSinosphereLinguistics:
@@ -3547,3 +3547,73 @@ class TestDuchyNamingPipelineV2:
                     assert dv["adj"] == r["d_adj"]
                     tree_count += 1
         assert tree_count == 970
+
+
+class TestKingdomNamingPipelineV2:
+    """Validates Kingdom-Tier Naming Pipeline v2 companion datasets, audit, and sync."""
+
+    def test_kingdom_v2_files_exist(self):
+        required = [
+            (REPO_DIR / "data") / "kingdom_geography.json",
+            (REPO_DIR / "data") / "kingdom_toponymic_profiles.json",
+            (REPO_DIR / "data") / "kingdom_areal_candidate_pools.json",
+            (REPO_DIR / "data") / "kingdom_collision_graph.json",
+            (REPO_DIR / "data") / "kingdom_wave1_constituent_audit.json",
+            (REPO_DIR / "data") / "kingdom_wave2_audit.json",
+            (REPO_DIR / "data") / "kingdom_anachronicity_audit_master.json",
+            (REPO_DIR / "data") / "kingdom_resolutions_v2.json",
+        ]
+        for path in required:
+            assert path.exists(), f"Missing kingdom v2 artifact: {path}"
+
+    def test_kingdom_v2_coverage_phonotactics_and_collisions(self):
+        import sys as _sys
+        import unicodedata as _ud
+        if str(REPO_DIR / "scripts") not in _sys.path:
+            _sys.path.insert(0, str(REPO_DIR / "scripts"))
+        from tarraconian_phonotactics import check_title_phonotactics
+
+        v2 = json.loads(((REPO_DIR / "data") / "kingdom_resolutions_v2.json").read_text(encoding="utf-8"))
+        kingdoms = v2["kingdoms"]
+        assert len(kingdoms) == 213
+        assert v2["metadata"]["adjacent_kingdom_collisions_remaining"] == 0
+        assert v2["metadata"]["intra_empire_collision_groups_remaining"] == 0
+        assert v2["metadata"]["phonotactic_failures_remaining"] == 0
+
+        for kk, r in kingdoms.items():
+            assert r["name"], f"Empty kingdom name for {kk}"
+            assert r["k_ipa"], f"Empty k_ipa for {kk}"
+            assert r["k_adj"], f"Empty k_adj for {kk}"
+            errs = check_title_phonotactics(r["name"], key=kk, include_warnings=False)
+            assert not errs, f"Hard phonotactic error on {kk} ({r['name']}): {errs}"
+
+        def _stem(s):
+            s = _ud.normalize("NFD", s)
+            return "".join(ch for ch in s if _ud.category(ch) != "Mn" and ch.isalnum()).lower()
+
+        adj = json.loads(((REPO_DIR / "data") / "ck3_adjacencies.json").read_text(encoding="utf-8"))["kingdoms"]
+        for k1, k2 in adj:
+            if k1 in kingdoms and k2 in kingdoms:
+                assert _stem(kingdoms[k1]["name"]) != _stem(kingdoms[k2]["name"]), (
+                    f"Adjacent kingdom collision: {k1} vs {k2} ({kingdoms[k1]['name']})"
+                )
+
+    def test_kingdom_v2_synced_to_geojson_and_title_tree(self, counties_data, tree_data):
+        v2 = json.loads(((REPO_DIR / "data") / "kingdom_resolutions_v2.json").read_text(encoding="utf-8"))["kingdoms"]
+        for feat in counties_data["features"]:
+            gp = feat["properties"]
+            r = v2[gp["kingdom"]]
+            assert gp["k_tarr"] == r["name"]
+            assert gp["k_tarr_hist"] == r["k_tarr_hist"]
+            assert gp["k_ipa"] == r["k_ipa"]
+            assert gp["k_adj"] == r["k_adj"]
+
+        tree_count = 0
+        for ev in tree_data.values():
+            for kk, kv in ev.get("kingdoms", {}).items():
+                r = v2[kk]
+                assert kv["tarr"] == r["name"]
+                assert kv["ipa"] == r["k_ipa"]
+                assert kv["adj"] == r["k_adj"]
+                tree_count += 1
+        assert tree_count == 213

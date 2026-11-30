@@ -1,0 +1,17 @@
+{
+  "summary": {
+    "schema_version": "1.0.0",
+    "description": "Pre-run diagnostic of naive capital-duchy-inheritance kingdom collisions across adjacent kingdoms and intra-empire peers.",
+    "sources": [
+      "data/kingdom_geography.json",
+      "data/kingdom_toponymic_profiles.json",
+      "data/kingdom_areal_candidate_pools.json",
+      "data/ck3_adjacencies.json"
+    ],
+    "adjacent_kingdom_collisions": 0,
+    "intra_empire_collision_groups": 0,
+    "intra_empire_kingdoms_involved": 0
+  },
+  "adjacent_collisions": [],
+  "intra_empire_collision_groups": []
+}

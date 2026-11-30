@@ -9,8 +9,8 @@
     "kingdoms": {
       "k_abyssinia": {
         "key": "k_abyssinia",
-        "tarr": "Abessînjen",
-        "ipa": "",
+        "tarr": "Aksûm",
+        "ipa": "[ak.ˈsuːm]",
         "origin": "Aksûm (in-game: Abyssinia)",
         "anachronism": "Anachronistic foundation evaluated in 1142 Imperial Chancellery audit.",
         "color": "#3069a8",
@@ -545,12 +545,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Eponymous constituent county c_showa (Schowa) is pre-867 anchored while building county c_waj (Zekwâlâstein) is post-867; anchor to c_showa."
           }
-        }
+        },
+        "tarr_hist": "Aksûm",
+        "tarr_direct": "Aksûm",
+        "adj": "Aksûmisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 Aksumite realm"
       },
       "k_adal": {
         "key": "k_adal",
-        "tarr": "Adâl",
-        "ipa": "",
+        "tarr": "Adal",
+        "ipa": "[ˈa.dal]",
         "origin": "Seîle (in-game: Adal)",
         "anachronism": "Anachronistic foundation evaluated in 1142 Imperial Chancellery audit.",
         "color": "#b84f18",
@@ -973,12 +979,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_fafan (Fafantorn)."
           }
-        }
+        },
+        "tarr_hist": "Adal",
+        "tarr_direct": "Adal",
+        "adj": "Adalisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 Horn of Africa coastal realm (avoiding barony-seat Ererstein)"
       },
       "k_damot": {
         "key": "k_damot",
-        "tarr": "Damôt",
-        "ipa": "",
+        "tarr": "Damot",
+        "ipa": "[da.ˈmɔt]",
         "origin": "Damot",
         "anachronism": "",
         "color": "#3b824a",
@@ -1149,12 +1161,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_sharka (Bâlê Tarâroc)."
           }
-        }
+        },
+        "tarr_hist": "Damot",
+        "tarr_direct": "Damot",
+        "adj": "Damotisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Ethiopian Damot"
       },
       "k_nubia": {
         "key": "k_nubia",
         "tarr": "Nûbjen",
-        "ipa": "",
+        "ipa": "[ˈnuːb.jɛn]",
         "origin": "Nubia",
         "anachronism": "",
         "color": "#16717a",
@@ -1450,12 +1468,18 @@
             "rank_frame": "Gubernat",
             "rationale": "No duchy_capital_building present (capital c_abu_hammad was a barony-count heuristic); anchor duchy to its eponymous constituent county c_shamir (Nîlburch)."
           }
-        }
+        },
+        "tarr_hist": "Nûbjen",
+        "tarr_direct": "Nûbjen",
+        "adj": "Nûbisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Classical Nubia"
       },
       "x_script_2942": {
         "key": "x_script_2942",
-        "tarr": "Alôdje",
-        "ipa": "",
+        "tarr": "Alôdjen",
+        "ipa": "[ˈa.loːd.jɛn]",
         "origin": "Sôbe (in-game: Alodia)",
         "anachronism": "Anachronistic foundation evaluated in 1122 Imperial Chancellery audit.",
         "color": "#c28b23",
@@ -1649,7 +1673,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_sennar."
           }
-        }
+        },
+        "tarr_hist": "Alôdjen",
+        "tarr_direct": "Alôdjen",
+        "adj": "Alôdisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 Nubian kingdom of Alodia (d_alwa + d_sennar)"
       }
     }
   },
@@ -1663,8 +1693,8 @@
     "kingdoms": {
       "k_blemmyia": {
         "key": "k_blemmyia",
-        "tarr": "Blemîen",
-        "ipa": "[blɛ.ˈmiː.ən]",
+        "tarr": "Blemmîa",
+        "ipa": "[ˈblɛ.miː.a]",
         "origin": "Blemmyia",
         "anachronism": "",
         "color": "#783884",
@@ -1871,12 +1901,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Duchy capital building county c_allaqi (Allaki) is pre-867 anchored while eponymous county c_naqis is post-867; promote pre-867 capital Allaki."
           }
-        }
+        },
+        "tarr_hist": "Blemmîa",
+        "tarr_direct": "Blemmîa",
+        "adj": "Blemmîasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Classical Blemmyes desert"
       },
       "k_egypt": {
         "key": "k_egypt",
         "tarr": "Egipten",
-        "ipa": "[ɛ.ˈɡɪp.tən]",
+        "ipa": "[ˈɛ.ɣɪp.tən]",
         "origin": "Egypt",
         "anachronism": "",
         "color": "#b84f18",
@@ -2554,7 +2590,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_sinai."
           }
-        }
+        },
+        "tarr_hist": "Egipten",
+        "tarr_direct": "Egipten",
+        "adj": "Egiptisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Egypt"
       }
     }
   },
@@ -2569,7 +2611,7 @@
       "k_maghreb": {
         "key": "k_maghreb",
         "tarr": "Magrep",
-        "ipa": "[ma.ˈɣrɛp]",
+        "ipa": "[ˈma.ɡrɛp]",
         "origin": "Maghreb",
         "anachronism": "",
         "color": "#c28b23",
@@ -3088,12 +3130,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 trans-Saharan oasis region Tafilalt (Sijilmasa, 757 CE)."
           }
-        }
+        },
+        "tarr_hist": "Magrep",
+        "tarr_direct": "Magrep",
+        "adj": "Magrepisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Western Maghreb"
       },
       "k_tahert": {
         "key": "k_tahert",
-        "tarr": "Tâhert",
-        "ipa": "[ˈtaː.hɛrt]",
+        "tarr": "Tâhart",
+        "ipa": "[ˈtaː.hart]",
         "origin": "Tahert",
         "anachronism": "",
         "color": "#3069a8",
@@ -3524,7 +3572,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 Byzantine/Aghlabid frontier province al-Zab."
           }
-        }
+        },
+        "tarr_hist": "Tâhart",
+        "tarr_direct": "Tâhart",
+        "adj": "Tâhartisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Tarraconian accented form of Tahert"
       }
     }
   },
@@ -3538,8 +3592,8 @@
     "kingdoms": {
       "k_amur": {
         "key": "k_amur",
-        "tarr": "Amûrlant",
-        "ipa": "",
+        "tarr": "Amur",
+        "ipa": "[a.ˈmʊr]",
         "origin": "Amur",
         "anachronism": "",
         "color": "#b84f18",
@@ -4053,12 +4107,18 @@
             "rationale": "Dynamic campaign duchy inheriting capital county c_eman_yerenhe (Wûsûlidschiângburch)."
           }
         },
-        "hanzi": "阿穆尔"
+        "hanzi": "阿穆尔",
+        "tarr_hist": "Amur",
+        "tarr_direct": "Amur",
+        "adj": "Amurisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Amur / Heilongjiang basin"
       },
       "k_aynumosir": {
         "key": "k_aynumosir",
-        "tarr": "Ajnulant",
-        "ipa": "",
+        "tarr": "Ajnumoschir",
+        "ipa": "[ˈaj.nʊ.mɔ.ʃɪr]",
         "origin": "Aynumosir",
         "anachronism": "",
         "color": "#3069a8",
@@ -4388,7 +4448,13 @@
             "rationale": "No duchy_capital_building present (capital c_iskar was a barony-count heuristic); anchor duchy to its eponymous constituent county c_sum (Sum)."
           }
         },
-        "hanzi": "阿伊努茅希利"
+        "hanzi": "阿伊努茅希利",
+        "tarr_hist": "Ajnumoschir",
+        "tarr_direct": "Ajnumoschir",
+        "adj": "Ajnumoschirisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Ainu Mosir (Hokkaido-Sakhalin)"
       }
     },
     "hanzi": "阿穆尔"
@@ -4403,8 +4469,8 @@
     "kingdoms": {
       "k_anatolia": {
         "key": "k_anatolia",
-        "tarr": "Anatôljen",
-        "ipa": "",
+        "tarr": "Anatolikon",
+        "ipa": "[a.na.tɔ.lɪ.ˈkɔn]",
         "origin": "Anatolia",
         "anachronism": "",
         "color": "#16717a",
@@ -4836,12 +4902,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_cilicia."
           }
-        }
+        },
+        "tarr_hist": "Anatolikon",
+        "tarr_direct": "Anatolikon",
+        "adj": "Anatolikonisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Markgraviât",
+        "rationale": "Inherits capital duchy d_anatolia (Anatolikon)"
       },
       "k_georgia": {
         "key": "k_georgia",
-        "tarr": "Georgjen",
-        "ipa": "",
+        "tarr": "Ibêrjen",
+        "ipa": "[ˈɪ.beːr.jɛn]",
         "origin": "Kartlî (in-game: Georgia)",
         "anachronism": "Anachronistic foundation evaluated in 1122 Imperial Chancellery audit.",
         "color": "#b84f18",
@@ -5106,7 +5178,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 Bagratid Georgian principality Tao-Klarjeti (813 CE)."
           }
-        }
+        },
+        "tarr_hist": "Ibêrjen",
+        "tarr_direct": "Ibêrjen",
+        "adj": "Ibêrisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Markgraviât",
+        "rationale": "Inherits capital duchy d_georgia (Ibêrjen)"
       }
     }
   },
@@ -5120,8 +5198,8 @@
     "kingdoms": {
       "k_balhae": {
         "key": "k_balhae",
-        "tarr": "dem Bôchmêre",
-        "ipa": "",
+        "tarr": "Balhê",
+        "ipa": "[bal.ˈheː]",
         "origin": "Bóhai",
         "anachronism": "",
         "color": "#16717a",
@@ -5782,12 +5860,18 @@
             "rationale": "Classical/Tang Sushen / Mohe ancestral territory."
           }
         },
-        "hanzi": "渤海"
+        "hanzi": "渤海",
+        "tarr_hist": "Balhê",
+        "tarr_direct": "Balhê",
+        "adj": "Balhêisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Markgraviât",
+        "rationale": "Parhae / Balhae"
       },
       "k_khitan": {
         "key": "k_khitan",
-        "tarr": "Chitân",
-        "ipa": "",
+        "tarr": "Kitan",
+        "ipa": "[kɪ.ˈtan]",
         "origin": "Khitan",
         "anachronism": "",
         "color": "#b84f18",
@@ -6356,12 +6440,18 @@
             "rationale": "Modern Greater Khingan label; inherit capital county v2."
           }
         },
-        "hanzi": "契丹"
+        "hanzi": "契丹",
+        "tarr_hist": "Kitan",
+        "tarr_direct": "Kitan",
+        "adj": "Kitanisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Khitan / Liao"
       },
       "k_luzhen": {
         "key": "k_luzhen",
-        "tarr": "Sinswâr",
-        "ipa": "",
+        "tarr": "Luschen",
+        "ipa": "[ˈlʊ.ʃən]",
         "origin": "Luzhen",
         "anachronism": "",
         "color": "#ab3348",
@@ -6809,12 +6899,18 @@
             "rationale": "Dynamic campaign duchy inheriting capital county c_eman_vanda (Vandaiteberch)."
           }
         },
-        "hanzi": "虑真"
+        "hanzi": "虑真",
+        "tarr_hist": "Luschen",
+        "tarr_direct": "Luschen",
+        "adj": "Luschisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Markgraviât",
+        "rationale": "Luzhen / Dongping"
       },
       "k_raole": {
         "key": "k_raole",
-        "tarr": "Rîchvro",
-        "ipa": "",
+        "tarr": "Raole",
+        "ipa": "[ra.ˈɔ.lɛ]",
         "origin": "Raole",
         "anachronism": "",
         "color": "#ab3348",
@@ -7000,7 +7096,13 @@
             "rationale": "Post-938 CE Sixteen Prefectures (Yanyun) label; inherit capital county v2."
           }
         },
-        "hanzi": "饶乐"
+        "hanzi": "饶乐",
+        "tarr_hist": "Raole",
+        "tarr_direct": "Raole",
+        "adj": "Raolisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Raole / Yan"
       }
     },
     "hanzi": "安东"
@@ -7016,7 +7118,7 @@
       "k_arabia": {
         "key": "k_arabia",
         "tarr": "Arâbjen",
-        "ipa": "",
+        "ipa": "[ˈa.raːb.jɛn]",
         "origin": "Arabia",
         "anachronism": "",
         "color": "#3069a8",
@@ -7975,12 +8077,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_bisha (Bischa)."
           }
-        }
+        },
+        "tarr_hist": "Arâbjen",
+        "tarr_direct": "Arâbjen",
+        "adj": "Arâbisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Arabia"
       },
       "k_armenia": {
         "key": "k_armenia",
         "tarr": "Armênjen",
-        "ipa": "",
+        "ipa": "[ˈar.meː.ɲən]",
         "origin": "Armenia",
         "anachronism": "",
         "color": "#3b824a",
@@ -8249,12 +8357,18 @@
             "rank_frame": "March",
             "rationale": "Both capital c_apahunik (Apahunich) and eponymous constituent county c_vaspurakan (Vaspurakan) are pre-867 anchored; preserve eponymous duchy seat Vaspurakan."
           }
-        }
+        },
+        "tarr_hist": "Armênjen",
+        "tarr_direct": "Armênjen",
+        "adj": "Armênisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Markgraviât",
+        "rationale": "Canonical Tarraconian Armenia"
       },
       "k_jazira": {
         "key": "k_jazira",
-        "tarr": "Dschasîre",
-        "ipa": "",
+        "tarr": "Dschasîra",
+        "ipa": "[ˈdʒa.ziː.ra]",
         "origin": "Jazira",
         "anachronism": "",
         "color": "#16717a",
@@ -8690,12 +8804,18 @@
             "rank_frame": "March",
             "rationale": "Duchy capital building county c_irbil (Irbil) is pre-867 anchored while eponymous county c_kurdistan is post-867; promote pre-867 capital Irbil."
           }
-        }
+        },
+        "tarr_hist": "Dschasîra",
+        "tarr_direct": "Dschasîra",
+        "adj": "Dschasîrasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Upper Mesopotamia / al-Jazira"
       },
       "k_jerusalem": {
         "key": "k_jerusalem",
-        "tarr": "Jerûsalem",
-        "ipa": "",
+        "tarr": "Palästîna",
+        "ipa": "[ˈpa.lɛs.tiː.na]",
         "origin": "Jerusalem",
         "anachronism": "",
         "color": "#3b824a",
@@ -8881,12 +9001,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 Umayyad/Abbasid military province Jund al-Urdunn."
           }
-        }
+        },
+        "tarr_hist": "Palästîna",
+        "tarr_direct": "Palästîna",
+        "adj": "Palästînasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 classical Palestine (Jerusalem kingdom is Crusader-era)"
       },
       "k_mesopotamia": {
         "key": "k_mesopotamia",
         "tarr": "Mesopotâmjen",
-        "ipa": "",
+        "ipa": "[ˈmɛ.zɔ.pɔ.taːm.jɛn]",
         "origin": "Mesopotamia",
         "anachronism": "",
         "color": "#b84f18",
@@ -9313,12 +9439,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_wasit."
           }
-        }
+        },
+        "tarr_hist": "Mesopotâmjen",
+        "tarr_direct": "Mesopotâmjen",
+        "adj": "Mesopotâmisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Classical Lower Mesopotamia"
       },
       "k_persia": {
         "key": "k_persia",
-        "tarr": "Persjen",
-        "ipa": "",
+        "tarr": "Persîe",
+        "ipa": "[pɛr.ˈsiː.ɛ]",
         "origin": "Persia",
         "anachronism": "",
         "color": "#783884",
@@ -10168,12 +10300,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Eponymous constituent county c_yazd (Jazt) is pre-867 anchored while building county c_mafaza (Asagartija) is post-867; anchor to c_yazd."
           }
-        }
+        },
+        "tarr_hist": "Persîe",
+        "tarr_direct": "Persîe",
+        "adj": "Persisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Persia"
       },
       "k_yemen": {
         "key": "k_yemen",
-        "tarr": "Jêmen",
-        "ipa": "",
+        "tarr": "Jemen",
+        "ipa": "[ˈjɛ.mən]",
         "origin": "Yemen",
         "anachronism": "",
         "color": "#c28b23",
@@ -10567,7 +10705,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_ahqaf (Al-Ahkaf)."
           }
-        }
+        },
+        "tarr_hist": "Jemen",
+        "tarr_direct": "Jemen",
+        "adj": "Jemisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Tarraconian Yemen"
       }
     }
   },
@@ -10581,8 +10725,8 @@
     "kingdoms": {
       "k_ajuraan": {
         "key": "k_ajuraan",
-        "tarr": "Adschurân",
-        "ipa": "",
+        "tarr": "Benâdir",
+        "ipa": "[ˈbɛ.naː.dɪr]",
         "origin": "Benâdir (in-game: Ajuraan)",
         "anachronism": "The Ajuran Sultanate (House of Gareen) rose to rule the Horn of Africa in the 13th c.",
         "color": "#16717a",
@@ -10756,12 +10900,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_mogadishu."
           }
-        }
+        },
+        "tarr_hist": "Benâdir",
+        "tarr_direct": "Benâdir",
+        "adj": "Benâdirisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 Benadir coast (Ajuraan is post-1200)"
       },
       "k_bale": {
         "key": "k_bale",
         "tarr": "Bâle",
-        "ipa": "",
+        "ipa": "[ˈbaː.lɛ]",
         "origin": "Bale",
         "anachronism": "",
         "color": "#783884",
@@ -10986,12 +11136,18 @@
             "rank_frame": "March",
             "rationale": "Dynamic campaign duchy inheriting capital county c_ganale (Ketema Ganale)."
           }
-        }
+        },
+        "tarr_hist": "Bâle",
+        "tarr_direct": "Bâle",
+        "adj": "Bâlisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Ethiopian Bale highlands"
       },
       "k_zanj": {
         "key": "k_zanj",
-        "tarr": "Zantsch",
-        "ipa": "",
+        "tarr": "Santsch",
+        "ipa": "[santʃ]",
         "origin": "Zanj",
         "anachronism": "",
         "color": "#b84f18",
@@ -11473,7 +11629,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_pemba (Pemba)."
           }
-        }
+        },
+        "tarr_hist": "Santsch",
+        "tarr_direct": "Santsch",
+        "adj": "Santschisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "East African Swahili/Zanj coast"
       }
     }
   },
@@ -11487,8 +11649,8 @@
     "kingdoms": {
       "k_bengal": {
         "key": "k_bengal",
-        "tarr": "Bengâlen",
-        "ipa": "",
+        "tarr": "Bengal",
+        "ipa": "[ˈbɛ.ŋal]",
         "origin": "Bengal",
         "anachronism": "",
         "color": "#ab3348",
@@ -11664,12 +11826,18 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Pre-867 historical province/region Vanga across e_bengal."
           }
-        }
+        },
+        "tarr_hist": "Bengal",
+        "tarr_direct": "Bengal",
+        "adj": "Bengalisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Bengal / Vanga"
       },
       "k_bihar": {
         "key": "k_bihar",
         "tarr": "Bihâr",
-        "ipa": "",
+        "ipa": "[bɪ.ˈhaːr]",
         "origin": "Bihar",
         "anachronism": "",
         "color": "#783884",
@@ -12179,12 +12347,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_munda (Munda)."
           }
-        }
+        },
+        "tarr_hist": "Bihâr",
+        "tarr_direct": "Bihâr",
+        "adj": "Bihârisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Magadha / Bihar"
       },
       "k_gondwana": {
         "key": "k_gondwana",
-        "tarr": "Gondwâne",
-        "ipa": "",
+        "tarr": "Gondwâna",
+        "ipa": "[ˈɡɔnd.waː.na]",
         "origin": "Gondwana",
         "anachronism": "",
         "color": "#3069a8",
@@ -12308,12 +12482,18 @@
             "rank_frame": "March",
             "rationale": "Both capital building county c_tummana (Maikalestein) and constituent county c_ratanpur are post-867; follow the 1194 duchy capital building seat Maikalestein."
           }
-        }
+        },
+        "tarr_hist": "Gondwâna",
+        "tarr_direct": "Gondwâna",
+        "adj": "Gondwânasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Gondwana"
       },
       "k_kamarupa": {
         "key": "k_kamarupa",
-        "tarr": "Kâmarûpe",
-        "ipa": "",
+        "tarr": "Kâmarûpa",
+        "ipa": "[ˈkaː.ma.ruː.pa]",
         "origin": "Kamarupa",
         "anachronism": "",
         "color": "#c28b23",
@@ -12585,12 +12765,18 @@
             "rank_frame": "March",
             "rationale": "12th-c. Chutia kingdom (1187 CE); inherit capital county v2."
           }
-        }
+        },
+        "tarr_hist": "Kâmarûpa",
+        "tarr_direct": "Kâmarûpa",
+        "adj": "Kâmarûpasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Pre-867 Kamarupa / Assam"
       },
       "k_orissa": {
         "key": "k_orissa",
-        "tarr": "Orisse",
-        "ipa": "",
+        "tarr": "Orissa",
+        "ipa": "[ˈɔ.rɪ.sa]",
         "origin": "Orissa",
         "anachronism": "",
         "color": "#c28b23",
@@ -12986,7 +13172,13 @@
             "rank_frame": "March",
             "rationale": "Dynamic campaign duchy inheriting capital county c_rayapura (Mahânadîtempel)."
           }
-        }
+        },
+        "tarr_hist": "Orissa",
+        "tarr_direct": "Orissa",
+        "adj": "Orissasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Erzprimat",
+        "rationale": "Kalinga / Orissa"
       }
     }
   },
@@ -13001,7 +13193,7 @@
       "k_ireland": {
         "key": "k_ireland",
         "tarr": "Îrlant",
-        "ipa": "",
+        "ipa": "[ˈiːr.lant]",
         "origin": "Ireland",
         "anachronism": "",
         "color": "#3069a8",
@@ -13337,12 +13529,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_ulster."
           }
-        }
+        },
+        "tarr_hist": "Îrlant",
+        "tarr_direct": "Îrlant",
+        "adj": "Îrlantsch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Ireland"
       },
       "k_scotland": {
         "key": "k_scotland",
         "tarr": "Schotlant",
-        "ipa": "",
+        "ipa": "[ˈʃɔt.lant]",
         "origin": "Scotland",
         "anachronism": "",
         "color": "#16717a",
@@ -13884,7 +14082,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Modern geographic label; promote pre-867 capital island county Islay."
           }
-        }
+        },
+        "tarr_hist": "Schotlant",
+        "tarr_direct": "Schotlant",
+        "adj": "Schotlantsch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Scotland"
       }
     }
   },
@@ -13898,8 +14102,8 @@
     "kingdoms": {
       "k_bulgaria": {
         "key": "k_bulgaria",
-        "tarr": "Bulgârjen",
-        "ipa": "",
+        "tarr": "Bûlgarîe",
+        "ipa": "[buːl.ɡa.ˈriː.ɛ]",
         "origin": "Bulgaria",
         "anachronism": "",
         "color": "#3b824a",
@@ -14345,12 +14549,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_turnovo."
           }
-        }
+        },
+        "tarr_hist": "Bûlgarîe",
+        "tarr_direct": "Bûlgarîe",
+        "adj": "Bûlgarisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_bulgaria (Bûlgarîe)"
       },
       "k_cyprus": {
         "key": "k_cyprus",
-        "tarr": "Tzipern",
-        "ipa": "",
+        "tarr": "Zîpern",
+        "ipa": "[ˈtsiː.pɛrn]",
         "origin": "Cyprus",
         "anachronism": "",
         "color": "#783884",
@@ -14405,12 +14615,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Classical Roman & Byzantine island Cyprus."
           }
-        }
+        },
+        "tarr_hist": "Zîpern",
+        "tarr_direct": "Zîpern",
+        "adj": "Zîperisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_cyprus (Zîpern)"
       },
       "k_krete": {
         "key": "k_krete",
-        "tarr": "Krête",
-        "ipa": "",
+        "tarr": "Krêta",
+        "ipa": "[ˈkreː.ta]",
         "origin": "Krete",
         "anachronism": "",
         "color": "#3b824a",
@@ -14465,12 +14681,18 @@
             "rank_frame": "March",
             "rationale": "Classical Roman & Byzantine island Crete."
           }
-        }
+        },
+        "tarr_hist": "Krêta",
+        "tarr_direct": "Krêta",
+        "adj": "Krêtasch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Markgraviât",
+        "rationale": "Inherits capital duchy d_krete (Krêta)"
       },
       "k_nikaea": {
         "key": "k_nikaea",
-        "tarr": "Nîkêe",
-        "ipa": "",
+        "tarr": "Bitînjen",
+        "ipa": "[ˈbɪ.tiː.ɲən]",
         "origin": "Nikaea",
         "anachronism": "",
         "color": "#783884",
@@ -14778,12 +15000,18 @@
             "rank_frame": "March",
             "rationale": "Pre-867 Byzantine Theme Thrakesion (7th c.)."
           }
-        }
+        },
+        "tarr_hist": "Bitînjen",
+        "tarr_direct": "Bitînjen",
+        "adj": "Bitînisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Classical Bithynia/Opsikion (Empire of Nikaea is 1204)"
       },
       "k_pontus": {
         "key": "k_pontus",
-        "tarr": "Pont",
-        "ipa": "",
+        "tarr": "Kleinarmênjen",
+        "ipa": "[ˈklɛɪ.nar.meː.ɲən]",
         "origin": "Pontus",
         "anachronism": "",
         "color": "#783884",
@@ -14858,12 +15086,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_sebasteia."
           }
-        }
+        },
+        "tarr_hist": "Kleinarmênjen",
+        "tarr_direct": "Kleinarmênjen",
+        "adj": "Kleinarmênisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Contains only d_sebasteia (Armenia Minor, not coastal Pontus)"
       },
       "k_serbia": {
         "key": "k_serbia",
-        "tarr": "Serbjen",
-        "ipa": "[ˈzɛr.bjən]",
+        "tarr": "Serbîe",
+        "ipa": "[sɛr.ˈbiː.ɛ]",
         "origin": "Serbia",
         "anachronism": "",
         "color": "#783884",
@@ -15149,12 +15383,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_vidin."
           }
-        }
+        },
+        "tarr_hist": "Serbîe",
+        "tarr_direct": "Serbîe",
+        "adj": "Serbisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Serbia"
       },
       "x_script_4359": {
         "key": "x_script_4359",
-        "tarr": "Thessâljen",
-        "ipa": "",
+        "tarr": "Tessalîe",
+        "ipa": "[tɛ.sa.ˈliː.ɛ]",
         "origin": "Thessaly (in-game: Thessali)",
         "anachronism": "",
         "color": "#3069a8",
@@ -15246,12 +15486,18 @@
             "rank_frame": "Gubernat",
             "rationale": "English form of pre-867 capital county c_thessalia (Thessalia)."
           }
-        }
+        },
+        "tarr_hist": "Tessalîe",
+        "tarr_direct": "Tessalîe",
+        "adj": "Tessalisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Single-duchy kingdom inheriting d_thessaly"
       },
       "x_script_4774": {
         "key": "x_script_4774",
-        "tarr": "Armenjach",
-        "ipa": "",
+        "tarr": "Armeniakon",
+        "ipa": "[ar.mɛ.nɪ.a.ˈkɔn]",
         "origin": "Armeniac",
         "anachronism": "",
         "color": "#c28b23",
@@ -15394,12 +15640,18 @@
             "rank_frame": "March",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_paphlagonia."
           }
-        }
+        },
+        "tarr_hist": "Armeniakon",
+        "tarr_direct": "Armeniakon",
+        "adj": "Armeniakonisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Markgraviât",
+        "rationale": "Byzantine theme kingdom inheriting d_armeniac (+ d_paphlagonia)"
       },
       "x_script_6373": {
         "key": "x_script_6373",
-        "tarr": "Chaldîe",
-        "ipa": "",
+        "tarr": "Chaldêa",
+        "ipa": "[ˈxal.deː.a]",
         "origin": "Chaldia (in-game: Khaldia)",
         "anachronism": "",
         "color": "#3069a8",
@@ -15494,12 +15746,18 @@
             "rank_frame": "March",
             "rationale": "Pre-867 Byzantine Theme Chaldia (840 CE)."
           }
-        }
+        },
+        "tarr_hist": "Chaldêa",
+        "tarr_direct": "Chaldêa",
+        "adj": "Chaldêasch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Markgraviât",
+        "rationale": "Single-duchy kingdom inheriting d_chaldia"
       },
       "x_script_6717": {
         "key": "x_script_6717",
-        "tarr": "Apuljen",
-        "ipa": "",
+        "tarr": "Apulîe",
+        "ipa": "[a.pʊ.ˈliː.ɛ]",
         "origin": "Apuljen (in-game: Apulia)",
         "anachronism": "",
         "color": "#16717a",
@@ -15572,12 +15830,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_apulia."
           }
-        }
+        },
+        "tarr_hist": "Apulîe",
+        "tarr_direct": "Apulîe",
+        "adj": "Apulisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Single-duchy kingdom inheriting d_apulia"
       },
       "x_script_7238": {
         "key": "x_script_7238",
-        "tarr": "Strîmôn",
-        "ipa": "",
+        "tarr": "Strîmon",
+        "ipa": "[striː.ˈmɔn]",
         "origin": "Strymon",
         "anachronism": "",
         "color": "#ab3348",
@@ -15707,7 +15971,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Both capital c_chalkidike (Chalkidike) and eponymous constituent county c_thessalonika (Sâlonîch) are pre-867 anchored; preserve eponymous duchy seat Sâlonîch."
           }
-        }
+        },
+        "tarr_hist": "Strîmon",
+        "tarr_direct": "Strîmon",
+        "adj": "Strîmonisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Macedonian/Strymonian kingdom (d_strymon + d_thessalonika)"
       }
     }
   },
@@ -15721,8 +15991,8 @@
     "kingdoms": {
       "k_dacia": {
         "key": "k_dacia",
-        "tarr": "Walachîe",
-        "ipa": "",
+        "tarr": "Dâzjen",
+        "ipa": "[ˈdaːts.jɛn]",
         "origin": "Dâzjen (in-game: Wallachia (Dacia))",
         "anachronism": "Anachronistic foundation evaluated in 1122 Imperial Chancellery audit.",
         "color": "#3069a8",
@@ -16023,12 +16293,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Modern geographic label; inherit capital county v2 (Ialomitze)."
           }
-        }
+        },
+        "tarr_hist": "Dâzjen",
+        "tarr_direct": "Dâzjen",
+        "adj": "Dâzisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Classical Dacia"
       },
       "k_moldavia": {
         "key": "k_moldavia",
-        "tarr": "Moldouwe",
-        "ipa": "[ˈmɔl.dɔʊ.wə]",
+        "tarr": "Moldau",
+        "ipa": "[ˈmɔl.daʊ]",
         "origin": "Moldavia",
         "anachronism": "",
         "color": "#783884",
@@ -16467,7 +16743,13 @@
             "rank_frame": "Gubernat",
             "rationale": "14th-c. Wallachian regional name; inherit capital county v2 (Dafne)."
           }
-        }
+        },
+        "tarr_hist": "Moldau",
+        "tarr_direct": "Moldau",
+        "adj": "Moldausch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Tarraconian Moldavia"
       }
     }
   },
@@ -16481,8 +16763,8 @@
     "kingdoms": {
       "k_caspian_steppe": {
         "key": "k_caspian_steppe",
-        "tarr": "der Kaspischen Steppe",
-        "ipa": "",
+        "tarr": "Saksîn",
+        "ipa": "[sak.ˈsiːn]",
         "origin": "Saksîn (in-game: Caspian Steppe)",
         "anachronism": "Anachronistic foundation evaluated in 1122 Imperial Chancellery audit.",
         "color": "#ab3348",
@@ -16635,12 +16917,18 @@
             "rank_frame": "March",
             "rationale": "No duchy_capital_building present (capital c_jambalar was a barony-count heuristic); anchor duchy to its eponymous constituent county c_pecheneg (Petschenegbühil)."
           }
-        }
+        },
+        "tarr_hist": "Saksîn",
+        "tarr_direct": "Saksîn",
+        "adj": "Saksînsch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Lower Volga/Ural-Caspian steppe"
       },
       "k_caucasus": {
         "key": "k_caucasus",
-        "tarr": "Kaukâsjen",
-        "ipa": "",
+        "tarr": "Ziskaukâsjen",
+        "ipa": "[ˈtsɪs.kaʊ.kaːs.jɛn]",
         "origin": "Sarîr (in-game: Caucasus)",
         "anachronism": "Anachronistic foundation evaluated in 1142 Imperial Chancellery audit.",
         "color": "#c28b23",
@@ -16729,12 +17017,18 @@
             "rank_frame": "March",
             "rationale": "Northern Caucasus steppe corridor."
           }
-        }
+        },
+        "tarr_hist": "Ziskaukâsjen",
+        "tarr_direct": "Ziskaukâsjen",
+        "adj": "Ziskaukâsisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Contains only d_ciscaucasia (North Caucasus)"
       },
       "k_pontic_steppe": {
         "key": "k_pontic_steppe",
-        "tarr": "der Pontischen Steppe",
-        "ipa": "",
+        "tarr": "Sarmâtjen",
+        "ipa": "[ˈsar.maːt.jɛn]",
         "origin": "Kumânjen (in-game: Pontic Steppe / Zaporizhia)",
         "anachronism": "Anachronistic foundation evaluated in 1122 Imperial Chancellery audit.",
         "color": "#c28b23",
@@ -17706,12 +18000,18 @@
             "rank_frame": "Gubernat",
             "rationale": "18th-c. Nogai Yedisan horde; inherit capital county v2."
           }
-        }
+        },
+        "tarr_hist": "Sarmâtjen",
+        "tarr_direct": "Sarmâtjen",
+        "adj": "Sarmâtisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Classical Sarmatia (avoiding post-1050 Cumania)"
       },
       "k_qara_dala": {
         "key": "k_qara_dala",
-        "tarr": "Chara Dale",
-        "ipa": "",
+        "tarr": "Karadala",
+        "ipa": "[ˈka.ra.da.la]",
         "origin": "Qara Dala",
         "anachronism": "",
         "color": "#3b824a",
@@ -18043,12 +18343,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 historical province/region Tobol Ishim across e_caspian-pontic_steppe."
           }
-        }
+        },
+        "tarr_hist": "Karadala",
+        "tarr_direct": "Karadala",
+        "adj": "Karadalasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Torgay/Qara Dala steppe"
       },
       "x_script_5503": {
         "key": "x_script_5503",
         "tarr": "Chasârjen",
-        "ipa": "",
+        "ipa": "[ˈxa.zaːr.jɛn]",
         "origin": "Atîl (in-game: Khazaria)",
         "anachronism": "Anachronistic foundation evaluated in 1142 Imperial Chancellery audit.",
         "color": "#ab3348",
@@ -18120,7 +18426,13 @@
             "rank_frame": "March",
             "rationale": "Pre-867 historical province/region Khazaria across e_caspian-pontic_steppe."
           }
-        }
+        },
+        "tarr_hist": "Chasârjen",
+        "tarr_direct": "Chasârjen",
+        "adj": "Chasârisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Markgraviât",
+        "rationale": "Single-duchy kingdom inheriting d_khazaria"
       }
     }
   },
@@ -18134,8 +18446,8 @@
     "kingdoms": {
       "k_andhra": {
         "key": "k_andhra",
-        "tarr": "Andhre",
-        "ipa": "",
+        "tarr": "Andra",
+        "ipa": "[ˈan.dra]",
         "origin": "Andhra",
         "anachronism": "",
         "color": "#783884",
@@ -18259,12 +18571,18 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Short stem of pre-867 capital county c_vengipura (Vengipure)."
           }
-        }
+        },
+        "tarr_hist": "Andra",
+        "tarr_direct": "Andra",
+        "adj": "Andrasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Erzprimat",
+        "rationale": "Classical Andhra"
       },
       "k_karnata": {
         "key": "k_karnata",
-        "tarr": "Karnâte",
-        "ipa": "",
+        "tarr": "Karnâta",
+        "ipa": "[ˈkar.naː.ta]",
         "origin": "Karnata",
         "anachronism": "",
         "color": "#c28b23",
@@ -18577,12 +18895,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 Krishna-Tungabhadra interfluve."
           }
-        }
+        },
+        "tarr_hist": "Karnâta",
+        "tarr_direct": "Karnâta",
+        "adj": "Karnâtasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Karnataka / Deccan"
       },
       "k_lanka": {
         "key": "k_lanka",
-        "tarr": "Lanke",
-        "ipa": "",
+        "tarr": "Lanka",
+        "ipa": "[ˈla.ŋka]",
         "origin": "Lanka",
         "anachronism": "",
         "color": "#b84f18",
@@ -18770,12 +19094,18 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Pre-867 historical province/region Sinhala across e_deccan."
           }
-        }
+        },
+        "tarr_hist": "Lanka",
+        "tarr_direct": "Lanka",
+        "adj": "Lankasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Erzprimat",
+        "rationale": "Sri Lanka"
       },
       "k_maharastra": {
         "key": "k_maharastra",
-        "tarr": "Mahâraschtre",
-        "ipa": "",
+        "tarr": "Mahârâschtra",
+        "ipa": "[ˈma.haː.raːʃ.tra]",
         "origin": "Maharastra",
         "anachronism": "",
         "color": "#ab3348",
@@ -19176,12 +19506,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_panaji (Rankottai)."
           }
-        }
+        },
+        "tarr_hist": "Mahârâschtra",
+        "tarr_direct": "Mahârâschtra",
+        "adj": "Mahârâschtrasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Maharashtra"
       },
       "k_tamilakam": {
         "key": "k_tamilakam",
         "tarr": "Tamilakam",
-        "ipa": "",
+        "ipa": "[ˈta.mɪ.la.kam]",
         "origin": "Tamilakam",
         "anachronism": "",
         "color": "#16717a",
@@ -19562,12 +19898,18 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Dynamic campaign duchy inheriting capital county c_kanchipuram (Kantschipuram)."
           }
-        }
+        },
+        "tarr_hist": "Tamilakam",
+        "tarr_direct": "Tamilakam",
+        "adj": "Tamilakamisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Erzprimat",
+        "rationale": "Classical Tamilakam"
       },
       "k_telingana": {
         "key": "k_telingana",
-        "tarr": "Telingâne",
-        "ipa": "",
+        "tarr": "Telingâna",
+        "ipa": "[ˈtɛ.lɪ.ŋaː.na]",
         "origin": "Telingana",
         "anachronism": "",
         "color": "#16717a",
@@ -19725,7 +20067,13 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Matches capital county c_orangallu (post-867 Kakatiya)."
           }
-        }
+        },
+        "tarr_hist": "Telingâna",
+        "tarr_direct": "Telingâna",
+        "adj": "Telingânasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Erzprimat",
+        "rationale": "Telangana"
       }
     }
   },
@@ -19739,8 +20087,8 @@
     "kingdoms": {
       "k_brittany": {
         "key": "k_brittany",
-        "tarr": "Bretanje",
-        "ipa": "[brə.ˈta.ɲə]",
+        "tarr": "Bretagne",
+        "ipa": "[brɛ.ˈtaɡ.nə]",
         "origin": "Brittany",
         "anachronism": "",
         "color": "#3b824a",
@@ -19862,12 +20210,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 Brittonic kingdom/duchy Brittany."
           }
-        }
+        },
+        "tarr_hist": "Bretagne",
+        "tarr_direct": "Bretagne",
+        "adj": "Bretagnisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_brittany (Bretagne)"
       },
       "k_france": {
         "key": "k_france",
-        "tarr": "Vrancrîch",
-        "ipa": "[ˈvraŋk.riːç]",
+        "tarr": "Vrankrîch",
+        "ipa": "[vraŋk.ˈriːç]",
         "origin": "France",
         "anachronism": "",
         "color": "#783884",
@@ -21725,7 +22079,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Both capital c_ile_de_france (Paris) and eponymous constituent county c_valois (Valois) are pre-867 anchored; preserve eponymous duchy seat Valois."
           }
-        }
+        },
+        "tarr_hist": "Vrankrîch",
+        "tarr_direct": "Vrankrîch",
+        "adj": "Vrankrîchisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian West Francia / France"
       }
     }
   },
@@ -21739,8 +22099,8 @@
     "kingdoms": {
       "k_andalusia": {
         "key": "k_andalusia",
-        "tarr": "Andalusîe",
-        "ipa": "[an.da.lu.ˈziː.ə]",
+        "tarr": "Bêtika",
+        "ipa": "[ˈbeː.tɪ.ka]",
         "origin": "Andalusia",
         "anachronism": "",
         "color": "#783884",
@@ -22137,12 +22497,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_toledo."
           }
-        }
+        },
+        "tarr_hist": "Bêtika",
+        "tarr_direct": "Bêtika",
+        "adj": "Bêtikasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Classical Hispania Baetica (covers Cordoba, Seville, Granada, Toledo)"
       },
       "k_badajoz": {
         "key": "k_badajoz",
-        "tarr": "Badallôz",
-        "ipa": "[ba.da.ˈʎoːts]",
+        "tarr": "Lusitânjen",
+        "ipa": "[ˈlʊ.zɪ.taː.ɲən]",
         "origin": "Badajoz",
         "anachronism": "",
         "color": "#3069a8",
@@ -22381,12 +22747,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Both capital c_lisboa (Lisboa) and eponymous constituent county c_beja (Bedscha) are pre-867 anchored; preserve eponymous duchy seat Bedscha."
           }
-        }
+        },
+        "tarr_hist": "Lusitânjen",
+        "tarr_direct": "Lusitânjen",
+        "adj": "Lusitânisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Classical Lusitania covering southern Portugal & Extremadura (avoiding river Yâna / post-867 Badajoz)"
       },
       "k_bavaria": {
         "key": "k_bavaria",
         "tarr": "Beiern",
-        "ipa": "[ˈbɛɪ.ərn]",
+        "ipa": "[ˈbɛ.jɛrn]",
         "origin": "Bavaria",
         "anachronism": "",
         "color": "#3b824a",
@@ -23255,12 +23627,18 @@
             "rank_frame": "March",
             "rationale": "12th-c. Castle Tyrol (1140); promote Roman capital county Veldidene."
           }
-        }
+        },
+        "tarr_hist": "Beiern",
+        "tarr_direct": "Beiern",
+        "adj": "Beierisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Markgraviât",
+        "rationale": "Inherits capital duchy d_bavaria (Beiern)"
       },
       "k_burgundy": {
         "key": "k_burgundy",
-        "tarr": "Burgundjen",
-        "ipa": "[bʊr.ˈɡʊn.djən]",
+        "tarr": "Burgunt",
+        "ipa": "[ˈbʊr.ɡʊnt]",
         "origin": "Burgundy",
         "anachronism": "",
         "color": "#3069a8",
@@ -23760,12 +24138,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Carolingian Upper Burgundy (Franche-Comté / Besançon)."
           }
-        }
+        },
+        "tarr_hist": "Burgunt",
+        "tarr_direct": "Burgunt",
+        "adj": "Burguntisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Burgundy"
       },
       "k_castille": {
         "key": "k_castille",
-        "tarr": "Castêlje",
-        "ipa": "[kas.ˈteː.ʎə]",
+        "tarr": "Kastîljen",
+        "ipa": "[ˈkas.tiː.ʎən]",
         "origin": "Castile",
         "anachronism": "",
         "color": "#3b824a",
@@ -23923,12 +24307,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 Asturian frontier march Castella (attested 800 CE)."
           }
-        }
+        },
+        "tarr_hist": "Kastîljen",
+        "tarr_direct": "Kastîljen",
+        "adj": "Kastîlisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Castile"
       },
       "k_east_francia": {
         "key": "k_east_francia",
-        "tarr": "Dütschlant",
-        "ipa": "[ˈdyːtʃ.lant]",
+        "tarr": "Tûtschlant",
+        "ipa": "[ˈtuːtʃ.lant]",
         "origin": "Germany",
         "anachronism": "",
         "color": "#783884",
@@ -25260,12 +25650,18 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Pre-867 Saxon stem-province Westfalen (attested 775 CE)."
           }
-        }
+        },
+        "tarr_hist": "Tûtschlant",
+        "tarr_direct": "Tûtschlant",
+        "adj": "Tûtschlantsch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Markgraviât",
+        "rationale": "Canonical Germany (drifted core of e_germany)"
       },
       "k_england": {
         "key": "k_england",
         "tarr": "Engellant",
-        "ipa": "[ˈɛŋ.əl.lant]",
+        "ipa": "[ˈɛ.ŋɛl.lant]",
         "origin": "England",
         "anachronism": "",
         "color": "#ab3348",
@@ -26395,12 +26791,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Seat name of pre-867 capital county c_north_riding (Wilhalmcastel)."
           }
-        }
+        },
+        "tarr_hist": "Engellant",
+        "tarr_direct": "Engellant",
+        "adj": "Englisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian England"
       },
       "k_frisia": {
         "key": "k_frisia",
-        "tarr": "Vrîslant",
-        "ipa": "[ˈvriːs.lant]",
+        "tarr": "Frîslant",
+        "ipa": "[ˈfriːs.lant]",
         "origin": "Frisia",
         "anachronism": "",
         "color": "#3069a8",
@@ -26678,12 +27080,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Seat name of pre-867 capital county c_nedersticht (Ûzenflôz)."
           }
-        }
+        },
+        "tarr_hist": "Frîslant",
+        "tarr_direct": "Frîslant",
+        "adj": "Frîslantsch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical macro-Frisia (wider than duchy Werîslant)"
       },
       "k_hungary": {
         "key": "k_hungary",
         "tarr": "Ungern",
-        "ipa": "[ˈʊŋ.ɡərn]",
+        "ipa": "[ˈʊ.ŋɛrn]",
         "origin": "Hungary",
         "anachronism": "",
         "color": "#b84f18",
@@ -27402,12 +27810,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_visegrad."
           }
-        }
+        },
+        "tarr_hist": "Ungern",
+        "tarr_direct": "Ungern",
+        "adj": "Ungerner",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Hungary"
       },
       "k_italy": {
         "key": "k_italy",
-        "tarr": "Italjen",
-        "ipa": "[i.ˈta.ljən]",
+        "tarr": "Italîe",
+        "ipa": "[ɪ.ta.ˈliː.ɛ]",
         "origin": "Italy",
         "anachronism": "",
         "color": "#b84f18",
@@ -27902,12 +28316,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Classical Tuscia / Lombard-Carolingian March of Tuscany."
           }
-        }
+        },
+        "tarr_hist": "Italîe",
+        "tarr_direct": "Italîe",
+        "adj": "Italisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Italy"
       },
       "k_leon": {
         "key": "k_leon",
-        "tarr": "Lejôn",
-        "ipa": "[lɛ.ˈjoːn]",
+        "tarr": "Leôn",
+        "ipa": "[lɛ.ˈoːn]",
         "origin": "León",
         "anachronism": "",
         "color": "#ab3348",
@@ -28067,12 +28487,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_leon."
           }
-        }
+        },
+        "tarr_hist": "Leôn",
+        "tarr_direct": "Leôn",
+        "adj": "Leônsch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_leon (Leôn)"
       },
       "k_lotharingia": {
         "key": "k_lotharingia",
-        "tarr": "Lôthringen",
-        "ipa": "[ˈloː.trɪŋ.ən]",
+        "tarr": "Lôtringen",
+        "ipa": "[ˈloː.trɪ.ŋɛn]",
         "origin": "Lotharingia",
         "anachronism": "",
         "color": "#b84f18",
@@ -28554,12 +28980,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Carolingian southern Lotharingia (Metz, 855 CE)."
           }
-        }
+        },
+        "tarr_hist": "Lôtringen",
+        "tarr_direct": "Lôtringen",
+        "adj": "Lôtringisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Lotharingia"
       },
       "k_navarra": {
         "key": "k_navarra",
-        "tarr": "Navarre",
-        "ipa": "[na.ˈva.rə]",
+        "tarr": "Navarra",
+        "ipa": "[ˈna.va.ra]",
         "origin": "Navarra",
         "anachronism": "",
         "color": "#c28b23",
@@ -28678,12 +29110,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Eponymous constituent county c_viscaya (Viscaya) is pre-867 anchored while building county c_ipuskoa (Oias) is post-867; anchor to c_viscaya."
           }
-        }
+        },
+        "tarr_hist": "Navarra",
+        "tarr_direct": "Navarra",
+        "adj": "Navarrasch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_navarra (Navarra)"
       },
       "k_pomerania": {
         "key": "k_pomerania",
-        "tarr": "Pomern",
-        "ipa": "[ˈpɔ.mərn]",
+        "tarr": "Pommern",
+        "ipa": "[ˈpɔ.mɛrn]",
         "origin": "Pomerania",
         "anachronism": "",
         "color": "#3b824a",
@@ -29094,12 +29532,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Early medieval West Slavic Baltic coastland Pomerania."
           }
-        }
+        },
+        "tarr_hist": "Pommern",
+        "tarr_direct": "Pommern",
+        "adj": "Pommerisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Pomerania"
       },
       "k_romagna": {
         "key": "k_romagna",
         "tarr": "Romanje",
-        "ipa": "[ro.ˈma.ɲə]",
+        "ipa": "[rɔ.ˈma.ɲə]",
         "origin": "Romagna",
         "anachronism": "",
         "color": "#3069a8",
@@ -29426,12 +29870,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_spoleto."
           }
-        }
+        },
+        "tarr_hist": "Romanje",
+        "tarr_direct": "Romanje",
+        "adj": "Romanjisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Romagna / Central Italy"
       },
       "k_sardinia": {
         "key": "k_sardinia",
-        "tarr": "Sardenje",
-        "ipa": "[zar.ˈdɛ.ɲə]",
+        "tarr": "Sardînjen",
+        "ipa": "[ˈsar.diː.ɲən]",
         "origin": "Sardinia",
         "anachronism": "",
         "color": "#ab3348",
@@ -29599,12 +30049,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Classical Roman & Byzantine island province Sardinia."
           }
-        }
+        },
+        "tarr_hist": "Sardînjen",
+        "tarr_direct": "Sardînjen",
+        "adj": "Sardînisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_sardinia (Sardînjen)"
       },
       "k_sorbia": {
         "key": "k_sorbia",
-        "tarr": "Sorbjen",
-        "ipa": "[ˈzɔr.bjən]",
+        "tarr": "Sorbenlant",
+        "ipa": "[ˈsɔr.bɛn.lant]",
         "origin": "Sorbia",
         "anachronism": "",
         "color": "#c28b23",
@@ -29859,12 +30315,18 @@
             "rank_frame": "March",
             "rationale": "Both capital building county c_dresden (Glomatschenjowart) and constituent county c_meissen are post-867; follow the 1194 duchy capital building seat Glomatschenjowart."
           }
-        }
+        },
+        "tarr_hist": "Sorbenlant",
+        "tarr_direct": "Sorbenlant",
+        "adj": "Sorbenlantsch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Pre-867 Sorbian march"
       },
       "k_spanish_galicia": {
         "key": "k_spanish_galicia",
-        "tarr": "Galitzjen",
-        "ipa": "[ɡa.ˈlɪ.tsjən]",
+        "tarr": "Galîzjen",
+        "ipa": "[ˈɡa.liːts.jɛn]",
         "origin": "Galicia",
         "anachronism": "",
         "color": "#c28b23",
@@ -30108,12 +30570,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_porto."
           }
-        }
+        },
+        "tarr_hist": "Galîzjen",
+        "tarr_direct": "Galîzjen",
+        "adj": "Galîzisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Galicia"
       },
       "k_valencia": {
         "key": "k_valencia",
-        "tarr": "Valentz",
-        "ipa": "[va.ˈlɛnts]",
+        "tarr": "Valencia",
+        "ipa": "[ˈva.lɛn.tsɪ.a]",
         "origin": "Valencia",
         "anachronism": "",
         "color": "#16717a",
@@ -30501,7 +30969,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_valencia."
           }
-        }
+        },
+        "tarr_hist": "Valencia",
+        "tarr_direct": "Valencia",
+        "adj": "Valenciasch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_valencia (Valencia)"
       },
       "x_script_3965": {
         "key": "x_script_3965",
@@ -30595,12 +31069,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_brabant."
           }
-        }
+        },
+        "tarr_hist": "Brâbant",
+        "tarr_direct": "Brâbant",
+        "adj": "Brâbantisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Single-duchy kingdom inheriting d_brabant"
       },
       "x_script_4328": {
         "key": "x_script_4328",
-        "tarr": "Sitziljen",
-        "ipa": "[zɪ.ˈtsɪ.ljən]",
+        "tarr": "Sizîljen",
+        "ipa": "[ˈsɪ.tsiː.ʎən]",
         "origin": "Sicily [Island]",
         "anachronism": "",
         "color": "#16717a",
@@ -30705,7 +31185,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Classical Roman & Byzantine theme Sicily."
           }
-        }
+        },
+        "tarr_hist": "Sizîljen",
+        "tarr_direct": "Sizîljen",
+        "adj": "Sizîlisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Single-duchy island kingdom inheriting d_sicily"
       }
     }
   },
@@ -30720,7 +31206,7 @@
       "k_baekje": {
         "key": "k_baekje",
         "tarr": "Bêkdsche",
-        "ipa": "",
+        "ipa": "[ˈbeːk.dʒə]",
         "origin": "Baekje",
         "anachronism": "",
         "color": "#16717a",
@@ -30993,12 +31479,18 @@
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_tamna."
           }
         },
-        "hanzi": "百济"
+        "hanzi": "百济",
+        "tarr_hist": "Bêkdsche",
+        "tarr_direct": "Bêkdsche",
+        "adj": "Bêkdschisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Markgraviât",
+        "rationale": "Korean Three Kingdoms Baekje"
       },
       "k_goguryeo": {
         "key": "k_goguryeo",
         "tarr": "Gogurjô",
-        "ipa": "",
+        "ipa": "[ɡɔ.ɣʊr.ˈjoː]",
         "origin": "Goguryeo",
         "anachronism": "",
         "color": "#ab3348",
@@ -31380,12 +31872,18 @@
             "rationale": "10th-c. Goryeo Six Garrison Prefectures (Gangdong Yukju); inherit capital county v2."
           }
         },
-        "hanzi": "高句丽"
+        "hanzi": "高句丽",
+        "tarr_hist": "Gogurjô",
+        "tarr_direct": "Gogurjô",
+        "adj": "Gogurjôsch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Goguryeo"
       },
       "k_silla": {
         "key": "k_silla",
         "tarr": "Schilla",
-        "ipa": "",
+        "ipa": "[ˈʃɪl.la]",
         "origin": "Silla",
         "anachronism": "",
         "color": "#b84f18",
@@ -31872,7 +32370,13 @@
             "rationale": "Dynamic campaign duchy inheriting capital county c_ulleong (Usan-Guch)."
           }
         },
-        "hanzi": "新罗"
+        "hanzi": "新罗",
+        "tarr_hist": "Schilla",
+        "tarr_direct": "Schilla",
+        "adj": "Schillasch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Silla"
       }
     },
     "hanzi": "三韩"
@@ -31887,8 +32391,8 @@
     "kingdoms": {
       "k_akan": {
         "key": "k_akan",
-        "tarr": "Akân",
-        "ipa": "",
+        "tarr": "Akan",
+        "ipa": "[a.ˈkan]",
         "origin": "Akan",
         "anachronism": "",
         "color": "#b84f18",
@@ -32268,12 +32772,18 @@
             "rank_frame": "Gubernat",
             "rationale": "15th-c. Abron kingdom Gyaman; inherit capital county v2."
           }
-        }
+        },
+        "tarr_hist": "Akan",
+        "tarr_direct": "Akan",
+        "adj": "Akanisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Akan forest region"
       },
       "k_borgu": {
         "key": "k_borgu",
-        "tarr": "Borgû",
-        "ipa": "",
+        "tarr": "Borgu",
+        "ipa": "[ˈbɔr.ɡʊ]",
         "origin": "Borgu",
         "anachronism": "",
         "color": "#3069a8",
@@ -32464,12 +32974,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_savalu."
           }
-        }
+        },
+        "tarr_hist": "Borgu",
+        "tarr_direct": "Borgu",
+        "adj": "Borgusch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_borgu (Borgu)"
       },
       "k_guinea": {
         "key": "k_guinea",
-        "tarr": "Gînêe",
-        "ipa": "",
+        "tarr": "Gînêa",
+        "ipa": "[ˈɡiː.neː.a]",
         "origin": "Guinea",
         "anachronism": "",
         "color": "#16717a",
@@ -32930,12 +33446,18 @@
             "rank_frame": "Gubernat",
             "rationale": "No duchy_capital_building present (capital c_grebo was a barony-count heuristic); anchor duchy to its eponymous constituent county c_wenyon (Birni Grebo)."
           }
-        }
+        },
+        "tarr_hist": "Gînêa",
+        "tarr_direct": "Gînêa",
+        "adj": "Gînêasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "West African Guinea coast"
       },
       "k_gur": {
         "key": "k_gur",
-        "tarr": "Gûr",
-        "ipa": "",
+        "tarr": "Gurlant",
+        "ipa": "[ˈɡʊr.lant]",
         "origin": "Gur",
         "anachronism": "",
         "color": "#3b824a",
@@ -33127,12 +33649,18 @@
             "rank_frame": "March",
             "rationale": "No duchy_capital_building present (capital c_po was a barony-count heuristic); anchor duchy to its eponymous constituent county c_wagadugu (Guanburch)."
           }
-        }
+        },
+        "tarr_hist": "Gurlant",
+        "tarr_direct": "Gurlant",
+        "adj": "Gurlantsch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Gur / Voltaic region"
       },
       "k_igbo-benue": {
         "key": "k_igbo-benue",
-        "tarr": "Igbô-Bênue",
-        "ipa": "",
+        "tarr": "Igbobenue",
+        "ipa": "[ɪɡ.bɔ.bɛ.ˈnʊ.ɛ]",
         "origin": "Igbo-Benue",
         "anachronism": "",
         "color": "#b84f18",
@@ -33327,12 +33855,18 @@
             "rank_frame": "March",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_nupe."
           }
-        }
+        },
+        "tarr_hist": "Igbobenue",
+        "tarr_direct": "Igbobenue",
+        "adj": "Igbobenuisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Igbo-Benue basin"
       },
       "k_kong": {
         "key": "k_kong",
-        "tarr": "Kong",
-        "ipa": "",
+        "tarr": "Senûfolant",
+        "ipa": "[ˈsɛ.nuː.fɔ.lant]",
         "origin": "Kong",
         "anachronism": "",
         "color": "#783884",
@@ -33582,12 +34116,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_worodugu."
           }
-        }
+        },
+        "tarr_hist": "Senûfolant",
+        "tarr_direct": "Senûfolant",
+        "adj": "Senûfolantsch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 Senufo ethnonym land (avoiding barony-seat Niniseburch)"
       },
       "k_yorubaland": {
         "key": "k_yorubaland",
         "tarr": "Jorubalant",
-        "ipa": "",
+        "ipa": "[ˈjɔ.rʊ.ba.lant]",
         "origin": "Yorubaland",
         "anachronism": "",
         "color": "#ab3348",
@@ -33910,7 +34450,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_edo (Tata Isekiri)."
           }
-        }
+        },
+        "tarr_hist": "Jorubalant",
+        "tarr_direct": "Jorubalant",
+        "adj": "Jorubalantsch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Yoruba region"
       }
     }
   },
@@ -33924,8 +34470,8 @@
     "kingdoms": {
       "k_croatia": {
         "key": "k_croatia",
-        "tarr": "Croatjen",
-        "ipa": "[kro.ˈa.tjən]",
+        "tarr": "Kroâtjen",
+        "ipa": "[ˈkrɔ.aːt.jɛn]",
         "origin": "Croatia",
         "anachronism": "",
         "color": "#3069a8",
@@ -34463,12 +35009,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Early medieval northern Bosnian-Herzegovinian region Usora."
           }
-        }
+        },
+        "tarr_hist": "Kroâtjen",
+        "tarr_direct": "Kroâtjen",
+        "adj": "Kroâtisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_croatia (Kroâtjen)"
       },
       "k_epirus": {
         "key": "k_epirus",
-        "tarr": "Epîr",
-        "ipa": "[ɛ.ˈpiːr]",
+        "tarr": "Epîrus",
+        "ipa": "[ˈɛ.piː.rʊs]",
         "origin": "Epirus",
         "anachronism": "",
         "color": "#c28b23",
@@ -34710,12 +35262,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Classical Roman & Byzantine province Epirus."
           }
-        }
+        },
+        "tarr_hist": "Epîrus",
+        "tarr_direct": "Epîrus",
+        "adj": "Epîrusisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_epirus (Epîrus)"
       },
       "k_sicily": {
         "key": "k_sicily",
-        "tarr": "Neâpel",
-        "ipa": "[nɛ.ˈaː.pəl]",
+        "tarr": "Sûtitalîe",
+        "ipa": "[suː.tɪ.ta.ˈliː.ɛ]",
         "origin": "Sicily [Mainland]",
         "anachronism": "",
         "color": "#ab3348",
@@ -34939,12 +35497,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_salerno."
           }
-        }
+        },
+        "tarr_hist": "Sûtitalîe",
+        "tarr_direct": "Sûtitalîe",
+        "adj": "Sûtitalisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Mainland southern Italy (island Sicily is x_script_4328)"
       },
       "k_venice": {
         "key": "k_venice",
-        "tarr": "Venedîch",
-        "ipa": "[və.ˈnɛ.diːç]",
+        "tarr": "Venezie",
+        "ipa": "[vɛ.nɛ.ˈtsɪ.ɛ]",
         "origin": "Venice",
         "anachronism": "",
         "color": "#3b824a",
@@ -35081,7 +35645,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_verona."
           }
-        }
+        },
+        "tarr_hist": "Venezie",
+        "tarr_direct": "Venezie",
+        "adj": "Veneziisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_venice (Venezie)"
       }
     }
   },
@@ -35095,8 +35665,8 @@
     "kingdoms": {
       "k_azuma": {
         "key": "k_azuma",
-        "tarr": "Azuma",
-        "ipa": "",
+        "tarr": "Asuma",
+        "ipa": "[ˈa.zʊ.ma]",
         "origin": "Azuma",
         "anachronism": "",
         "color": "#ab3348",
@@ -35617,12 +36187,18 @@
             "rationale": "Pre-867 western Bandō / Kantō circuit."
           }
         },
-        "hanzi": "吾妻"
+        "hanzi": "吾妻",
+        "tarr_hist": "Asuma",
+        "tarr_direct": "Asuma",
+        "adj": "Asumasch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Markgraviât",
+        "rationale": "Eastern Japan (Azuma)"
       },
       "k_hitakami": {
         "key": "k_hitakami",
-        "tarr": "Hîtakamî",
-        "ipa": "",
+        "tarr": "Hitakami",
+        "ipa": "[ˈhɪ.ta.ka.mɪ]",
         "origin": "Hitakami",
         "anachronism": "",
         "color": "#3b824a",
@@ -35811,12 +36387,18 @@
             "rationale": "Dynamic campaign duchy inheriting capital county c_tsugaru (Zugaru)."
           }
         },
-        "hanzi": "日高见"
+        "hanzi": "日高见",
+        "tarr_hist": "Hitakami",
+        "tarr_direct": "Hitakami",
+        "adj": "Hitakamisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_hitakami (Hitakami)"
       },
       "k_tsukushi": {
         "key": "k_tsukushi",
         "tarr": "Zukuschi",
-        "ipa": "",
+        "ipa": "[ˈtsʊ.kʊ.ʃɪ]",
         "origin": "Tsukushi",
         "anachronism": "",
         "color": "#c28b23",
@@ -36044,12 +36626,18 @@
             "rationale": "Pre-867 Ritsuryo southern Saikaidō (Kyushu) circuit."
           }
         },
-        "hanzi": "筑紫"
+        "hanzi": "筑紫",
+        "tarr_hist": "Zukuschi",
+        "tarr_direct": "Zukuschi",
+        "adj": "Zukuschisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Kyushu / Tsukushi"
       },
       "k_yamato": {
         "key": "k_yamato",
         "tarr": "Jamato",
-        "ipa": "",
+        "ipa": "[ˈja.ma.tɔ]",
         "origin": "Yamato",
         "anachronism": "",
         "color": "#3069a8",
@@ -36634,7 +37222,13 @@
             "rationale": "Pre-867 Ritsuryo western San'yōdō circuit."
           }
         },
-        "hanzi": "大和"
+        "hanzi": "大和",
+        "tarr_hist": "Jamato",
+        "tarr_direct": "Jamato",
+        "adj": "Jamatosch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian orthography for Yamato"
       }
     },
     "hanzi": "日本"
@@ -36649,8 +37243,8 @@
     "kingdoms": {
       "k_fujian": {
         "key": "k_fujian",
-        "tarr": "Sêlichbache",
-        "ipa": "",
+        "tarr": "Fudschian",
+        "ipa": "[fʊ.dʒɪ.ˈan]",
         "origin": "Fujian",
         "anachronism": "",
         "color": "#3b824a",
@@ -36878,12 +37472,18 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Weiwu) across e_jingyang."
           }
         },
-        "hanzi": "福建"
+        "hanzi": "福建",
+        "tarr_hist": "Fudschian",
+        "tarr_direct": "Fudschian",
+        "adj": "Fudschianisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Fujian"
       },
       "k_huainan": {
         "key": "k_huainan",
-        "tarr": "dem Sûthuai",
-        "ipa": "",
+        "tarr": "Huainan",
+        "ipa": "[hʊ.aɪ.ˈnan]",
         "origin": "Huainan",
         "anachronism": "",
         "color": "#b84f18",
@@ -37111,12 +37711,18 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Huaixi) across e_jingyang."
           }
         },
-        "hanzi": "淮南"
+        "hanzi": "淮南",
+        "tarr_hist": "Huainan",
+        "tarr_direct": "Huainan",
+        "adj": "Huainanisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Markgraviât",
+        "rationale": "Inherits capital duchy d_huainan (Huainan)"
       },
       "k_hunan": {
         "key": "k_hunan",
-        "tarr": "dem Sûtsê",
-        "ipa": "",
+        "tarr": "Hunan",
+        "ipa": "[hʊ.ˈnan]",
         "origin": "Hunan",
         "anachronism": "",
         "color": "#783884",
@@ -37327,12 +37933,18 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Lingling) across e_jingyang."
           }
         },
-        "hanzi": "湖南"
+        "hanzi": "湖南",
+        "tarr_hist": "Hunan",
+        "tarr_direct": "Hunan",
+        "adj": "Hunanisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_hunan (Hunan)"
       },
       "k_jiangdong": {
         "key": "k_jiangdong",
-        "tarr": "Ôstlangflôzrîch",
-        "ipa": "",
+        "tarr": "Dschiangdong",
+        "ipa": "[ˈdʒɪ.aŋ.dɔŋ]",
         "origin": "Jiangdong",
         "anachronism": "",
         "color": "#3b824a",
@@ -37522,12 +38134,18 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Xuanshe) across e_jingyang."
           }
         },
-        "hanzi": "江东"
+        "hanzi": "江东",
+        "tarr_hist": "Dschiangdong",
+        "tarr_direct": "Dschiangdong",
+        "adj": "Dschiangdongisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_jiangdong (Dschiangdong)"
       },
       "k_jiangxi": {
         "key": "k_jiangxi",
-        "tarr": "Westlangflôzrîch",
-        "ipa": "",
+        "tarr": "Dschiangschi",
+        "ipa": "[ˈdʒɪ.aŋ.ʃɪ]",
         "origin": "Jiangxi",
         "anachronism": "",
         "color": "#b84f18",
@@ -37846,12 +38464,18 @@
             "rationale": "Northern Song 975 CE military circuit Zhaoxinjun; promote capital county Tschiangouwe."
           }
         },
-        "hanzi": "江西"
+        "hanzi": "江西",
+        "tarr_hist": "Dschiangschi",
+        "tarr_direct": "Dschiangschi",
+        "adj": "Dschiangschisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_jiangxi (Dschiangschi)"
       },
       "k_liangzhe": {
         "key": "k_liangzhe",
-        "tarr": "Twê-Zschêlant",
-        "ipa": "",
+        "tarr": "Liangdsche",
+        "ipa": "[lɪ.ˈaŋ.dʒɛ]",
         "origin": "Liangzhe",
         "anachronism": "",
         "color": "#3069a8",
@@ -38098,12 +38722,18 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Zhexi) across e_jingyang."
           }
         },
-        "hanzi": "两浙"
+        "hanzi": "两浙",
+        "tarr_hist": "Liangdsche",
+        "tarr_direct": "Liangdsche",
+        "adj": "Liangdschisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Liangzhe"
       },
       "k_shannan": {
         "key": "k_shannan",
-        "tarr": "dem Sûtberch",
-        "ipa": "",
+        "tarr": "Schannan",
+        "ipa": "[ʃa.ˈnan]",
         "origin": "Shannan",
         "anachronism": "",
         "color": "#3b824a",
@@ -38519,7 +39149,13 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Xiangdeng) across e_jingyang."
           }
         },
-        "hanzi": "山南"
+        "hanzi": "山南",
+        "tarr_hist": "Schannan",
+        "tarr_direct": "Schannan",
+        "adj": "Schannanisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Markgraviât",
+        "rationale": "Shannan / Jinghu"
       }
     },
     "hanzi": "荆扬"
@@ -38534,8 +39170,8 @@
     "kingdoms": {
       "k_champa": {
         "key": "k_champa",
-        "tarr": "Tschampe",
-        "ipa": "",
+        "tarr": "Tschampa",
+        "ipa": "[ˈtʃam.pa]",
         "origin": "Champa",
         "anachronism": "",
         "color": "#783884",
@@ -38674,12 +39310,18 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Duchy capital building county c_panduranga (Panduranga) is pre-867 anchored while eponymous county c_vijaya is post-867; promote pre-867 capital Panduranga."
           }
-        }
+        },
+        "tarr_hist": "Tschampa",
+        "tarr_direct": "Tschampa",
+        "adj": "Tschampasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Erzprimat",
+        "rationale": "Pre-867 Champa"
       },
       "k_chenla": {
         "key": "k_chenla",
-        "tarr": "Tschenle",
-        "ipa": "",
+        "tarr": "Tschenla",
+        "ipa": "[ˈtʃɛn.la]",
         "origin": "Chenla",
         "anachronism": "",
         "color": "#c28b23",
@@ -38858,12 +39500,18 @@
             "rank_frame": "Erzbisdom",
             "rationale": "20th-c. Lao town name (Phonsavan); inherit capital county v2."
           }
-        }
+        },
+        "tarr_hist": "Tschenla",
+        "tarr_direct": "Tschenla",
+        "adj": "Tschenlasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Erzprimat",
+        "rationale": "Pre-867 Chenla"
       },
       "k_funan": {
         "key": "k_funan",
-        "tarr": "Angkôr",
-        "ipa": "",
+        "tarr": "Funan",
+        "ipa": "[fʊ.ˈnan]",
         "origin": "Angkor",
         "anachronism": "",
         "color": "#16717a",
@@ -39291,7 +39939,13 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Dynamic campaign duchy inheriting capital county c_koh_ker (Dangrech)."
           }
-        }
+        },
+        "tarr_hist": "Funan",
+        "tarr_direct": "Funan",
+        "adj": "Funanisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Erzprimat",
+        "rationale": "Pre-867 Funan / Angkor"
       }
     }
   },
@@ -39305,8 +39959,8 @@
     "kingdoms": {
       "k_darfur": {
         "key": "k_darfur",
-        "tarr": "Dârfûr",
-        "ipa": "",
+        "tarr": "Darfur",
+        "ipa": "[dar.ˈfʊr]",
         "origin": "Dâdschû (in-game: Darfur)",
         "anachronism": "Anachronistic foundation evaluated in 1122 Imperial Chancellery audit.",
         "color": "#ab3348",
@@ -39668,12 +40322,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_east_darfur (Schirmwart)."
           }
-        }
+        },
+        "tarr_hist": "Darfur",
+        "tarr_direct": "Darfur",
+        "adj": "Darfurisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_darfur (Darfur)"
       },
       "k_hausaland": {
         "key": "k_hausaland",
         "tarr": "Hausalant",
-        "ipa": "",
+        "ipa": "[ˈhaʊ.za.lant]",
         "origin": "Hausaland",
         "anachronism": "",
         "color": "#783884",
@@ -40062,12 +40722,18 @@
             "rank_frame": "March",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_kwararafa."
           }
-        }
+        },
+        "tarr_hist": "Hausalant",
+        "tarr_direct": "Hausalant",
+        "adj": "Hausalantsch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Hausa region"
       },
       "k_kanem": {
         "key": "k_kanem",
-        "tarr": "Kânem",
-        "ipa": "",
+        "tarr": "Kanem",
+        "ipa": "[ˈka.nɛm]",
         "origin": "Kanem",
         "anachronism": "",
         "color": "#c28b23",
@@ -40213,12 +40879,18 @@
             "rank_frame": "March",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_kanem."
           }
-        }
+        },
+        "tarr_hist": "Kanem",
+        "tarr_direct": "Kanem",
+        "adj": "Kanemisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Pre-867 Kanem-Bornu macro-choronym (avoiding seat Fathwart)"
       },
       "k_sao": {
         "key": "k_sao",
-        "tarr": "Saô",
-        "ipa": "",
+        "tarr": "Sao",
+        "ipa": "[ˈsa.ɔ]",
         "origin": "Sao",
         "anachronism": "",
         "color": "#3b824a",
@@ -40511,7 +41183,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_salamat (Salâmatveste)."
           }
-        }
+        },
+        "tarr_hist": "Sao",
+        "tarr_direct": "Sao",
+        "adj": "Saosch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 Sao/Chari civilization"
       }
     }
   },
@@ -40525,8 +41203,8 @@
     "kingdoms": {
       "k_naimania": {
         "key": "k_naimania",
-        "tarr": "Naimanjen",
-        "ipa": "",
+        "tarr": "Kargassîa",
+        "ipa": "[ˈkar.ɡa.siː.a]",
         "origin": "Naimania",
         "anachronism": "",
         "color": "#3b824a",
@@ -41227,7 +41905,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 historical province/region Zavkhan across e_kirghiz_khanate."
           }
-        }
+        },
+        "tarr_hist": "Kargassîa",
+        "tarr_direct": "Kargassîa",
+        "adj": "Kargassîasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Altai-Sayan steppe (Naiman is post-11th c.)"
       }
     }
   },
@@ -41241,8 +41925,8 @@
     "kingdoms": {
       "k_dali": {
         "key": "k_dali",
-        "tarr": "Grôzrecht",
-        "ipa": "",
+        "tarr": "Nandschao",
+        "ipa": "[ˈnan.dʒa.ɔ]",
         "origin": "Dali",
         "anachronism": "",
         "color": "#783884",
@@ -41653,12 +42337,18 @@
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_yinsheng."
           }
         },
-        "hanzi": "大理"
+        "hanzi": "大理",
+        "tarr_hist": "Nandschao",
+        "tarr_direct": "Nandschao",
+        "adj": "Nandschaosch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 Nanzhao kingdom (Dali is post-937)"
       },
       "k_dongchuan": {
         "key": "k_dongchuan",
-        "tarr": "dem Ôstbache",
-        "ipa": "",
+        "tarr": "Dongtschuan",
+        "ipa": "[dɔŋ.tʃʊ.ˈan]",
         "origin": "Dongchuan",
         "anachronism": "",
         "color": "#16717a",
@@ -41908,12 +42598,18 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Wuxin) across e_liangyi."
           }
         },
-        "hanzi": "东川"
+        "hanzi": "东川",
+        "tarr_hist": "Dongtschuan",
+        "tarr_direct": "Dongtschuan",
+        "adj": "Dongtschuanisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_dongchuan (Dongtschuan)"
       },
       "k_kuizhou": {
         "key": "k_kuizhou",
-        "tarr": "Kuîgouwe",
-        "ipa": "",
+        "tarr": "Kuidschou",
+        "ipa": "[kʊ.ɪ.ˈdʒɔʊ]",
         "origin": "Kuizhou",
         "anachronism": "",
         "color": "#b84f18",
@@ -42283,12 +42979,18 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Wuxi) across e_liangyi."
           }
         },
-        "hanzi": "夔州"
+        "hanzi": "夔州",
+        "tarr_hist": "Kuidschou",
+        "tarr_direct": "Kuidschou",
+        "adj": "Kuidschousch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Sinosphere Kuizhou macro-region"
       },
       "k_qianzhong": {
         "key": "k_qianzhong",
-        "tarr": "dem Swartzmidden",
-        "ipa": "",
+        "tarr": "Tschiandschong",
+        "ipa": "[ˈtʃɪ.an.dʒɔŋ]",
         "origin": "Qianzhong",
         "anachronism": "",
         "color": "#3069a8",
@@ -42703,12 +43405,18 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Zangke) across e_liangyi."
           }
         },
-        "hanzi": "黔中"
+        "hanzi": "黔中",
+        "tarr_hist": "Tschiandschong",
+        "tarr_direct": "Tschiandschong",
+        "adj": "Tschiandschongisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Qianzhong"
       },
       "k_xichuan": {
         "key": "k_xichuan",
-        "tarr": "dem Westbache",
-        "ipa": "",
+        "tarr": "Schitschuan",
+        "ipa": "[ʃɪ.tʃʊ.ˈan]",
         "origin": "Xichuan",
         "anachronism": "",
         "color": "#c28b23",
@@ -42961,12 +43669,18 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Xichuan) across e_liangyi."
           }
         },
-        "hanzi": "西川"
+        "hanzi": "西川",
+        "tarr_hist": "Schitschuan",
+        "tarr_direct": "Schitschuan",
+        "adj": "Schitschuanisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_xichuan (Schitschuan)"
       },
       "k_xingyuan": {
         "key": "k_xingyuan",
-        "tarr": "Bloyvürst",
-        "ipa": "",
+        "tarr": "Schingjuan",
+        "ipa": "[ʃɪŋ.jʊ.ˈan]",
         "origin": "Xingyuan",
         "anachronism": "",
         "color": "#3b824a",
@@ -43256,7 +43970,13 @@
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_xingyuan."
           }
         },
-        "hanzi": "兴元"
+        "hanzi": "兴元",
+        "tarr_hist": "Schingjuan",
+        "tarr_direct": "Schingjuan",
+        "adj": "Schingjuanisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_xingyuan (Schingjuan)"
       }
     },
     "hanzi": "梁益"
@@ -43271,8 +43991,8 @@
     "kingdoms": {
       "k_lingnan": {
         "key": "k_lingnan",
-        "tarr": "dem Sûtrücke",
-        "ipa": "",
+        "tarr": "Lingnan",
+        "ipa": "[lɪŋ.ˈnan]",
         "origin": "Lingnan",
         "anachronism": "",
         "color": "#16717a",
@@ -43756,12 +44476,18 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Qiongguan) across e_lingnan."
           }
         },
-        "hanzi": "岭南"
+        "hanzi": "岭南",
+        "tarr_hist": "Lingnan",
+        "tarr_direct": "Lingnan",
+        "adj": "Lingnanisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_lingnan (Lingnan)"
       },
       "k_lingxi": {
         "key": "k_lingxi",
-        "tarr": "dem Westrücke",
-        "ipa": "",
+        "tarr": "Lingschi",
+        "ipa": "[ˈlɪŋ.ʃɪ]",
         "origin": "Lingxi",
         "anachronism": "",
         "color": "#c28b23",
@@ -44215,12 +44941,18 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Yongguan) across e_lingnan."
           }
         },
-        "hanzi": "岭西"
+        "hanzi": "岭西",
+        "tarr_hist": "Lingschi",
+        "tarr_direct": "Lingschi",
+        "adj": "Lingschisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Lingxi / Guangxi"
       },
       "k_viet": {
         "key": "k_viet",
-        "tarr": "Jüetlant",
-        "ipa": "",
+        "tarr": "Namwiet",
+        "ipa": "[nam.wɪ.ˈɛt]",
         "origin": "$dai_viet$",
         "anachronism": "",
         "color": "#3b824a",
@@ -44461,7 +45193,13 @@
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_thang_long."
           }
         },
-        "hanzi": "大越"
+        "hanzi": "大越",
+        "tarr_hist": "Namwiet",
+        "tarr_direct": "Namwiet",
+        "adj": "Namwietisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Markgraviât",
+        "rationale": "Pre-867 Nam Viet / Annam (replacing $dai_viet$ placeholder)"
       }
     },
     "hanzi": "岭南"
@@ -44477,7 +45215,7 @@
       "k_hellas": {
         "key": "k_hellas",
         "tarr": "Hellas",
-        "ipa": "",
+        "ipa": "[ˈhɛl.las]",
         "origin": "Hellas",
         "anachronism": "",
         "color": "#ab3348",
@@ -44793,12 +45531,18 @@
             "rank_frame": "March",
             "rationale": "Classical/Byzantine metropolis Ephesos."
           }
-        }
+        },
+        "tarr_hist": "Hellas",
+        "tarr_direct": "Hellas",
+        "adj": "Hellasisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Classical Hellas"
       },
       "k_thessalonika": {
         "key": "k_thessalonika",
-        "tarr": "Thessalonîke",
-        "ipa": "",
+        "tarr": "Bizantjen",
+        "ipa": "[ˈbɪ.tsant.jɛn]",
         "origin": "Byzantion (in-game: Thessalonika)",
         "anachronism": "Renamed from Thessalonika: kingdom consists solely of Thrace and the imperial city of Byzantion (Constantinople).",
         "color": "#c28b23",
@@ -44873,7 +45617,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Classical Roman & Byzantine Theme Thrake (680 CE)."
           }
-        }
+        },
+        "tarr_hist": "Bizantjen",
+        "tarr_direct": "Bizantjen",
+        "adj": "Bizantisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Byzantion/Thrace metropolitan kingdom (actual Thessalonika is in x_script_7238)"
       }
     }
   },
@@ -44887,8 +45637,8 @@
     "kingdoms": {
       "k_africa": {
         "key": "k_africa",
-        "tarr": "Affrîke",
-        "ipa": "[a.ˈfriː.kə]",
+        "tarr": "Îfrîkîja",
+        "ipa": "[ˈiː.friː.kiː.ja]",
         "origin": "Africa",
         "anachronism": "",
         "color": "#3b824a",
@@ -45386,12 +46136,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_gabes (Gabes)."
           }
-        }
+        },
+        "tarr_hist": "Îfrîkîja",
+        "tarr_direct": "Îfrîkîja",
+        "adj": "Îfrîkîjasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Early medieval Ifriqiya / Africa Proconsularis"
       },
       "k_anbiya": {
         "key": "k_anbiya",
-        "tarr": "Anbîe",
-        "ipa": "[an.ˈbiː.ə]",
+        "tarr": "Anbîja",
+        "ipa": "[ˈan.biː.ja]",
         "origin": "Anbiya",
         "anachronism": "",
         "color": "#ab3348",
@@ -45629,12 +46385,18 @@
             "rank_frame": "Gubernat",
             "rationale": "No duchy_capital_building present (capital c_tiris was a barony-count heuristic); anchor duchy to its eponymous constituent county c_zammour (Zammour)."
           }
-        }
+        },
+        "tarr_hist": "Anbîja",
+        "tarr_direct": "Anbîja",
+        "adj": "Anbîjasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Saharan Anbiya"
       },
       "k_sahara": {
         "key": "k_sahara",
-        "tarr": "der Sahâre",
-        "ipa": "",
+        "tarr": "Sahâra",
+        "ipa": "[ˈsa.haː.ra]",
         "origin": "Fessân-Tuwârech (in-game: Sahara)",
         "anachronism": "Anachronistic foundation evaluated in 1142 Imperial Chancellery audit.",
         "color": "#16717a",
@@ -45994,7 +46756,13 @@
             "rank_frame": "March",
             "rationale": "Eponymous constituent county c_tibesti (Tibesti) is pre-867 anchored while building county c_ain_galakka (Marîecastel) is post-867; anchor to c_tibesti."
           }
-        }
+        },
+        "tarr_hist": "Sahâra",
+        "tarr_direct": "Sahâra",
+        "adj": "Sahârasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Central Sahara (Fezzan-Tuareg)"
       }
     }
   },
@@ -46008,8 +46776,8 @@
     "kingdoms": {
       "k_ghana": {
         "key": "k_ghana",
-        "tarr": "Ghane",
-        "ipa": "",
+        "tarr": "Wagadu",
+        "ipa": "[ˈwa.ɣa.dʊ]",
         "origin": "Ghana",
         "anachronism": "",
         "color": "#16717a",
@@ -46366,12 +47134,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 Ghana Empire heartland Wagadu."
           }
-        }
+        },
+        "tarr_hist": "Wagadu",
+        "tarr_direct": "Wagadu",
+        "adj": "Wagadusch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 Soninke Wagadu"
       },
       "k_gurma": {
         "key": "k_gurma",
-        "tarr": "Gurme",
-        "ipa": "",
+        "tarr": "Gurma",
+        "ipa": "[ˈɡʊr.ma]",
         "origin": "Gurma",
         "anachronism": "",
         "color": "#3069a8",
@@ -46631,12 +47405,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_biun (Jebbaveste)."
           }
-        }
+        },
+        "tarr_hist": "Gurma",
+        "tarr_direct": "Gurma",
+        "adj": "Gurmasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 Gurma ethnonym/macro-region"
       },
       "k_jenne": {
         "key": "k_jenne",
-        "tarr": "Dschenne",
-        "ipa": "",
+        "tarr": "Mâsina",
+        "ipa": "[ˈmaː.zɪ.na]",
         "origin": "Jenne",
         "anachronism": "",
         "color": "#c28b23",
@@ -46778,12 +47558,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_jenne."
           }
-        }
+        },
+        "tarr_hist": "Mâsina",
+        "tarr_direct": "Mâsina",
+        "adj": "Mâsinasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 Inland Niger Delta region (avoiding barony-seat Igrem Rigau)"
       },
       "k_kaabu": {
         "key": "k_kaabu",
-        "tarr": "Kâbu",
-        "ipa": "",
+        "tarr": "Senegambîa",
+        "ipa": "[ˈsɛ.nɛ.ɣam.biː.a]",
         "origin": "Kaabu",
         "anachronism": "",
         "color": "#783884",
@@ -46991,12 +47777,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_kaabu (Gebaburch)."
           }
-        }
+        },
+        "tarr_hist": "Senegambîa",
+        "tarr_direct": "Senegambîa",
+        "adj": "Senegambîasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Macro-choronym Senegambia (avoiding barony-calque Castel-Gambia)"
       },
       "k_mali": {
         "key": "k_mali",
-        "tarr": "Mali",
-        "ipa": "",
+        "tarr": "Manding",
+        "ipa": "[ˈman.dɪŋ]",
         "origin": "Mali",
         "anachronism": "",
         "color": "#ab3348",
@@ -47353,12 +48145,18 @@
             "rank_frame": "March",
             "rationale": "Pre-867 Mandinka heartland Manding / Kangaba."
           }
-        }
+        },
+        "tarr_hist": "Manding",
+        "tarr_direct": "Manding",
+        "adj": "Mandingisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Pre-867 Manding heartland (Mali Empire is 13th c.)"
       },
       "k_songhay": {
         "key": "k_songhay",
-        "tarr": "Songâi",
-        "ipa": "",
+        "tarr": "Kawkaw",
+        "ipa": "[ˈkaw.kaw]",
         "origin": "Kaukau (in-game: Songhay)",
         "anachronism": "Anachronistic foundation evaluated in 1142 Imperial Chancellery audit.",
         "color": "#b84f18",
@@ -47548,12 +48346,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Founded c. 1100 CE as Tuareg seasonal camp; inherit capital county v2."
           }
-        }
+        },
+        "tarr_hist": "Kawkaw",
+        "tarr_direct": "Kawkaw",
+        "adj": "Kawkawisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 Gao/Kawkaw"
       },
       "k_takrur": {
         "key": "k_takrur",
         "tarr": "Takrûr",
-        "ipa": "",
+        "ipa": "[ta.ˈkruːr]",
         "origin": "Takrūr",
         "anachronism": "",
         "color": "#c28b23",
@@ -47791,7 +48595,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_jolof (Bafourveste)."
           }
-        }
+        },
+        "tarr_hist": "Takrûr",
+        "tarr_direct": "Takrûr",
+        "adj": "Takrûrisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Early Sahelian kingdom of Takrur (avoiding barony suffix -burch)"
       }
     }
   },
@@ -47805,8 +48615,8 @@
     "kingdoms": {
       "k_buryatia": {
         "key": "k_buryatia",
-        "tarr": "Buryatje",
-        "ipa": "",
+        "tarr": "Kurîkan",
+        "ipa": "[kʊ.riː.ˈkan]",
         "origin": "Buryatia",
         "anachronism": "",
         "color": "#ab3348",
@@ -49181,12 +49991,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 historical province/region Yenisei Kan across e_mongolia."
           }
-        }
+        },
+        "tarr_hist": "Kurîkan",
+        "tarr_direct": "Kurîkan",
+        "adj": "Kurîkanisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 Kurykan Baikal confederacy"
       },
       "k_gobi": {
         "key": "k_gobi",
         "tarr": "Gobi",
-        "ipa": "",
+        "ipa": "[ˈɡɔ.bɪ]",
         "origin": "Gobi",
         "anachronism": "",
         "color": "#3b824a",
@@ -49375,12 +50191,18 @@
             "hanzi": "陰山",
             "rationale": "Post-867 Shatuo kingdom label; inherit capital county v2."
           }
-        }
+        },
+        "tarr_hist": "Gobi",
+        "tarr_direct": "Gobi",
+        "adj": "Gobisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Gobi steppe"
       },
       "k_otuken": {
         "key": "k_otuken",
         "tarr": "Ötüken",
-        "ipa": "",
+        "ipa": "[ˈøː.tyː.kən]",
         "origin": "Ötüken",
         "anachronism": "",
         "color": "#3069a8",
@@ -49940,12 +50762,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 historical province/region Orkhon across e_mongolia."
           }
-        }
+        },
+        "tarr_hist": "Ötüken",
+        "tarr_direct": "Ötüken",
+        "adj": "Ötükisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Orkhon/Ötüken Turkic heartland"
       },
       "k_shiwei": {
         "key": "k_shiwei",
-        "tarr": "Schîwêj",
-        "ipa": "",
+        "tarr": "Schiwêi",
+        "ipa": "[ˈʃɪ.weː.ɪ]",
         "origin": "Shiwei",
         "anachronism": "",
         "color": "#3b824a",
@@ -50023,7 +50851,13 @@
             "rationale": "No duchy_capital_building present (capital c_SW_powoguo was a barony-count heuristic); anchor duchy to its eponymous constituent county c_SW_lingxiguo (Schiwêitscheng)."
           }
         },
-        "hanzi": "室韦"
+        "hanzi": "室韦",
+        "tarr_hist": "Schiwêi",
+        "tarr_direct": "Schiwêi",
+        "adj": "Schiwêisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 Shiwei confederacy"
       }
     }
   },
@@ -50037,8 +50871,8 @@
     "kingdoms": {
       "k_kabisay-an": {
         "key": "k_kabisay-an",
-        "tarr": "Kabisajân",
-        "ipa": "",
+        "tarr": "Kabisajan",
+        "ipa": "[ka.bɪ.za.ˈjan]",
         "origin": "Kabisay-An",
         "anachronism": "",
         "color": "#ab3348",
@@ -50353,12 +51187,18 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Dynamic campaign duchy inheriting capital county c_PHI_zamboanga (Zamboangatempel)."
           }
-        }
+        },
+        "tarr_hist": "Kabisajan",
+        "tarr_direct": "Kabisajan",
+        "adj": "Kabisajanisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Erzprimat",
+        "rationale": "Visayas / Kabisayan"
       },
       "k_liuqiu": {
         "key": "k_liuqiu",
-        "tarr": "Ljûkjû",
-        "ipa": "",
+        "tarr": "Liukiu",
+        "ipa": "[ˈlɪ.ʊ.kɪ.ʊ]",
         "origin": "Liuqiu",
         "anachronism": "",
         "color": "#c28b23",
@@ -50431,12 +51271,18 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Pre-867 historical province/region Liuqiu across e_nusantara."
           }
-        }
+        },
+        "tarr_hist": "Liukiu",
+        "tarr_direct": "Liukiu",
+        "adj": "Liukiusch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Erzprimat",
+        "rationale": "Inherits capital duchy d_liuqiu (Liukiu)"
       },
       "k_lusung": {
         "key": "k_lusung",
         "tarr": "Lusung",
-        "ipa": "",
+        "ipa": "[ˈlʊ.zʊŋ]",
         "origin": "Lusung",
         "anachronism": "",
         "color": "#783884",
@@ -50733,12 +51579,18 @@
             "rank_frame": "Erzbisdom",
             "rationale": "No duchy_capital_building present (capital c_PHI_ibalong was a barony-count heuristic); anchor duchy to its eponymous constituent county c_PHI_tondo (Maynilatempel)."
           }
-        }
+        },
+        "tarr_hist": "Lusung",
+        "tarr_direct": "Lusung",
+        "adj": "Lusungisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Erzprimat",
+        "rationale": "Luzon / Lusung"
       },
       "k_maluku": {
         "key": "k_maluku",
         "tarr": "Maluku",
-        "ipa": "",
+        "ipa": "[ˈma.lʊ.kʊ]",
         "origin": "Maluku",
         "anachronism": "",
         "color": "#3b824a",
@@ -51143,12 +51995,18 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Dynamic campaign duchy inheriting capital county c_kepala_burung (Tamrautempel)."
           }
-        }
+        },
+        "tarr_hist": "Maluku",
+        "tarr_direct": "Maluku",
+        "adj": "Malukusch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Erzprimat",
+        "rationale": "Inherits capital duchy d_SuMa_maluku (Maluku)"
       },
       "k_ruucuu": {
         "key": "k_ruucuu",
-        "tarr": "Rûtschû",
-        "ipa": "",
+        "tarr": "Rûkû",
+        "ipa": "[ruː.ˈkuː]",
         "origin": "Ruucuu",
         "anachronism": "",
         "color": "#3069a8",
@@ -51201,12 +52059,18 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Pre-867 historical province/region Ruucuu across e_nusantara."
           }
-        }
+        },
+        "tarr_hist": "Rûkû",
+        "tarr_direct": "Rûkû",
+        "adj": "Rûkûsch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Erzprimat",
+        "rationale": "Inherits capital duchy d_ruucuu (Rûkû)"
       },
       "k_sulawesi": {
         "key": "k_sulawesi",
-        "tarr": "Sulawêsi",
-        "ipa": "",
+        "tarr": "Sulawesi",
+        "ipa": "[ˈsʊ.la.wɛ.zɪ]",
         "origin": "Sulawesi",
         "anachronism": "",
         "color": "#783884",
@@ -51532,7 +52396,13 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Dynamic campaign duchy inheriting capital county c_SuMa_luwu (Luwu)."
           }
-        }
+        },
+        "tarr_hist": "Sulawesi",
+        "tarr_direct": "Sulawesi",
+        "adj": "Sulawesisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Erzprimat",
+        "rationale": "Sulawesi"
       }
     }
   },
@@ -51547,7 +52417,7 @@
       "k_syria": {
         "key": "k_syria",
         "tarr": "Sîrjen",
-        "ipa": "",
+        "ipa": "[ˈsiːr.jɛn]",
         "origin": "Syria",
         "anachronism": "",
         "color": "#b84f18",
@@ -52034,7 +52904,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_palmyra."
           }
-        }
+        },
+        "tarr_hist": "Sîrjen",
+        "tarr_direct": "Sîrjen",
+        "adj": "Sîrisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Classical Syria"
       }
     }
   },
@@ -52048,8 +52924,8 @@
     "kingdoms": {
       "k_daylam": {
         "key": "k_daylam",
-        "tarr": "Deilâm",
-        "ipa": "",
+        "tarr": "Dêlam",
+        "ipa": "[ˈdeː.lam]",
         "origin": "Daylam",
         "anachronism": "",
         "color": "#ab3348",
@@ -52455,12 +53331,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 historical province/region Tabaristan across e_persia."
           }
-        }
+        },
+        "tarr_hist": "Dêlam",
+        "tarr_direct": "Dêlam",
+        "adj": "Dêlamisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Tarraconian adaptation of Daylam/Dailam"
       },
       "k_kabulistan": {
         "key": "k_kabulistan",
-        "tarr": "Kabulistan",
-        "ipa": "",
+        "tarr": "Kabulistân",
+        "ipa": "[ka.bʊ.lɪs.ˈtaːn]",
         "origin": "Kabulistan",
         "anachronism": "",
         "color": "#b84f18",
@@ -52623,12 +53505,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Both capital c_ghazna (Gazna) and eponymous constituent county c_zabulistan (Zabulistan) are pre-867 anchored; preserve eponymous duchy seat Zabulistan."
           }
-        }
+        },
+        "tarr_hist": "Kabulistân",
+        "tarr_direct": "Kabulistân",
+        "adj": "Kabulistânsch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Kabulistan / Zabulistan"
       },
       "k_khorasan": {
         "key": "k_khorasan",
-        "tarr": "Chorasân",
-        "ipa": "",
+        "tarr": "Chorâsân",
+        "ipa": "[xɔ.raː.ˈzaːn]",
         "origin": "Khorasan",
         "anachronism": "",
         "color": "#3069a8",
@@ -53204,12 +54092,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_juwain (Dschuwain)."
           }
-        }
+        },
+        "tarr_hist": "Chorâsân",
+        "tarr_direct": "Chorâsân",
+        "adj": "Chorâsânsch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Greater Khorasan"
       },
       "k_makran": {
         "key": "k_makran",
-        "tarr": "Makrân",
-        "ipa": "",
+        "tarr": "Makran",
+        "ipa": "[ma.ˈkran]",
         "origin": "Makran",
         "anachronism": "",
         "color": "#3b824a",
@@ -53505,7 +54399,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 historical province/region Sistan across e_persia."
           }
-        }
+        },
+        "tarr_hist": "Makran",
+        "tarr_direct": "Makran",
+        "adj": "Makranisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_makran (Makran)"
       }
     }
   },
@@ -53519,8 +54419,8 @@
     "kingdoms": {
       "k_delhi": {
         "key": "k_delhi",
-        "tarr": "Delhi",
-        "ipa": "",
+        "tarr": "Kuru",
+        "ipa": "[ˈkʊ.rʊ]",
         "origin": "Delhi",
         "anachronism": "",
         "color": "#783884",
@@ -53799,12 +54699,18 @@
             "rank_frame": "March",
             "rationale": "Duchy capital building county c_katehar (Gangadvare) is pre-867 anchored while eponymous county c_vodamayutja is post-867; promote pre-867 capital Gangadvare."
           }
-        }
+        },
+        "tarr_hist": "Kuru",
+        "tarr_direct": "Kuru",
+        "adj": "Kurusch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Classical Kuru/Indraprastha realm (Delhi is post-867)"
       },
       "k_gujarat": {
         "key": "k_gujarat",
-        "tarr": "Gudscharât",
-        "ipa": "",
+        "tarr": "Gudschârât",
+        "ipa": "[ɡʊ.dʒaː.ˈraːt]",
         "origin": "Gujarat",
         "anachronism": "",
         "color": "#c28b23",
@@ -54104,12 +55010,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 historical province/region Saurashtra across e_rajastan."
           }
-        }
+        },
+        "tarr_hist": "Gudschârât",
+        "tarr_direct": "Gudschârât",
+        "adj": "Gudschârâtisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Gujarat"
       },
       "k_himalaya": {
         "key": "k_himalaya",
-        "tarr": "Himalaye",
-        "ipa": "",
+        "tarr": "Himâlaja",
+        "ipa": "[ˈhɪ.maː.la.ja]",
         "origin": "Himalaya",
         "anachronism": "",
         "color": "#16717a",
@@ -54447,12 +55359,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 historical province/region Nepal across e_rajastan."
           }
-        }
+        },
+        "tarr_hist": "Himâlaja",
+        "tarr_direct": "Himâlaja",
+        "adj": "Himâlajasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Himalayan kingdoms"
       },
       "k_kashmir": {
         "key": "k_kashmir",
-        "tarr": "Kaschmir",
-        "ipa": "",
+        "tarr": "Kaschmîr",
+        "ipa": "[kaʃ.ˈmiːr]",
         "origin": "Kashmir",
         "anachronism": "",
         "color": "#3b824a",
@@ -54590,12 +55508,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 historical province/region Pamir across e_rajastan."
           }
-        }
+        },
+        "tarr_hist": "Kaschmîr",
+        "tarr_direct": "Kaschmîr",
+        "adj": "Kaschmîrisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Kashmir & Pamir"
       },
       "k_kosala": {
         "key": "k_kosala",
-        "tarr": "Kosale",
-        "ipa": "",
+        "tarr": "Kosala",
+        "ipa": "[ˈkɔ.za.la]",
         "origin": "Kosala",
         "anachronism": "",
         "color": "#b84f18",
@@ -54948,12 +55872,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_gurgi (Toruntaysburch)."
           }
-        }
+        },
+        "tarr_hist": "Kosala",
+        "tarr_direct": "Kosala",
+        "adj": "Kosalasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Classical Kosala"
       },
       "k_malwa": {
         "key": "k_malwa",
-        "tarr": "Malwe",
-        "ipa": "",
+        "tarr": "Malwa",
+        "ipa": "[ˈmal.wa]",
         "origin": "Malwa",
         "anachronism": "",
         "color": "#3b824a",
@@ -55266,12 +56196,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_dasapura (Dasapure)."
           }
-        }
+        },
+        "tarr_hist": "Malwa",
+        "tarr_direct": "Malwa",
+        "adj": "Malwasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Classical Malwa"
       },
       "k_punjab": {
         "key": "k_punjab",
-        "tarr": "Punjap",
-        "ipa": "",
+        "tarr": "Pandschâp",
+        "ipa": "[pan.ˈdʒaːp]",
         "origin": "Punjab",
         "anachronism": "",
         "color": "#3069a8",
@@ -55669,12 +56605,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_dipalpur (Satlutsch)."
           }
-        }
+        },
+        "tarr_hist": "Pandschâp",
+        "tarr_direct": "Pandschâp",
+        "adj": "Pandschâpisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Punjab"
       },
       "k_rajputana": {
         "key": "k_rajputana",
-        "tarr": "Râdschputâne",
-        "ipa": "",
+        "tarr": "Râdschputâna",
+        "ipa": "[ˈraːdʒ.pʊ.taː.na]",
         "origin": "Rajputana",
         "anachronism": "",
         "color": "#16717a",
@@ -56020,12 +56962,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_nagauda (Lûnî)."
           }
-        }
+        },
+        "tarr_hist": "Râdschputâna",
+        "tarr_direct": "Râdschputâna",
+        "adj": "Râdschputânasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Rajputana / Maru"
       },
       "k_sindh": {
         "key": "k_sindh",
-        "tarr": "Sînt",
-        "ipa": "",
+        "tarr": "Sint",
+        "ipa": "[sɪnt]",
         "origin": "Sindh",
         "anachronism": "",
         "color": "#783884",
@@ -56305,7 +57253,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_vijnot (Hâkrah)."
           }
-        }
+        },
+        "tarr_hist": "Sint",
+        "tarr_direct": "Sint",
+        "adj": "Sintisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Sindh"
       }
     }
   },
@@ -56319,8 +57273,8 @@
     "kingdoms": {
       "k_bjarmaland": {
         "key": "k_bjarmaland",
-        "tarr": "Bjarmelant",
-        "ipa": "",
+        "tarr": "Bjarmalant",
+        "ipa": "[ˈbjar.ma.lant]",
         "origin": "Bjarmaland",
         "anachronism": "",
         "color": "#c28b23",
@@ -56653,12 +57607,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_vologda."
           }
-        }
+        },
+        "tarr_hist": "Bjarmalant",
+        "tarr_direct": "Bjarmalant",
+        "adj": "Bjarmalantsch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Norse/Tarraconian Bjarmaland"
       },
       "k_novgorod": {
         "key": "k_novgorod",
-        "tarr": "Nîenburch",
-        "ipa": "[ˈniːn.bʊrx]",
+        "tarr": "Novgorot",
+        "ipa": "[nɔv.ɡɔ.ˈrɔt]",
         "origin": "Novgorod",
         "anachronism": "",
         "color": "#16717a",
@@ -56905,12 +57865,18 @@
             "rank_frame": "March",
             "rationale": "Pre-867 Finnic tribe Ves' / Vepsians (Primary Chronicle)."
           }
-        }
+        },
+        "tarr_hist": "Novgorot",
+        "tarr_direct": "Novgorot",
+        "adj": "Novgorotisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_novgorod (Novgorot)"
       },
       "k_opolye": {
         "key": "k_opolye",
         "tarr": "Opôlje",
-        "ipa": "",
+        "ipa": "[ɔ.ˈpoː.ʎə]",
         "origin": "Opôlje (in-game: Vladimir (Opolye))",
         "anachronism": "Anachronistic foundation evaluated in 1122 Imperial Chancellery audit.",
         "color": "#783884",
@@ -57163,7 +58129,13 @@
             "rank_frame": "March",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_ryazan."
           }
-        }
+        },
+        "tarr_hist": "Opôlje",
+        "tarr_direct": "Opôlje",
+        "adj": "Opôljisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Tarraconian accented form of Opolye/Zalesye"
       },
       "k_ruthenia": {
         "key": "k_ruthenia",
@@ -57598,12 +58570,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_odoyev (Upaburch)."
           }
-        }
+        },
+        "tarr_hist": "Rûssen",
+        "tarr_direct": "Rûssen",
+        "adj": "Rûssisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Rus'/Ruthenia"
       },
       "k_white_rus": {
         "key": "k_white_rus",
-        "tarr": "Polôtzich",
-        "ipa": "[pɔ.ˈloː.tsɪç]",
+        "tarr": "Polôtjen",
+        "ipa": "[ˈpɔ.loːt.jɛn]",
         "origin": "Polôtzich (in-game: Polotia)",
         "anachronism": "Anachronistic foundation evaluated in 1059 Imperial Chancellery audit.",
         "color": "#b84f18",
@@ -58081,7 +59059,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_chernigov (Sewerenburch)."
           }
-        }
+        },
+        "tarr_hist": "Polôtjen",
+        "tarr_direct": "Polôtjen",
+        "adj": "Polôtisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 Polotsk/Krivich region (avoiding anachronistic White Rus' & d_polotsk collision)"
       }
     }
   },
@@ -58095,8 +59079,8 @@
     "kingdoms": {
       "k_denmark": {
         "key": "k_denmark",
-        "tarr": "Denemarch",
-        "ipa": "[ˈdɛ.nə.marx]",
+        "tarr": "Dênemarc",
+        "ipa": "[ˈdeː.nɛ.mark]",
         "origin": "Denmark",
         "anachronism": "",
         "color": "#3069a8",
@@ -58405,12 +59389,18 @@
             "rank_frame": "March",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_slesvig."
           }
-        }
+        },
+        "tarr_hist": "Dênemarc",
+        "tarr_direct": "Dênemarc",
+        "adj": "Dênemarcisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Denmark"
       },
       "k_finland": {
         "key": "k_finland",
-        "tarr": "Finlant",
-        "ipa": "",
+        "tarr": "Vinlant",
+        "ipa": "[ˈvɪn.lant]",
         "origin": "Suômi (in-game: Finland)",
         "anachronism": "Anachronistic foundation evaluated in 1142 Imperial Chancellery audit.",
         "color": "#ab3348",
@@ -58804,12 +59794,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Traditional Finnic inland lake province Savonia / Savo."
           }
-        }
+        },
+        "tarr_hist": "Vinlant",
+        "tarr_direct": "Vinlant",
+        "adj": "Vinlantsch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Markgraviât",
+        "rationale": "Canonical Tarraconian Finland/Suomi macro-name"
       },
       "k_norway": {
         "key": "k_norway",
-        "tarr": "Norderwech",
-        "ipa": "[ˈnɔr.dər.wɛç]",
+        "tarr": "Norwêgen",
+        "ipa": "[ˈnɔr.weː.ɣən]",
         "origin": "Norway",
         "anachronism": "",
         "color": "#783884",
@@ -59470,12 +60466,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 Oslofjord maritime realm Vík / Viken."
           }
-        }
+        },
+        "tarr_hist": "Norwêgen",
+        "tarr_direct": "Norwêgen",
+        "adj": "Norwêgisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Norway"
       },
       "k_sapmi": {
         "key": "k_sapmi",
-        "tarr": "Sâpmi",
-        "ipa": "",
+        "tarr": "Finnmarch",
+        "ipa": "[ˈfɪn.marx]",
         "origin": "Finnmarch (in-game: Sápmi)",
         "anachronism": "Anachronistic foundation evaluated in 1142 Imperial Chancellery audit.",
         "color": "#16717a",
@@ -59968,12 +60970,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Indigenous Forest Sámi Lapland region."
           }
-        }
+        },
+        "tarr_hist": "Finnmarch",
+        "tarr_direct": "Finnmarch",
+        "adj": "Finnmarchisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-modern Tarraconian Finnmark (avoiding modern Sápmi)"
       },
       "k_sweden": {
         "key": "k_sweden",
-        "tarr": "Swêarîch",
-        "ipa": "[ˈsweː.a.riːç]",
+        "tarr": "Swêden",
+        "ipa": "[ˈsweː.dən]",
         "origin": "Sweden",
         "anachronism": "",
         "color": "#b84f18",
@@ -60528,7 +61536,13 @@
             "rank_frame": "Gubernat",
             "rationale": "No duchy_capital_building present (capital c_skara was a barony-count heuristic); anchor duchy to its eponymous constituent county c_vastergotland (Westergötlant)."
           }
-        }
+        },
+        "tarr_hist": "Swêden",
+        "tarr_direct": "Swêden",
+        "adj": "Swêdisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Sweden"
       }
     }
   },
@@ -60542,8 +61556,8 @@
     "kingdoms": {
       "k_ob": {
         "key": "k_ob",
-        "tarr": "dem Ôb",
-        "ipa": "[oːp]",
+        "tarr": "Oblant",
+        "ipa": "[ˈɔ.blant]",
         "origin": "Ob",
         "anachronism": "",
         "color": "#16717a",
@@ -60869,12 +61883,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 historical province/region Vasyugan Mire across e_siberia."
           }
-        }
+        },
+        "tarr_hist": "Oblant",
+        "tarr_direct": "Oblant",
+        "adj": "Oblantsch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Ob river basin"
       },
       "k_sibir": {
         "key": "k_sibir",
-        "tarr": "Sibirrîch",
-        "ipa": "[zi.ˈbiːr]",
+        "tarr": "Sawîrjen",
+        "ipa": "[ˈsa.wiːr.jɛn]",
         "origin": "Sibir",
         "anachronism": "",
         "color": "#783884",
@@ -61253,12 +62273,18 @@
             "rank_frame": "Gubernat",
             "rationale": "No duchy_capital_building present (capital c_petropavolsk was a barony-count heuristic); anchor duchy to its eponymous constituent county c_tara (Taraburch)."
           }
-        }
+        },
+        "tarr_hist": "Sawîrjen",
+        "tarr_direct": "Sawîrjen",
+        "adj": "Sawîrisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 Sabir/Sibir steppe realm (avoiding barony suffix -burch)"
       },
       "k_yugra": {
         "key": "k_yugra",
-        "tarr": "Jûgrelant",
-        "ipa": "[ˈjuː.ɡrən]",
+        "tarr": "Jugra",
+        "ipa": "[ˈjʊ.ɡra]",
         "origin": "Yugra",
         "anachronism": "",
         "color": "#3069a8",
@@ -61529,7 +62555,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_pelym."
           }
-        }
+        },
+        "tarr_hist": "Jugra",
+        "tarr_direct": "Jugra",
+        "adj": "Jugrasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Ugric Ob-Irtysh Yugra"
       }
     }
   },
@@ -61543,8 +62575,8 @@
     "kingdoms": {
       "k_hujung_medini": {
         "key": "k_hujung_medini",
-        "tarr": "Hudschung Medîni",
-        "ipa": "",
+        "tarr": "Hudschungmedîni",
+        "ipa": "[ˈhʊ.dʒʊŋ.mɛ.diː.nɪ]",
         "origin": "Hujung Medini",
         "anachronism": "",
         "color": "#3069a8",
@@ -61771,12 +62803,18 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_MAL_pahang."
           }
-        }
+        },
+        "tarr_hist": "Hudschungmedîni",
+        "tarr_direct": "Hudschungmedîni",
+        "adj": "Hudschungmedînisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Erzprimat",
+        "rationale": "Malay Peninsula (Hujung Medini)"
       },
       "k_malayadvipa": {
         "key": "k_malayadvipa",
-        "tarr": "Malajadwîpe",
-        "ipa": "",
+        "tarr": "Malâjadwîpa",
+        "ipa": "[ˈma.laː.jad.wiː.pa]",
         "origin": "Malayadvipa",
         "anachronism": "",
         "color": "#ab3348",
@@ -62387,12 +63425,18 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Dynamic campaign duchy inheriting capital county c_nakkavaram (Kuotempel)."
           }
-        }
+        },
+        "tarr_hist": "Malâjadwîpa",
+        "tarr_direct": "Malâjadwîpa",
+        "adj": "Malâjadwîpasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Erzprimat",
+        "rationale": "Sumatra / Malayadvipa"
       },
       "k_tanjungnagara": {
         "key": "k_tanjungnagara",
-        "tarr": "Tandschungnagare",
-        "ipa": "",
+        "tarr": "Tandschungnagara",
+        "ipa": "[ˈtan.dʒʊŋ.na.ɣa.ra]",
         "origin": "Tanjungnagara",
         "anachronism": "",
         "color": "#b84f18",
@@ -62835,12 +63879,18 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Early medieval West Borneo kingdom Tanjungpura."
           }
-        }
+        },
+        "tarr_hist": "Tandschungnagara",
+        "tarr_direct": "Tandschungnagara",
+        "adj": "Tandschungnagarasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Erzprimat",
+        "rationale": "Borneo / Tanjungnagara"
       },
       "k_yavakadvipa": {
         "key": "k_yavakadvipa",
-        "tarr": "Jawakadwîpe",
-        "ipa": "",
+        "tarr": "Jawakadwîpa",
+        "ipa": "[ˈja.wa.kad.wiː.pa]",
         "origin": "Yavakadvipa",
         "anachronism": "",
         "color": "#b84f18",
@@ -63077,7 +64127,13 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Pre-867 West Javanese kingdom Tarumanagara (4th–7th c.)."
           }
-        }
+        },
+        "tarr_hist": "Jawakadwîpa",
+        "tarr_direct": "Jawakadwîpa",
+        "adj": "Jawakadwîpasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Erzprimat",
+        "rationale": "Java / Yavakadvipa"
       }
     }
   },
@@ -63092,7 +64148,7 @@
       "k_dvaravati": {
         "key": "k_dvaravati",
         "tarr": "Dwârawatî",
-        "ipa": "",
+        "ipa": "[dwaː.ra.wa.ˈtiː]",
         "origin": "Dvaravati",
         "anachronism": "",
         "color": "#ab3348",
@@ -63526,12 +64582,18 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Pre-867 historical province/region Tun Sun across e_suvarnabhumi."
           }
-        }
+        },
+        "tarr_hist": "Dwârawatî",
+        "tarr_direct": "Dwârawatî",
+        "adj": "Dwârawatîsch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Erzprimat",
+        "rationale": "Pre-867 Mon Dvaravati"
       },
       "k_pagan": {
         "key": "k_pagan",
-        "tarr": "Pagân",
-        "ipa": "",
+        "tarr": "Pyûlant",
+        "ipa": "[ˈpjuː.lant]",
         "origin": "Pagan",
         "anachronism": "",
         "color": "#16717a",
@@ -64286,7 +65348,13 @@
             "rank_frame": "Erzbisdom",
             "rationale": "Dynamic campaign duchy inheriting capital county c_kyaukse (Zawgyi)."
           }
-        }
+        },
+        "tarr_hist": "Pyûlant",
+        "tarr_direct": "Pyûlant",
+        "adj": "Pyûlantsch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Erzprimat",
+        "rationale": "Pre-867 Pyu city-states / Irrawaddy basin (Pagan dynasty is post-867)"
       }
     }
   },
@@ -64300,8 +65368,8 @@
     "kingdoms": {
       "k_cuman": {
         "key": "k_cuman",
-        "tarr": "Uly Dale",
-        "ipa": "",
+        "tarr": "Uludâla",
+        "ipa": "[ˈʊ.lʊ.daː.la]",
         "origin": "Uly Dala",
         "anachronism": "",
         "color": "#783884",
@@ -64646,12 +65714,18 @@
             "rank_frame": "March",
             "rationale": "No duchy_capital_building present (capital c_tumar was a barony-count heuristic); anchor duchy to its eponymous constituent county c_turgay (Wartburch)."
           }
-        }
+        },
+        "tarr_hist": "Uludâla",
+        "tarr_direct": "Uludâla",
+        "adj": "Uludâlasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Central Kazakh steppe (avoiding post-1050 Cuman)"
       },
       "k_dzungaria": {
         "key": "k_dzungaria",
-        "tarr": "Dzungarje",
-        "ipa": "",
+        "tarr": "Dschungârjen",
+        "ipa": "[ˈdʒʊ.ŋaːr.jɛn]",
         "origin": "Dzungaria",
         "anachronism": "",
         "color": "#b84f18",
@@ -65192,12 +66266,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Post-11th-c. Naiman confederation; inherit capital county v2."
           }
-        }
+        },
+        "tarr_hist": "Dschungârjen",
+        "tarr_direct": "Dschungârjen",
+        "adj": "Dschungârisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Dzungarian basin"
       },
       "k_kipchak": {
         "key": "k_kipchak",
-        "tarr": "Kiptschach",
-        "ipa": "",
+        "tarr": "Kimâken",
+        "ipa": "[ˈkɪ.maː.kən]",
         "origin": "Kipchak",
         "anachronism": "",
         "color": "#783884",
@@ -65422,12 +66502,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 historical province/region Salair across e_tartaria."
           }
-        }
+        },
+        "tarr_hist": "Kimâken",
+        "tarr_direct": "Kimâken",
+        "adj": "Kimâkisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 Kimak/Irtysh steppe (avoiding post-867 Kipchak)"
       },
       "k_saryarka": {
         "key": "k_saryarka",
-        "tarr": "Saryarke",
-        "ipa": "",
+        "tarr": "Saryarka",
+        "ipa": "[ˈsar.jar.ka]",
         "origin": "Saryarka",
         "anachronism": "",
         "color": "#b84f18",
@@ -66107,12 +67193,18 @@
             "rank_frame": "Gubernat",
             "rationale": "No duchy_capital_building present (capital c_arkalyk was a barony-count heuristic); anchor duchy to its eponymous constituent county c_tokumbay (Kîptschakveste)."
           }
-        }
+        },
+        "tarr_hist": "Saryarka",
+        "tarr_direct": "Saryarka",
+        "adj": "Saryarkasch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_saryarka (Saryarka)"
       },
       "k_zhetysu": {
         "key": "k_zhetysu",
         "tarr": "Dschetysu",
-        "ipa": "",
+        "ipa": "[ˈdʒɛ.tɪ.zʊ]",
         "origin": "Zhetysu",
         "anachronism": "",
         "color": "#16717a",
@@ -66672,7 +67764,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_chuguchak (Emilburch)."
           }
-        }
+        },
+        "tarr_hist": "Dschetysu",
+        "tarr_direct": "Dschetysu",
+        "adj": "Dschetysusch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_zhetysu (Dschetysu)"
       }
     }
   },
@@ -66686,8 +67784,8 @@
     "kingdoms": {
       "k_amdo": {
         "key": "k_amdo",
-        "tarr": "Amdô",
-        "ipa": "",
+        "tarr": "Do-Smat",
+        "ipa": "[dɔ smat]",
         "origin": "Amdo",
         "anachronism": "",
         "color": "#ab3348",
@@ -67272,12 +68370,18 @@
             "hanzi": "吐蕃",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_zadoi."
           }
-        }
+        },
+        "tarr_hist": "Do-Smat",
+        "tarr_direct": "Do-Smat",
+        "adj": "Do-Smatisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Markgraviât",
+        "rationale": "Inherits capital duchy d_amdo (Do-Smat)"
       },
       "k_guge": {
         "key": "k_guge",
-        "tarr": "Gugê",
-        "ipa": "",
+        "tarr": "Guge",
+        "ipa": "[ˈɡʊ.ɣə]",
         "origin": "Gugé",
         "anachronism": "",
         "color": "#783884",
@@ -67582,12 +68686,18 @@
             "rank_frame": "March",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_purang."
           }
-        }
+        },
+        "tarr_hist": "Guge",
+        "tarr_direct": "Guge",
+        "adj": "Gugisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Western Tibetan Guge"
       },
       "k_gyalrong": {
         "key": "k_gyalrong",
         "tarr": "Gyalrong",
-        "ipa": "",
+        "ipa": "[ˈɡjal.rɔŋ]",
         "origin": "Gyalrong",
         "anachronism": "",
         "color": "#16717a",
@@ -68006,12 +69116,18 @@
             "hanzi": "阿尼瑪卿山",
             "rationale": "Modern PRC Tibetan autonomous prefecture (Huangnan); inherit capital county v2."
           }
-        }
+        },
+        "tarr_hist": "Gyalrong",
+        "tarr_direct": "Gyalrong",
+        "adj": "Gyalrongisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_gyalrong (Gyalrong)"
       },
       "k_kham": {
         "key": "k_kham",
-        "tarr": "Cham",
-        "ipa": "",
+        "tarr": "Kam",
+        "ipa": "[kam]",
         "origin": "Kham",
         "anachronism": "",
         "color": "#c28b23",
@@ -68640,12 +69756,18 @@
             "hanzi": "橫斷山脈",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_qamdo."
           }
-        }
+        },
+        "tarr_hist": "Kam",
+        "tarr_direct": "Kam",
+        "adj": "Kamisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Eastern Tibetan Kham"
       },
       "k_lhomon": {
         "key": "k_lhomon",
-        "tarr": "Sût-Monenlant",
-        "ipa": "",
+        "tarr": "Lhomon",
+        "ipa": "[lhɔ.ˈmɔn]",
         "origin": "Lhomon",
         "anachronism": "",
         "color": "#ab3348",
@@ -68968,12 +70090,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_paro."
           }
-        }
+        },
+        "tarr_hist": "Lhomon",
+        "tarr_direct": "Lhomon",
+        "adj": "Lhomonisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Bhutan / Lhomon"
       },
       "k_maryul": {
         "key": "k_maryul",
-        "tarr": "Niderlant",
-        "ipa": "",
+        "tarr": "Marjül",
+        "ipa": "[ˈmar.jyːl]",
         "origin": "Maryül",
         "anachronism": "",
         "color": "#b84f18",
@@ -69345,12 +70473,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 historical province/region Zanskar across e_tibet."
           }
-        }
+        },
+        "tarr_hist": "Marjül",
+        "tarr_direct": "Marjül",
+        "adj": "Marjülisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Ladakh / Maryul"
       },
       "k_tsang": {
         "key": "k_tsang",
         "tarr": "Zang",
-        "ipa": "",
+        "ipa": "[tsaŋ]",
         "origin": "Tsang",
         "anachronism": "",
         "color": "#c28b23",
@@ -69577,12 +70711,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_xigaze."
           }
-        }
+        },
+        "tarr_hist": "Zang",
+        "tarr_direct": "Zang",
+        "adj": "Zangisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Central-west Tibetan Tsang"
       },
       "k_u": {
         "key": "k_u",
-        "tarr": "Ützang",
-        "ipa": "",
+        "tarr": "Ü",
+        "ipa": "[yː]",
         "origin": "Ü",
         "anachronism": "",
         "color": "#16717a",
@@ -69944,7 +71084,13 @@
             "rank_frame": "March",
             "rationale": "Pre-867 historical province/region Yarlung across e_tibet."
           }
-        }
+        },
+        "tarr_hist": "Ü",
+        "tarr_direct": "Ü",
+        "adj": "Üisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Central Tibetan Ü"
       }
     }
   },
@@ -69959,7 +71105,7 @@
       "k_khotan": {
         "key": "k_khotan",
         "tarr": "Chotan",
-        "ipa": "",
+        "ipa": "[xɔ.ˈtan]",
         "origin": "Khotan",
         "anachronism": "",
         "color": "#3069a8",
@@ -70407,12 +71553,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_aksu (Gumo)."
           }
-        }
+        },
+        "tarr_hist": "Chotan",
+        "tarr_direct": "Chotan",
+        "adj": "Chotanisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Classical oasis kingdom of Khotan (avoiding city suffix -char)"
       },
       "k_oghuz_il": {
         "key": "k_oghuz_il",
-        "tarr": "Oghuz Il",
-        "ipa": "",
+        "tarr": "Ogusil",
+        "ipa": "[ˈɔ.ɣʊ.zɪl]",
         "origin": "Oghuz il",
         "anachronism": "",
         "color": "#3069a8",
@@ -71029,12 +72181,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 historical province/region Transcaspiana across e_turan."
           }
-        }
+        },
+        "tarr_hist": "Ogusil",
+        "tarr_direct": "Ogusil",
+        "adj": "Ogusilisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Oghuz steppe / Aral-Caspian"
       },
       "k_syr_darya": {
         "key": "k_syr_darya",
-        "tarr": "Syr Darye",
-        "ipa": "",
+        "tarr": "Sîrdarja",
+        "ipa": "[ˈsiːr.dar.ja]",
         "origin": "Syr Darya",
         "anachronism": "",
         "color": "#ab3348",
@@ -71260,12 +72418,18 @@
             "rank_frame": "March",
             "rationale": "Pre-867 historical province/region Syr Darya across e_turan."
           }
-        }
+        },
+        "tarr_hist": "Sîrdarja",
+        "tarr_direct": "Sîrdarja",
+        "adj": "Sîrdarjasch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Tarraconian orthography for Syr Darya / Jaxartes"
       },
       "k_transoxiana": {
         "key": "k_transoxiana",
-        "tarr": "Transoxânjen",
-        "ipa": "",
+        "tarr": "Sogdjen",
+        "ipa": "[ˈsɔɡd.jɛn]",
         "origin": "Sogdjen (in-game: Transoxiana)",
         "anachronism": "Anachronistic foundation evaluated in 1142 Imperial Chancellery audit.",
         "color": "#c28b23",
@@ -72004,7 +73168,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Eponymous constituent county c_uzboy (Uzboy) is pre-867 anchored while building county c_kurtysh (Dâhehhâburch) is post-867; anchor to c_uzboy."
           }
-        }
+        },
+        "tarr_hist": "Sogdjen",
+        "tarr_direct": "Sogdjen",
+        "adj": "Sogdisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Classical Sogdiana / Transoxiana"
       }
     }
   },
@@ -72019,7 +73189,7 @@
       "k_bashkiria": {
         "key": "k_bashkiria",
         "tarr": "Baschkîrjen",
-        "ipa": "",
+        "ipa": "[ˈbaʃ.kiːr.jɛn]",
         "origin": "Bashkiria",
         "anachronism": "",
         "color": "#c28b23",
@@ -72676,12 +73846,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 historical province/region Vogulia across e_volga-ural."
           }
-        }
+        },
+        "tarr_hist": "Baschkîrjen",
+        "tarr_direct": "Baschkîrjen",
+        "adj": "Baschkîrisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_bashkiria (Baschkîrjen)"
       },
       "k_permia": {
         "key": "k_permia",
-        "tarr": "Permjen",
-        "ipa": "",
+        "tarr": "Udmurtjen",
+        "ipa": "[ˈʊd.mʊrt.jɛn]",
         "origin": "Grôzperm (in-game: Permia)",
         "anachronism": "Anachronistic foundation evaluated in 1122 Imperial Chancellery audit.",
         "color": "#783884",
@@ -72772,12 +73948,18 @@
             "rank_frame": "March",
             "rationale": "Pre-867 historical province/region Udmurtia across e_volga-ural."
           }
-        }
+        },
+        "tarr_hist": "Udmurtjen",
+        "tarr_direct": "Udmurtjen",
+        "adj": "Udmurtisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Markgraviât",
+        "rationale": "Contains only d_udmurtia (Udmurtia/Votyak)"
       },
       "k_volga_bulgaria": {
         "key": "k_volga_bulgaria",
-        "tarr": "Wolge-Bulgârjen",
-        "ipa": "",
+        "tarr": "Wolgabûlgarîe",
+        "ipa": "[wɔl.ɡa.buːl.ɡa.ˈriː.ɛ]",
         "origin": "Volga Bulgaria",
         "anachronism": "",
         "color": "#16717a",
@@ -73035,7 +74217,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 Volga Bulgar state (7th–9th c.)."
           }
-        }
+        },
+        "tarr_hist": "Wolgabûlgarîe",
+        "tarr_direct": "Wolgabûlgarîe",
+        "adj": "Wolgabûlgarisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_volga_bulgaria (Wolgabûlgarîe)"
       }
     }
   },
@@ -73050,7 +74238,7 @@
       "k_esthonia": {
         "key": "k_esthonia",
         "tarr": "Estlant",
-        "ipa": "",
+        "ipa": "[ˈɛst.lant]",
         "origin": "Estonia",
         "anachronism": "",
         "color": "#c28b23",
@@ -73206,12 +74394,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 Finnic Livonian coastland."
           }
-        }
+        },
+        "tarr_hist": "Estlant",
+        "tarr_direct": "Estlant",
+        "adj": "Estlantsch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_esthonia (Estlant)"
       },
       "k_lithuania": {
         "key": "k_lithuania",
-        "tarr": "Littouwen",
-        "ipa": "",
+        "tarr": "Litouwen",
+        "ipa": "[ˈlɪ.tɔʊ.wən]",
         "origin": "Lithuania",
         "anachronism": "",
         "color": "#ab3348",
@@ -73759,7 +74953,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Early medieval Western Lithuanian lowland Žemaitija / Samogitia."
           }
-        }
+        },
+        "tarr_hist": "Litouwen",
+        "tarr_direct": "Litouwen",
+        "adj": "Litouwisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Lithuania"
       }
     }
   },
@@ -73773,8 +74973,8 @@
     "kingdoms": {
       "k_bohemia": {
         "key": "k_bohemia",
-        "tarr": "Bêheim",
-        "ipa": "[ˈbeː.hɛɪm]",
+        "tarr": "Bêhem",
+        "ipa": "[ˈbeː.hɛm]",
         "origin": "Bohemia",
         "anachronism": "",
         "color": "#ab3348",
@@ -73958,12 +75158,18 @@
             "rank_frame": "Gubernat",
             "rationale": "Dynamic campaign duchy inheriting capital county c_caslav (Daubrawastein)."
           }
-        }
+        },
+        "tarr_hist": "Bêhem",
+        "tarr_direct": "Bêhem",
+        "adj": "Bêhemisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_bohemia (Bêhem)"
       },
       "k_galicia-volhynia": {
         "key": "k_galicia-volhynia",
         "tarr": "Wolînjen",
-        "ipa": "[wo.ˈliː.njən]",
+        "ipa": "[ˈwɔ.liː.ɲən]",
         "origin": "Volynia",
         "anachronism": "",
         "color": "#3b824a",
@@ -74210,7 +75416,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 East Slavic tribe Volhynians (Bavarian Geographer Velunzani)."
           }
-        }
+        },
+        "tarr_hist": "Wolînjen",
+        "tarr_direct": "Wolînjen",
+        "adj": "Wolînisch",
+        "track": "Track_K_Choronym",
+        "rank_frame": "Könichrîch",
+        "rationale": "Pre-867 Volhynia (Galicia-Volhynia is post-1199)"
       },
       "k_moravia": {
         "key": "k_moravia",
@@ -74524,12 +75736,18 @@
             "rank_frame": "March",
             "rationale": "Dynamic campaign duchy inheriting capital county c_opava (Opawa)."
           }
-        }
+        },
+        "tarr_hist": "Mêren",
+        "tarr_direct": "Mêren",
+        "adj": "Mêrisch",
+        "track": "Track_K_Cap",
+        "rank_frame": "Markgraviât",
+        "rationale": "Inherits capital duchy d_moravia (Mêren)"
       },
       "k_poland": {
         "key": "k_poland",
-        "tarr": "Pôlen",
-        "ipa": "[ˈpoː.lən]",
+        "tarr": "Polen",
+        "ipa": "[ˈpɔ.lɛn]",
         "origin": "Poland",
         "anachronism": "",
         "color": "#3069a8",
@@ -75255,7 +76473,13 @@
             "rank_frame": "Gubernat",
             "rationale": "Pre-867 Polan tribal heartland Greater Poland."
           }
-        }
+        },
+        "tarr_hist": "Polen",
+        "tarr_direct": "Polen",
+        "adj": "Polisch",
+        "track": "Track_K_Anchor",
+        "rank_frame": "Könichrîch",
+        "rationale": "Canonical Tarraconian Poland"
       }
     }
   },
@@ -75269,8 +76493,8 @@
     "kingdoms": {
       "k_guannei": {
         "key": "k_guannei",
-        "tarr": "der Binnenklûse",
-        "ipa": "",
+        "tarr": "Guannei",
+        "ipa": "[ɡʊ.a.ˈnɛɪ]",
         "origin": "Guannei",
         "anachronism": "",
         "color": "#b84f18",
@@ -75811,12 +77035,18 @@
             "rationale": "Northern Song 1041 CE Yongxingjun; promote Tang imperial capital county Jingdschao."
           }
         },
-        "hanzi": "关内"
+        "hanzi": "关内",
+        "tarr_hist": "Guannei",
+        "tarr_direct": "Guannei",
+        "adj": "Guanneisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Guannei"
       },
       "k_hexi": {
         "key": "k_hexi",
-        "tarr": "Westgelbflôzrîch",
-        "ipa": "",
+        "tarr": "Heschi",
+        "ipa": "[ˈhɛ.ʃɪ]",
         "origin": "Hexi",
         "anachronism": "",
         "color": "#3b824a",
@@ -76311,12 +77541,18 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Qilian) across e_yongliang."
           }
         },
-        "hanzi": "河西"
+        "hanzi": "河西",
+        "tarr_hist": "Heschi",
+        "tarr_direct": "Heschi",
+        "adj": "Heschisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Inherits capital duchy d_hexi (Heschi)"
       },
       "k_xia": {
         "key": "k_xia",
-        "tarr": "dem Sommerlant",
-        "ipa": "",
+        "tarr": "Schia",
+        "ipa": "[ˈʃɪ.a]",
         "origin": "Xia",
         "anachronism": "",
         "color": "#3069a8",
@@ -76924,7 +78160,13 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Xiutu) across e_yongliang."
           }
         },
-        "hanzi": "夏"
+        "hanzi": "夏",
+        "tarr_hist": "Schia",
+        "tarr_direct": "Schia",
+        "adj": "Schiasch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Xia / Ordos"
       }
     },
     "hanzi": "雍凉"
@@ -76939,8 +78181,8 @@
     "kingdoms": {
       "k_daibei": {
         "key": "k_daibei",
-        "tarr": "Dênordlant",
-        "ipa": "",
+        "tarr": "Daibêi",
+        "ipa": "[ˈdaɪ.beː.ɪ]",
         "origin": "Daibei",
         "anachronism": "",
         "color": "#b84f18",
@@ -77249,12 +78491,18 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Yunshuo) across e_zhongyuan."
           }
         },
-        "hanzi": "代北"
+        "hanzi": "代北",
+        "tarr_hist": "Daibêi",
+        "tarr_direct": "Daibêi",
+        "adj": "Daibêisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Markgraviât",
+        "rationale": "Daibei"
       },
       "k_hebei": {
         "key": "k_hebei",
-        "tarr": "dem Nordflôze",
-        "ipa": "",
+        "tarr": "Hebêi",
+        "ipa": "[ˈhɛ.beː.ɪ]",
         "origin": "Hebei",
         "anachronism": "",
         "color": "#ab3348",
@@ -77611,12 +78859,18 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Xingming) across e_zhongyuan."
           }
         },
-        "hanzi": "河北"
+        "hanzi": "河北",
+        "tarr_hist": "Hebêi",
+        "tarr_direct": "Hebêi",
+        "adj": "Hebêisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Hebei"
       },
       "k_hedong": {
         "key": "k_hedong",
-        "tarr": "Ôstgelbflôzrîch",
-        "ipa": "",
+        "tarr": "Hedong",
+        "ipa": "[ˈhɛ.dɔŋ]",
         "origin": "Hedong",
         "anachronism": "",
         "color": "#3b824a",
@@ -77969,12 +79223,18 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Zelu) across e_zhongyuan."
           }
         },
-        "hanzi": "河东"
+        "hanzi": "河东",
+        "tarr_hist": "Hedong",
+        "tarr_direct": "Hedong",
+        "adj": "Hedongisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Markgraviât",
+        "rationale": "Inherits capital duchy d_hedong (Hedong)"
       },
       "k_henan": {
         "key": "k_henan",
-        "tarr": "dem Sûtflôze",
-        "ipa": "",
+        "tarr": "Henan",
+        "ipa": "[hɛ.ˈnan]",
         "origin": "Henan",
         "anachronism": "",
         "color": "#3069a8",
@@ -78340,12 +79600,18 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Zhenghua) across e_zhongyuan."
           }
         },
-        "hanzi": "河南"
+        "hanzi": "河南",
+        "tarr_hist": "Henan",
+        "tarr_direct": "Henan",
+        "adj": "Henanisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Classical Chinese Central Plains province"
       },
       "k_qingxu": {
         "key": "k_qingxu",
-        "tarr": "Blousacht",
-        "ipa": "",
+        "tarr": "Tschingschü",
+        "ipa": "[ˈtʃɪŋ.ʃyː]",
         "origin": "Qingxu",
         "anachronism": "",
         "color": "#3b824a",
@@ -78738,12 +80004,18 @@
             "rationale": "Pre-867 Tang/Ritsuryo circuit/jiedushi (Ziqing) across e_zhongyuan."
           }
         },
-        "hanzi": "青徐"
+        "hanzi": "青徐",
+        "tarr_hist": "Tschingschü",
+        "tarr_direct": "Tschingschü",
+        "adj": "Tschingschüisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Könichrîch",
+        "rationale": "Qingxu / Shandong"
       },
       "k_youji": {
         "key": "k_youji",
-        "tarr": "Düsterdistel",
-        "ipa": "",
+        "tarr": "Joudschi",
+        "ipa": "[ˈjɔʊ.dʒɪ]",
         "origin": "Youji",
         "anachronism": "",
         "color": "#16717a",
@@ -78982,7 +80254,13 @@
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_youzhou."
           }
         },
-        "hanzi": "幽蓟"
+        "hanzi": "幽蓟",
+        "tarr_hist": "Joudschi",
+        "tarr_direct": "Joudschi",
+        "adj": "Joudschisch",
+        "track": "Track_K_Sino",
+        "rank_frame": "Markgraviât",
+        "rationale": "Youji / Yan"
       }
     },
     "hanzi": "中原"
