@@ -23117,10 +23117,10 @@
             "counties": {
               "c_kammersberg": {
                 "key": "c_kammersberg",
-                "tarr": "Wölzer Tauern",
-                "tarr_direct": "Wölzer Tauern",
-                "tarr_hist": "Wölzer Tauern",
-                "ipa": "[ˈwøːl.tsɛr ˈtaʊ.ɛrn]",
+                "tarr": "Wölzer Tûren",
+                "tarr_direct": "Wölzer Tûren",
+                "tarr_hist": "Wölzer Tûren",
+                "ipa": "[ˈwøːl.tsɛr ˈtuː.rən]",
                 "origin": "Katsch (in-game: Kammersberg)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_kammersberg.",
                 "color": "#ab3348",
@@ -23130,7 +23130,7 @@
                   "b_irdning",
                   "b_tamsweg"
                 ],
-                "adj": "Wölzer Tauerner",
+                "adj": "Wölzer Tûrener",
                 "track": "Track_C_Cap"
               },
               "c_karnten": {
@@ -23152,10 +23152,10 @@
               },
               "c_knittelfeld": {
                 "key": "c_knittelfeld",
-                "tarr": "Seckauer Tauern",
-                "tarr_direct": "Seckauer Tauern",
-                "tarr_hist": "Seckauer Tauern",
-                "ipa": "[ˈsɛ.kaʊ.ɛr ˈtaʊ.ɛrn]",
+                "tarr": "Seckauer Tûren",
+                "tarr_direct": "Seckauer Tûren",
+                "tarr_hist": "Seckauer Tûren",
+                "ipa": "[ˈsɛ.kaʊ.ɛr ˈtuː.rən]",
                 "origin": "Kobentz / Undrîme (in-game: Knittelfeld)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_knittelfeld.",
                 "color": "#3069a8",
@@ -23164,7 +23164,7 @@
                   "b_judenburg",
                   "b_admont"
                 ],
-                "adj": "Seckauer Tauerner",
+                "adj": "Seckauer Tûrener",
                 "track": "Track_C_Cap"
               },
               "c_villach": {
@@ -23354,10 +23354,10 @@
               },
               "c_freistadt": {
                 "key": "c_freistadt",
-                "tarr": "Böhmische Masse",
-                "tarr_direct": "Böhmische Masse",
-                "tarr_hist": "Böhmische Masse",
-                "ipa": "[bøːh.ˈmɪ.ʃə ˈma.sə]",
+                "tarr": "Bêmische Masse",
+                "tarr_direct": "Bêmische Masse",
+                "tarr_hist": "Bêmische Masse",
+                "ipa": "[beː.ˈmɪ.ʃə ˈma.sə]",
                 "origin": "Riedmark (in-game: Freistadt)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_freistadt.",
                 "color": "#16717a",
@@ -23367,7 +23367,7 @@
                   "b_zwettl",
                   "b_gmund"
                 ],
-                "adj": "Böhmische Masser",
+                "adj": "Bêmische Masser",
                 "track": "Track_C_Cap"
               },
               "c_hohenau": {
@@ -26995,7 +26995,7 @@
               "c_zutphen": {
                 "key": "c_zutphen",
                 "tarr": "Hadwichsstat",
-                "tarr_direct": "Ijssel",
+                "tarr_direct": "Îsel",
                 "tarr_hist": "Hadwichsstat",
                 "ipa": "[ˈhad.wɪç.stat]",
                 "origin": "Zutphen",
@@ -27019,18 +27019,18 @@
           },
           "d_holland": {
             "key": "d_holland",
-            "tarr": "IJ",
-            "ipa": "[ɪj]",
+            "tarr": "Îe",
+            "ipa": "[ˈiː.ɛ]",
             "origin": "Holland",
             "anachronism": "",
             "color": "#3069a8",
             "counties": {
               "c_holland": {
                 "key": "c_holland",
-                "tarr": "IJ",
-                "tarr_direct": "IJ",
-                "tarr_hist": "IJ",
-                "ipa": "[ɪj]",
+                "tarr": "Îe",
+                "tarr_direct": "Îe",
+                "tarr_hist": "Îe",
+                "ipa": "[ˈiː.ɛ]",
                 "origin": "Holland",
                 "anachronism": "10th/11th-c. Holtland name (post-867); inherit regenerated capital v2.",
                 "color": "#3b824a",
@@ -27040,7 +27040,7 @@
                   "b_rotterdam",
                   "b_dort"
                 ],
-                "adj": "IJisch",
+                "adj": "Îeisch",
                 "track": "Track_C_Cap"
               },
               "c_westfriesland": {
@@ -27079,9 +27079,9 @@
                 "track": "Track_C_Choronym"
               }
             },
-            "tarr_hist": "IJ",
-            "tarr_direct": "IJ",
-            "adj": "IJer",
+            "tarr_hist": "Îe",
+            "tarr_direct": "Îe",
+            "adj": "Îer",
             "track": "Track_D_Cap",
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_holland."
@@ -27130,10 +27130,10 @@
               },
               "c_oversticht": {
                 "key": "c_oversticht",
-                "tarr": "Ijssel",
-                "tarr_direct": "Ijssel",
-                "tarr_hist": "Ijssel",
-                "ipa": "[ɪj.ˈsɛl]",
+                "tarr": "Îsel",
+                "tarr_direct": "Îsel",
+                "tarr_hist": "Îsel",
+                "ipa": "[iː.ˈzəl]",
                 "origin": "Oversticht",
                 "anachronism": "Late medieval episcopal term; inherit regenerated capital v2 (Ijssel).",
                 "color": "#ab3348",
@@ -27144,7 +27144,7 @@
                   "b_almelo",
                   "b_coevorden"
                 ],
-                "adj": "Ijsselisch",
+                "adj": "Îselisch",
                 "track": "Track_C_Cap"
               }
             },
@@ -28672,10 +28672,10 @@
               },
               "c_cleves": {
                 "key": "c_cleves",
-                "tarr": "Rhein",
-                "tarr_direct": "Rhein",
-                "tarr_hist": "Rhein",
-                "ipa": "[rhɛɪn]",
+                "tarr": "Rîn",
+                "tarr_direct": "Rîn",
+                "tarr_hist": "Rîn",
+                "ipa": "[riːn]",
                 "origin": "Xanten / Nîmêgen (in-game: Cleves)",
                 "anachronism": "Exonymic variant of capital b_kleve (post-867).",
                 "color": "#c28b23",
@@ -28685,7 +28685,7 @@
                   "b_wezel",
                   "b_moers"
                 ],
-                "adj": "Rheiner",
+                "adj": "Rîner",
                 "track": "Track_C_Cap"
               },
               "c_maastricht": {
@@ -29311,7 +29311,7 @@
               "c_berlin": {
                 "key": "c_berlin",
                 "tarr": "Sprewanenstein",
-                "tarr_direct": "Sprewanensteen",
+                "tarr_direct": "Sprewanenstên",
                 "tarr_hist": "Sprewanenstein",
                 "ipa": "[sprɛ.wa.nən.ˈstɛɪn]",
                 "origin": "Kopanica / Spandouwe (in-game: Berlin)",
@@ -30248,7 +30248,7 @@
               "c_cottbus": {
                 "key": "c_cottbus",
                 "tarr": "Spreewart",
-                "tarr_direct": "Spreestrôza",
+                "tarr_direct": "Sprêstrôza",
                 "tarr_hist": "Spreewart",
                 "ipa": "[ˈsprɛ.ɛ.wart]",
                 "origin": "Liubusua / Lübbenau (in-game: Cottbus)",
@@ -75347,18 +75347,18 @@
           },
           "x_script_5253": {
             "key": "x_script_5253",
-            "tarr": "Daubrawastein",
-            "ipa": "[daʊ.bra.was.ˈtɛɪn]",
+            "tarr": "Dûbrawastein",
+            "ipa": "[duː.bra.was.ˈtɛɪn]",
             "origin": "Čáslav",
             "anachronism": "",
             "color": "#b84f18",
             "counties": {
               "c_caslav": {
                 "key": "c_caslav",
-                "tarr": "Daubrawastein",
-                "tarr_direct": "Daubrawastein",
-                "tarr_hist": "Daubrawastein",
-                "ipa": "[daʊ.bra.was.ˈtɛɪn]",
+                "tarr": "Dûbrawastein",
+                "tarr_direct": "Dûbrawastein",
+                "tarr_hist": "Dûbrawastein",
+                "ipa": "[duː.bra.was.ˈtɛɪn]",
                 "origin": "Čáslav (in-game: Čáslav)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_caslav.",
                 "color": "#c28b23",
@@ -75367,16 +75367,16 @@
                   "b_vraclav",
                   "b_chrudim"
                 ],
-                "adj": "Daubrawasteiner",
+                "adj": "Dûbrawasteiner",
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Daubrawastein",
-            "tarr_direct": "Daubrawastein",
-            "adj": "Daubrawasteiner",
+            "tarr_hist": "Dûbrawastein",
+            "tarr_direct": "Dûbrawastein",
+            "adj": "Dûbrawasteiner",
             "track": "Track_D_Dynamic",
             "rank_frame": "Gubernat",
-            "rationale": "Dynamic campaign duchy inheriting capital county c_caslav (Daubrawastein)."
+            "rationale": "Dynamic campaign duchy inheriting capital county c_caslav (Dûbrawastein)."
           }
         },
         "tarr_hist": "Bêhem",

@@ -271,7 +271,7 @@ class TestCountiesGeoJSON:
         cleves = by_key["c_cleves"]
         assert "Xanten" in cleves["c_origin"]
         assert "Cleves" in cleves["c_origin"]
-        assert cleves["tarr_hist"] == "Rhein"
+        assert cleves["tarr_hist"] == "Rîn"
         assert "b_kleve" in cleves["c_anachronism"]
 
         assert "c_nancy" in by_key
@@ -584,10 +584,10 @@ class TestTitleInfoAndIpa:
 
     def test_counties_geojson_ipa_and_tarr(self, counties_data):
         cleves = next(f["properties"] for f in counties_data["features"] if f["properties"]["county"] == "c_cleves")
-        assert cleves["tarr"] == "Rhein"
-        assert cleves["tarr_hist"] == "Rhein"
-        assert cleves["tarr_direct"] == "Rhein"
-        assert cleves["c_ipa"] == "[rhɛɪn]"
+        assert cleves["tarr"] == "Rîn"
+        assert cleves["tarr_hist"] == "Rîn"
+        assert cleves["tarr_direct"] == "Rîn"
+        assert cleves["c_ipa"] == "[riːn]"
         assert cleves["k_ipa"] == "[ˈloː.trɪ.ŋɛn]"
         assert "d_ipa" in cleves
         assert "e_ipa" in cleves
@@ -602,10 +602,10 @@ class TestTitleInfoAndIpa:
         loth = germany["kingdoms"]["k_lotharingia"]
         assert loth["ipa"] == "[ˈloː.trɪ.ŋɛn]"
         cleves = loth["duchies"]["d_julich"]["counties"]["c_cleves"]
-        assert cleves["tarr"] == "Rhein"
-        assert cleves["tarr_hist"] == "Rhein"
-        assert cleves["tarr_direct"] == "Rhein"
-        assert cleves["ipa"] == "[rhɛɪn]"
+        assert cleves["tarr"] == "Rîn"
+        assert cleves["tarr_hist"] == "Rîn"
+        assert cleves["tarr_direct"] == "Rîn"
+        assert cleves["ipa"] == "[riːn]"
 
         for emp in tree_data.values():
             if "k_france" in emp.get("kingdoms", {}):
@@ -2372,7 +2372,7 @@ class TestBaronyCoinageAndContext:
         assert baronies["b_alexandretta"]["b_tarr_hist"] == "Alexandriacastel"
         assert baronies["b_potamuskastel"]["b_tarr_hist"] == "Potamucastel"
         # Round-5 polish regression checks
-        assert baronies["b_altenburg"]["b_tarr_hist"] == "Osterlant"
+        assert baronies["b_altenburg"]["b_tarr_hist"] == "Plîzestat"
         assert baronies["b_tecso"]["b_tarr_hist"] == "Theissmarct"
         assert baronies["b_wusuta"]["b_tarr_hist"] == "Eveawôveste"
         assert baronies["b_hor"]["b_tarr_hist"] == "Ma-Pham-Yu-Tscho"
@@ -3167,7 +3167,7 @@ class TestWave4SinosphereTurkoIranianAndColonial:
             "b_belcoo": "Macnêanstat",
             "b_alba_di_monferrato": "Albastat",
             "b_sadrata": "Irkburch",
-            "b_neue_weissenburg": "Neuestat",
+            "b_neue_weissenburg": "Nîestat",
             "b_wismar": "Abodritenburch",
             "b_dholka": "Kolîburch",
             "b_ranpur": "Nalsarovarsê",
@@ -3709,3 +3709,33 @@ class TestModeAEtymologyAnachronicity:
             if strict_forbidden_re.search(rec.get("b_origin") or "")
         ]
         assert not offenders, f"Post-1194 language labels remain in b_origin: {offenders[:10]}"
+
+
+class TestWave5ContinentalGermanicPhonology:
+    """Validates Wave 5 12th-century Continental West Germanic decoder (deu/gsw/bar/nld/nds -> MHG/Middle Dutch)."""
+
+    def test_wave5_continental_germanic_resolutions(self):
+        baronies = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))["baronies"]
+        expected_wave5 = {
+            "b_kleve": "Rîn",
+            "b_essen": "Rûr",
+            "b_freiburg": "Drîsam",
+            "b_katzenelnbogen": "Tûnuskirchen",
+            "b_kitzbuhel": "Grôzache",
+            "b_kamenz": "Lûsitzerkirchen",
+            "b_garwolin": "Wîchselburch",
+            "b_szigetvar": "Drâwestat",
+            "b_dahme": "Dâmemarct",
+            "b_luchow": "Drawênkirchen",
+            "b_vehringen": "Vêringenstat",
+            "b_amsterdam": "Îe",
+            "b_zutphen": "Îsel",
+            "b_ommen": "Overîselsche Vecht",
+            "b_buxtehude": "Êststein",
+            "b_emmen": "Bourtangervên",
+            "b_gleichen": "Apfelstetstat",
+            "b_neue_weissenburg": "Nîestat",
+            "b_altenburg": "Plîzestat",
+        }
+        for bk, exp in expected_wave5.items():
+            assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"

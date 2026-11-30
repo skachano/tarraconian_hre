@@ -30,6 +30,11 @@ from .celtic_germanic import (
     adapt_welsh_to_tarraconian,
     adapt_welsh_word,
 )
+from .continental_germanic import (
+    CONTINENTAL_GERMANIC_ISOS,
+    adapt_continental_germanic_to_tarraconian,
+    adapt_continental_germanic_word,
+)
 from .common import (
     adapt_colonial_wrapper_to_tarraconian,
     adapt_colonial_wrapper_word,
@@ -181,6 +186,8 @@ def resolve_historical_decoder(
                 return ("turkic_12c", adapt_turkic_to_tarraconian, adapt_turkic_word)
             if iso in IRANIAN_ISOS:
                 return ("iranian_12c", adapt_iranian_to_tarraconian, adapt_iranian_word)
+            if iso in CONTINENTAL_GERMANIC_ISOS:
+                return ("continental_germanic_12c", adapt_continental_germanic_to_tarraconian, adapt_continental_germanic_word)
         return None
 
     if is_byzantine_greek_stem(rec, trans_family):
@@ -270,6 +277,9 @@ def resolve_historical_decoder(
         return ("turkic_12c", adapt_turkic_to_tarraconian, adapt_turkic_word)
     if _matches_family(IRANIAN_ISOS, "iranian"):
         return ("iranian_12c", adapt_iranian_to_tarraconian, adapt_iranian_word)
+    # Wave 5: Continental West Germanic (Modern German/Alemannic/Bavarian/Dutch/Low German -> 12c MHG/Middle Dutch)
+    if iso in CONTINENTAL_GERMANIC_ISOS:
+        return ("continental_germanic_12c", adapt_continental_germanic_to_tarraconian, adapt_continental_germanic_word)
     return None
 
 
@@ -285,6 +295,7 @@ __all__ = [
     "BRYTHONIC_ISOS",
     "BYZANTINE_ISOS",
     "CHINESE_ISOS",
+    "CONTINENTAL_GERMANIC_ISOS",
     "CZECH_SLOVAK_ISOS",
     "EASTERN_ROMANCE_ISOS",
     "EAST_SLAVIC_ISOS",
@@ -323,6 +334,8 @@ __all__ = [
     "adapt_chinese_word",
     "adapt_colonial_wrapper_to_tarraconian",
     "adapt_colonial_wrapper_word",
+    "adapt_continental_germanic_to_tarraconian",
+    "adapt_continental_germanic_word",
     "adapt_czech_slovak_to_tarraconian",
     "adapt_czech_slovak_word",
     "adapt_east_slavic_to_tarraconian",
