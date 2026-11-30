@@ -109,7 +109,7 @@ NTR_HEADWORD_RE = re.compile(
     r"Dary[āa]cheh?-?ye|Dasht-?e|R[ūu]d-?e|K[ūu]h-?e|"
     r"Nahr\s+al-|Nahr|W[āa]d[īi]|Bahr\s+al-|Bahr|Jabal|Jib[āa]l|Khal[īi]j|Munkhafa[dḍ]|"
     r"Qatork[ūu]hi|Vodii|Puszcza|Fforest|Fadamar|"
-    r"Laut|Dagat|Sungai|Bukit|Gunung|Pegunungan|Kepulauan|Semenanjung|Danau|Selat|Pulau|Teluk|Tanjung|Kuala|Muara|Suku|Urang|Bundok|"
+    r"Laut|Dagat|Sungai|Bukit|Gunung|Pegunungan|Pergunungan|Pagunungan|Banjaran|Kepulauan|Semenanjung|Danau|Selat|Pulau|Teluk|Tanjung|Kuala|Muara|Suku|Urang|Bundok|"
     r"Boeung|Stueng|Tonle|Mae|Nam|Doi|Phu|Khao|"
     r"Webi|Kogin|Mto|Odo|Ilog|Asif|Adrar|Mun[țt]ii|Muntzii|"
     r"Loch(?:\s+(?:na|an|a['’]))?|Glen|Strath|Port|Plain\s+of|Gulf\s+of|Bay\s+of|Bight\s+of|Strait\s+of|Lake|Mount|Mountain|River|Island|Inner|"
@@ -311,6 +311,147 @@ def build_iso_search_tiers(
     return ordered
 
 
+
+# ---------------------------------------------------------------------------
+# Mode A: Post-1194 Etymology Anachronicity Remediation
+# ---------------------------------------------------------------------------
+MODE_A_POST1194_ISOS: set[str] = {
+    "ind", "kaz", "amh", "tha", "lao", "tgk", "uig", "zgh",
+    "bos", "mkd", "uzb", "kir", "tuk", "dzo", "mnc", "glv",
+    "gla", "gle", "cmn",
+}
+
+MODE_A_SAME_CANDIDATE_UPGRADES: dict[str, list[str]] = {
+    "ind": ["msa", "kaw", "jav", "bjn", "sun", "ace", "bug", "mak", "san"],
+    "kaz": ["otk", "sog", "fas", "mon", "peo"],
+    "uzb": ["sog", "otk", "fas", "pal"],
+    "kir": ["otk", "sog", "mon"],
+    "tuk": ["otk", "fas", "pal"],
+    "uig": ["otk", "sog", "otb", "lzh", "ltc", "san"],
+    "amh": ["gez", "aar", "bej", "som"],
+    "tha": ["okz", "khm", "mnw", "pli", "san"],
+    "lao": ["okz", "khm", "mnw", "pli", "san"],
+    "tgk": ["fas", "sog", "pal", "peo"],
+    "zgh": ["ber", "tzm", "shi", "kab"],
+    "bos": ["chu", "sla-pro", "sla", "lat"],
+    "mkd": ["chu", "sla-pro", "grc"],
+    "mnc": ["juc", "lzh", "ltc"],
+    "dzo": ["otb", "san"],
+    "gla": ["sga", "mga", "cel-bry", "non"],
+    "gle": ["sga", "mga", "non"],
+    "glv": ["sga", "mga", "non"],
+    "cmn": ["ltc", "lzh", "och"],
+}
+
+MODE_A_FALLBACK_NORMALIZATION: dict[str, tuple[str, str]] = {
+    "ind": ("msa", "Old Malay / Austronesian"),
+    "kaz": ("otk", "Steppe Turkic"),
+    "uzb": ("otk", "Steppe Turkic"),
+    "kir": ("otk", "Steppe Turkic"),
+    "tuk": ("otk", "Steppe Turkic"),
+    "uig": ("otk", "Old Uyghur"),
+    "amh": ("gez", "Ethiopic (Ge'ez)"),
+    "tha": ("tai", "Early Tai"),
+    "lao": ("tai", "Early Tai"),
+    "tgk": ("fas", "Persian"),
+    "zgh": ("ber", "Berber"),
+    "bos": ("sla", "South Slavic"),
+    "mkd": ("sla", "South Slavic"),
+    "dzo": ("otb", "Old Tibetan"),
+    "mnc": ("juc", "Jurchen"),
+    "gla": ("sga", "Goidelic"),
+    "gle": ("sga", "Goidelic"),
+    "glv": ("sga", "Goidelic"),
+    "cmn": ("ltc", "Middle Chinese"),
+}
+
+_ANACH_LANG_LABEL_SUBS: list[tuple[re.Pattern[str], str]] = [
+    (re.compile(r"\bShina/Urdu\b", re.I), "Shina / Dardic"),
+    (re.compile(r"\bTurkic\s*\(Kazakh\)", re.I), "Steppe Turkic"),
+    (re.compile(r"\bKarakalpak\s*/\s*Kazakh\b", re.I), "Steppe Turkic"),
+    (re.compile(r"\bKazakh\s*/\s*Turkic\b", re.I), "Steppe Turkic"),
+    (re.compile(r"\bTurkic\s*/\s*Kazakh\b", re.I), "Steppe Turkic"),
+    (re.compile(r"\bKazakh\b", re.I), "Steppe Turkic"),
+    (re.compile(r"\bDzongkha\s*/\s*Classical Tibetan\b", re.I), "Classical Tibetan"),
+    (re.compile(r"\bTibetan\s*/\s*Dzongkha\b", re.I), "Classical Tibetan"),
+    (re.compile(r"\bDzongkha\b", re.I), "Old Tibetan"),
+    (re.compile(r"\bAmharic\s*/\s*Ge'ez\b", re.I), "Ethiopic (Ge'ez)"),
+    (re.compile(r"\bAmharic\b", re.I), "Ethiopic (Ge'ez)"),
+    (re.compile(r"\bStandard Moroccan Tamazight\b", re.I), "Berber"),
+    (re.compile(r"\bIndonesian\b", re.I), "Old Malay / Austronesian"),
+    (re.compile(r"\bMandarin Chinese\b", re.I), "Middle Chinese"),
+    (re.compile(r"\bScottish Gaelic\b", re.I), "Goidelic"),
+    (re.compile(r"\bManchu\b", re.I), "Jurchen"),
+    (re.compile(r"\bTajik\b", re.I), "Persian"),
+    (re.compile(r"\bUzbek\b", re.I), "Steppe Turkic"),
+    (re.compile(r"\bTurkmen\b", re.I), "Oghuz Turkic"),
+    (re.compile(r"\bBosnian\b", re.I), "South Slavic"),
+    (re.compile(r"\bMacedonian\b", re.I), "South Slavic"),
+    (re.compile(r"\bShan/Northern Thai\b", re.I), "Early Tai"),
+    (re.compile(r"\bThai\b", re.I), "Early Tai"),
+    (re.compile(r"\bLao\b", re.I), "Early Tai"),
+    (re.compile(r"\bManx\b", re.I), "Goidelic"),
+    (re.compile(r"\bTurkic\s*\(Uyghur\)", re.I), "Old Uyghur"),
+    (re.compile(r"\bUyghur\b", re.I), "Old Uyghur"),
+]
+
+
+def normalize_mode_a_iso_and_lang(
+    iso: str | None,
+    lang: str | None,
+) -> tuple[str | None, str | None, str | None]:
+    """
+    Normalize strictly post-1194 Mode A ISO codes, misattributed qwe/man codes,
+    and post-1194 language labels to campaign-era (<=1194 CE) equivalents.
+    Returns `(new_iso, new_lang, raw_source_iso_if_changed)`.
+    """
+    raw_iso = (iso or "").strip().lower() or None
+    cur_iso = raw_iso
+    cur_lang = lang
+
+    # 1. Fix misattributed ISO codes (qwe=Quechuan on Siberian baronies; man=Mandingo on Sundanese/Scandinavian)
+    if cur_iso == "qwe":
+        ll = (cur_lang or "").lower()
+        if "ket" in ll:
+            cur_iso = "ket"
+        elif "samoyed" in ll or "ural" in ll:
+            cur_iso = "urj"
+        else:
+            cur_iso = "und"
+    elif cur_iso == "man":
+        ll = (cur_lang or "").lower()
+        if "sunda" in ll:
+            cur_iso = "sun"
+        elif "danish" in ll or "swedish" in ll or "norse" in ll:
+            cur_iso = "non"
+        else:
+            cur_iso = "mnk"
+
+    # 2. Normalize strictly post-1194 ISO codes
+    if cur_iso in MODE_A_FALLBACK_NORMALIZATION:
+        norm_iso, norm_lang = MODE_A_FALLBACK_NORMALIZATION[cur_iso]
+        cur_iso = norm_iso
+        # Replace exact modern label or language_* placeholder with campaign-era label
+        if not cur_lang or cur_lang.startswith("language_") or cur_lang.strip().lower() in {
+            "indonesian", "kazakh", "uzbek", "kyrgyz", "kirghiz", "turkmen", "uyghur",
+            "amharic", "thai", "lao", "tajik", "standard moroccan tamazight", "bosnian",
+            "macedonian", "dzongkha", "manchu", "scottish gaelic", "irish", "manx",
+            "mandarin chinese",
+        }:
+            cur_lang = norm_lang
+
+    # 3. Clean any remaining post-1194 label substrings in cur_lang
+    if cur_lang and not cur_lang.startswith("language_"):
+        for pat, repl in _ANACH_LANG_LABEL_SUBS:
+            cur_lang = pat.sub(repl, cur_lang)
+        # Standalone "Irish" -> "Goidelic" when ISO normalized to sga
+        if cur_iso == "sga" and cur_lang.strip().lower() == "irish":
+            cur_lang = "Goidelic"
+
+    changed_from = raw_iso if (raw_iso and raw_iso != cur_iso) else None
+    return cur_iso, cur_lang, changed_from
+
+
 def match_language_variant(
     variants: list[dict[str, Any]],
     iso_tiers: list[tuple[str, str]],
@@ -352,7 +493,13 @@ def match_language_variant(
                     for lv in attested:
                         if lv.get("native_script"):
                             return lv, tier, idx
-                return attested[0], tier, idx
+                chosen_lv, chosen_tier, chosen_idx = attested[0], tier, idx
+                if iso in MODE_A_SAME_CANDIDATE_UPGRADES:
+                    for upg_iso in MODE_A_SAME_CANDIDATE_UPGRADES[iso]:
+                        upg_cands = by_code.get(upg_iso)
+                        if upg_cands:
+                            return upg_cands[0], f"{tier}_mode_a_hist_upgrade", idx
+                return chosen_lv, chosen_tier, chosen_idx
             elif proto_fallback is None:
                 proto_fallback = (cands[0], f"{tier}_proto_fallback", idx)
 
@@ -427,6 +574,7 @@ def score_ntr_candidate(
     chosen_native = lv.get("native_script") if lv else None
     chosen_iso = (lv.get("language_code") or lv.get("iso_639_3")) if lv else None
     chosen_lang = lv.get("language") if lv else None
+    chosen_iso, chosen_lang, _raw_cand_iso = normalize_mode_a_iso_and_lang(chosen_iso, chosen_lang)
     clean_stem = clean_ntr_stem_for_compounding(chosen_form, chosen_iso, strip_heads=True)
 
     # Brevity & macro-feature penalties (only penalize multi-word stems; never demote clean 1-word stems like Gredos)
@@ -807,7 +955,26 @@ def run_stage2() -> dict[str, Any]:
         if rule_app != "unchanged":
             ethnonym_normalized_count += 1
 
-    print(f"  [Pass 2B] Tribe 1-per-kingdom demotions: {tribe_quota_demoted} | Ethnonym stems normalized: {ethnonym_normalized_count}")
+    # Mode A normalization pass across all occupied baronies (including non-NTR and Pass 2B)
+    mode_a_normalized_count = 0
+    primary_iso_counts.clear()
+    for bk, rec in stage2_baronies.items():
+        if not rec.get("is_occupied"):
+            continue
+        new_iso, new_lang, raw_iso = normalize_mode_a_iso_and_lang(
+            rec.get("selected_iso"),
+            rec.get("selected_language"),
+        )
+        if raw_iso or new_lang != rec.get("selected_language"):
+            rec["selected_iso"] = new_iso
+            rec["selected_language"] = new_lang
+            if raw_iso:
+                rec["raw_source_iso"] = raw_iso
+            mode_a_normalized_count += 1
+        if rec.get("selected_iso"):
+            primary_iso_counts[rec["selected_iso"]] += 1
+
+    print(f"  [Pass 2B] Tribe 1-per-kingdom demotions: {tribe_quota_demoted} | Ethnonym stems normalized: {ethnonym_normalized_count} | Mode A normalized: {mode_a_normalized_count}")
 
     payload = {
         "metadata": {

@@ -5408,8 +5408,8 @@
     "language_asli": {
       "iso_codes": [
         "msa",
-        "ind",
-        "mon"
+        "mon",
+        "ind"
       ],
       "liturgical_iso": "san",
       "morphology_family": "austronesian",
@@ -5418,7 +5418,6 @@
     "language_austronesian": {
       "iso_codes": [
         "msa",
-        "ind",
         "jav",
         "tgl",
         "ceb",
@@ -5426,7 +5425,8 @@
         "sun",
         "bug",
         "mak",
-        "ban"
+        "ban",
+        "ind"
       ],
       "liturgical_iso": "san",
       "morphology_family": "austronesian",
@@ -5471,11 +5471,11 @@
         "ber",
         "tzm",
         "shi",
-        "zgh",
         "kab",
         "tmh",
         "ara",
-        "lat"
+        "lat",
+        "zgh"
       ],
       "liturgical_iso": "ara",
       "morphology_family": "berber",
@@ -5558,10 +5558,10 @@
         "ltc",
         "lzh",
         "zho",
-        "cmn",
         "och",
         "yue",
-        "hak"
+        "hak",
+        "cmn"
       ],
       "liturgical_iso": "lzh",
       "morphology_family": "sinosphere_chinese",
@@ -5574,8 +5574,8 @@
         "orm",
         "bej",
         "ssy",
-        "amh",
-        "ara"
+        "ara",
+        "amh"
       ],
       "liturgical_iso": "ara",
       "morphology_family": "ethiopic_cushitic",
@@ -5635,10 +5635,10 @@
     },
     "language_ethiopic": {
       "iso_codes": [
-        "amh",
         "gez",
         "tir",
-        "ara"
+        "ara",
+        "amh"
       ],
       "liturgical_iso": "gez",
       "morphology_family": "ethiopic_cushitic",
@@ -5700,12 +5700,12 @@
     },
     "language_goidelic": {
       "iso_codes": [
-        "gle",
         "sga",
-        "gla",
-        "glv",
         "cel-pro",
-        "lat"
+        "lat",
+        "gle",
+        "gla",
+        "glv"
       ],
       "liturgical_iso": "lat",
       "morphology_family": "goidelic",
@@ -5788,11 +5788,11 @@
         "fas",
         "pal",
         "peo",
-        "tgk",
         "kur",
         "bal",
         "sog",
-        "ara"
+        "ara",
+        "tgk"
       ],
       "liturgical_iso": "fas",
       "morphology_family": "iranian",
@@ -5861,9 +5861,9 @@
       "iso_codes": [
         "mon",
         "cmg",
-        "mnc",
         "zho",
-        "lzh"
+        "lzh",
+        "mnc"
       ],
       "liturgical_iso": "lzh",
       "morphology_family": "khitan",
@@ -5986,9 +5986,9 @@
         "khm",
         "okz",
         "mnw",
-        "tha",
         "san",
-        "pli"
+        "pli",
+        "tha"
       ],
       "liturgical_iso": "pli",
       "morphology_family": "mon_khmer",
@@ -6069,10 +6069,10 @@
     },
     "language_omotic": {
       "iso_codes": [
-        "amh",
         "orm",
         "gez",
-        "tir"
+        "tir",
+        "amh"
       ],
       "liturgical_iso": "gez",
       "morphology_family": "ethiopic_cushitic",
@@ -6186,10 +6186,10 @@
         "sog",
         "oss",
         "pus",
-        "tgk",
         "fas",
         "pal",
-        "peo"
+        "peo",
+        "tgk"
       ],
       "liturgical_iso": "fas",
       "morphology_family": "iranian",
@@ -6222,11 +6222,11 @@
       "iso_codes": [
         "bul",
         "chu",
-        "mkd",
         "srp",
         "sla-pro",
         "sla",
-        "grc"
+        "grc",
+        "mkd"
       ],
       "liturgical_iso": "chu",
       "morphology_family": "south_slavic",
@@ -6248,12 +6248,12 @@
       "iso_codes": [
         "hrv",
         "srp",
-        "bos",
         "slv",
         "bul",
         "sla-pro",
         "sla",
-        "chu"
+        "chu",
+        "bos"
       ],
       "liturgical_iso": "lat",
       "morphology_family": "south_slavic",
@@ -6272,13 +6272,13 @@
     },
     "language_tai": {
       "iso_codes": [
-        "tha",
-        "lao",
         "shn",
         "zha",
         "lic",
         "khb",
-        "zho"
+        "zho",
+        "tha",
+        "lao"
       ],
       "liturgical_iso": "pli",
       "morphology_family": "tai_hmong",
@@ -6309,9 +6309,9 @@
       "iso_codes": [
         "bod",
         "otb",
-        "dzo",
         "san",
-        "nep"
+        "nep",
+        "dzo"
       ],
       "liturgical_iso": "bod",
       "morphology_family": "tibetic",
@@ -6319,10 +6319,10 @@
     },
     "language_tocharian": {
       "iso_codes": [
-        "uig",
         "sog",
         "san",
-        "zho"
+        "zho",
+        "uig"
       ],
       "liturgical_iso": "san",
       "morphology_family": "iranian",
@@ -6340,12 +6340,12 @@
     },
     "language_tungusic": {
       "iso_codes": [
-        "mnc",
         "juc",
         "gld",
         "evn",
         "zho",
-        "lzh"
+        "lzh",
+        "mnc"
       ],
       "liturgical_iso": "lzh",
       "morphology_family": "tungusic",
@@ -6355,16 +6355,16 @@
       "iso_codes": [
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "liturgical_iso": "ara",
       "morphology_family": "turkic",
@@ -8385,11 +8385,11 @@
         "ber",
         "tzm",
         "shi",
-        "zgh",
         "kab",
         "tmh",
         "ara",
-        "lat"
+        "lat",
+        "zgh"
       ],
       "primary_iso": "ber",
       "liturgical_iso": "ara",
@@ -8420,11 +8420,11 @@
         "ber",
         "tzm",
         "shi",
-        "zgh",
         "kab",
         "tmh",
         "ara",
-        "lat"
+        "lat",
+        "zgh"
       ],
       "primary_iso": "ber",
       "liturgical_iso": "ara",
@@ -8457,11 +8457,11 @@
         "ber",
         "tzm",
         "shi",
-        "zgh",
         "kab",
         "tmh",
         "ara",
-        "lat"
+        "lat",
+        "zgh"
       ],
       "primary_iso": "ber",
       "liturgical_iso": "ara",
@@ -8523,14 +8523,14 @@
       "parent_isos": [],
       "iso_codes": [
         "cel-bry",
-        "gla",
         "sga",
         "cel-pro",
         "cym",
         "bre",
         "cor",
         "obt",
-        "lat"
+        "lat",
+        "gla"
       ],
       "primary_iso": "cel-bry",
       "liturgical_iso": "lat",
@@ -8668,13 +8668,13 @@
       "iso_codes": [
         "cel-bry",
         "cym",
-        "gla",
         "eng",
         "bre",
         "cor",
         "obt",
         "cel-pro",
-        "lat"
+        "lat",
+        "gla"
       ],
       "primary_iso": "cel-bry",
       "liturgical_iso": "lat",
@@ -9377,10 +9377,10 @@
         "ltc",
         "lzh",
         "zho",
-        "cmn",
         "och",
         "yue",
-        "hak"
+        "hak",
+        "cmn"
       ],
       "primary_iso": "ltc",
       "liturgical_iso": "lzh",
@@ -9410,15 +9410,15 @@
       "parents": [],
       "parent_isos": [],
       "iso_codes": [
-        "tha",
-        "lao",
         "shn",
         "zha",
         "lic",
         "khb",
-        "zho"
+        "zho",
+        "tha",
+        "lao"
       ],
-      "primary_iso": "tha",
+      "primary_iso": "shn",
       "liturgical_iso": "pli",
       "morphology_family": "tai_hmong",
       "transmission_profile": "southeast_asian_to_tarraconian",
@@ -9479,10 +9479,10 @@
         "ltc",
         "lzh",
         "zho",
-        "cmn",
         "och",
         "yue",
-        "hak"
+        "hak",
+        "cmn"
       ],
       "primary_iso": "ltc",
       "liturgical_iso": "lzh",
@@ -9860,13 +9860,13 @@
       "parents": [],
       "parent_isos": [],
       "iso_codes": [
-        "amh",
         "tir",
         "gez",
         "orm",
-        "ara"
+        "ara",
+        "amh"
       ],
-      "primary_iso": "amh",
+      "primary_iso": "tir",
       "liturgical_iso": "gez",
       "morphology_family": "ethiopic_cushitic",
       "transmission_profile": "semitic_to_tarraconian",
@@ -9928,12 +9928,12 @@
       "parents": [],
       "parent_isos": [],
       "iso_codes": [
-        "amh",
         "orm",
         "gez",
-        "tir"
+        "tir",
+        "amh"
       ],
-      "primary_iso": "amh",
+      "primary_iso": "orm",
       "liturgical_iso": "gez",
       "morphology_family": "ethiopic_cushitic",
       "transmission_profile": "african_to_tarraconian",
@@ -9994,12 +9994,12 @@
       "iso_codes": [
         "bej",
         "ara",
-        "amh",
         "gez",
         "som",
         "aar",
         "orm",
-        "ssy"
+        "ssy",
+        "amh"
       ],
       "primary_iso": "bej",
       "liturgical_iso": "ara",
@@ -10326,14 +10326,14 @@
       "parents": [],
       "parent_isos": [],
       "iso_codes": [
-        "gle",
         "sga",
         "cel-pro",
         "lat",
+        "gle",
         "gla",
         "glv"
       ],
-      "primary_iso": "gle",
+      "primary_iso": "sga",
       "liturgical_iso": "lat",
       "morphology_family": "goidelic",
       "transmission_profile": "celtic_to_tarraconian",
@@ -10370,16 +10370,16 @@
         "cym"
       ],
       "iso_codes": [
-        "gla",
         "sga",
-        "gle",
         "cel-bry",
         "cym",
-        "glv",
         "cel-pro",
-        "lat"
+        "lat",
+        "gla",
+        "gle",
+        "glv"
       ],
-      "primary_iso": "gla",
+      "primary_iso": "sga",
       "liturgical_iso": "lat",
       "morphology_family": "goidelic",
       "transmission_profile": "celtic_to_tarraconian",
@@ -11369,11 +11369,11 @@
         "fas",
         "pal",
         "peo",
-        "tgk",
         "kur",
         "bal",
         "sog",
-        "ara"
+        "ara",
+        "tgk"
       ],
       "primary_iso": "fas",
       "liturgical_iso": "fas",
@@ -11410,9 +11410,9 @@
         "hye",
         "pal",
         "peo",
-        "tgk",
         "bal",
-        "sog"
+        "sog",
+        "tgk"
       ],
       "primary_iso": "kur",
       "liturgical_iso": "fas",
@@ -11449,10 +11449,10 @@
         "bra",
         "pal",
         "peo",
-        "tgk",
         "kur",
         "sog",
-        "ara"
+        "ara",
+        "tgk"
       ],
       "primary_iso": "bal",
       "liturgical_iso": "fas",
@@ -11485,11 +11485,11 @@
         "fas",
         "pal",
         "peo",
-        "tgk",
         "kur",
         "bal",
         "sog",
-        "ara"
+        "ara",
+        "tgk"
       ],
       "primary_iso": "fas",
       "liturgical_iso": "fas",
@@ -11526,18 +11526,18 @@
         "oss"
       ],
       "iso_codes": [
-        "tgk",
         "fas",
         "sog",
-        "uzb",
         "pal",
         "peo",
         "oss",
         "kur",
         "bal",
-        "ara"
+        "ara",
+        "tgk",
+        "uzb"
       ],
-      "primary_iso": "tgk",
+      "primary_iso": "fas",
       "liturgical_iso": "fas",
       "morphology_family": "iranian",
       "transmission_profile": "iranian_to_tarraconian",
@@ -11568,11 +11568,11 @@
       "iso_codes": [
         "pus",
         "fas",
-        "tgk",
         "pal",
         "sog",
         "oss",
-        "peo"
+        "peo",
+        "tgk"
       ],
       "primary_iso": "pus",
       "liturgical_iso": "fas",
@@ -11605,10 +11605,10 @@
         "sog",
         "oss",
         "pus",
-        "tgk",
         "fas",
         "pal",
-        "peo"
+        "peo",
+        "tgk"
       ],
       "primary_iso": "sog",
       "liturgical_iso": "fas",
@@ -11638,14 +11638,14 @@
       "parent_isos": [],
       "iso_codes": [
         "sog",
-        "tgk",
         "fas",
-        "uzb",
-        "uig",
         "oss",
         "pus",
         "pal",
-        "peo"
+        "peo",
+        "tgk",
+        "uzb",
+        "uig"
       ],
       "primary_iso": "sog",
       "liturgical_iso": "fas",
@@ -11673,16 +11673,16 @@
       "parents": [],
       "parent_isos": [],
       "iso_codes": [
-        "tgk",
-        "uzb",
         "fas",
         "pal",
         "sog",
         "oss",
         "pus",
-        "peo"
+        "peo",
+        "tgk",
+        "uzb"
       ],
-      "primary_iso": "tgk",
+      "primary_iso": "fas",
       "liturgical_iso": "fas",
       "morphology_family": "iranian",
       "transmission_profile": "iranian_to_tarraconian",
@@ -11709,12 +11709,12 @@
       "parents": [],
       "parent_isos": [],
       "iso_codes": [
-        "uig",
         "sog",
         "san",
-        "zho"
+        "zho",
+        "uig"
       ],
-      "primary_iso": "uig",
+      "primary_iso": "sog",
       "liturgical_iso": "san",
       "morphology_family": "iranian",
       "transmission_profile": "iranian_to_tarraconian",
@@ -11750,10 +11750,10 @@
         "rus",
         "sog",
         "pus",
-        "tgk",
         "fas",
         "pal",
-        "peo"
+        "peo",
+        "tgk"
       ],
       "primary_iso": "oss",
       "liturgical_iso": "fas",
@@ -11859,16 +11859,16 @@
         "ara",
         "fas",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "heb",
       "liturgical_iso": "heb",
@@ -12133,9 +12133,9 @@
         "khm",
         "okz",
         "mnw",
-        "tha",
         "san",
-        "pli"
+        "pli",
+        "tha"
       ],
       "primary_iso": "khm",
       "liturgical_iso": "pli",
@@ -12165,11 +12165,11 @@
       "iso_codes": [
         "mnw",
         "mya",
-        "tha",
         "pli",
         "khm",
         "okz",
-        "san"
+        "san",
+        "tha"
       ],
       "primary_iso": "mnw",
       "liturgical_iso": "pli",
@@ -12350,13 +12350,13 @@
       ],
       "iso_codes": [
         "kor",
-        "mnc",
         "lzh",
         "zho",
         "juc",
         "gld",
         "evn",
-        "oko"
+        "oko",
+        "mnc"
       ],
       "primary_iso": "kor",
       "liturgical_iso": "lzh",
@@ -12752,7 +12752,6 @@
       "iso_codes": [
         "jav",
         "kaw",
-        "ind",
         "sun",
         "mad",
         "ban",
@@ -12761,7 +12760,8 @@
         "ceb",
         "bjn",
         "bug",
-        "mak"
+        "mak",
+        "ind"
       ],
       "primary_iso": "jav",
       "liturgical_iso": "san",
@@ -12793,7 +12793,6 @@
       "parent_isos": [],
       "iso_codes": [
         "msa",
-        "ind",
         "bjn",
         "min",
         "ljp",
@@ -12804,7 +12803,8 @@
         "sun",
         "bug",
         "mak",
-        "ban"
+        "ban",
+        "ind"
       ],
       "primary_iso": "msa",
       "liturgical_iso": "san",
@@ -12835,8 +12835,8 @@
       "parent_isos": [],
       "iso_codes": [
         "msa",
-        "ind",
-        "mon"
+        "mon",
+        "ind"
       ],
       "primary_iso": "msa",
       "liturgical_iso": "san",
@@ -12869,7 +12869,6 @@
       "iso_codes": [
         "mhy",
         "bjn",
-        "ind",
         "msa",
         "jav",
         "tgl",
@@ -12877,7 +12876,8 @@
         "sun",
         "bug",
         "mak",
-        "ban"
+        "ban",
+        "ind"
       ],
       "primary_iso": "mhy",
       "liturgical_iso": "san",
@@ -12911,13 +12911,13 @@
         "tgl",
         "cyo",
         "msa",
-        "ind",
         "jav",
         "bjn",
         "sun",
         "bug",
         "mak",
-        "ban"
+        "ban",
+        "ind"
       ],
       "primary_iso": "ceb",
       "liturgical_iso": "san",
@@ -12946,7 +12946,6 @@
       "parent_isos": [],
       "iso_codes": [
         "tgl",
-        "ind",
         "spa",
         "msa",
         "jav",
@@ -12955,7 +12954,8 @@
         "sun",
         "bug",
         "mak",
-        "ban"
+        "ban",
+        "ind"
       ],
       "primary_iso": "tgl",
       "liturgical_iso": "san",
@@ -12986,7 +12986,6 @@
       "parent_isos": [],
       "iso_codes": [
         "msa",
-        "ind",
         "jav",
         "tgl",
         "ceb",
@@ -12994,7 +12993,8 @@
         "sun",
         "bug",
         "mak",
-        "ban"
+        "ban",
+        "ind"
       ],
       "primary_iso": "msa",
       "liturgical_iso": "san",
@@ -13025,7 +13025,6 @@
       "parent_isos": [],
       "iso_codes": [
         "msa",
-        "ind",
         "jav",
         "tgl",
         "ceb",
@@ -13033,7 +13032,8 @@
         "sun",
         "bug",
         "mak",
-        "ban"
+        "ban",
+        "ind"
       ],
       "primary_iso": "msa",
       "liturgical_iso": "san",
@@ -13062,7 +13062,6 @@
       "parent_isos": [],
       "iso_codes": [
         "msa",
-        "ind",
         "jav",
         "tgl",
         "ceb",
@@ -13070,7 +13069,8 @@
         "sun",
         "bug",
         "mak",
-        "ban"
+        "ban",
+        "ind"
       ],
       "primary_iso": "msa",
       "liturgical_iso": "san",
@@ -13101,7 +13101,6 @@
       "parent_isos": [],
       "iso_codes": [
         "msa",
-        "ind",
         "jav",
         "tgl",
         "ceb",
@@ -13109,7 +13108,8 @@
         "sun",
         "bug",
         "mak",
-        "ban"
+        "ban",
+        "ind"
       ],
       "primary_iso": "msa",
       "liturgical_iso": "san",
@@ -13171,7 +13171,6 @@
       "parent_isos": [],
       "iso_codes": [
         "msa",
-        "ind",
         "jav",
         "tgl",
         "ceb",
@@ -13179,7 +13178,8 @@
         "sun",
         "bug",
         "mak",
-        "ban"
+        "ban",
+        "ind"
       ],
       "primary_iso": "msa",
       "liturgical_iso": "san",
@@ -13368,9 +13368,9 @@
       "iso_codes": [
         "mon",
         "cmg",
-        "mnc",
         "zho",
-        "lzh"
+        "lzh",
+        "mnc"
       ],
       "primary_iso": "mon",
       "liturgical_iso": "lzh",
@@ -13401,9 +13401,9 @@
       "iso_codes": [
         "mon",
         "cmg",
-        "mnc",
         "zho",
-        "lzh"
+        "lzh",
+        "mnc"
       ],
       "primary_iso": "mon",
       "liturgical_iso": "lzh",
@@ -13433,9 +13433,9 @@
       "iso_codes": [
         "mon",
         "cmg",
-        "mnc",
         "zho",
-        "lzh"
+        "lzh",
+        "mnc"
       ],
       "primary_iso": "mon",
       "liturgical_iso": "lzh",
@@ -13466,7 +13466,6 @@
       "parent_isos": [],
       "iso_codes": [
         "msa",
-        "ind",
         "jav",
         "tgl",
         "ceb",
@@ -13474,7 +13473,8 @@
         "sun",
         "bug",
         "mak",
-        "ban"
+        "ban",
+        "ind"
       ],
       "primary_iso": "msa",
       "liturgical_iso": "san",
@@ -14054,10 +14054,10 @@
         "aar",
         "ssy",
         "som",
-        "amh",
         "ara",
         "orm",
-        "bej"
+        "bej",
+        "amh"
       ],
       "primary_iso": "aar",
       "liturgical_iso": "ara",
@@ -14091,10 +14091,10 @@
         "sla-pro",
         "sla",
         "lat",
-        "bos",
         "slv",
         "bul",
-        "chu"
+        "chu",
+        "bos"
       ],
       "primary_iso": "hrv",
       "liturgical_iso": "lat",
@@ -14130,16 +14130,16 @@
         "srp"
       ],
       "iso_codes": [
-        "bos",
         "hrv",
         "srp",
         "sla-pro",
         "chu",
         "slv",
         "bul",
-        "sla"
+        "sla",
+        "bos"
       ],
-      "primary_iso": "bos",
+      "primary_iso": "hrv",
       "liturgical_iso": "chu",
       "morphology_family": "south_slavic",
       "transmission_profile": "south_slavic_to_tarraconian",
@@ -14170,10 +14170,10 @@
         "chu",
         "sla-pro",
         "grc",
-        "bos",
         "slv",
         "bul",
-        "sla"
+        "sla",
+        "bos"
       ],
       "primary_iso": "srp",
       "liturgical_iso": "chu",
@@ -14213,7 +14213,6 @@
       "iso_codes": [
         "bul",
         "chu",
-        "mkd",
         "sla-pro",
         "grc",
         "otk",
@@ -14221,7 +14220,8 @@
         "tat",
         "hrv",
         "srp",
-        "sla"
+        "sla",
+        "mkd"
       ],
       "primary_iso": "bul",
       "liturgical_iso": "chu",
@@ -14314,16 +14314,16 @@
       "parents": [],
       "parent_isos": [],
       "iso_codes": [
-        "tha",
-        "lao",
         "shn",
         "khb",
         "pli",
         "zha",
         "lic",
-        "zho"
+        "zho",
+        "tha",
+        "lao"
       ],
-      "primary_iso": "tha",
+      "primary_iso": "shn",
       "liturgical_iso": "pli",
       "morphology_family": "tai_hmong",
       "transmission_profile": "southeast_asian_to_tarraconian",
@@ -14353,13 +14353,13 @@
       "parent_isos": [],
       "iso_codes": [
         "zha",
-        "tha",
         "zho",
         "lzh",
-        "lao",
         "shn",
         "lic",
-        "khb"
+        "khb",
+        "tha",
+        "lao"
       ],
       "primary_iso": "zha",
       "liturgical_iso": "pli",
@@ -14390,9 +14390,9 @@
       "iso_codes": [
         "bod",
         "otb",
-        "dzo",
         "san",
-        "nep"
+        "nep",
+        "dzo"
       ],
       "primary_iso": "bod",
       "liturgical_iso": "bod",
@@ -14424,9 +14424,9 @@
       "iso_codes": [
         "bod",
         "otb",
-        "dzo",
         "san",
-        "nep"
+        "nep",
+        "dzo"
       ],
       "primary_iso": "bod",
       "liturgical_iso": "bod",
@@ -14456,9 +14456,9 @@
       "iso_codes": [
         "bod",
         "otb",
-        "dzo",
         "san",
-        "nep"
+        "nep",
+        "dzo"
       ],
       "primary_iso": "bod",
       "liturgical_iso": "bod",
@@ -14490,9 +14490,9 @@
       "iso_codes": [
         "bod",
         "otb",
-        "dzo",
         "san",
-        "nep"
+        "nep",
+        "dzo"
       ],
       "primary_iso": "bod",
       "liturgical_iso": "bod",
@@ -14523,9 +14523,9 @@
       "iso_codes": [
         "bod",
         "otb",
-        "dzo",
         "san",
-        "nep"
+        "nep",
+        "dzo"
       ],
       "primary_iso": "bod",
       "liturgical_iso": "bod",
@@ -14556,9 +14556,9 @@
       "iso_codes": [
         "bod",
         "otb",
-        "dzo",
         "san",
-        "nep"
+        "nep",
+        "dzo"
       ],
       "primary_iso": "bod",
       "liturgical_iso": "bod",
@@ -14587,15 +14587,15 @@
       "parents": [],
       "parent_isos": [],
       "iso_codes": [
-        "tha",
-        "lao",
         "shn",
         "zha",
         "lic",
         "khb",
-        "zho"
+        "zho",
+        "tha",
+        "lao"
       ],
-      "primary_iso": "tha",
+      "primary_iso": "shn",
       "liturgical_iso": "pli",
       "morphology_family": "tai_hmong",
       "transmission_profile": "southeast_asian_to_tarraconian",
@@ -14629,11 +14629,11 @@
       ],
       "iso_codes": [
         "juc",
-        "mnc",
         "gld",
         "zho",
         "lzh",
-        "evn"
+        "evn",
+        "mnc"
       ],
       "primary_iso": "juc",
       "liturgical_iso": "lzh",
@@ -14665,11 +14665,11 @@
       "iso_codes": [
         "gld",
         "evn",
-        "mnc",
         "juc",
         "kor",
         "zho",
-        "lzh"
+        "lzh",
+        "mnc"
       ],
       "primary_iso": "gld",
       "liturgical_iso": "lzh",
@@ -14704,16 +14704,16 @@
         "grc",
         "ara",
         "fas",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "tur",
       "liturgical_iso": "ara",
@@ -14748,16 +14748,16 @@
         "ron",
         "ukr",
         "hun",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -14787,22 +14787,22 @@
       "parents": [],
       "parent_isos": [],
       "iso_codes": [
-        "kaz",
         "tat",
         "otk",
         "ukr",
         "rus",
         "tur",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
+        "kaz",
         "uzb",
         "tuk",
         "kir",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
-      "primary_iso": "kaz",
+      "primary_iso": "tat",
       "liturgical_iso": "ara",
       "morphology_family": "turkic",
       "transmission_profile": "turkic_to_tarraconian",
@@ -14905,14 +14905,14 @@
         "otk",
         "rus",
         "tur",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "bak",
       "liturgical_iso": "ara",
@@ -14975,16 +14975,16 @@
       "iso_codes": [
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -15015,16 +15015,16 @@
       "iso_codes": [
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -15054,21 +15054,21 @@
       "parents": [],
       "parent_isos": [],
       "iso_codes": [
-        "kaz",
         "tat",
         "bak",
         "otk",
         "rus",
         "tur",
+        "kjh",
+        "tyv",
+        "aze",
+        "kaz",
         "uzb",
         "tuk",
         "kir",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
-      "primary_iso": "kaz",
+      "primary_iso": "tat",
       "liturgical_iso": "ara",
       "morphology_family": "turkic",
       "transmission_profile": "turkic_to_tarraconian",
@@ -15098,16 +15098,16 @@
       "iso_codes": [
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -15136,21 +15136,21 @@
       "parents": [],
       "parent_isos": [],
       "iso_codes": [
-        "kir",
         "kjh",
         "otk",
-        "kaz",
         "mon",
         "tur",
-        "uzb",
-        "tuk",
         "tat",
         "bak",
-        "uig",
         "tyv",
-        "aze"
+        "aze",
+        "kir",
+        "kaz",
+        "uzb",
+        "tuk",
+        "uig"
       ],
-      "primary_iso": "kir",
+      "primary_iso": "kjh",
       "liturgical_iso": "ara",
       "morphology_family": "turkic",
       "transmission_profile": "turkic_to_tarraconian",
@@ -15177,22 +15177,22 @@
       "parents": [],
       "parent_isos": [],
       "iso_codes": [
-        "uig",
         "otk",
         "zho",
         "sog",
         "tur",
-        "kaz",
-        "uzb",
-        "tuk",
-        "kir",
         "tat",
         "bak",
         "kjh",
         "tyv",
-        "aze"
+        "aze",
+        "uig",
+        "kaz",
+        "uzb",
+        "tuk",
+        "kir"
       ],
-      "primary_iso": "uig",
+      "primary_iso": "otk",
       "liturgical_iso": "ara",
       "morphology_family": "turkic",
       "transmission_profile": "turkic_to_tarraconian",
@@ -15225,22 +15225,22 @@
         "tur"
       ],
       "iso_codes": [
-        "uig",
         "otk",
         "zho",
         "bod",
         "tur",
-        "kaz",
-        "uzb",
-        "tuk",
-        "kir",
         "tat",
         "bak",
         "kjh",
         "tyv",
-        "aze"
+        "aze",
+        "uig",
+        "kaz",
+        "uzb",
+        "tuk",
+        "kir"
       ],
-      "primary_iso": "uig",
+      "primary_iso": "otk",
       "liturgical_iso": "ara",
       "morphology_family": "turkic",
       "transmission_profile": "turkic_to_tarraconian",
@@ -15273,14 +15273,14 @@
         "mon",
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "aze"
+        "uig"
       ],
       "primary_iso": "tyv",
       "liturgical_iso": "ara",
@@ -15353,10 +15353,10 @@
         "ltc",
         "lzh",
         "zho",
-        "cmn",
         "och",
         "yue",
-        "hak"
+        "hak",
+        "cmn"
       ],
       "primary_iso": "ltc",
       "liturgical_iso": "lzh",
@@ -15393,18 +15393,18 @@
       "iso_codes": [
         "otk",
         "tur",
-        "kaz",
         "ltc",
         "lzh",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
+        "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -15437,21 +15437,21 @@
         "otk"
       ],
       "iso_codes": [
-        "tuk",
         "tur",
         "otk",
         "fas",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
+        "tuk",
         "kaz",
         "uzb",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
-      "primary_iso": "tuk",
+      "primary_iso": "tur",
       "liturgical_iso": "ara",
       "morphology_family": "turkic",
       "transmission_profile": "turkic_to_tarraconian",
@@ -15483,21 +15483,21 @@
         "otk"
       ],
       "iso_codes": [
-        "kaz",
         "otk",
         "tat",
         "rus",
         "tur",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
+        "kaz",
         "uzb",
         "tuk",
         "kir",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
-      "primary_iso": "kaz",
+      "primary_iso": "otk",
       "liturgical_iso": "ara",
       "morphology_family": "turkic",
       "transmission_profile": "turkic_to_tarraconian",
@@ -16199,7 +16199,6 @@
       "iso_codes": [
         "sco",
         "eng",
-        "gla",
         "ang",
         "cel-bry",
         "cym",
@@ -16207,7 +16206,8 @@
         "fry",
         "deu",
         "gem-pro",
-        "nds"
+        "nds",
+        "gla"
       ],
       "primary_iso": "sco",
       "liturgical_iso": "lat",
@@ -16417,10 +16417,10 @@
         "sla-pro",
         "deu",
         "srp",
-        "bos",
         "bul",
         "sla",
-        "chu"
+        "chu",
+        "bos"
       ],
       "primary_iso": "slv",
       "liturgical_iso": "lat",
@@ -16595,16 +16595,16 @@
       "iso_codes": [
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -16717,16 +16717,16 @@
       "iso_codes": [
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -16879,16 +16879,16 @@
       "iso_codes": [
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -17123,17 +17123,17 @@
         "lao"
       ],
       "iso_codes": [
-        "tha",
-        "lao",
         "shn",
         "khm",
         "okz",
         "zha",
         "lic",
         "khb",
-        "zho"
+        "zho",
+        "tha",
+        "lao"
       ],
-      "primary_iso": "tha",
+      "primary_iso": "shn",
       "liturgical_iso": "pli",
       "morphology_family": "tai_hmong",
       "transmission_profile": "southeast_asian_to_tarraconian",
@@ -17172,8 +17172,6 @@
         "lao"
       ],
       "iso_codes": [
-        "tha",
-        "lao",
         "shn",
         "mnw",
         "mya",
@@ -17182,9 +17180,11 @@
         "zha",
         "lic",
         "khb",
-        "zho"
+        "zho",
+        "tha",
+        "lao"
       ],
-      "primary_iso": "tha",
+      "primary_iso": "shn",
       "liturgical_iso": "pli",
       "morphology_family": "tai_hmong",
       "transmission_profile": "southeast_asian_to_tarraconian",
@@ -17494,8 +17494,8 @@
         "orm",
         "bej",
         "ssy",
-        "amh",
-        "ara"
+        "ara",
+        "amh"
       ],
       "primary_iso": "som",
       "liturgical_iso": "ara",
@@ -17568,10 +17568,10 @@
         "ltc",
         "lzh",
         "zho",
-        "cmn",
         "och",
         "yue",
-        "hak"
+        "hak",
+        "cmn"
       ],
       "primary_iso": "ltc",
       "liturgical_iso": "lzh",
@@ -17685,11 +17685,11 @@
         "fas",
         "pal",
         "peo",
-        "tgk",
         "kur",
         "bal",
         "sog",
-        "ara"
+        "ara",
+        "tgk"
       ],
       "primary_iso": "fas",
       "liturgical_iso": "fas",
@@ -17728,16 +17728,16 @@
       "iso_codes": [
         "otk",
         "tur",
-        "kaz",
-        "kir",
         "kjh",
-        "uzb",
-        "tuk",
         "tat",
         "bak",
-        "uig",
         "tyv",
-        "aze"
+        "aze",
+        "kaz",
+        "kir",
+        "uzb",
+        "tuk",
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -17811,11 +17811,11 @@
       "iso_codes": [
         "mon",
         "cmg",
-        "mnc",
         "bod",
         "otb",
         "zho",
-        "lzh"
+        "lzh",
+        "mnc"
       ],
       "primary_iso": "mon",
       "liturgical_iso": "lzh",
@@ -17942,8 +17942,8 @@
         "orm",
         "bej",
         "ssy",
-        "amh",
-        "ara"
+        "ara",
+        "amh"
       ],
       "primary_iso": "som",
       "liturgical_iso": "ara",
@@ -18063,10 +18063,10 @@
         "sog",
         "oss",
         "pus",
-        "tgk",
         "fas",
         "pal",
-        "peo"
+        "peo",
+        "tgk"
       ],
       "primary_iso": "sog",
       "liturgical_iso": "fas",
@@ -18190,10 +18190,10 @@
       "iso_codes": [
         "bod",
         "otb",
-        "dzo",
         "nep",
         "hin",
-        "san"
+        "san",
+        "dzo"
       ],
       "primary_iso": "bod",
       "liturgical_iso": "bod",
@@ -18231,16 +18231,16 @@
       "iso_codes": [
         "otk",
         "tur",
-        "kaz",
-        "uig",
-        "uzb",
-        "tuk",
-        "kir",
         "tat",
         "bak",
         "kjh",
         "tyv",
-        "aze"
+        "aze",
+        "kaz",
+        "uig",
+        "uzb",
+        "tuk",
+        "kir"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -18369,16 +18369,16 @@
       "iso_codes": [
         "otk",
         "tur",
-        "kaz",
         "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
+        "kaz",
         "uzb",
         "tuk",
         "kir",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -18537,9 +18537,9 @@
       "iso_codes": [
         "bod",
         "otb",
-        "dzo",
         "san",
-        "nep"
+        "nep",
+        "dzo"
       ],
       "primary_iso": "bod",
       "liturgical_iso": "bod",
@@ -18757,7 +18757,6 @@
       "iso_codes": [
         "bul",
         "chu",
-        "mkd",
         "srp",
         "sla-pro",
         "sla",
@@ -18765,7 +18764,8 @@
         "chv",
         "tat",
         "otk",
-        "hrv"
+        "hrv",
+        "mkd"
       ],
       "primary_iso": "bul",
       "liturgical_iso": "chu",
@@ -18962,16 +18962,16 @@
       "iso_codes": [
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -19402,16 +19402,16 @@
         "jpn"
       ],
       "iso_codes": [
-        "mnc",
         "juc",
         "gld",
         "evn",
         "ain",
         "jpn",
         "zho",
-        "lzh"
+        "lzh",
+        "mnc"
       ],
-      "primary_iso": "mnc",
+      "primary_iso": "juc",
       "liturgical_iso": "lzh",
       "morphology_family": "tungusic",
       "transmission_profile": "sinosphere_1154_to_tarraconian",
@@ -19676,13 +19676,13 @@
         "shi",
         "ara",
         "lat",
-        "zgh",
         "kab",
         "tmh",
         "spa",
         "por",
         "goh",
-        "deu"
+        "deu",
+        "zgh"
       ],
       "primary_iso": "ber",
       "liturgical_iso": "ara",
@@ -19758,9 +19758,9 @@
       "iso_codes": [
         "bod",
         "otb",
-        "dzo",
         "san",
-        "nep"
+        "nep",
+        "dzo"
       ],
       "primary_iso": "bod",
       "liturgical_iso": "bod",
@@ -19839,9 +19839,9 @@
       "iso_codes": [
         "mon",
         "cmg",
-        "mnc",
         "zho",
-        "lzh"
+        "lzh",
+        "mnc"
       ],
       "primary_iso": "mon",
       "liturgical_iso": "lzh",
@@ -19961,13 +19961,13 @@
         "fas",
         "pal",
         "peo",
-        "tgk",
         "kur",
         "bal",
         "sog",
         "ara",
-        "uzb",
-        "oss"
+        "oss",
+        "tgk",
+        "uzb"
       ],
       "primary_iso": "fas",
       "liturgical_iso": "fas",
@@ -20006,16 +20006,16 @@
       "iso_codes": [
         "otk",
         "tur",
-        "kaz",
-        "kir",
         "kjh",
-        "uzb",
-        "tuk",
         "tat",
         "bak",
-        "uig",
         "tyv",
-        "aze"
+        "aze",
+        "kaz",
+        "kir",
+        "uzb",
+        "tuk",
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -20052,10 +20052,10 @@
         "sog",
         "oss",
         "pus",
-        "tgk",
         "fas",
         "pal",
-        "peo"
+        "peo",
+        "tgk"
       ],
       "primary_iso": "sog",
       "liturgical_iso": "fas",
@@ -20127,15 +20127,15 @@
         "lao"
       ],
       "iso_codes": [
-        "tha",
-        "lao",
         "shn",
         "zha",
         "lic",
         "khb",
-        "zho"
+        "zho",
+        "tha",
+        "lao"
       ],
-      "primary_iso": "tha",
+      "primary_iso": "shn",
       "liturgical_iso": "pli",
       "morphology_family": "tai_hmong",
       "transmission_profile": "southeast_asian_to_tarraconian",
@@ -20170,10 +20170,10 @@
       "iso_codes": [
         "mon",
         "cmg",
-        "mnc",
         "ltc",
         "lzh",
-        "zho"
+        "zho",
+        "mnc"
       ],
       "primary_iso": "mon",
       "liturgical_iso": "lzh",
@@ -20289,9 +20289,9 @@
       "iso_codes": [
         "bod",
         "otb",
-        "dzo",
         "san",
-        "nep"
+        "nep",
+        "dzo"
       ],
       "primary_iso": "bod",
       "liturgical_iso": "bod",
@@ -20330,10 +20330,10 @@
         "ltc",
         "lzh",
         "zho",
-        "cmn",
         "och",
         "yue",
-        "hak"
+        "hak",
+        "cmn"
       ],
       "primary_iso": "ltc",
       "liturgical_iso": "lzh",
@@ -20462,9 +20462,9 @@
       "iso_codes": [
         "mon",
         "cmg",
-        "mnc",
         "zho",
-        "lzh"
+        "lzh",
+        "mnc"
       ],
       "primary_iso": "mon",
       "liturgical_iso": "lzh",
@@ -20559,12 +20559,12 @@
       "iso_codes": [
         "bul",
         "chu",
-        "mkd",
         "grc",
         "ell",
         "srp",
         "sla-pro",
-        "sla"
+        "sla",
+        "mkd"
       ],
       "primary_iso": "bul",
       "liturgical_iso": "chu",
@@ -20730,10 +20730,10 @@
         "raw",
         "lhu",
         "zha",
-        "tha",
-        "lao",
         "shn",
-        "zho"
+        "zho",
+        "tha",
+        "lao"
       ],
       "primary_iso": "mya",
       "liturgical_iso": "pli",
@@ -20770,12 +20770,12 @@
         "gez"
       ],
       "iso_codes": [
-        "amh",
         "gez",
         "tir",
-        "ara"
+        "ara",
+        "amh"
       ],
-      "primary_iso": "amh",
+      "primary_iso": "gez",
       "liturgical_iso": "gez",
       "morphology_family": "ethiopic_cushitic",
       "transmission_profile": "semitic_to_tarraconian",
@@ -20954,12 +20954,12 @@
         "shi",
         "mnk",
         "bam",
-        "zgh",
         "kab",
         "tmh",
         "ara",
         "lat",
-        "snk"
+        "snk",
+        "zgh"
       ],
       "primary_iso": "ber",
       "liturgical_iso": "ara",
@@ -20997,16 +20997,16 @@
       "iso_codes": [
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -21136,8 +21136,8 @@
         "sin",
         "pli",
         "mya",
-        "tha",
-        "san"
+        "san",
+        "tha"
       ],
       "primary_iso": "khm",
       "liturgical_iso": "pli",
@@ -21212,16 +21212,16 @@
       "iso_codes": [
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -21374,10 +21374,10 @@
         "ltc",
         "lzh",
         "zho",
-        "cmn",
         "och",
         "yue",
-        "hak"
+        "hak",
+        "cmn"
       ],
       "primary_iso": "ltc",
       "liturgical_iso": "lzh",
@@ -21491,16 +21491,16 @@
       "iso_codes": [
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -21585,16 +21585,16 @@
       "iso_codes": [
         "otk",
         "tur",
-        "kaz",
         "bak",
         "tat",
+        "kjh",
+        "tyv",
+        "aze",
+        "kaz",
         "uzb",
         "tuk",
         "kir",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -21631,16 +21631,16 @@
       "iso_codes": [
         "otk",
         "tur",
-        "kaz",
-        "kir",
         "kjh",
-        "uzb",
-        "tuk",
         "tat",
         "bak",
-        "uig",
         "tyv",
-        "aze"
+        "aze",
+        "kaz",
+        "kir",
+        "uzb",
+        "tuk",
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -21843,16 +21843,16 @@
       "iso_codes": [
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -21929,19 +21929,19 @@
       "iso_codes": [
         "otk",
         "tur",
-        "kaz",
         "sog",
-        "tgk",
         "oss",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
+        "kaz",
+        "tgk",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -21985,11 +21985,11 @@
         "peo",
         "grc",
         "ell",
-        "tgk",
         "kur",
         "bal",
         "sog",
-        "ara"
+        "ara",
+        "tgk"
       ],
       "primary_iso": "fas",
       "liturgical_iso": "fas",
@@ -22027,9 +22027,9 @@
       "iso_codes": [
         "mon",
         "cmg",
-        "mnc",
         "zho",
-        "lzh"
+        "lzh",
+        "mnc"
       ],
       "primary_iso": "mon",
       "liturgical_iso": "lzh",
@@ -22157,18 +22157,18 @@
       "iso_codes": [
         "otk",
         "tur",
-        "kaz",
-        "kir",
         "kjh",
         "mon",
         "cmg",
-        "uzb",
-        "tuk",
         "tat",
         "bak",
-        "uig",
         "tyv",
-        "aze"
+        "aze",
+        "kaz",
+        "kir",
+        "uzb",
+        "tuk",
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -22341,16 +22341,16 @@
       "iso_codes": [
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -22387,10 +22387,10 @@
         "ltc",
         "lzh",
         "zho",
-        "cmn",
         "och",
         "yue",
-        "hak"
+        "hak",
+        "cmn"
       ],
       "primary_iso": "ltc",
       "liturgical_iso": "lzh",
@@ -22438,12 +22438,12 @@
         "bal",
         "kas",
         "khw",
-        "tgk",
         "kur",
         "sog",
         "ara",
         "bod",
-        "otb"
+        "otb",
+        "tgk"
       ],
       "primary_iso": "fas",
       "liturgical_iso": "fas",
@@ -22557,16 +22557,16 @@
       "iso_codes": [
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -22602,10 +22602,10 @@
         "ltc",
         "lzh",
         "zho",
-        "cmn",
         "och",
         "yue",
-        "hak"
+        "hak",
+        "cmn"
       ],
       "primary_iso": "ltc",
       "liturgical_iso": "lzh",
@@ -22727,16 +22727,16 @@
       "iso_codes": [
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -22772,16 +22772,16 @@
       "iso_codes": [
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -22898,15 +22898,15 @@
         "lao"
       ],
       "iso_codes": [
-        "tha",
-        "lao",
         "shn",
         "zha",
         "lic",
         "khb",
-        "zho"
+        "zho",
+        "tha",
+        "lao"
       ],
-      "primary_iso": "tha",
+      "primary_iso": "shn",
       "liturgical_iso": "pli",
       "morphology_family": "tai_hmong",
       "transmission_profile": "southeast_asian_to_tarraconian",
@@ -22945,16 +22945,16 @@
         "cmg"
       ],
       "iso_codes": [
-        "mnc",
         "juc",
         "gld",
         "evn",
         "mon",
         "cmg",
         "zho",
-        "lzh"
+        "lzh",
+        "mnc"
       ],
-      "primary_iso": "mnc",
+      "primary_iso": "juc",
       "liturgical_iso": "lzh",
       "morphology_family": "tungusic",
       "transmission_profile": "sinosphere_1154_to_tarraconian",
@@ -23138,7 +23138,6 @@
         "gmh",
         "deu",
         "goh",
-        "zgh",
         "kab",
         "tmh",
         "ara",
@@ -23146,7 +23145,8 @@
         "cat",
         "oci",
         "spa",
-        "por"
+        "por",
+        "zgh"
       ],
       "primary_iso": "ber",
       "liturgical_iso": "ara",
@@ -23270,16 +23270,16 @@
       "iso_codes": [
         "otk",
         "tur",
+        "tat",
+        "bak",
+        "kjh",
+        "tyv",
+        "aze",
         "kaz",
         "uzb",
         "tuk",
         "kir",
-        "tat",
-        "bak",
-        "uig",
-        "kjh",
-        "tyv",
-        "aze"
+        "uig"
       ],
       "primary_iso": "otk",
       "liturgical_iso": "ara",
@@ -23406,19 +23406,19 @@
         "gmh",
         "goh",
         "deu",
-        "tgk",
         "fas",
         "pal",
         "gsw",
         "bar",
         "cat",
         "lat",
-        "uzb",
         "sog",
         "oss",
         "oci",
         "spa",
-        "por"
+        "por",
+        "tgk",
+        "uzb"
       ],
       "primary_iso": "gmh",
       "liturgical_iso": "lat",

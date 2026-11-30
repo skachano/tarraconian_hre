@@ -10,9 +10,10 @@
       "Track_D_Dynamic": 60,
       "Track_D_Sino": 97
     },
-    "disambiguation_applied_total": 1,
+    "disambiguation_applied_total": 3,
     "disambiguation_methods": {
-      "step2_areal_pool": 1
+      "step1_constituent_county": 1,
+      "step2_areal_pool": 2
     },
     "adjacent_duchy_collisions_remaining": 0,
     "intra_kingdom_collision_groups_remaining": 0,
@@ -372,7 +373,7 @@
     "d_BOR_nan_sarunai": {
       "duchy_key": "d_BOR_nan_sarunai",
       "name": "Ingadschutempel",
-      "d_tarr_direct": "Candi Sukungadschu",
+      "d_tarr_direct": "Candi Urangngadschu",
       "d_tarr_hist": "Ingadschutempel",
       "d_ipa": "[ɪ.ŋa.dʒʊ.tɛm.ˈpəl]",
       "d_adj": "Ingadschutempelisch",
@@ -1183,11 +1184,11 @@
     },
     "d_SUM_riau": {
       "duchy_key": "d_SUM_riau",
-      "name": "Barisangrat",
-      "d_tarr_direct": "Bandscharan Barisan",
-      "d_tarr_hist": "Barisangrat",
-      "d_ipa": "[ba.rɪ.zaŋ.ˈrat]",
-      "d_adj": "Barisangratisch",
+      "name": "Barisan",
+      "d_tarr_direct": "Barisan",
+      "d_tarr_hist": "Barisan",
+      "d_ipa": "[ba.rɪ.ˈzan]",
+      "d_adj": "Barisanisch",
       "d_hanzi": "",
       "chancellery_rank_frame": "Erzbisdom",
       "hierarchy": {
@@ -1676,11 +1677,11 @@
     },
     "d_adal": {
       "duchy_key": "d_adal",
-      "name": "Ererstein",
-      "d_tarr_direct": "Amba Erer",
-      "d_tarr_hist": "Ererstein",
-      "d_ipa": "[ɛ.rɛr.ˈstɛɪn]",
-      "d_adj": "Erersteinisch",
+      "name": "Ahmarstein",
+      "d_tarr_direct": "Amba al-Ahmar",
+      "d_tarr_hist": "Ahmarstein",
+      "d_ipa": "[ah.mar.ˈstɛɪn]",
+      "d_adj": "Ahmarsteinisch",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -6664,11 +6665,11 @@
     },
     "d_damot": {
       "duchy_key": "d_damot",
-      "name": "Âbây",
-      "d_tarr_direct": "Âbây",
-      "d_tarr_hist": "Âbây",
-      "d_ipa": "[ˈaː.baː.ɪ]",
-      "d_adj": "Âbâyer",
+      "name": "Gudar",
+      "d_tarr_direct": "Gudar",
+      "d_tarr_hist": "Gudar",
+      "d_ipa": "[ˈɡʊ.dar]",
+      "d_adj": "Gudarer",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -6838,11 +6839,11 @@
     },
     "d_dawaro": {
       "duchy_key": "d_dawaro",
-      "name": "Fanetâlê",
-      "d_tarr_direct": "Fanetâlê",
-      "d_tarr_hist": "Fanetâlê",
-      "d_ipa": "[fa.nɛ.taː.ˈleː]",
-      "d_adj": "Fanetâlêer",
+      "name": "Fantâlee",
+      "d_tarr_direct": "Fantâlee",
+      "d_tarr_hist": "Fantâlee",
+      "d_ipa": "[fan.taː.ˈlɛ.ɛ]",
+      "d_adj": "Fantâleer",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -9129,11 +9130,11 @@
     },
     "d_gojjam": {
       "duchy_key": "d_gojjam",
-      "name": "Yaiteyopeyâstein",
-      "d_tarr_direct": "Âbây",
-      "d_tarr_hist": "Yaiteyopeyâstein",
-      "d_ipa": "[jaɪ.tɛ.jɔ.pɛ.jaːs.ˈtɛɪn]",
-      "d_adj": "Yaiteyopeyâsteiner",
+      "name": "Tschokê",
+      "d_tarr_direct": "Al-Nîl",
+      "d_tarr_hist": "Tschokê",
+      "d_ipa": "[tʃɔ.ˈkeː]",
+      "d_adj": "Tschokêer",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -9153,7 +9154,11 @@
       "is_imperial_frontier_duchy": false,
       "county_count": 3,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": null,
+      "disambiguation_applied": {
+        "original_name": "Al-Nîl",
+        "collided_with": "d_sennar",
+        "method": "step1_constituent_county:c_agaw_meder"
+      },
       "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_gojjam."
     },
     "d_golog": {
@@ -9187,11 +9192,11 @@
     },
     "d_gondar": {
       "duchy_key": "d_gondar",
-      "name": "Samên Tarârâ",
-      "d_tarr_direct": "Samên Tarârâ",
-      "d_tarr_hist": "Samên Tarârâ",
-      "d_ipa": "[sa.ˈmeːn ta.raː.ˈraː]",
-      "d_adj": "Samên Tarârâsch",
+      "name": "Sânâ",
+      "d_tarr_direct": "Sânâ",
+      "d_tarr_hist": "Sânâ",
+      "d_ipa": "[saː.ˈnaː]",
+      "d_adj": "Sânâsch",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -9941,11 +9946,11 @@
     },
     "d_haripunjaya": {
       "duchy_key": "d_haripunjaya",
-      "name": "Suthep",
-      "d_tarr_direct": "Suthep",
-      "d_tarr_hist": "Suthep",
-      "d_ipa": "[ˈsʊt.hɛp]",
-      "d_adj": "Sutheper",
+      "name": "Uctschugiri",
+      "d_tarr_direct": "Uctschugiri",
+      "d_tarr_hist": "Uctschugiri",
+      "d_ipa": "[ˈʊk.tʃʊ.ɣɪ.rɪ]",
+      "d_adj": "Uctschugirier",
       "d_hanzi": "",
       "chancellery_rank_frame": "Erzbisdom",
       "hierarchy": {
@@ -11276,7 +11281,7 @@
     "d_jinghiz": {
       "duchy_key": "d_jinghiz",
       "name": "Tarbagataistein",
-      "d_tarr_direct": "Tarbagataykaya",
+      "d_tarr_direct": "Tarbagataikaya",
       "d_tarr_hist": "Tarbagataistein",
       "d_ipa": "[tar.ba.ɣa.taɪs.ˈtɛɪn]",
       "d_adj": "Tarbagataisteiner",
@@ -15103,11 +15108,11 @@
     },
     "d_manatau": {
       "duchy_key": "d_manatau",
-      "name": "Üstirtstein",
-      "d_tarr_direct": "Üstirtkaya",
-      "d_tarr_hist": "Üstirtstein",
-      "d_ipa": "[ʏs.tɪrts.ˈtɛɪn]",
-      "d_adj": "Üstirtsteiner",
+      "name": "Chazarenveste",
+      "d_tarr_direct": "Chazarhisar",
+      "d_tarr_hist": "Chazarenveste",
+      "d_ipa": "[xa.tsa.rən.ˈvɛs.tə]",
+      "d_adj": "Chazarenvester",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -20526,11 +20531,11 @@
     },
     "d_sipsongpanna": {
       "duchy_key": "d_sipsongpanna",
-      "name": "Tailuewîe",
-      "d_tarr_direct": "That Tailue",
-      "d_tarr_hist": "Tailuewîe",
-      "d_ipa": "[taɪ.lʊ.ɛ.ˈwiː.ɛ]",
-      "d_adj": "Tailuewisch",
+      "name": "Schischuangbannawîe",
+      "d_tarr_direct": "That Schischuangbanna",
+      "d_tarr_hist": "Schischuangbannawîe",
+      "d_ipa": "[ʃɪ.ʃʊ.aŋ.ba.na.ˈwiː.ɛ]",
+      "d_adj": "Schischuangbannawisch",
       "d_hanzi": "",
       "chancellery_rank_frame": "March",
       "hierarchy": {
@@ -21106,11 +21111,11 @@
     },
     "d_sukhothai": {
       "duchy_key": "d_sukhothai",
-      "name": "Ping",
-      "d_tarr_direct": "Ping",
-      "d_tarr_hist": "Ping",
-      "d_ipa": "[pɪŋ]",
-      "d_adj": "Pinger",
+      "name": "Tai",
+      "d_tarr_direct": "Tai",
+      "d_tarr_hist": "Tai",
+      "d_ipa": "[taɪ]",
+      "d_adj": "Taier",
       "d_hanzi": "",
       "chancellery_rank_frame": "Erzbisdom",
       "hierarchy": {
@@ -21367,11 +21372,11 @@
     },
     "d_tadmekka": {
       "duchy_key": "d_tadmekka",
-      "name": "Iznagen",
-      "d_tarr_direct": "Iznagen",
-      "d_tarr_hist": "Iznagen",
-      "d_ipa": "[ˈɪts.na.ɣən]",
-      "d_adj": "Iznagener",
+      "name": "Sanhâdscha",
+      "d_tarr_direct": "Sanhâdscha",
+      "d_tarr_hist": "Sanhâdscha",
+      "d_ipa": "[ˈsa.ɲaː.dʒa]",
+      "d_adj": "Sanhâdschaer",
       "d_hanzi": "",
       "chancellery_rank_frame": "March",
       "hierarchy": {
@@ -21483,11 +21488,11 @@
     },
     "d_taghaza": {
       "duchy_key": "d_taghaza",
-      "name": "Imessufen",
-      "d_tarr_direct": "Imessufen",
-      "d_tarr_hist": "Imessufen",
-      "d_ipa": "[ˈɪ.mɛ.sʊ.fən]",
-      "d_adj": "Imessufener",
+      "name": "Massûfa",
+      "d_tarr_direct": "Massûfa",
+      "d_tarr_hist": "Massûfa",
+      "d_ipa": "[ˈma.suː.fa]",
+      "d_adj": "Massûfaer",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -26877,12 +26882,12 @@
     },
     "x_script_2047": {
       "duchy_key": "x_script_2047",
-      "name": "Swartzdrachenflôz",
-      "d_tarr_direct": "Hêilôngdschiânghoton",
-      "d_tarr_hist": "Swartzdrachenflôz",
-      "d_ipa": "[ˈswarts.dra.xɛn.floːts]",
-      "d_adj": "Swartzdrachenflôzer",
-      "d_hanzi": "黑龍江",
+      "name": "Nanaiburch",
+      "d_tarr_direct": "Nanaihoton",
+      "d_tarr_hist": "Nanaiburch",
+      "d_ipa": "[ˈna.naɪ.bʊrx]",
+      "d_adj": "Nanaiburcher",
+      "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
         "duchy": "x_script_2047",
@@ -26902,7 +26907,7 @@
       "county_count": 1,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Dynamic campaign duchy inheriting capital county c_eman_molihewen (Swartzdrachenflôz)."
+      "rationale": "Dynamic campaign duchy inheriting capital county c_eman_molihewen (Nanaiburch)."
     },
     "x_script_2260": {
       "duchy_key": "x_script_2260",
@@ -26993,11 +26998,11 @@
     },
     "x_script_2388": {
       "duchy_key": "x_script_2388",
-      "name": "Nanaiburch",
+      "name": "Evenki",
       "d_tarr_direct": "Nanai",
-      "d_tarr_hist": "Nanaiburch",
-      "d_ipa": "[ˈna.naɪ.bʊrx]",
-      "d_adj": "Nanaiburcher",
+      "d_tarr_hist": "Evenki",
+      "d_ipa": "[ˈɛ.vɛ.ŋkɪ]",
+      "d_adj": "Evenkier",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -27017,7 +27022,11 @@
       "is_imperial_frontier_duchy": false,
       "county_count": 1,
       "daughter_dialect_variant": null,
-      "disambiguation_applied": null,
+      "disambiguation_applied": {
+        "original_name": "Nanaiburch",
+        "collided_with": "x_script_2047",
+        "method": "step2_areal_pool:tribe:Evenki"
+      },
       "rationale": "Dynamic campaign duchy inheriting capital county c_eman_urmi (Nanaiburch)."
     },
     "x_script_2481": {
@@ -27606,11 +27615,11 @@
     },
     "x_script_4597": {
       "duchy_key": "x_script_4597",
-      "name": "Bâlê Tarâroc",
-      "d_tarr_direct": "Bâlê Tarâroc",
-      "d_tarr_hist": "Bâlê Tarâroc",
-      "d_ipa": "[baː.ˈleː ˈta.raː.rɔk]",
-      "d_adj": "Bâlê Tarârocer",
+      "name": "Gârreen Bâlee",
+      "d_tarr_direct": "Gârreen Bâlee",
+      "d_tarr_hist": "Gârreen Bâlee",
+      "d_ipa": "[ˈɡaː.rɛ.ɛn baː.ˈlɛ.ɛ]",
+      "d_adj": "Gârreen Bâleer",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -27631,7 +27640,7 @@
       "county_count": 1,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Dynamic campaign duchy inheriting capital county c_sharka (Bâlê Tarâroc)."
+      "rationale": "Dynamic campaign duchy inheriting capital county c_sharka (Gârreen Bâlee)."
     },
     "x_script_4712": {
       "duchy_key": "x_script_4712",
@@ -28041,11 +28050,11 @@
     },
     "x_script_8046": {
       "duchy_key": "x_script_8046",
-      "name": "Emilburch",
-      "d_tarr_direct": "Emilkerman",
-      "d_tarr_hist": "Emilburch",
-      "d_ipa": "[ˈɛ.mɪl.bʊrx]",
-      "d_adj": "Emilburcher",
+      "name": "Imilburch",
+      "d_tarr_direct": "Imilkerman",
+      "d_tarr_hist": "Imilburch",
+      "d_ipa": "[ˈɪ.mɪl.bʊrx]",
+      "d_adj": "Imilburcher",
       "d_hanzi": "",
       "chancellery_rank_frame": "Gubernat",
       "hierarchy": {
@@ -28066,7 +28075,7 @@
       "county_count": 1,
       "daughter_dialect_variant": null,
       "disambiguation_applied": null,
-      "rationale": "Dynamic campaign duchy inheriting capital county c_chuguchak (Emilburch)."
+      "rationale": "Dynamic campaign duchy inheriting capital county c_chuguchak (Imilburch)."
     },
     "x_script_8252": {
       "duchy_key": "x_script_8252",

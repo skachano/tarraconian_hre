@@ -2389,7 +2389,7 @@ class TestBaronyCoinageAndContext:
         assert baronies["b_djanet"]["b_tarr_hist"] == "Adscherklûse"
         assert baronies["b_kaole"]["b_tarr_hist"] == "Zanzibarmeschit"
         # Round-6 final micro-polish checks
-        assert baronies["b_carrick"]["b_tarr_hist"] == "Baile Ziûir"
+        assert baronies["b_carrick"]["b_tarr_hist"] == "Baile Siûr"
         assert baronies["b_labrang"]["b_tarr_hist"] == "Yar-Lung Zang-Po"
         assert baronies["b_Liao_Fengzhou3"]["b_tarr_direct"] == "Anningmarch"
         assert baronies["b_yongning"]["b_tarr_direct"] == "Nort-Lingtschiu"
@@ -2439,7 +2439,7 @@ class TestBaronyCoinageAndContext:
         # Revised 4-layer phonotactics remediation checks
         assert baronies["b_ak-taylak"]["b_tarr_hist"] == "Achburch"
         assert baronies["b_zhaltyr"]["b_tarr_hist"] == "Dschaltyrtübe"
-        assert baronies["b_BOR_Sibu"]["b_tarr_hist"] == "Mullertempel"
+        assert baronies["b_BOR_Sibu"]["b_tarr_hist"] == "Irantempel"
         assert baronies["b_calw"]["b_tarr_hist"] == "Swartzwalt"
         assert baronies["b_beichtinen"]["b_tarr_hist"] == "Smückeschanze"
         assert baronies["b_al-hadr"]["b_tarr_hist"] == "Al-Hader"
@@ -2977,7 +2977,7 @@ class TestWave3SlavicAndMagyarPhonology:
             "b_zolyom": "Stiavnickê Werchy",
             "b_turoc": "Turôtz",
             # South Slavic
-            "b_bihac": "Plêschewitza",
+            "b_bihac": "Plêeschiwitza",
             "b_blagaj": "Weleschburch",
             "b_breznica": "Durmitorzelle",
             "b_elena": "Jantraburch",
@@ -2985,7 +2985,7 @@ class TestWave3SlavicAndMagyarPhonology:
             "b_nevropkop": "Nicopel at Nestum",
             "b_shumen": "Kamtschija",
             "b_szerem": "Serem",
-            "b_vranje": "Petschinja",
+            "b_vranje": "Juschna Morawa",
             "b_kalyatta": "Wutschapel",
             "b_kavurskotokale": "Wutschacastel",
             "b_philippopolis": "Filippopel",
@@ -3096,22 +3096,22 @@ class TestWave4SinosphereTurkoIranianAndColonial:
             "b_arshan": "Dzedburch",
             "b_niya": "Teklimakanstat",
             "b_biia": "Bijaburch",
-            "b_bulun-tok": "Dschongarmeschit",
+            "b_bulun-tok": "Ilameschit",
             "b_salmas": "Salmasmeschit",
             "b_pecheneg": "Petschenegbühil",
             "b_jitikul": "Dschetikölbühil",
             "b_julym": "Tschulîmburch",
-            "b_argan": "Lopnurmarct",
+            "b_argan": "Talimuhêmarct",
             "b_yengi_xahar": "Gezflôz",
             "b_yarkhoto": "Dschiaohefu",
             "b_kiia": "Kijaburch",
-            "b_ortakuyu": "Sarikamischsêemarct",
+            "b_ortakuyu": "Sârîkâmîschmarct",
             "b_taskyl": "Alataustein",
             "b_atamansku": "Sîrtstein",
             # Early New Persian / Tajik / Kurdish / Pashto
             "b_abade-darabjerd": "Zâgrosstein",
-            "b_andijan": "Karodarjô",
-            "b_naqad": "Karodarjôstat",
+            "b_andijan": "Kareh-Daryâ",
+            "b_naqad": "Karehdaryâstat",
             "b_bannajbur": "Pandschgur",
             "b_bhera": "Dschûdstein",
             "b_jarquh": "Dscharkûh",
@@ -3171,7 +3171,7 @@ class TestWave4SinosphereTurkoIranianAndColonial:
             "b_wismar": "Abodritenburch",
             "b_dholka": "Kolîburch",
             "b_ranpur": "Nalsarovarsê",
-            "b_bousaada": "Schatt al-Hudna",
+            "b_bousaada": "Hudnasê",
             "b_hisn_lawata": "Scharkîsê",
             "b_tessalit": "Adachburch",
             "b_uri": "Innîdîmarct",
@@ -3179,7 +3179,7 @@ class TestWave4SinosphereTurkoIranianAndColonial:
             # SE Asian 3-4 word atlas prefixes trimmed
             "b_maha_sarakham": "Chorat",
             "b_nong_bua": "Chorattempel",
-            "b_ban_pang": "Chouaytempel",
+            "b_ban_pang": "Prasat Chouay",
             "b_kompong_saom": "Kampong Som",
             "b_mondulkiri": "Annamtempel",
             "b_tribhuvanamaheshvara": "Sap",
@@ -3670,3 +3670,42 @@ class TestEmpireNamingPipelineV2:
             assert ev["tarr"] == r["name"]
             assert ev["ipa"] == r["e_ipa"]
             assert ev["adj"] == r["e_adj"]
+
+
+class TestModeAEtymologyAnachronicity:
+    """Validates Mode A remediation: zero strictly post-1194 or misattributed ISO codes in barony v2."""
+
+    def test_no_mode_a_post1194_or_misattributed_isos(self):
+        v2 = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))
+        baronies = v2["baronies"]
+        forbidden_isos = {
+            "ind", "kaz", "amh", "tha", "lao", "tgk", "uig", "zgh",
+            "bos", "mkd", "uzb", "kir", "tuk", "dzo", "mnc", "glv",
+            "gla", "gle", "cmn", "qwe", "man",
+        }
+        offenders = [
+            (bk, rec.get("source_language_code"))
+            for bk, rec in baronies.items()
+            if (rec.get("source_language_code") or "").lower() in forbidden_isos
+        ]
+        assert not offenders, f"Post-1194 / misattributed ISO codes remain: {offenders[:10]}"
+
+    def test_no_mode_a_post1194_language_labels_in_origin(self):
+        import re as _re
+        v2 = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))
+        baronies = v2["baronies"]
+        # Exclude in-game CK3 coinage culture names (Tajik, Bosnian, Uzbek) on saint/eponym dedications
+        strict_forbidden_re = _re.compile(
+            r"(?:\[|\()"
+            r"(?:Indonesian|Kazakh|Amharic|Thai|Lao|Uyghur|Standard Moroccan Tamazight|"
+            r"Macedonian|Kyrgyz|Turkmen|Dzongkha|Manchu|Manx|Scottish Gaelic|"
+            r"Mandarin Chinese|Shina/Urdu|Urdu)"
+            r"(?:\]|,|/|\s*\()",
+            _re.I,
+        )
+        offenders = [
+            (bk, rec.get("b_origin"))
+            for bk, rec in baronies.items()
+            if strict_forbidden_re.search(rec.get("b_origin") or "")
+        ]
+        assert not offenders, f"Post-1194 language labels remain in b_origin: {offenders[:10]}"
