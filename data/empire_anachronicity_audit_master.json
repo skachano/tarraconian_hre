@@ -1,0 +1,476 @@
+{
+  "schema_version": "1.0.0",
+  "total_audited": 47,
+  "empires": {
+    "e_abyssinia": {
+      "empire_key": "e_abyssinia",
+      "kingdom_count": 5,
+      "capital_kingdom": "k_abyssinia",
+      "proposed_name": "Dat Aksûmische Imperi",
+      "short_stem": "Aksûm",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Pre-867 Aksumite empire (removes th in Ethjôpische and aligns with k_abyssinia Aksûm)"
+    },
+    "e_aegyptus": {
+      "empire_key": "e_aegyptus",
+      "kingdom_count": 2,
+      "capital_kingdom": "k_egypt",
+      "proposed_name": "Dat Egiptische Imperi",
+      "short_stem": "Egipten",
+      "proposed_track": "Track_E_Anchor",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Classical Egypt (aligns orthography with k_egypt Egipten)"
+    },
+    "e_africa": {
+      "empire_key": "e_africa",
+      "kingdom_count": 2,
+      "capital_kingdom": "k_maghreb",
+      "proposed_name": "Dat Mouritânische Imperi",
+      "short_stem": "Mouritânjen",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Classical Mauretania matching actual western Maghreb footprint (k_maghreb + k_tahert)"
+    },
+    "e_amur": {
+      "empire_key": "e_amur",
+      "kingdom_count": 2,
+      "capital_kingdom": "k_amur",
+      "proposed_name": "Dat Imperi van dem Amûr",
+      "short_stem": "Amûr",
+      "proposed_track": "Track_E_Sino",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Amur-Ainu basin (fixes legacy Bohâi mismatch; Balhae is in e_andong)"
+    },
+    "e_anatolia": {
+      "empire_key": "e_anatolia",
+      "kingdom_count": 2,
+      "capital_kingdom": "k_anatolia",
+      "proposed_name": "Dat Anatôlische Imperi",
+      "short_stem": "Anatôljen",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Anatolia and Caucasian Iberia"
+    },
+    "e_andong": {
+      "empire_key": "e_andong",
+      "kingdom_count": 4,
+      "capital_kingdom": "k_balhae",
+      "proposed_name": "Dat Chitaische Imperi",
+      "short_stem": "Kitan",
+      "proposed_track": "Track_E_Sino",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Manchurian-Liao sphere (Balhae, Khitan, Luzhen, Raole)"
+    },
+    "e_arabia": {
+      "empire_key": "e_arabia",
+      "kingdom_count": 7,
+      "capital_kingdom": "k_persia",
+      "proposed_name": "Dat Kalîfische Imperi",
+      "short_stem": "Kalîfat",
+      "proposed_track": "Track_E_Anchor",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Abbasid/Caliphal Arabian empire"
+    },
+    "e_azania": {
+      "empire_key": "e_azania",
+      "kingdom_count": 3,
+      "capital_kingdom": "k_zanj",
+      "proposed_name": "Dat Santschische Imperi",
+      "short_stem": "Santsch",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Swahili/Zanj-Benadir coast (aligns with k_zanj Santsch and Auslautverhärtung)"
+    },
+    "e_bengal": {
+      "empire_key": "e_bengal",
+      "kingdom_count": 5,
+      "capital_kingdom": "k_bihar",
+      "proposed_name": "Dat Wangische Imperi",
+      "short_stem": "Wanga",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Eastern Indian Vanga/Magadha/Kalinga sphere (pre-867, aligning with k_bengal Wanga)"
+    },
+    "e_britannia": {
+      "empire_key": "e_britannia",
+      "kingdom_count": 2,
+      "capital_kingdom": "k_scotland",
+      "proposed_name": "Dat Imperi van dem Wâllant",
+      "short_stem": "Wâllant",
+      "proposed_track": "Track_E_Anchor",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Canonical Tarraconian Celtic Isles (Ireland & Scotland; England drifted to e_germany)"
+    },
+    "e_byzantium": {
+      "empire_key": "e_byzantium",
+      "kingdom_count": 11,
+      "capital_kingdom": "k_bulgaria",
+      "proposed_name": "Dat Grîkische Imperi",
+      "short_stem": "Grîkenlant",
+      "proposed_track": "Track_E_Anchor",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Canonical Eastern Roman / Greek Empire"
+    },
+    "e_carpathia": {
+      "empire_key": "e_carpathia",
+      "kingdom_count": 2,
+      "capital_kingdom": "k_moldavia",
+      "proposed_name": "Dat Dâzische Imperi",
+      "short_stem": "Dâzjen",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Dacia & Tivertsi footprint (Hungary drifted to e_germany; removes post-867 Árpád)"
+    },
+    "e_caspian-pontic_steppe": {
+      "empire_key": "e_caspian-pontic_steppe",
+      "kingdom_count": 5,
+      "capital_kingdom": "k_pontic_steppe",
+      "proposed_name": "Dat Chasârische Imperi",
+      "short_stem": "Chasârjen",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Pre-867 Khazar Khaganate across Caspian-Pontic steppe"
+    },
+    "e_deccan": {
+      "empire_key": "e_deccan",
+      "kingdom_count": 6,
+      "capital_kingdom": "k_maharastra",
+      "proposed_name": "Dat Karnâtische Imperi",
+      "short_stem": "Karnâta",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Deccan / Karnata empire"
+    },
+    "e_france": {
+      "empire_key": "e_france",
+      "kingdom_count": 2,
+      "capital_kingdom": "k_france",
+      "proposed_name": "Dat Imperi van Vrankrîch",
+      "short_stem": "Vrankrîch",
+      "proposed_track": "Track_E_Anchor",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Canonical West Francia / France (aligns hard k with k_france Vrankrîch)"
+    },
+    "e_germany": {
+      "empire_key": "e_germany",
+      "kingdom_count": 21,
+      "capital_kingdom": "k_east_francia",
+      "proposed_name": "Dat Vrankische Imperi",
+      "short_stem": "Vranken",
+      "proposed_track": "Track_E_Anchor",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Canonical hegemonic Carolingian/Tarraconian Empire"
+    },
+    "e_goryeo": {
+      "empire_key": "e_goryeo",
+      "kingdom_count": 3,
+      "capital_kingdom": "k_silla",
+      "proposed_name": "Dat Hôchprachtige Imperi",
+      "short_stem": "Samhan",
+      "proposed_track": "Track_E_Sino",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Korean Samhan / Three Kingdoms imperial calque"
+    },
+    "e_guinea": {
+      "empire_key": "e_guinea",
+      "kingdom_count": 7,
+      "capital_kingdom": "k_guinea",
+      "proposed_name": "Dat Imperi van dem Swartzenlant",
+      "short_stem": "Swartzenlant",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Calque of early Arabic Bilad al-Sudan (avoiding post-867 Guinea)"
+    },
+    "e_illyria": {
+      "empire_key": "e_illyria",
+      "kingdom_count": 4,
+      "capital_kingdom": "k_croatia",
+      "proposed_name": "Dat Illîrische Imperi",
+      "short_stem": "Illîrjen",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Classical Illyria / Adriatic empire"
+    },
+    "e_japan": {
+      "empire_key": "e_japan",
+      "kingdom_count": 4,
+      "capital_kingdom": "k_yamato",
+      "proposed_name": "Dat Imperi van dem Sunnenufganch",
+      "short_stem": "Sunnenufganch",
+      "proposed_track": "Track_E_Sino",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Canonical calque of Nihon (Land of the Rising Sun)"
+    },
+    "e_jingyang": {
+      "empire_key": "e_jingyang",
+      "kingdom_count": 7,
+      "capital_kingdom": "k_shannan",
+      "proposed_name": "Dat Imperi van Dôrnflôz",
+      "short_stem": "Dôrnflôz",
+      "proposed_track": "Track_E_Sino",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Canonical Sinosphere calque for Jingyang"
+    },
+    "e_kambuja": {
+      "empire_key": "e_kambuja",
+      "kingdom_count": 3,
+      "capital_kingdom": "k_funan",
+      "proposed_name": "Dat Kambudschische Imperi",
+      "short_stem": "Kambudscha",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "867 Khmer Kambuja empire (aligns with k_funan Kambudscha)"
+    },
+    "e_kanem_bornu": {
+      "empire_key": "e_kanem_bornu",
+      "kingdom_count": 4,
+      "capital_kingdom": "k_darfur",
+      "proposed_name": "Dat Kanêmische Imperi",
+      "short_stem": "Kanem",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Pre-867 Kanem / Lake Chad empire"
+    },
+    "e_kirghiz_khanate": {
+      "empire_key": "e_kirghiz_khanate",
+      "kingdom_count": 1,
+      "capital_kingdom": "k_naimania",
+      "proposed_name": "Dat Kirgîsische Imperi",
+      "short_stem": "Kirgîsen",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Pre-867 Yenisei Kirghiz Khaganate (840 CE)"
+    },
+    "e_liangyi": {
+      "empire_key": "e_liangyi",
+      "kingdom_count": 6,
+      "capital_kingdom": "k_kuizhou",
+      "proposed_name": "Dat Imperi van den Vîr-Strômen",
+      "short_stem": "Vîr-Strômen",
+      "proposed_track": "Track_E_Sino",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Canonical Sinosphere calque for Liangyi / Sichuan"
+    },
+    "e_lingnan": {
+      "empire_key": "e_lingnan",
+      "kingdom_count": 3,
+      "capital_kingdom": "k_lingnan",
+      "proposed_name": "Dat Imperi van dem Sûtrücke",
+      "short_stem": "Sûtrücke",
+      "proposed_track": "Track_E_Sino",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Canonical Sinosphere calque for Lingnan"
+    },
+    "e_macedonia": {
+      "empire_key": "e_macedonia",
+      "kingdom_count": 2,
+      "capital_kingdom": "k_hellas",
+      "proposed_name": "Dat Imperi van Bizantjen",
+      "short_stem": "Bizantjen",
+      "proposed_track": "Track_E_Anchor",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Canonical Byzantion/Hellas metropolitan empire"
+    },
+    "e_maghreb": {
+      "empire_key": "e_maghreb",
+      "kingdom_count": 3,
+      "capital_kingdom": "k_africa",
+      "proposed_name": "Dat Âfrikânsche Imperi",
+      "short_stem": "Îfrîkîja",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Classical Africa/Ifriqiya & Sahara footprint (k_africa + k_anbiya + k_sahara)"
+    },
+    "e_mali": {
+      "empire_key": "e_mali",
+      "kingdom_count": 7,
+      "capital_kingdom": "k_mali",
+      "proposed_name": "Dat Imperi van Wagadu",
+      "short_stem": "Wagadu",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Pre-867 Soninke Wagadu / Ghana empire (aligns with k_ghana Wagadu)"
+    },
+    "e_mongolia": {
+      "empire_key": "e_mongolia",
+      "kingdom_count": 4,
+      "capital_kingdom": "k_buryatia",
+      "proposed_name": "Dat Imperi van Ötüken",
+      "short_stem": "Ötüken",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Pre-867 Orkhon/Ötüken heartland (Mongol Empire is 1206)"
+    },
+    "e_nusantara": {
+      "empire_key": "e_nusantara",
+      "kingdom_count": 6,
+      "capital_kingdom": "k_maluku",
+      "proposed_name": "Dat Malûkische Imperi",
+      "short_stem": "Maluku",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Maritime Nusantara / Spice Islands empire"
+    },
+    "e_oriens": {
+      "empire_key": "e_oriens",
+      "kingdom_count": 1,
+      "capital_kingdom": "k_syria",
+      "proposed_name": "Dat Imperi van dem Môrgenlant",
+      "short_stem": "Môrgenlant",
+      "proposed_track": "Track_E_Anchor",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Calque of Oriens / Levant (removes non-Tarraconian gh)"
+    },
+    "e_persia": {
+      "empire_key": "e_persia",
+      "kingdom_count": 4,
+      "capital_kingdom": "k_khorasan",
+      "proposed_name": "Dat Imperi van Êrânschahr",
+      "short_stem": "Êrânschahr",
+      "proposed_track": "Track_E_Anchor",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Canonical Eranshahr (Greater Khorasan, Daylam, Kabulistan, Makran)"
+    },
+    "e_rajastan": {
+      "empire_key": "e_rajastan",
+      "kingdom_count": 9,
+      "capital_kingdom": "k_punjab",
+      "proposed_name": "Dat Ârjavartische Imperi",
+      "short_stem": "Ârjavarta",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Classical Aryavarta (Northern India)"
+    },
+    "e_russia": {
+      "empire_key": "e_russia",
+      "kingdom_count": 5,
+      "capital_kingdom": "k_white_rus",
+      "proposed_name": "Dat Kîewsche Imperi",
+      "short_stem": "Rûssen",
+      "proposed_track": "Track_E_Anchor",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Canonical Kievan/Rus' empire"
+    },
+    "e_scandinavia": {
+      "empire_key": "e_scandinavia",
+      "kingdom_count": 5,
+      "capital_kingdom": "k_norway",
+      "proposed_name": "Dat Imperi van dem Norderlant",
+      "short_stem": "Norderlant",
+      "proposed_track": "Track_E_Anchor",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Canonical Nordic empire"
+    },
+    "e_siberia": {
+      "empire_key": "e_siberia",
+      "kingdom_count": 3,
+      "capital_kingdom": "k_sibir",
+      "proposed_name": "Dat Jûgrische Imperi",
+      "short_stem": "Jugra",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Ob-Irtysh / Yugra empire"
+    },
+    "e_srivijaya": {
+      "empire_key": "e_srivijaya",
+      "kingdom_count": 4,
+      "capital_kingdom": "k_malayadvipa",
+      "proposed_name": "Dat Imperi van Glantz-Zêch",
+      "short_stem": "Glantz-Zêch",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Canonical calque of Srivijaya (Shining Victory)"
+    },
+    "e_suvarnabhumi": {
+      "empire_key": "e_suvarnabhumi",
+      "kingdom_count": 2,
+      "capital_kingdom": "k_pagan",
+      "proposed_name": "Dat Imperi van Goltlant",
+      "short_stem": "Goltlant",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Calque of Suvarnabhumi / Land of Gold (Pagan dynasty is post-867)"
+    },
+    "e_tartaria": {
+      "empire_key": "e_tartaria",
+      "kingdom_count": 5,
+      "capital_kingdom": "k_dzungaria",
+      "proposed_name": "Dat Kimâkische Imperi",
+      "short_stem": "Kimâken",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Pre-867 Kimak confederacy (Kipchak is post-867)"
+    },
+    "e_tibet": {
+      "empire_key": "e_tibet",
+      "kingdom_count": 8,
+      "capital_kingdom": "k_kham",
+      "proposed_name": "Dat Imperi van Bôtlant",
+      "short_stem": "Bôtlant",
+      "proposed_track": "Track_E_Anchor",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Canonical Tibetan Empire (Bod)"
+    },
+    "e_turan": {
+      "empire_key": "e_turan",
+      "kingdom_count": 4,
+      "capital_kingdom": "k_transoxiana",
+      "proposed_name": "Dat Sogdische Imperi",
+      "short_stem": "Sogdjen",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Classical Sogdiana / Transoxiana empire"
+    },
+    "e_volga-ural": {
+      "empire_key": "e_volga-ural",
+      "kingdom_count": 3,
+      "capital_kingdom": "k_bashkiria",
+      "proposed_name": "Dat Bulgârische Imperi",
+      "short_stem": "Wolgabûlgarîe",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Volga-Ural Bulgar empire"
+    },
+    "e_wendish_empire": {
+      "empire_key": "e_wendish_empire",
+      "kingdom_count": 2,
+      "capital_kingdom": "k_lithuania",
+      "proposed_name": "Dat Baltische Imperi",
+      "short_stem": "Baltikum",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "Baltic Empire (Estonia & Lithuania)"
+    },
+    "e_west_slavia": {
+      "empire_key": "e_west_slavia",
+      "kingdom_count": 4,
+      "capital_kingdom": "k_poland",
+      "proposed_name": "Dat Westslâwische Imperi",
+      "short_stem": "Westslâwen",
+      "proposed_track": "Track_E_Choronym",
+      "imperial_frame": "Dat <Adj> Imperi",
+      "rationale": "West Slavic empire (Bohemia, Moravia, Poland, Volhynia; replaces opaque Tôtlant)"
+    },
+    "e_yongliang": {
+      "empire_key": "e_yongliang",
+      "kingdom_count": 3,
+      "capital_kingdom": "k_xia",
+      "proposed_name": "Dat Imperi van dem Kôlvredelant",
+      "short_stem": "Kôlvredelant",
+      "proposed_track": "Track_E_Sino",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Canonical Sinosphere calque for Yongliang"
+    },
+    "e_zhongyuan": {
+      "empire_key": "e_zhongyuan",
+      "kingdom_count": 6,
+      "capital_kingdom": "k_qingxu",
+      "proposed_name": "Dat Imperi van dem Middenvelt",
+      "short_stem": "Middenvelt",
+      "proposed_track": "Track_E_Sino",
+      "imperial_frame": "Dat Imperi van <Land>",
+      "rationale": "Canonical Sinosphere calque for Zhongyuan (Central Plain)"
+    }
+  }
+}

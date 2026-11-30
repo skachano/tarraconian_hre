@@ -1,8 +1,8 @@
 {
   "e_abyssinia": {
     "key": "e_abyssinia",
-    "tarr": "Dat Ethjôpische Imperi",
-    "ipa": "[dat ɛt.ˈjoː.pɪ.ʃə ɪm.ˈpɛ.ri]",
+    "tarr": "Dat Aksûmische Imperi",
+    "ipa": "[dat ak.suː.ˈmɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Abyssinia",
     "anachronism": "Classical and medieval Greek/Latin and Ge'ez imperial designation Ethiopia / Aksum, held in save by Getachew (ethiopian culture).",
     "color": "#b84f18",
@@ -1681,12 +1681,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Pre-867 Nubian kingdom of Alodia (d_alwa + d_sennar)"
       }
-    }
+    },
+    "tarr_hist": "Dat Aksûmische Imperi",
+    "tarr_direct": "Dat Aksûmische Imperi",
+    "adj": "Aksûmisch",
+    "track": "Track_E_Choronym",
+    "rationale": "Pre-867 Aksumite empire (removes th in Ethjôpische and aligns with k_abyssinia Aksûm)"
   },
   "e_aegyptus": {
     "key": "e_aegyptus",
-    "tarr": "Dat Êgyptische Imperi",
-    "ipa": "[dat eː.ˈɡʏp.tɪ.ʃə ɪm.ˈpɛ.ri]",
+    "tarr": "Dat Egiptische Imperi",
+    "ipa": "[dat ɛ.ɣɪp.ˈtɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Aegyptus",
     "anachronism": "Pre-867 Roman Dioecesis Aegypti (Theodosius 381 AD).",
     "color": "#3069a8",
@@ -2598,12 +2603,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Canonical Tarraconian Egypt"
       }
-    }
+    },
+    "tarr_hist": "Dat Egiptische Imperi",
+    "tarr_direct": "Dat Egiptische Imperi",
+    "adj": "Egiptisch",
+    "track": "Track_E_Anchor",
+    "rationale": "Classical Egypt (aligns orthography with k_egypt Egipten)"
   },
   "e_africa": {
     "key": "e_africa",
     "tarr": "Dat Mouritânische Imperi",
-    "ipa": "[dat muː.rɪ.ˈtaː.nɪ.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat mɔʊ.rɪ.taː.ˈnɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Africa",
     "anachronism": "Correcting vanilla inversion: this title holds Morocco and Tahert, which is historically Roman and Berber Mauretania.",
     "color": "#ab3348",
@@ -3580,12 +3590,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Tarraconian accented form of Tahert"
       }
-    }
+    },
+    "tarr_hist": "Dat Mouritânische Imperi",
+    "tarr_direct": "Dat Mouritânische Imperi",
+    "adj": "Mouritânisch",
+    "track": "Track_E_Choronym",
+    "rationale": "Classical Mauretania matching actual western Maghreb footprint (k_maghreb + k_tahert)"
   },
   "e_amur": {
     "key": "e_amur",
-    "tarr": "Dat Bohâi-Imperi",
-    "ipa": "[dat bɔ.ˈhaːɪ ɪm.ˈpɛ.ri]",
+    "tarr": "Dat Imperi van dem Amûr",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van dɛm a.ˈmuːr]",
     "origin": "Amur",
     "anachronism": "Pre-867 historical sovereign empire of the Amur and Manchuria (Balhae/Bohai), replacing modern Russian/Tungusic river name Amur.",
     "color": "#16717a",
@@ -4457,12 +4472,17 @@
         "rationale": "Ainu Mosir (Hokkaido-Sakhalin)"
       }
     },
-    "hanzi": "阿穆尔"
+    "hanzi": "阿穆尔",
+    "tarr_hist": "Dat Imperi van dem Amûr",
+    "tarr_direct": "Dat Imperi van dem Amûr",
+    "adj": "Amûrisch",
+    "track": "Track_E_Sino",
+    "rationale": "Amur-Ainu basin (fixes legacy Bohâi mismatch; Balhae is in e_andong)"
   },
   "e_anatolia": {
     "key": "e_anatolia",
     "tarr": "Dat Anatôlische Imperi",
-    "ipa": "[dat a.na.ˈtoː.lɪ.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat a.na.toː.ˈlɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Anatolia",
     "anachronism": "Pre-867 Byzantine Anatolic Theme / Classical Asia Minor.",
     "color": "#16717a",
@@ -5186,12 +5206,17 @@
         "rank_frame": "Markgraviât",
         "rationale": "Inherits capital duchy d_georgia (Ibêrjen)"
       }
-    }
+    },
+    "tarr_hist": "Dat Anatôlische Imperi",
+    "tarr_direct": "Dat Anatôlische Imperi",
+    "adj": "Anatôlisch",
+    "track": "Track_E_Choronym",
+    "rationale": "Anatolia and Caucasian Iberia"
   },
   "e_andong": {
     "key": "e_andong",
     "tarr": "Dat Chitaische Imperi",
-    "ipa": "[dat çi.ˈtaː.ɪ.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat xɪ.ˈtaɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Andong",
     "anachronism": "Conquered in 999 AD by Yelü Xiuge (House Yelü, Khitan culture), representing the Liao/Khitan imperial domain encompassing k_khitan.",
     "color": "#783884",
@@ -7105,12 +7130,17 @@
         "rationale": "Raole / Yan"
       }
     },
-    "hanzi": "安东"
+    "hanzi": "安东",
+    "tarr_hist": "Dat Chitaische Imperi",
+    "tarr_direct": "Dat Chitaische Imperi",
+    "adj": "Kitanisch",
+    "track": "Track_E_Sino",
+    "rationale": "Manchurian-Liao sphere (Balhae, Khitan, Luzhen, Raole)"
   },
   "e_arabia": {
     "key": "e_arabia",
     "tarr": "Dat Kalîfische Imperi",
-    "ipa": "[dat ka.ˈliː.fɪ.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat ka.liː.ˈfɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Arabian Empire",
     "anachronism": "Conquered 1136 from Hashimid Caliphs. Native institutional endonym al-Khilāfah (\"The Stewardship/Caliphate\").",
     "color": "#783884",
@@ -10713,12 +10743,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Tarraconian Yemen"
       }
-    }
+    },
+    "tarr_hist": "Dat Kalîfische Imperi",
+    "tarr_direct": "Dat Kalîfische Imperi",
+    "adj": "Kalîfatisch",
+    "track": "Track_E_Anchor",
+    "rationale": "Abbasid/Caliphal Arabian empire"
   },
   "e_azania": {
     "key": "e_azania",
-    "tarr": "Dat Zandsch-Imperi",
-    "ipa": "[dat ˈzandʒ ɪm.ˈpɛ.ri]",
+    "tarr": "Dat Santschische Imperi",
+    "ipa": "[dat san.ˈtʃɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Azania",
     "anachronism": "Medieval Indian Ocean endonym for the Swahili coast (Zanj), replacing 1st-century Greco-Roman maritime label Azania.",
     "color": "#3069a8",
@@ -11637,12 +11672,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "East African Swahili/Zanj coast"
       }
-    }
+    },
+    "tarr_hist": "Dat Santschische Imperi",
+    "tarr_direct": "Dat Santschische Imperi",
+    "adj": "Santschisch",
+    "track": "Track_E_Choronym",
+    "rationale": "Swahili/Zanj-Benadir coast (aligns with k_zanj Santsch and Auslautverhärtung)"
   },
   "e_bengal": {
     "key": "e_bengal",
-    "tarr": "Dat Bengalische Imperi",
-    "ipa": "[dat bɛŋ.ˈɡaː.lɪ.ʃə ɪm.ˈpɛ.ri]",
+    "tarr": "Dat Wangische Imperi",
+    "ipa": "[dat wa.ˈŋɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Pracya",
     "anachronism": "Pre-867 Sanskrit Prācya / Pala Empire 750 AD. Destroyed historically in 550 AD.",
     "color": "#b84f18",
@@ -13180,12 +13220,17 @@
         "rank_frame": "Erzprimat",
         "rationale": "Pre-867 classical Kalinga (Orissa is later form)"
       }
-    }
+    },
+    "tarr_hist": "Dat Wangische Imperi",
+    "tarr_direct": "Dat Wangische Imperi",
+    "adj": "Wangasch",
+    "track": "Track_E_Choronym",
+    "rationale": "Eastern Indian Vanga/Magadha/Kalinga sphere (pre-867, aligning with k_bengal Wanga)"
   },
   "e_britannia": {
     "key": "e_britannia",
     "tarr": "Dat Imperi van dem Wâllant",
-    "ipa": "[dat ɪm.ˈpɛ.ri van dɛm ˈwaːl.lant]",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van dɛm ˈwaːl.lant]",
     "origin": "Britannia",
     "anachronism": "Pre-867 Germanic/Old English exonym for the Insular Celtic realm (Wēalland / Valland). In 1059, England drifted to e_germany, leaving Gaelic Scotland and Ireland.",
     "color": "#b84f18",
@@ -14090,12 +14135,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Canonical Tarraconian Scotland"
       }
-    }
+    },
+    "tarr_hist": "Dat Imperi van dem Wâllant",
+    "tarr_direct": "Dat Imperi van dem Wâllant",
+    "adj": "Wâllantsch",
+    "track": "Track_E_Anchor",
+    "rationale": "Canonical Tarraconian Celtic Isles (Ireland & Scotland; England drifted to e_germany)"
   },
   "e_byzantium": {
     "key": "e_byzantium",
     "tarr": "Dat Grîkische Imperi",
-    "ipa": "[dat ˈɡriː.kɪ.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat ɡriː.ˈkɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Byzantine Empire",
     "anachronism": "18th-century exonym. Historical Frankish style Imperium Graecorum / Rhōmania. Subsumed into h_roman_empire.",
     "color": "#c28b23",
@@ -15979,12 +16029,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Macedonian/Strymonian kingdom (d_strymon + d_thessalonika)"
       }
-    }
+    },
+    "tarr_hist": "Dat Grîkische Imperi",
+    "tarr_direct": "Dat Grîkische Imperi",
+    "adj": "Grîkenlantsch",
+    "track": "Track_E_Anchor",
+    "rationale": "Canonical Eastern Roman / Greek Empire"
   },
   "e_carpathia": {
     "key": "e_carpathia",
-    "tarr": "Dat Arpâdische Imperi",
-    "ipa": "[dat ar.ˈpaː.dɪ.ʃə ɪm.ˈpɛ.ri]",
+    "tarr": "Dat Dâzische Imperi",
+    "ipa": "[dat daː.ˈtsɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Carpathia",
     "anachronism": "Created 885 AD by Árpád (House Árpád) and ruled continuously as the dynastic imperial seat until 958 AD.",
     "color": "#ab3348",
@@ -16751,12 +16806,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Pre-867 Tivertsi / Dniester-Prut realm (Moldavia founded ~1346)"
       }
-    }
+    },
+    "tarr_hist": "Dat Dâzische Imperi",
+    "tarr_direct": "Dat Dâzische Imperi",
+    "adj": "Dâzisch",
+    "track": "Track_E_Choronym",
+    "rationale": "Dacia & Tivertsi footprint (Hungary drifted to e_germany; removes post-867 Árpád)"
   },
   "e_caspian-pontic_steppe": {
     "key": "e_caspian-pontic_steppe",
     "tarr": "Dat Chasârische Imperi",
-    "ipa": "[dat xa.ˈzaː.rɪ.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat xa.zaː.ˈrɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Khazaria",
     "anachronism": "Pre-867 Khazar Khaganate (7th-10th c. AD, fortress Sarkel built 838 AD), held in save by Zebulun (House 1902, Khazar culture).",
     "color": "#783884",
@@ -18434,12 +18494,17 @@
         "rank_frame": "Markgraviât",
         "rationale": "Single-duchy kingdom inheriting d_khazaria"
       }
-    }
+    },
+    "tarr_hist": "Dat Chasârische Imperi",
+    "tarr_direct": "Dat Chasârische Imperi",
+    "adj": "Chasârisch",
+    "track": "Track_E_Choronym",
+    "rationale": "Pre-867 Khazar Khaganate across Caspian-Pontic steppe"
   },
   "e_deccan": {
     "key": "e_deccan",
     "tarr": "Dat Karnâtische Imperi",
-    "ipa": "[dat kar.ˈnaː.tɪ.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat kar.naː.ˈtɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Deccan Empire",
     "anachronism": "Authentic medieval imperial endonym used by Deccan emperors (Karnata Samrajya), replacing modern geographic construct South India.",
     "color": "#3b824a",
@@ -20075,12 +20140,17 @@
         "rank_frame": "Erzprimat",
         "rationale": "Telangana"
       }
-    }
+    },
+    "tarr_hist": "Dat Karnâtische Imperi",
+    "tarr_direct": "Dat Karnâtische Imperi",
+    "adj": "Karnâtasch",
+    "track": "Track_E_Choronym",
+    "rationale": "Deccan / Karnata empire"
   },
   "e_france": {
     "key": "e_france",
-    "tarr": "Dat Imperi van Vrancrîch",
-    "ipa": "[dat ɪm.ˈpɛ.ri van ˈvraŋk.riːç]",
+    "tarr": "Dat Imperi van Vrankrîch",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van vraŋk.ˈriːç]",
     "origin": "Francia",
     "anachronism": "Pre-867 West Francia (Verdun 843 AD). Subdued by Chatenois in 920 AD.",
     "color": "#3b824a",
@@ -22087,12 +22157,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Canonical Tarraconian West Francia / France"
       }
-    }
+    },
+    "tarr_hist": "Dat Imperi van Vrankrîch",
+    "tarr_direct": "Dat Imperi van Vrankrîch",
+    "adj": "Vrankrîchisch",
+    "track": "Track_E_Anchor",
+    "rationale": "Canonical West Francia / France (aligns hard k with k_france Vrankrîch)"
   },
   "e_germany": {
     "key": "e_germany",
     "tarr": "Dat Vrankische Imperi",
-    "ipa": "[dat ˈvraŋ.kɪ.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat vra.ˈŋkɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Germania",
     "anachronism": "Carolingian/Frankish Western imperial sphere encompassing East Francia, Bavaria, Lotharingia, Italy, Burgundy, England, and Spain.",
     "color": "#3069a8",
@@ -31193,12 +31268,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Single-duchy island kingdom inheriting d_sicily"
       }
-    }
+    },
+    "tarr_hist": "Dat Vrankische Imperi",
+    "tarr_direct": "Dat Vrankische Imperi",
+    "adj": "Vrankisch",
+    "track": "Track_E_Anchor",
+    "rationale": "Canonical hegemonic Carolingian/Tarraconian Empire"
   },
   "e_goryeo": {
     "key": "e_goryeo",
     "tarr": "Dat Hôchprachtige Imperi",
-    "ipa": "[dat ˈhoːx.prax.tɪ.ɣə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat hoːx.prax.ˈtɪ.ɣə ˈɪm.pɛ.rɪ]",
     "origin": "Samhan",
     "anachronism": "Conquered 1153 from House Aliyid. Native endonyms Goryeo (高麗 = \"Lofty Splendor\") and Samhan (三韓 = \"Three Hans\").",
     "color": "#c28b23",
@@ -32379,12 +32459,17 @@
         "rationale": "Silla"
       }
     },
-    "hanzi": "三韩"
+    "hanzi": "三韩",
+    "tarr_hist": "Dat Hôchprachtige Imperi",
+    "tarr_direct": "Dat Hôchprachtige Imperi",
+    "adj": "Samhanisch",
+    "track": "Track_E_Sino",
+    "rationale": "Korean Samhan / Three Kingdoms imperial calque"
   },
   "e_guinea": {
     "key": "e_guinea",
     "tarr": "Dat Imperi van dem Swartzenlant",
-    "ipa": "[dat ɪm.ˈpɛ.ri van dɛm ˈswar.tsən.lant]",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van dɛm ˈswar.tsɛn.lant]",
     "origin": "Guinea",
     "anachronism": "Conquered 1187 from House Nyū. Berber Akal n-Iguinawen (\"Land of the Black Peoples\").",
     "color": "#c28b23",
@@ -34458,12 +34543,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Pre-867 Ile-Ife heartland (pan-ethnic Yoruba is 17th-19th c.)"
       }
-    }
+    },
+    "tarr_hist": "Dat Imperi van dem Swartzenlant",
+    "tarr_direct": "Dat Imperi van dem Swartzenlant",
+    "adj": "Swartzenlantsch",
+    "track": "Track_E_Choronym",
+    "rationale": "Calque of early Arabic Bilad al-Sudan (avoiding post-867 Guinea)"
   },
   "e_illyria": {
     "key": "e_illyria",
     "tarr": "Dat Illîrische Imperi",
-    "ipa": "[dat ɪl.ˈliː.rɪ.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat ɪl.liː.ˈrɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Illyria",
     "anachronism": "Classical Roman Praetorian Prefecture of Illyricum and the Adriatic maritime sphere.",
     "color": "#3b824a",
@@ -35653,12 +35743,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Inherits capital duchy d_venice (Venezie)"
       }
-    }
+    },
+    "tarr_hist": "Dat Illîrische Imperi",
+    "tarr_direct": "Dat Illîrische Imperi",
+    "adj": "Illîrisch",
+    "track": "Track_E_Choronym",
+    "rationale": "Classical Illyria / Adriatic empire"
   },
   "e_japan": {
     "key": "e_japan",
     "tarr": "Dat Imperi van dem Sunnenufganch",
-    "ipa": "[dat ɪm.ˈpɛ.ri van dɛm ˈzʊ.nən.ʊf.ɡaŋx]",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van dɛm ˈsʊ.nɛ.nʊf.ɡanx]",
     "origin": "Japan",
     "anachronism": "Conquered 1154 from Minabuchi dynasty. Native endonym Hinamoto / Nihon (\"Origin of the Sun / Sunrise\").",
     "color": "#783884",
@@ -37231,12 +37326,17 @@
         "rationale": "Canonical Tarraconian orthography for Yamato"
       }
     },
-    "hanzi": "日本"
+    "hanzi": "日本",
+    "tarr_hist": "Dat Imperi van dem Sunnenufganch",
+    "tarr_direct": "Dat Imperi van dem Sunnenufganch",
+    "adj": "Sunnenufganchisch",
+    "track": "Track_E_Sino",
+    "rationale": "Canonical calque of Nihon (Land of the Rising Sun)"
   },
   "e_jingyang": {
     "key": "e_jingyang",
     "tarr": "Dat Imperi van Dôrnflôz",
-    "ipa": "[dat ɪm.ˈpɛ.ri van ˈdoːrn.floːts]",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van ˈdoːrn.floːts]",
     "origin": "Jingyang",
     "anachronism": "Pre-867 Nine Provinces: Jingzhou and Yangzhou along the Yangtze River.",
     "color": "#16717a",
@@ -39158,12 +39258,17 @@
         "rationale": "Shannan / Jinghu"
       }
     },
-    "hanzi": "荆扬"
+    "hanzi": "荆扬",
+    "tarr_hist": "Dat Imperi van Dôrnflôz",
+    "tarr_direct": "Dat Imperi van Dôrnflôz",
+    "adj": "Dôrnflôzisch",
+    "track": "Track_E_Sino",
+    "rationale": "Canonical Sinosphere calque for Jingyang"
   },
   "e_kambuja": {
     "key": "e_kambuja",
-    "tarr": "Dat Angkôrsche Imperi",
-    "ipa": "[dat aŋ.ˈkoːr.ʃə ɪm.ˈpɛ.ri]",
+    "tarr": "Dat Kambudschische Imperi",
+    "ipa": "[dat kam.bʊ.ˈdʒɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Kambuja",
     "anachronism": "Historical imperial capital and representative kingdom of Angkor (802–1431), replacing modern political Kampuchea.",
     "color": "#3b824a",
@@ -39947,12 +40052,17 @@
         "rank_frame": "Erzprimat",
         "rationale": "867 Khmer Kambuja realm (Funan ended in 6th-7th c.)"
       }
-    }
+    },
+    "tarr_hist": "Dat Kambudschische Imperi",
+    "tarr_direct": "Dat Kambudschische Imperi",
+    "adj": "Kambudschasch",
+    "track": "Track_E_Choronym",
+    "rationale": "867 Khmer Kambuja empire (aligns with k_funan Kambudscha)"
   },
   "e_kanem_bornu": {
     "key": "e_kanem_bornu",
     "tarr": "Dat Kanêmische Imperi",
-    "ipa": "[dat ka.ˈneː.mɪ.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat ka.neː.ˈmɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Kanem-Bornu",
     "anachronism": "In 1059 under the Sayfawa dynasty (held in save by Sharaf), the realm was centered solely on Kanem (capital Njimi); Bornu was a late 14th-century addition.",
     "color": "#3069a8",
@@ -41191,12 +41301,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Pre-867 Sao/Chari civilization"
       }
-    }
+    },
+    "tarr_hist": "Dat Kanêmische Imperi",
+    "tarr_direct": "Dat Kanêmische Imperi",
+    "adj": "Kanemisch",
+    "track": "Track_E_Choronym",
+    "rationale": "Pre-867 Kanem / Lake Chad empire"
   },
   "e_kirghiz_khanate": {
     "key": "e_kirghiz_khanate",
     "tarr": "Dat Kirgîsische Imperi",
-    "ipa": "[dat kɪr.ˈɡiː.zɪ.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat kɪr.ɡiː.ˈzɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Kirghiz Khanate",
     "anachronism": "Pre-867 Yenisei Kirghiz Khaganate (840 AD). Holds only Naimania in save.",
     "color": "#b84f18",
@@ -41913,12 +42028,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Altai-Sayan steppe (Naiman is post-11th c.)"
       }
-    }
+    },
+    "tarr_hist": "Dat Kirgîsische Imperi",
+    "tarr_direct": "Dat Kirgîsische Imperi",
+    "adj": "Kirgîsisch",
+    "track": "Track_E_Choronym",
+    "rationale": "Pre-867 Yenisei Kirghiz Khaganate (840 CE)"
   },
   "e_liangyi": {
     "key": "e_liangyi",
     "tarr": "Dat Imperi van den Vîr-Strômen",
-    "ipa": "[dat ɪm.ˈpɛ.ri van dɛn ˈfiːr.stroː.mən]",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van dɛn viːr ˈstroː.mən]",
     "origin": "Liangyi",
     "anachronism": "Pre-867 Nine Provinces: Liangzhou and Yizhou (Sichuan basin & Yunnan).",
     "color": "#c28b23",
@@ -43979,12 +44099,17 @@
         "rationale": "Inherits capital duchy d_xingyuan (Schingjuan)"
       }
     },
-    "hanzi": "梁益"
+    "hanzi": "梁益",
+    "tarr_hist": "Dat Imperi van den Vîr-Strômen",
+    "tarr_direct": "Dat Imperi van den Vîr-Strômen",
+    "adj": "Vîr-Strômisch",
+    "track": "Track_E_Sino",
+    "rationale": "Canonical Sinosphere calque for Liangyi / Sichuan"
   },
   "e_lingnan": {
     "key": "e_lingnan",
     "tarr": "Dat Imperi van dem Sûtrücke",
-    "ipa": "[dat ɪm.ˈpɛ.ri van dɛm ˈzyːt.rʏ.kə]",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van dɛm suː.ˈtrʏ.kə]",
     "origin": "Lingnan",
     "anachronism": "Pre-867 Nanyue / Nanling mountains / Tang Circuit of Lingnan and Annan.",
     "color": "#b84f18",
@@ -45202,12 +45327,17 @@
         "rationale": "Pre-867 Nam Viet / Annam (replacing $dai_viet$ placeholder)"
       }
     },
-    "hanzi": "岭南"
+    "hanzi": "岭南",
+    "tarr_hist": "Dat Imperi van dem Sûtrücke",
+    "tarr_direct": "Dat Imperi van dem Sûtrücke",
+    "adj": "Sûtrückisch",
+    "track": "Track_E_Sino",
+    "rationale": "Canonical Sinosphere calque for Lingnan"
   },
   "e_macedonia": {
     "key": "e_macedonia",
     "tarr": "Dat Imperi van Bizantjen",
-    "ipa": "[dat ɪm.ˈpɛ.ri van bɪ.ˈtsan.tjən]",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van ˈbɪ.tsant.jɛn]",
     "origin": "Macedonia",
     "anachronism": "Renamed from Macedonia: consists of Classical Hellas (Athens, Peloponnese, Aegean) and Thrace with the imperial city of Byzantion (Constantinople). Historical Macedonia is in e_byzantium.",
     "color": "#783884",
@@ -45625,12 +45755,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Canonical Tarraconian Byzantion/Thrace metropolitan kingdom (actual Thessalonika is in x_script_7238)"
       }
-    }
+    },
+    "tarr_hist": "Dat Imperi van Bizantjen",
+    "tarr_direct": "Dat Imperi van Bizantjen",
+    "adj": "Bizantisch",
+    "track": "Track_E_Anchor",
+    "rationale": "Canonical Byzantion/Hellas metropolitan empire"
   },
   "e_maghreb": {
     "key": "e_maghreb",
     "tarr": "Dat Âfrikânsche Imperi",
-    "ipa": "[dat aː.frɪ.ˈkaːn.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat aː.frɪ.ˈkaːn.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Maghreb",
     "anachronism": "Correcting vanilla inversion: this title holds Tunisia (Ifriqiya / ancient Africa Proconsularis) and the Sahara.",
     "color": "#c28b23",
@@ -46764,12 +46899,17 @@
         "rank_frame": "Markgraviât",
         "rationale": "Central Sahara (Fezzan-Tuareg)"
       }
-    }
+    },
+    "tarr_hist": "Dat Âfrikânsche Imperi",
+    "tarr_direct": "Dat Âfrikânsche Imperi",
+    "adj": "Îfrîkîjasch",
+    "track": "Track_E_Choronym",
+    "rationale": "Classical Africa/Ifriqiya & Sahara footprint (k_africa + k_anbiya + k_sahara)"
   },
   "e_mali": {
     "key": "e_mali",
-    "tarr": "Dat Imperi van Gâna",
-    "ipa": "[dat ɪm.ˈpɛ.ri van ˈɡaː.na]",
+    "tarr": "Dat Imperi van Wagadu",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van ˈwa.ɣa.dʊ]",
     "origin": "Mali",
     "anachronism": "Historical medieval imperial hegemon of the Western Sahel (Ghana / Wagadu); Mali Empire did not exist until 1235.",
     "color": "#ab3348",
@@ -48603,12 +48743,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Early Sahelian kingdom of Takrur (avoiding barony suffix -burch)"
       }
-    }
+    },
+    "tarr_hist": "Dat Imperi van Wagadu",
+    "tarr_direct": "Dat Imperi van Wagadu",
+    "adj": "Wagadusch",
+    "track": "Track_E_Choronym",
+    "rationale": "Pre-867 Soninke Wagadu / Ghana empire (aligns with k_ghana Wagadu)"
   },
   "e_mongolia": {
     "key": "e_mongolia",
-    "tarr": "Dat Mongôlische Imperi",
-    "ipa": "[dat mɔŋ.ˈɡoː.lɪ.ʃə ɪm.ˈpɛ.ri]",
+    "tarr": "Dat Imperi van Ötüken",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van ˈøː.tyː.kən]",
     "origin": "Mongolia",
     "anachronism": "Pre-Genghisid umbrella name applied to Göktürk/Uyghur sacred seat Ötüken.",
     "color": "#16717a",
@@ -50859,12 +51004,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Pre-867 Shiwei confederacy"
       }
-    }
+    },
+    "tarr_hist": "Dat Imperi van Ötüken",
+    "tarr_direct": "Dat Imperi van Ötüken",
+    "adj": "Ötükisch",
+    "track": "Track_E_Choronym",
+    "rationale": "Pre-867 Orkhon/Ötüken heartland (Mongol Empire is 1206)"
   },
   "e_nusantara": {
     "key": "e_nusantara",
     "tarr": "Dat Malûkische Imperi",
-    "ipa": "[dat ma.ˈluː.kɪ.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat ma.luː.ˈkɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Nusantara",
     "anachronism": "Representative kingdom of the Spice Islands; Nusantara is a late 14th-century Javanese concept and modern political term.",
     "color": "#3069a8",
@@ -52404,12 +52554,17 @@
         "rank_frame": "Erzprimat",
         "rationale": "Pre-867 Luwu polity (Sulawesi is 16th-c. era name)"
       }
-    }
+    },
+    "tarr_hist": "Dat Malûkische Imperi",
+    "tarr_direct": "Dat Malûkische Imperi",
+    "adj": "Malukusch",
+    "track": "Track_E_Choronym",
+    "rationale": "Maritime Nusantara / Spice Islands empire"
   },
   "e_oriens": {
     "key": "e_oriens",
-    "tarr": "Dat Imperi van dem Môrghenlant",
-    "ipa": "[dat ɪm.ˈpɛ.ri van dɛm ˈmoːr.ɡən.lant]",
+    "tarr": "Dat Imperi van dem Môrgenlant",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van dɛm ˈmoːr.ɡɛn.lant]",
     "origin": "Oriens",
     "anachronism": "Pre-867 Roman Dioecesis Orientis (Diocletian 297 AD, capital Antioch).",
     "color": "#ab3348",
@@ -52912,12 +53067,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Classical Syria"
       }
-    }
+    },
+    "tarr_hist": "Dat Imperi van dem Môrgenlant",
+    "tarr_direct": "Dat Imperi van dem Môrgenlant",
+    "adj": "Môrgenlantsch",
+    "track": "Track_E_Anchor",
+    "rationale": "Calque of Oriens / Levant (removes non-Tarraconian gh)"
   },
   "e_persia": {
     "key": "e_persia",
     "tarr": "Dat Imperi van Êrânschahr",
-    "ipa": "[dat ɪm.ˈpɛ.ri van eː.ˈraːn.ʃaːr]",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van ˈeː.raːn.ʃahr]",
     "origin": "Persian Empire",
     "anachronism": "Pre-867 Sasanian Empire (Ērānshahr, fell 651 AD). Destroyed historically in 651 AD.",
     "color": "#3b824a",
@@ -54407,12 +54567,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Inherits capital duchy d_makran (Makran)"
       }
-    }
+    },
+    "tarr_hist": "Dat Imperi van Êrânschahr",
+    "tarr_direct": "Dat Imperi van Êrânschahr",
+    "adj": "Êrânschahrisch",
+    "track": "Track_E_Anchor",
+    "rationale": "Canonical Eranshahr (Greater Khorasan, Daylam, Kabulistan, Makran)"
   },
   "e_rajastan": {
     "key": "e_rajastan",
     "tarr": "Dat Ârjavartische Imperi",
-    "ipa": "[dat ˈaːr.ja.ˌvar.tɪ.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat aːr.ja.var.ˈtɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Rajasthan",
     "anachronism": "⚠️ Early modern regional name applied to the ancient Indo-Gangetic Plain (Aryavarta / Harsha).",
     "color": "#3069a8",
@@ -57261,12 +57426,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Sindh"
       }
-    }
+    },
+    "tarr_hist": "Dat Ârjavartische Imperi",
+    "tarr_direct": "Dat Ârjavartische Imperi",
+    "adj": "Ârjavartasch",
+    "track": "Track_E_Choronym",
+    "rationale": "Classical Aryavarta (Northern India)"
   },
   "e_russia": {
     "key": "e_russia",
     "tarr": "Dat Kîewsche Imperi",
-    "ipa": "[dat ˈkiː.ɛf.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat kiː.ˈɛw.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Russia",
     "anachronism": "Historical sovereign grand-princely realm of Kievan Rus', replacing anachronistic modern 'Russian Empire'.",
     "color": "#16717a",
@@ -59067,12 +59237,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Pre-867 Polotsk/Krivich region (avoiding anachronistic White Rus' & d_polotsk collision)"
       }
-    }
+    },
+    "tarr_hist": "Dat Kîewsche Imperi",
+    "tarr_direct": "Dat Kîewsche Imperi",
+    "adj": "Rûssisch",
+    "track": "Track_E_Anchor",
+    "rationale": "Canonical Kievan/Rus' empire"
   },
   "e_scandinavia": {
     "key": "e_scandinavia",
     "tarr": "Dat Imperi van dem Norderlant",
-    "ipa": "[dat ɪm.ˈpɛ.ri van dɛm ˈnɔr.dər.lant]",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van dɛm ˈnɔr.dɛr.lant]",
     "origin": "Scandinavia",
     "anachronism": "Conquered 1142 from House Hede (Norwegian). Native endonym Norðrlönd (\"The Northlands\").",
     "color": "#b84f18",
@@ -61544,12 +61719,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Canonical Tarraconian Sweden"
       }
-    }
+    },
+    "tarr_hist": "Dat Imperi van dem Norderlant",
+    "tarr_direct": "Dat Imperi van dem Norderlant",
+    "adj": "Norderlantsch",
+    "track": "Track_E_Anchor",
+    "rationale": "Canonical Nordic empire"
   },
   "e_siberia": {
     "key": "e_siberia",
     "tarr": "Dat Jûgrische Imperi",
-    "ipa": "[dat ˈjuː.ɡrɪ.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat juː.ˈɡrɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Siberia",
     "anachronism": "Medieval Uralic endonym and Novgorodian designation Yugra, replacing post-1400 Tatar/Russian Sibir.",
     "color": "#c28b23",
@@ -62563,12 +62743,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Ugric Ob-Irtysh Yugra"
       }
-    }
+    },
+    "tarr_hist": "Dat Jûgrische Imperi",
+    "tarr_direct": "Dat Jûgrische Imperi",
+    "adj": "Jugrasch",
+    "track": "Track_E_Choronym",
+    "rationale": "Ob-Irtysh / Yugra empire"
   },
   "e_srivijaya": {
     "key": "e_srivijaya",
     "tarr": "Dat Imperi van Glantz-Zêch",
-    "ipa": "[dat ɪm.ˈpɛ.ri van ˈɡlants.tseːç]",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van ɡlants tseːç]",
     "origin": "Srivijaya",
     "anachronism": "Conquered 1165 from House Śailēndra. Sanskrit Śrī-vijaya (\"Radiant/Glorious Victory\").",
     "color": "#ab3348",
@@ -64135,12 +64320,17 @@
         "rank_frame": "Erzprimat",
         "rationale": "Java / Yavakadvipa"
       }
-    }
+    },
+    "tarr_hist": "Dat Imperi van Glantz-Zêch",
+    "tarr_direct": "Dat Imperi van Glantz-Zêch",
+    "adj": "Glantz-Zêchisch",
+    "track": "Track_E_Choronym",
+    "rationale": "Canonical calque of Srivijaya (Shining Victory)"
   },
   "e_suvarnabhumi": {
     "key": "e_suvarnabhumi",
-    "tarr": "Dat Pagânsche Imperi",
-    "ipa": "[dat pa.ˈɡaːn.ʃə ɪm.ˈpɛ.ri]",
+    "tarr": "Dat Imperi van Goltlant",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van ˈɡɔlt.lant]",
     "origin": "Suvarnabhumi",
     "anachronism": "Historical sovereign medieval empire uniting Burma and Dvaravati (849–1287), replacing mythical Sanskrit Suvarnabhumi.",
     "color": "#3069a8",
@@ -65356,12 +65546,17 @@
         "rank_frame": "Erzprimat",
         "rationale": "Pre-867 Pyu city-states / Irrawaddy basin (Pagan dynasty is post-867)"
       }
-    }
+    },
+    "tarr_hist": "Dat Imperi van Goltlant",
+    "tarr_direct": "Dat Imperi van Goltlant",
+    "adj": "Goltlantsch",
+    "track": "Track_E_Choronym",
+    "rationale": "Calque of Suvarnabhumi / Land of Gold (Pagan dynasty is post-867)"
   },
   "e_tartaria": {
     "key": "e_tartaria",
-    "tarr": "Dat Kiptschachische Imperi",
-    "ipa": "[dat kɪp.ˈtʃaː.xɪ.ʃə ɪm.ˈpɛ.ri]",
+    "tarr": "Dat Kimâkische Imperi",
+    "ipa": "[dat kɪ.maː.ˈkɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Tartaria",
     "anachronism": "⚠️ Late medieval Western umbrella term Tartaria for the Cuman-Kipchak steppe.",
     "color": "#16717a",
@@ -67772,12 +67967,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Pre-867 Karluk / Ili realm (Zhetysu is post-15th c. Kazakh)"
       }
-    }
+    },
+    "tarr_hist": "Dat Kimâkische Imperi",
+    "tarr_direct": "Dat Kimâkische Imperi",
+    "adj": "Kimâkisch",
+    "track": "Track_E_Choronym",
+    "rationale": "Pre-867 Kimak confederacy (Kipchak is post-867)"
   },
   "e_tibet": {
     "key": "e_tibet",
     "tarr": "Dat Imperi van Bôtlant",
-    "ipa": "[dat ɪm.ˈpɛ.ri van ˈboːt.lant]",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van ˈboːt.lant]",
     "origin": "Tibet",
     "anachronism": "Pre-867 Yarlung dynasty Tibetan Empire (Songtsen Gampo). Destroyed historically in 842 AD.",
     "color": "#3b824a",
@@ -71092,12 +71292,17 @@
         "rank_frame": "Markgraviât",
         "rationale": "Central Tibetan Ü"
       }
-    }
+    },
+    "tarr_hist": "Dat Imperi van Bôtlant",
+    "tarr_direct": "Dat Imperi van Bôtlant",
+    "adj": "Bôtisch",
+    "track": "Track_E_Anchor",
+    "rationale": "Canonical Tibetan Empire (Bod)"
   },
   "e_turan": {
     "key": "e_turan",
     "tarr": "Dat Sogdische Imperi",
-    "ipa": "[dat ˈzɔɡ.dɪ.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat sɔɡ.ˈdɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Turan",
     "anachronism": "Sedentary cultural core and Samanid imperial seat of Sogdiana, replacing Persian epic mythological Turan.",
     "color": "#b84f18",
@@ -73176,12 +73381,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Classical Sogdiana / Transoxiana"
       }
-    }
+    },
+    "tarr_hist": "Dat Sogdische Imperi",
+    "tarr_direct": "Dat Sogdische Imperi",
+    "adj": "Sogdisch",
+    "track": "Track_E_Choronym",
+    "rationale": "Classical Sogdiana / Transoxiana empire"
   },
   "e_volga-ural": {
     "key": "e_volga-ural",
     "tarr": "Dat Bulgârische Imperi",
-    "ipa": "[dat bʊl.ˈɡaː.rɪ.ʃə ɪm.ˈpɛ.ri]",
+    "ipa": "[dat bʊl.ɡaː.ˈrɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Volga-Ural",
     "anachronism": "Replaced Soviet-era geographic neologism Volga-Ural with the historical sovereign medieval empire of Volga Bulgaria.",
     "color": "#ab3348",
@@ -74225,12 +74435,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Inherits capital duchy d_volga_bulgaria (Wolgabûlgarîe)"
       }
-    }
+    },
+    "tarr_hist": "Dat Bulgârische Imperi",
+    "tarr_direct": "Dat Bulgârische Imperi",
+    "adj": "Wolgabûlgarisch",
+    "track": "Track_E_Choronym",
+    "rationale": "Volga-Ural Bulgar empire"
   },
   "e_wendish_empire": {
     "key": "e_wendish_empire",
-    "tarr": "Dat Imperi van Bêlingen",
-    "ipa": "[dat ɪm.ˈpɛ.ri van ˈbeː.lɪŋ.ən]",
+    "tarr": "Dat Baltische Imperi",
+    "ipa": "[dat bal.ˈtɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "Baltic Empire",
     "anachronism": "⚠️ Paradox misnomer e_wendish_empire. Held in 952 AD by Béla of House Árpád upon partition of Árpád II's realm.",
     "color": "#ab3348",
@@ -74961,12 +75176,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Canonical Tarraconian Lithuania"
       }
-    }
+    },
+    "tarr_hist": "Dat Baltische Imperi",
+    "tarr_direct": "Dat Baltische Imperi",
+    "adj": "Baltikumisch",
+    "track": "Track_E_Choronym",
+    "rationale": "Baltic Empire (Estonia & Lithuania)"
   },
   "e_west_slavia": {
     "key": "e_west_slavia",
-    "tarr": "Dat Imperi van dem Tôtlant",
-    "ipa": "[dat ɪm.ˈpɛ.ri van dɛm ˈtoːt.lant]",
+    "tarr": "Dat Westslâwische Imperi",
+    "ipa": "[dat wɛsts.laː.ˈwɪ.ʃə ˈɪm.pɛ.rɪ]",
     "origin": "West-Slavia",
     "anachronism": "⚠️ Modern 19th/20th-century historiographical coinage. Held in 952 AD by Boris of House Árpád upon partition of Árpád II's realm.",
     "color": "#c28b23",
@@ -76481,12 +76701,17 @@
         "rank_frame": "Könichrîch",
         "rationale": "Canonical Tarraconian Poland"
       }
-    }
+    },
+    "tarr_hist": "Dat Westslâwische Imperi",
+    "tarr_direct": "Dat Westslâwische Imperi",
+    "adj": "Westslâwisch",
+    "track": "Track_E_Choronym",
+    "rationale": "West Slavic empire (Bohemia, Moravia, Poland, Volhynia; replaces opaque Tôtlant)"
   },
   "e_yongliang": {
     "key": "e_yongliang",
     "tarr": "Dat Imperi van dem Kôlvredelant",
-    "ipa": "[dat ɪm.ˈpɛ.ri van dɛm ˈkoːl.vreː.də.lant]",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van dɛm ˈkoːl.vrɛ.dɛ.lant]",
     "origin": "Yongliang",
     "anachronism": "Pre-867 Nine Provinces: Yongzhou and Liangzhou (Hexi Corridor / Silk Road gateway).",
     "color": "#783884",
@@ -78169,12 +78394,17 @@
         "rationale": "Xia / Ordos"
       }
     },
-    "hanzi": "雍凉"
+    "hanzi": "雍凉",
+    "tarr_hist": "Dat Imperi van dem Kôlvredelant",
+    "tarr_direct": "Dat Imperi van dem Kôlvredelant",
+    "adj": "Kôlvredelantsch",
+    "track": "Track_E_Sino",
+    "rationale": "Canonical Sinosphere calque for Yongliang"
   },
   "e_zhongyuan": {
     "key": "e_zhongyuan",
     "tarr": "Dat Imperi van dem Middenvelt",
-    "ipa": "[dat ɪm.ˈpɛ.ri van dɛm ˈmɪ.dən.vɛlt]",
+    "ipa": "[dat ˈɪm.pɛ.rɪ van dɛm ˈmɪ.dən.vɛlt]",
     "origin": "Zhongyuan",
     "anachronism": "Pre-867 Classical Zhōngyuán (Central Plains of China / Han and Tang dynasties).",
     "color": "#c28b23",
@@ -80263,6 +80493,11 @@
         "rationale": "Youji / Yan"
       }
     },
-    "hanzi": "中原"
+    "hanzi": "中原",
+    "tarr_hist": "Dat Imperi van dem Middenvelt",
+    "tarr_direct": "Dat Imperi van dem Middenvelt",
+    "adj": "Middenveltsch",
+    "track": "Track_E_Sino",
+    "rationale": "Canonical Sinosphere calque for Zhongyuan (Central Plain)"
   }
 }

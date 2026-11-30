@@ -1,0 +1,1814 @@
+{
+  "summary": {
+    "schema_version": "1.0.0",
+    "sources": [
+      "data/kingdom_resolutions_v2.json",
+      "data/kingdom_geography.json",
+      "data/ck3_adjacencies.json"
+    ],
+    "total_empires": 47,
+    "single_kingdom_empires": 2,
+    "sea_coast_empires": 38,
+    "isolated_island_empires": 2,
+    "total_adjacent_empire_pairs": 88
+  },
+  "empires": {
+    "e_abyssinia": {
+      "empire_key": "e_abyssinia",
+      "kingdom_count": 5,
+      "duchy_count": 22,
+      "county_count": 72,
+      "barony_count": 234,
+      "occupied_barony_count": 218,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_abyssinia",
+        "k_adal",
+        "k_damot",
+        "k_nubia",
+        "x_script_2942"
+      ],
+      "capital_kingdom": "k_abyssinia",
+      "capital_duchy": "d_damot",
+      "capital_county": "c_damot",
+      "centroid": [
+        3090.6708,
+        993.3456
+      ],
+      "bbox": [
+        2581.0,
+        622.0,
+        3739.0,
+        1520.0
+      ],
+      "total_area_sq_px": 235946.1,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_aegyptus",
+        "e_azania",
+        "e_kanem_bornu"
+      ]
+    },
+    "e_aegyptus": {
+      "empire_key": "e_aegyptus",
+      "kingdom_count": 2,
+      "duchy_count": 11,
+      "county_count": 41,
+      "barony_count": 125,
+      "occupied_barony_count": 125,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_blemmyia",
+        "k_egypt"
+      ],
+      "capital_kingdom": "k_egypt",
+      "capital_duchy": "d_al-said",
+      "capital_county": "c_qus",
+      "centroid": [
+        2778.7018,
+        1532.5316
+      ],
+      "bbox": [
+        2129.0,
+        1011.0,
+        3171.0,
+        1891.0
+      ],
+      "total_area_sq_px": 121979.7,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_abyssinia",
+        "e_arabia",
+        "e_maghreb"
+      ]
+    },
+    "e_africa": {
+      "empire_key": "e_africa",
+      "kingdom_count": 2,
+      "duchy_count": 12,
+      "county_count": 43,
+      "barony_count": 146,
+      "occupied_barony_count": 144,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_maghreb",
+        "k_tahert"
+      ],
+      "capital_kingdom": "k_maghreb",
+      "capital_duchy": "d_marrakesh",
+      "capital_county": "c_marrakesh",
+      "centroid": [
+        871.4306,
+        1959.15
+      ],
+      "bbox": [
+        65.0,
+        1686.0,
+        1423.0,
+        2162.0
+      ],
+      "total_area_sq_px": 182456.0,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_germany",
+        "e_maghreb"
+      ]
+    },
+    "e_amur": {
+      "empire_key": "e_amur",
+      "kingdom_count": 2,
+      "duchy_count": 15,
+      "county_count": 32,
+      "barony_count": 100,
+      "occupied_barony_count": 99,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_amur",
+        "k_aynumosir"
+      ],
+      "capital_kingdom": "k_amur",
+      "capital_duchy": "d_eman_samagero",
+      "capital_county": "c_eman_tudali",
+      "centroid": [
+        8042.2028,
+        3782.6295
+      ],
+      "bbox": [
+        7470.0,
+        3312.0,
+        8720.0,
+        4133.0
+      ],
+      "total_area_sq_px": 236550.0,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_andong"
+      ]
+    },
+    "e_anatolia": {
+      "empire_key": "e_anatolia",
+      "kingdom_count": 2,
+      "duchy_count": 8,
+      "county_count": 31,
+      "barony_count": 125,
+      "occupied_barony_count": 125,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_anatolia",
+        "k_georgia"
+      ],
+      "capital_kingdom": "k_anatolia",
+      "capital_duchy": "d_anatolia",
+      "capital_county": "c_lycaonia",
+      "centroid": [
+        2968.2182,
+        2372.3049
+      ],
+      "bbox": [
+        2536.0,
+        2124.0,
+        3489.0,
+        2725.0
+      ],
+      "total_area_sq_px": 103145.5,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_arabia",
+        "e_byzantium",
+        "e_macedonia",
+        "e_oriens",
+        "e_persia",
+        "e_turan"
+      ]
+    },
+    "e_andong": {
+      "empire_key": "e_andong",
+      "kingdom_count": 4,
+      "duchy_count": 20,
+      "county_count": 82,
+      "barony_count": 271,
+      "occupied_barony_count": 259,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_balhae",
+        "k_khitan",
+        "k_luzhen",
+        "k_raole"
+      ],
+      "capital_kingdom": "k_balhae",
+      "capital_duchy": "d_LIAO_dongjing",
+      "capital_county": "c_LIAO_shenyang",
+      "centroid": [
+        7383.4077,
+        3361.7235
+      ],
+      "bbox": [
+        6750.0,
+        2947.0,
+        8166.0,
+        3730.0
+      ],
+      "total_area_sq_px": 485056.0,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_amur",
+        "e_goryeo",
+        "e_mongolia",
+        "e_zhongyuan"
+      ]
+    },
+    "e_arabia": {
+      "empire_key": "e_arabia",
+      "kingdom_count": 7,
+      "duchy_count": 46,
+      "county_count": 157,
+      "barony_count": 552,
+      "occupied_barony_count": 543,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_arabia",
+        "k_armenia",
+        "k_jazira",
+        "k_jerusalem",
+        "k_mesopotamia",
+        "k_persia",
+        "k_yemen"
+      ],
+      "capital_kingdom": "k_persia",
+      "capital_duchy": "d_fars",
+      "capital_county": "c_istakhr",
+      "centroid": [
+        3518.8027,
+        1819.2336
+      ],
+      "bbox": [
+        2895.0,
+        1005.0,
+        4159.0,
+        2549.0
+      ],
+      "total_area_sq_px": 689988.5,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_aegyptus",
+        "e_anatolia",
+        "e_byzantium",
+        "e_oriens",
+        "e_persia"
+      ]
+    },
+    "e_azania": {
+      "empire_key": "e_azania",
+      "kingdom_count": 3,
+      "duchy_count": 16,
+      "county_count": 36,
+      "barony_count": 106,
+      "occupied_barony_count": 104,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_ajuraan",
+        "k_bale",
+        "k_zanj"
+      ],
+      "capital_kingdom": "k_zanj",
+      "capital_duchy": "d_west_ajuraan",
+      "capital_county": "c_jubba",
+      "centroid": [
+        3343.9955,
+        561.0341
+      ],
+      "bbox": [
+        3054.0,
+        65.0,
+        3780.0,
+        994.0
+      ],
+      "total_area_sq_px": 169229.7,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_abyssinia"
+      ]
+    },
+    "e_bengal": {
+      "empire_key": "e_bengal",
+      "kingdom_count": 5,
+      "duchy_count": 22,
+      "county_count": 64,
+      "barony_count": 205,
+      "occupied_barony_count": 198,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_bengal",
+        "k_bihar",
+        "k_gondwana",
+        "k_kamarupa",
+        "k_orissa"
+      ],
+      "capital_kingdom": "k_bihar",
+      "capital_duchy": "d_gauda",
+      "capital_county": "c_laksmanavati",
+      "centroid": [
+        5505.5428,
+        1787.7662
+      ],
+      "bbox": [
+        5016.0,
+        1417.0,
+        6007.0,
+        2104.0
+      ],
+      "total_area_sq_px": 219049.5,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_deccan",
+        "e_rajastan",
+        "e_suvarnabhumi",
+        "e_tibet"
+      ]
+    },
+    "e_britannia": {
+      "empire_key": "e_britannia",
+      "kingdom_count": 2,
+      "duchy_count": 11,
+      "county_count": 40,
+      "barony_count": 132,
+      "occupied_barony_count": 132,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_ireland",
+        "k_scotland"
+      ],
+      "capital_kingdom": "k_scotland",
+      "capital_duchy": "d_moray",
+      "capital_county": "c_moray",
+      "centroid": [
+        658.1226,
+        3605.5623
+      ],
+      "bbox": [
+        407.0,
+        3336.0,
+        905.0,
+        3871.0
+      ],
+      "total_area_sq_px": 86951.6,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_germany"
+      ]
+    },
+    "e_byzantium": {
+      "empire_key": "e_byzantium",
+      "kingdom_count": 11,
+      "duchy_count": 22,
+      "county_count": 75,
+      "barony_count": 301,
+      "occupied_barony_count": 301,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_bulgaria",
+        "k_cyprus",
+        "k_krete",
+        "k_nikaea",
+        "k_pontus",
+        "k_serbia",
+        "x_script_4359",
+        "x_script_4774",
+        "x_script_6373",
+        "x_script_6717",
+        "x_script_7238"
+      ],
+      "capital_kingdom": "k_bulgaria",
+      "capital_duchy": "d_bulgaria",
+      "capital_county": "c_ohrid",
+      "centroid": [
+        2503.1616,
+        2480.707
+      ],
+      "bbox": [
+        1837.0,
+        2018.0,
+        3194.0,
+        2761.0
+      ],
+      "total_area_sq_px": 227280.5,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_anatolia",
+        "e_arabia",
+        "e_carpathia",
+        "e_germany",
+        "e_illyria",
+        "e_macedonia",
+        "e_oriens"
+      ]
+    },
+    "e_carpathia": {
+      "empire_key": "e_carpathia",
+      "kingdom_count": 2,
+      "duchy_count": 8,
+      "county_count": 35,
+      "barony_count": 112,
+      "occupied_barony_count": 108,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_dacia",
+        "k_moldavia"
+      ],
+      "capital_kingdom": "k_moldavia",
+      "capital_duchy": "d_muntenia",
+      "capital_county": "c_giurgiu",
+      "centroid": [
+        2395.8374,
+        2824.5653
+      ],
+      "bbox": [
+        2179.0,
+        2581.0,
+        2610.0,
+        3031.0
+      ],
+      "total_area_sq_px": 95642.7,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_byzantium",
+        "e_caspian-pontic_steppe",
+        "e_germany",
+        "e_russia",
+        "e_west_slavia"
+      ]
+    },
+    "e_caspian-pontic_steppe": {
+      "empire_key": "e_caspian-pontic_steppe",
+      "kingdom_count": 5,
+      "duchy_count": 23,
+      "county_count": 73,
+      "barony_count": 203,
+      "occupied_barony_count": 135,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_caspian_steppe",
+        "k_caucasus",
+        "k_pontic_steppe",
+        "k_qara_dala",
+        "x_script_5503"
+      ],
+      "capital_kingdom": "k_pontic_steppe",
+      "capital_duchy": "d_crimea",
+      "capital_county": "c_kerch",
+      "centroid": [
+        3266.2648,
+        3185.6955
+      ],
+      "bbox": [
+        2447.0,
+        2554.0,
+        4430.0,
+        3653.0
+      ],
+      "total_area_sq_px": 558018.7,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_carpathia",
+        "e_persia",
+        "e_russia",
+        "e_siberia",
+        "e_tartaria",
+        "e_turan",
+        "e_volga-ural"
+      ]
+    },
+    "e_deccan": {
+      "empire_key": "e_deccan",
+      "kingdom_count": 6,
+      "duchy_count": 22,
+      "county_count": 68,
+      "barony_count": 231,
+      "occupied_barony_count": 227,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_andhra",
+        "k_karnata",
+        "k_lanka",
+        "k_maharastra",
+        "k_tamilakam",
+        "k_telingana"
+      ],
+      "capital_kingdom": "k_maharastra",
+      "capital_duchy": "d_rattapadi",
+      "capital_county": "c_naldurg",
+      "centroid": [
+        5118.8646,
+        1272.11
+      ],
+      "bbox": [
+        4822.0,
+        640.0,
+        5415.0,
+        1678.0
+      ],
+      "total_area_sq_px": 221034.0,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_bengal",
+        "e_rajastan"
+      ]
+    },
+    "e_france": {
+      "empire_key": "e_france",
+      "kingdom_count": 2,
+      "duchy_count": 18,
+      "county_count": 98,
+      "barony_count": 310,
+      "occupied_barony_count": 310,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_brittany",
+        "k_france"
+      ],
+      "capital_kingdom": "k_france",
+      "capital_duchy": "d_barcelona",
+      "capital_county": "c_urgell",
+      "centroid": [
+        1018.0602,
+        2899.1608
+      ],
+      "bbox": [
+        651.0,
+        2449.0,
+        1272.0,
+        3277.0
+      ],
+      "total_area_sq_px": 210459.5,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_germany"
+      ]
+    },
+    "e_germany": {
+      "empire_key": "e_germany",
+      "kingdom_count": 21,
+      "duchy_count": 98,
+      "county_count": 419,
+      "barony_count": 1326,
+      "occupied_barony_count": 1323,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_andalusia",
+        "k_badajoz",
+        "k_bavaria",
+        "k_burgundy",
+        "k_castille",
+        "k_east_francia",
+        "k_england",
+        "k_frisia",
+        "k_hungary",
+        "k_italy",
+        "k_leon",
+        "k_lotharingia",
+        "k_navarra",
+        "k_pomerania",
+        "k_romagna",
+        "k_sardinia",
+        "k_sorbia",
+        "k_spanish_galicia",
+        "k_valencia",
+        "x_script_3965",
+        "x_script_4328"
+      ],
+      "capital_kingdom": "k_east_francia",
+      "capital_duchy": "d_west_franconia",
+      "capital_county": "c_frankfurt",
+      "centroid": [
+        1298.0219,
+        2889.1266
+      ],
+      "bbox": [
+        428.0,
+        2055.0,
+        2320.0,
+        3644.0
+      ],
+      "total_area_sq_px": 804732.8,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_africa",
+        "e_britannia",
+        "e_byzantium",
+        "e_carpathia",
+        "e_france",
+        "e_illyria",
+        "e_scandinavia",
+        "e_wendish_empire",
+        "e_west_slavia"
+      ]
+    },
+    "e_goryeo": {
+      "empire_key": "e_goryeo",
+      "kingdom_count": 3,
+      "duchy_count": 15,
+      "county_count": 48,
+      "barony_count": 150,
+      "occupied_barony_count": 150,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_baekje",
+        "k_goguryeo",
+        "k_silla"
+      ],
+      "capital_kingdom": "k_silla",
+      "capital_duchy": "d_donggye",
+      "capital_county": "c_myeongju",
+      "centroid": [
+        7620.3808,
+        3019.0631
+      ],
+      "bbox": [
+        7364.0,
+        2657.0,
+        7856.0,
+        3347.0
+      ],
+      "total_area_sq_px": 89328.2,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_andong"
+      ]
+    },
+    "e_guinea": {
+      "empire_key": "e_guinea",
+      "kingdom_count": 7,
+      "duchy_count": 26,
+      "county_count": 89,
+      "barony_count": 295,
+      "occupied_barony_count": 256,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_akan",
+        "k_borgu",
+        "k_guinea",
+        "k_gur",
+        "k_igbo-benue",
+        "k_kong",
+        "k_yorubaland"
+      ],
+      "capital_kingdom": "k_guinea",
+      "capital_duchy": "d_kru",
+      "capital_county": "c_kru",
+      "centroid": [
+        1009.9524,
+        753.4646
+      ],
+      "bbox": [
+        220.0,
+        537.0,
+        1692.0,
+        994.0
+      ],
+      "total_area_sq_px": 332788.0,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_kanem_bornu",
+        "e_mali"
+      ]
+    },
+    "e_illyria": {
+      "empire_key": "e_illyria",
+      "kingdom_count": 4,
+      "duchy_count": 16,
+      "county_count": 50,
+      "barony_count": 165,
+      "occupied_barony_count": 165,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_croatia",
+        "k_epirus",
+        "k_sicily",
+        "k_venice"
+      ],
+      "capital_kingdom": "k_croatia",
+      "capital_duchy": "d_croatia",
+      "capital_county": "c_gacka",
+      "centroid": [
+        1927.0432,
+        2576.365
+      ],
+      "bbox": [
+        1548.0,
+        2199.0,
+        2254.0,
+        2860.0
+      ],
+      "total_area_sq_px": 91939.5,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_byzantium",
+        "e_germany",
+        "e_macedonia"
+      ]
+    },
+    "e_japan": {
+      "empire_key": "e_japan",
+      "kingdom_count": 4,
+      "duchy_count": 16,
+      "county_count": 66,
+      "barony_count": 237,
+      "occupied_barony_count": 237,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_azuma",
+        "k_hitakami",
+        "k_tsukushi",
+        "k_yamato"
+      ],
+      "capital_kingdom": "k_yamato",
+      "capital_duchy": "d_nankaido",
+      "capital_county": "c_kii",
+      "centroid": [
+        8220.2869,
+        2920.9128
+      ],
+      "bbox": [
+        7775.0,
+        2421.0,
+        8498.0,
+        3326.0
+      ],
+      "total_area_sq_px": 106708.3,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": true,
+      "adjacent_empires": []
+    },
+    "e_jingyang": {
+      "empire_key": "e_jingyang",
+      "kingdom_count": 7,
+      "duchy_count": 17,
+      "county_count": 80,
+      "barony_count": 308,
+      "occupied_barony_count": 308,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_fujian",
+        "k_huainan",
+        "k_hunan",
+        "k_jiangdong",
+        "k_jiangxi",
+        "k_liangzhe",
+        "k_shannan"
+      ],
+      "capital_kingdom": "k_shannan",
+      "capital_duchy": "d_xiangdeng",
+      "capital_county": "c_dengzhou_1",
+      "centroid": [
+        7017.1114,
+        2348.0707
+      ],
+      "bbox": [
+        6588.0,
+        2048.0,
+        7411.0,
+        2656.0
+      ],
+      "total_area_sq_px": 249564.0,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_liangyi",
+        "e_lingnan",
+        "e_yongliang",
+        "e_zhongyuan"
+      ]
+    },
+    "e_kambuja": {
+      "empire_key": "e_kambuja",
+      "kingdom_count": 3,
+      "duchy_count": 11,
+      "county_count": 32,
+      "barony_count": 107,
+      "occupied_barony_count": 107,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_champa",
+        "k_chenla",
+        "k_funan"
+      ],
+      "capital_kingdom": "k_funan",
+      "capital_duchy": "d_angkor_borey",
+      "capital_county": "c_angkor_borey",
+      "centroid": [
+        6518.6556,
+        1472.9929
+      ],
+      "bbox": [
+        6304.0,
+        1172.0,
+        6791.0,
+        1740.0
+      ],
+      "total_area_sq_px": 125590.0,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_lingnan",
+        "e_suvarnabhumi"
+      ]
+    },
+    "e_kanem_bornu": {
+      "empire_key": "e_kanem_bornu",
+      "kingdom_count": 4,
+      "duchy_count": 17,
+      "county_count": 52,
+      "barony_count": 170,
+      "occupied_barony_count": 135,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_darfur",
+        "k_hausaland",
+        "k_kanem",
+        "k_sao"
+      ],
+      "capital_kingdom": "k_darfur",
+      "capital_duchy": "d_darfur",
+      "capital_county": "c_el_fasher",
+      "centroid": [
+        1976.3577,
+        940.3363
+      ],
+      "bbox": [
+        1332.0,
+        700.0,
+        2832.0,
+        1141.0
+      ],
+      "total_area_sq_px": 255023.5,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_abyssinia",
+        "e_guinea",
+        "e_maghreb",
+        "e_mali"
+      ]
+    },
+    "e_kirghiz_khanate": {
+      "empire_key": "e_kirghiz_khanate",
+      "kingdom_count": 1,
+      "duchy_count": 10,
+      "county_count": 32,
+      "barony_count": 88,
+      "occupied_barony_count": 32,
+      "is_single_kingdom_empire": true,
+      "kingdoms": [
+        "k_naimania"
+      ],
+      "capital_kingdom": "k_naimania",
+      "capital_duchy": "d_ovorkhangai",
+      "capital_county": "c_bombogor",
+      "centroid": [
+        5682.0618,
+        3365.2033
+      ],
+      "bbox": [
+        5266.0,
+        2952.0,
+        6098.0,
+        3751.0
+      ],
+      "total_area_sq_px": 185754.5,
+      "has_sea_coast": false,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_mongolia",
+        "e_tartaria",
+        "e_yongliang"
+      ]
+    },
+    "e_liangyi": {
+      "empire_key": "e_liangyi",
+      "kingdom_count": 6,
+      "duchy_count": 21,
+      "county_count": 89,
+      "barony_count": 261,
+      "occupied_barony_count": 261,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_dali",
+        "k_dongchuan",
+        "k_kuizhou",
+        "k_qianzhong",
+        "k_xichuan",
+        "k_xingyuan"
+      ],
+      "capital_kingdom": "k_kuizhou",
+      "capital_duchy": "d_qianzhong",
+      "capital_county": "c_qianzhou_1",
+      "centroid": [
+        6416.5079,
+        2154.0358
+      ],
+      "bbox": [
+        6094.0,
+        1821.0,
+        6746.0,
+        2512.0
+      ],
+      "total_area_sq_px": 208285.1,
+      "has_sea_coast": false,
+      "in_roman_empire": false,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_jingyang",
+        "e_lingnan",
+        "e_suvarnabhumi",
+        "e_tibet",
+        "e_yongliang"
+      ]
+    },
+    "e_lingnan": {
+      "empire_key": "e_lingnan",
+      "kingdom_count": 3,
+      "duchy_count": 12,
+      "county_count": 52,
+      "barony_count": 177,
+      "occupied_barony_count": 177,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_lingnan",
+        "k_lingxi",
+        "k_viet"
+      ],
+      "capital_kingdom": "k_lingnan",
+      "capital_duchy": "d_lingnan",
+      "capital_county": "c_guangzhou_1",
+      "centroid": [
+        6744.2582,
+        1940.1803
+      ],
+      "bbox": [
+        6350.0,
+        1671.0,
+        7180.0,
+        2131.0
+      ],
+      "total_area_sq_px": 133270.4,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_jingyang",
+        "e_kambuja",
+        "e_liangyi",
+        "e_suvarnabhumi"
+      ]
+    },
+    "e_macedonia": {
+      "empire_key": "e_macedonia",
+      "kingdom_count": 2,
+      "duchy_count": 5,
+      "county_count": 17,
+      "barony_count": 63,
+      "occupied_barony_count": 63,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_hellas",
+        "k_thessalonika"
+      ],
+      "capital_kingdom": "k_hellas",
+      "capital_duchy": "d_aegean_islands",
+      "capital_county": "c_naxos",
+      "centroid": [
+        2416.5007,
+        2301.8094
+      ],
+      "bbox": [
+        2178.0,
+        2062.0,
+        2602.0,
+        2543.0
+      ],
+      "total_area_sq_px": 36849.5,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_anatolia",
+        "e_byzantium",
+        "e_illyria"
+      ]
+    },
+    "e_maghreb": {
+      "empire_key": "e_maghreb",
+      "kingdom_count": 3,
+      "duchy_count": 18,
+      "county_count": 46,
+      "barony_count": 149,
+      "occupied_barony_count": 138,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_africa",
+        "k_anbiya",
+        "k_sahara"
+      ],
+      "capital_kingdom": "k_africa",
+      "capital_duchy": "d_tunis",
+      "capital_county": "c_medjerda",
+      "centroid": [
+        1377.941,
+        1599.8019
+      ],
+      "bbox": [
+        221.0,
+        1035.0,
+        2173.0,
+        2164.0
+      ],
+      "total_area_sq_px": 348368.5,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_aegyptus",
+        "e_africa",
+        "e_kanem_bornu",
+        "e_mali"
+      ]
+    },
+    "e_mali": {
+      "empire_key": "e_mali",
+      "kingdom_count": 7,
+      "duchy_count": 26,
+      "county_count": 75,
+      "barony_count": 251,
+      "occupied_barony_count": 219,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_ghana",
+        "k_gurma",
+        "k_jenne",
+        "k_kaabu",
+        "k_mali",
+        "k_songhay",
+        "k_takrur"
+      ],
+      "capital_kingdom": "k_mali",
+      "capital_duchy": "d_manding",
+      "capital_county": "c_bure",
+      "centroid": [
+        674.6831,
+        1043.1655
+      ],
+      "bbox": [
+        91.0,
+        762.0,
+        1373.0,
+        1351.0
+      ],
+      "total_area_sq_px": 315100.0,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_guinea",
+        "e_kanem_bornu",
+        "e_maghreb"
+      ]
+    },
+    "e_mongolia": {
+      "empire_key": "e_mongolia",
+      "kingdom_count": 4,
+      "duchy_count": 28,
+      "county_count": 100,
+      "barony_count": 315,
+      "occupied_barony_count": 123,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_buryatia",
+        "k_gobi",
+        "k_otuken",
+        "k_shiwei"
+      ],
+      "capital_kingdom": "k_buryatia",
+      "capital_duchy": "d_ogrash",
+      "capital_county": "c_khentii",
+      "centroid": [
+        6154.3586,
+        3614.7144
+      ],
+      "bbox": [
+        5188.0,
+        2974.0,
+        7196.0,
+        4210.0
+      ],
+      "total_area_sq_px": 833384.5,
+      "has_sea_coast": false,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_andong",
+        "e_kirghiz_khanate",
+        "e_siberia",
+        "e_yongliang",
+        "e_zhongyuan"
+      ]
+    },
+    "e_nusantara": {
+      "empire_key": "e_nusantara",
+      "kingdom_count": 6,
+      "duchy_count": 23,
+      "county_count": 62,
+      "barony_count": 203,
+      "occupied_barony_count": 164,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_kabisay-an",
+        "k_liuqiu",
+        "k_lusung",
+        "k_maluku",
+        "k_ruucuu",
+        "k_sulawesi"
+      ],
+      "capital_kingdom": "k_maluku",
+      "capital_duchy": "d_SuMa_maluku",
+      "capital_county": "c_SuMa_seram",
+      "centroid": [
+        7716.1867,
+        1200.2168
+      ],
+      "bbox": [
+        7257.0,
+        408.0,
+        8498.0,
+        2341.0
+      ],
+      "total_area_sq_px": 186173.5,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": true,
+      "adjacent_empires": []
+    },
+    "e_oriens": {
+      "empire_key": "e_oriens",
+      "kingdom_count": 1,
+      "duchy_count": 7,
+      "county_count": 22,
+      "barony_count": 62,
+      "occupied_barony_count": 62,
+      "is_single_kingdom_empire": true,
+      "kingdoms": [
+        "k_syria"
+      ],
+      "capital_kingdom": "k_syria",
+      "capital_duchy": "d_damascus",
+      "capital_county": "c_damascus",
+      "centroid": [
+        3047.705,
+        2118.1265
+      ],
+      "bbox": [
+        2955.0,
+        1916.0,
+        3192.0,
+        2310.0
+      ],
+      "total_area_sq_px": 36046.5,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_anatolia",
+        "e_arabia",
+        "e_byzantium"
+      ]
+    },
+    "e_persia": {
+      "empire_key": "e_persia",
+      "kingdom_count": 4,
+      "duchy_count": 17,
+      "county_count": 64,
+      "barony_count": 253,
+      "occupied_barony_count": 239,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_daylam",
+        "k_kabulistan",
+        "k_khorasan",
+        "k_makran"
+      ],
+      "capital_kingdom": "k_khorasan",
+      "capital_duchy": "d_merv",
+      "capital_county": "c_merv",
+      "centroid": [
+        4110.8006,
+        2167.433
+      ],
+      "bbox": [
+        3368.0,
+        1696.0,
+        4670.0,
+        2563.0
+      ],
+      "total_area_sq_px": 368373.0,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_anatolia",
+        "e_arabia",
+        "e_caspian-pontic_steppe",
+        "e_rajastan",
+        "e_turan"
+      ]
+    },
+    "e_rajastan": {
+      "empire_key": "e_rajastan",
+      "kingdom_count": 9,
+      "duchy_count": 38,
+      "county_count": 121,
+      "barony_count": 398,
+      "occupied_barony_count": 394,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_delhi",
+        "k_gujarat",
+        "k_himalaya",
+        "k_kashmir",
+        "k_kosala",
+        "k_malwa",
+        "k_punjab",
+        "k_rajputana",
+        "k_sindh"
+      ],
+      "capital_kingdom": "k_punjab",
+      "capital_duchy": "d_lahore",
+      "capital_county": "c_lahur",
+      "centroid": [
+        4885.9537,
+        1935.8748
+      ],
+      "bbox": [
+        4414.0,
+        1489.0,
+        5558.0,
+        2502.0
+      ],
+      "total_area_sq_px": 416505.0,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_bengal",
+        "e_deccan",
+        "e_persia",
+        "e_tibet",
+        "e_turan"
+      ]
+    },
+    "e_russia": {
+      "empire_key": "e_russia",
+      "kingdom_count": 5,
+      "duchy_count": 23,
+      "county_count": 77,
+      "barony_count": 270,
+      "occupied_barony_count": 249,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_bjarmaland",
+        "k_novgorod",
+        "k_opolye",
+        "k_ruthenia",
+        "k_white_rus"
+      ],
+      "capital_kingdom": "k_white_rus",
+      "capital_duchy": "d_smolensk",
+      "capital_county": "c_smolensk",
+      "centroid": [
+        2585.2922,
+        3595.4096
+      ],
+      "bbox": [
+        2136.0,
+        3018.0,
+        3009.0,
+        4224.0
+      ],
+      "total_area_sq_px": 509323.5,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_carpathia",
+        "e_caspian-pontic_steppe",
+        "e_scandinavia",
+        "e_volga-ural",
+        "e_wendish_empire",
+        "e_west_slavia"
+      ]
+    },
+    "e_scandinavia": {
+      "empire_key": "e_scandinavia",
+      "kingdom_count": 5,
+      "duchy_count": 29,
+      "county_count": 112,
+      "barony_count": 355,
+      "occupied_barony_count": 316,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_denmark",
+        "k_finland",
+        "k_norway",
+        "k_sapmi",
+        "k_sweden"
+      ],
+      "capital_kingdom": "k_norway",
+      "capital_duchy": "d_viken",
+      "capital_county": "c_vingulmork",
+      "centroid": [
+        1835.7054,
+        4112.7583
+      ],
+      "bbox": [
+        198.0,
+        3479.0,
+        2541.0,
+        4585.0
+      ],
+      "total_area_sq_px": 535552.0,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_germany",
+        "e_russia"
+      ]
+    },
+    "e_siberia": {
+      "empire_key": "e_siberia",
+      "kingdom_count": 3,
+      "duchy_count": 12,
+      "county_count": 45,
+      "barony_count": 139,
+      "occupied_barony_count": 54,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_ob",
+        "k_sibir",
+        "k_yugra"
+      ],
+      "capital_kingdom": "k_sibir",
+      "capital_duchy": "d_sibir",
+      "capital_county": "c_belogorje",
+      "centroid": [
+        4533.2981,
+        3723.5336
+      ],
+      "bbox": [
+        3825.0,
+        3299.0,
+        5213.0,
+        4024.0
+      ],
+      "total_area_sq_px": 379303.0,
+      "has_sea_coast": false,
+      "in_roman_empire": false,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_caspian-pontic_steppe",
+        "e_mongolia",
+        "e_tartaria",
+        "e_volga-ural"
+      ]
+    },
+    "e_srivijaya": {
+      "empire_key": "e_srivijaya",
+      "kingdom_count": 4,
+      "duchy_count": 20,
+      "county_count": 68,
+      "barony_count": 226,
+      "occupied_barony_count": 219,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_hujung_medini",
+        "k_malayadvipa",
+        "k_tanjungnagara",
+        "k_yavakadvipa"
+      ],
+      "capital_kingdom": "k_malayadvipa",
+      "capital_duchy": "d_SUM_palembang",
+      "capital_county": "c_SUM_lampung",
+      "centroid": [
+        6790.9345,
+        875.0753
+      ],
+      "bbox": [
+        5851.0,
+        490.0,
+        7443.0,
+        1345.0
+      ],
+      "total_area_sq_px": 276162.8,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_suvarnabhumi"
+      ]
+    },
+    "e_suvarnabhumi": {
+      "empire_key": "e_suvarnabhumi",
+      "kingdom_count": 2,
+      "duchy_count": 16,
+      "county_count": 53,
+      "barony_count": 180,
+      "occupied_barony_count": 168,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_dvaravati",
+        "k_pagan"
+      ],
+      "capital_kingdom": "k_pagan",
+      "capital_duchy": "d_pagan",
+      "capital_county": "c_pagan",
+      "centroid": [
+        6099.2054,
+        1707.7799
+      ],
+      "bbox": [
+        5770.0,
+        1241.0,
+        6403.0,
+        2099.0
+      ],
+      "total_area_sq_px": 206477.0,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_bengal",
+        "e_kambuja",
+        "e_liangyi",
+        "e_lingnan",
+        "e_srivijaya",
+        "e_tibet"
+      ]
+    },
+    "e_tartaria": {
+      "empire_key": "e_tartaria",
+      "kingdom_count": 5,
+      "duchy_count": 31,
+      "county_count": 109,
+      "barony_count": 300,
+      "occupied_barony_count": 129,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_cuman",
+        "k_dzungaria",
+        "k_kipchak",
+        "k_saryarka",
+        "k_zhetysu"
+      ],
+      "capital_kingdom": "k_dzungaria",
+      "capital_duchy": "d_kara_khoja",
+      "capital_county": "c_kara_khoja",
+      "centroid": [
+        4924.8866,
+        3163.4048
+      ],
+      "bbox": [
+        3859.0,
+        2638.0,
+        5820.0,
+        3708.0
+      ],
+      "total_area_sq_px": 627874.0,
+      "has_sea_coast": false,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_caspian-pontic_steppe",
+        "e_kirghiz_khanate",
+        "e_siberia",
+        "e_turan",
+        "e_yongliang"
+      ]
+    },
+    "e_tibet": {
+      "empire_key": "e_tibet",
+      "kingdom_count": 8,
+      "duchy_count": 41,
+      "county_count": 146,
+      "barony_count": 408,
+      "occupied_barony_count": 403,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_amdo",
+        "k_guge",
+        "k_gyalrong",
+        "k_kham",
+        "k_lhomon",
+        "k_maryul",
+        "k_tsang",
+        "k_u"
+      ],
+      "capital_kingdom": "k_kham",
+      "capital_duchy": "d_qamdo",
+      "capital_county": "c_qamdo",
+      "centroid": [
+        5679.285,
+        2338.4308
+      ],
+      "bbox": [
+        4794.0,
+        1962.0,
+        6335.0,
+        2739.0
+      ],
+      "total_area_sq_px": 584670.7,
+      "has_sea_coast": false,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_bengal",
+        "e_liangyi",
+        "e_rajastan",
+        "e_suvarnabhumi",
+        "e_turan",
+        "e_yongliang"
+      ]
+    },
+    "e_turan": {
+      "empire_key": "e_turan",
+      "kingdom_count": 4,
+      "duchy_count": 23,
+      "county_count": 95,
+      "barony_count": 312,
+      "occupied_barony_count": 233,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_khotan",
+        "k_oghuz_il",
+        "k_syr_darya",
+        "k_transoxiana"
+      ],
+      "capital_kingdom": "k_transoxiana",
+      "capital_duchy": "d_soghd",
+      "capital_county": "c_bukhara",
+      "centroid": [
+        4306.4285,
+        2764.0339
+      ],
+      "bbox": [
+        2979.0,
+        2335.0,
+        5701.0,
+        3293.0
+      ],
+      "total_area_sq_px": 541089.0,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_anatolia",
+        "e_caspian-pontic_steppe",
+        "e_persia",
+        "e_rajastan",
+        "e_tartaria",
+        "e_tibet",
+        "e_yongliang"
+      ]
+    },
+    "e_volga-ural": {
+      "empire_key": "e_volga-ural",
+      "kingdom_count": 3,
+      "duchy_count": 13,
+      "county_count": 46,
+      "barony_count": 139,
+      "occupied_barony_count": 59,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_bashkiria",
+        "k_permia",
+        "k_volga_bulgaria"
+      ],
+      "capital_kingdom": "k_bashkiria",
+      "capital_duchy": "d_bashkiria",
+      "capital_county": "c_birsk",
+      "centroid": [
+        3563.3641,
+        3592.6587
+      ],
+      "bbox": [
+        2881.0,
+        3180.0,
+        4093.0,
+        3975.0
+      ],
+      "total_area_sq_px": 430988.0,
+      "has_sea_coast": false,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_caspian-pontic_steppe",
+        "e_russia",
+        "e_siberia"
+      ]
+    },
+    "e_wendish_empire": {
+      "empire_key": "e_wendish_empire",
+      "kingdom_count": 2,
+      "duchy_count": 8,
+      "county_count": 33,
+      "barony_count": 104,
+      "occupied_barony_count": 97,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_esthonia",
+        "k_lithuania"
+      ],
+      "capital_kingdom": "k_lithuania",
+      "capital_duchy": "d_prussia",
+      "capital_county": "c_natangia",
+      "centroid": [
+        2148.5617,
+        3576.6291
+      ],
+      "bbox": [
+        1928.0,
+        3374.0,
+        2300.0,
+        3825.0
+      ],
+      "total_area_sq_px": 83053.5,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_germany",
+        "e_russia",
+        "e_west_slavia"
+      ]
+    },
+    "e_west_slavia": {
+      "empire_key": "e_west_slavia",
+      "kingdom_count": 4,
+      "duchy_count": 14,
+      "county_count": 70,
+      "barony_count": 242,
+      "occupied_barony_count": 240,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_bohemia",
+        "k_galicia-volhynia",
+        "k_moravia",
+        "k_poland"
+      ],
+      "capital_kingdom": "k_poland",
+      "capital_duchy": "d_lesser_poland",
+      "capital_county": "c_krakowska",
+      "centroid": [
+        2015.3067,
+        3187.8711
+      ],
+      "bbox": [
+        1634.0,
+        2951.0,
+        2402.0,
+        3425.0
+      ],
+      "total_area_sq_px": 194050.5,
+      "has_sea_coast": false,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_carpathia",
+        "e_germany",
+        "e_russia",
+        "e_wendish_empire"
+      ]
+    },
+    "e_yongliang": {
+      "empire_key": "e_yongliang",
+      "kingdom_count": 3,
+      "duchy_count": 19,
+      "county_count": 73,
+      "barony_count": 208,
+      "occupied_barony_count": 208,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_guannei",
+        "k_hexi",
+        "k_xia"
+      ],
+      "capital_kingdom": "k_xia",
+      "capital_duchy": "d_shuofang",
+      "capital_county": "c_huaiyuan",
+      "centroid": [
+        6270.7845,
+        2715.1091
+      ],
+      "bbox": [
+        5652.0,
+        2425.0,
+        6660.0,
+        2981.0
+      ],
+      "total_area_sq_px": 196972.5,
+      "has_sea_coast": false,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_jingyang",
+        "e_kirghiz_khanate",
+        "e_liangyi",
+        "e_mongolia",
+        "e_tartaria",
+        "e_tibet",
+        "e_turan",
+        "e_zhongyuan"
+      ]
+    },
+    "e_zhongyuan": {
+      "empire_key": "e_zhongyuan",
+      "kingdom_count": 6,
+      "duchy_count": 24,
+      "county_count": 86,
+      "barony_count": 283,
+      "occupied_barony_count": 283,
+      "is_single_kingdom_empire": false,
+      "kingdoms": [
+        "k_daibei",
+        "k_hebei",
+        "k_hedong",
+        "k_henan",
+        "k_qingxu",
+        "k_youji"
+      ],
+      "capital_kingdom": "k_qingxu",
+      "capital_duchy": "d_yanhai",
+      "capital_county": "c_langya",
+      "centroid": [
+        6850.8236,
+        2781.5599
+      ],
+      "bbox": [
+        6500.0,
+        2463.0,
+        7299.0,
+        3083.0
+      ],
+      "total_area_sq_px": 246902.5,
+      "has_sea_coast": true,
+      "in_roman_empire": true,
+      "is_isolated_island": false,
+      "adjacent_empires": [
+        "e_andong",
+        "e_jingyang",
+        "e_mongolia",
+        "e_yongliang"
+      ]
+    }
+  }
+}

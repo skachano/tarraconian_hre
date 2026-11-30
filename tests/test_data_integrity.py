@@ -3617,3 +3617,56 @@ class TestKingdomNamingPipelineV2:
                 assert kv["adj"] == r["k_adj"]
                 tree_count += 1
         assert tree_count == 213
+
+
+class TestEmpireNamingPipelineV2:
+    """Validates Empire-Tier Naming Pipeline v2 companion datasets, audit, and sync."""
+
+    def test_empire_v2_files_exist(self):
+        required = [
+            (REPO_DIR / "data") / "empire_geography.json",
+            (REPO_DIR / "data") / "empire_toponymic_profiles.json",
+            (REPO_DIR / "data") / "empire_areal_candidate_pools.json",
+            (REPO_DIR / "data") / "empire_collision_graph.json",
+            (REPO_DIR / "data") / "empire_anachronicity_audit_master.json",
+            (REPO_DIR / "data") / "empire_resolutions_v2.json",
+        ]
+        for path in required:
+            assert path.exists(), f"Missing empire v2 artifact: {path}"
+
+    def test_empire_v2_coverage_phonotactics_and_uniqueness(self):
+        import sys as _sys
+        if str(REPO_DIR / "scripts") not in _sys.path:
+            _sys.path.insert(0, str(REPO_DIR / "scripts"))
+        from tarraconian_phonotactics import check_title_phonotactics
+
+        v2 = json.loads(((REPO_DIR / "data") / "empire_resolutions_v2.json").read_text(encoding="utf-8"))
+        empires = v2["empires"]
+        assert len(empires) == 47
+        assert v2["metadata"]["adjacent_empire_collisions_remaining"] == 0
+        assert v2["metadata"]["global_duplicate_empires_remaining"] == 0
+        assert v2["metadata"]["phonotactic_failures_remaining"] == 0
+
+        for ek, r in empires.items():
+            assert r["name"], f"Empty empire name for {ek}"
+            assert r["e_ipa"], f"Empty e_ipa for {ek}"
+            assert r["e_adj"], f"Empty e_adj for {ek}"
+            errs = check_title_phonotactics(r["name"], key=ek, include_warnings=False)
+            assert not errs, f"Hard phonotactic error on {ek} ({r['name']}): {errs}"
+
+    def test_empire_v2_synced_to_geojson_and_title_tree(self, counties_data, tree_data):
+        v2 = json.loads(((REPO_DIR / "data") / "empire_resolutions_v2.json").read_text(encoding="utf-8"))["empires"]
+        for feat in counties_data["features"]:
+            gp = feat["properties"]
+            r = v2[gp["empire"]]
+            assert gp["e_tarr"] == r["name"]
+            assert gp["e_tarr_hist"] == r["e_tarr_hist"]
+            assert gp["e_ipa"] == r["e_ipa"]
+            assert gp["e_adj"] == r["e_adj"]
+
+        assert len(tree_data) == 47
+        for ek, ev in tree_data.items():
+            r = v2[ek]
+            assert ev["tarr"] == r["name"]
+            assert ev["ipa"] == r["e_ipa"]
+            assert ev["adj"] == r["e_adj"]

@@ -1,0 +1,2607 @@
+{
+  "summary": {
+    "schema_version": "1.0.0",
+    "sources": [
+      "data/kingdom_resolutions_v2.json",
+      "data/kingdom_geography.json",
+      "data/kingdom_toponymic_profiles.json"
+    ],
+    "total_empires": 47
+  },
+  "empires": {
+    "e_abyssinia": {
+      "empire_key": "e_abyssinia",
+      "capital_kingdom": "k_abyssinia",
+      "capital_kingdom_v2_name": "Aksûm",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "ethiopian",
+      "dominant_substrate_culture": "ethiopian",
+      "dominant_transmission_culture": "ethiopian",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 5
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_abyssinia",
+          "name": "Aksûm",
+          "k_ipa": "[ak.ˈsuːm]",
+          "k_adj": "Aksûmisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 24,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_adal",
+          "name": "Seîle",
+          "k_ipa": "[sɛ.ˈiː.lɛ]",
+          "k_adj": "Seîlisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 18,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_damot",
+          "name": "Damot",
+          "k_ipa": "[da.ˈmɔt]",
+          "k_adj": "Damotisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 7,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_nubia",
+          "name": "Nûbjen",
+          "k_ipa": "[ˈnuːb.jɛn]",
+          "k_adj": "Nûbisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 14,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "x_script_2942",
+          "name": "Alôdjen",
+          "k_ipa": "[ˈa.loːd.jɛn]",
+          "k_adj": "Alôdisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 9,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_aegyptus": {
+      "empire_key": "e_aegyptus",
+      "capital_kingdom": "k_egypt",
+      "capital_kingdom_v2_name": "Egipten",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "egyptian",
+      "dominant_substrate_culture": "egyptian",
+      "dominant_transmission_culture": "egyptian",
+      "kingdom_track_counts": {
+        "Track_K_Anchor": 1,
+        "Track_K_Choronym": 1
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_blemmyia",
+          "name": "Blemmîa",
+          "k_ipa": "[ˈblɛ.miː.a]",
+          "k_adj": "Blemmîasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 10,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_egypt",
+          "name": "Egipten",
+          "k_ipa": "[ˈɛ.ɣɪp.tən]",
+          "k_adj": "Egiptisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 31,
+          "is_capital_kingdom": true
+        }
+      ]
+    },
+    "e_africa": {
+      "empire_key": "e_africa",
+      "capital_kingdom": "k_maghreb",
+      "capital_kingdom_v2_name": "Magrep",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "Moroccan",
+      "dominant_substrate_culture": "Moroccan",
+      "dominant_transmission_culture": "Moroccan",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 2
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_maghreb",
+          "name": "Magrep",
+          "k_ipa": "[ˈma.ɡrɛp]",
+          "k_adj": "Magrepisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 24,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_tahert",
+          "name": "Tâhart",
+          "k_ipa": "[ˈtaː.hart]",
+          "k_adj": "Tâhartisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 19,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_amur": {
+      "empire_key": "e_amur",
+      "capital_kingdom": "k_amur",
+      "capital_kingdom_v2_name": "Amur",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "mohe",
+      "dominant_substrate_culture": "nivkh",
+      "dominant_transmission_culture": "nivkh",
+      "kingdom_track_counts": {
+        "Track_K_Sino": 2
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_amur",
+          "name": "Amur",
+          "k_ipa": "[a.ˈmʊr]",
+          "k_adj": "Amurisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 18,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_aynumosir",
+          "name": "Ajnumoschir",
+          "k_ipa": "[ˈaj.nʊ.mɔ.ʃɪr]",
+          "k_adj": "Ajnumoschirisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 14,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_anatolia": {
+      "empire_key": "e_anatolia",
+      "capital_kingdom": "k_anatolia",
+      "capital_kingdom_v2_name": "Anatolikon",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "greek",
+      "dominant_substrate_culture": "greek",
+      "dominant_transmission_culture": "greek",
+      "kingdom_track_counts": {
+        "Track_K_Cap": 2
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_anatolia",
+          "name": "Anatolikon",
+          "k_ipa": "[a.na.tɔ.lɪ.ˈkɔn]",
+          "k_adj": "Anatolikonisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 19,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_georgia",
+          "name": "Ibêrjen",
+          "k_ipa": "[ˈɪ.beːr.jɛn]",
+          "k_adj": "Ibêrisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 12,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_andong": {
+      "empire_key": "e_andong",
+      "capital_kingdom": "k_balhae",
+      "capital_kingdom_v2_name": "Balhê",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "han",
+      "dominant_substrate_culture": "balhae",
+      "dominant_transmission_culture": "han",
+      "kingdom_track_counts": {
+        "Track_K_Sino": 4
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_balhae",
+          "name": "Balhê",
+          "k_ipa": "[bal.ˈheː]",
+          "k_adj": "Balhêisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 29,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_khitan",
+          "name": "Kitan",
+          "k_ipa": "[kɪ.ˈtan]",
+          "k_adj": "Kitanisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 26,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_luzhen",
+          "name": "Luschen",
+          "k_ipa": "[ˈlʊ.ʃən]",
+          "k_adj": "Luschisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 19,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_raole",
+          "name": "Raole",
+          "k_ipa": "[ra.ˈɔ.lɛ]",
+          "k_adj": "Raolisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 8,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_arabia": {
+      "empire_key": "e_arabia",
+      "capital_kingdom": "k_persia",
+      "capital_kingdom_v2_name": "Persîe",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "bedouin",
+      "dominant_substrate_culture": "bedouin",
+      "dominant_transmission_culture": "levantine",
+      "kingdom_track_counts": {
+        "Track_K_Anchor": 4,
+        "Track_K_Choronym": 3
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_arabia",
+          "name": "Arâbjen",
+          "k_ipa": "[ˈa.raːb.jɛn]",
+          "k_adj": "Arâbisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 43,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_armenia",
+          "name": "Armênjen",
+          "k_ipa": "[ˈar.meː.ɲən]",
+          "k_adj": "Armênisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 12,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_jazira",
+          "name": "Dschasîra",
+          "k_ipa": "[ˈdʒa.ziː.ra]",
+          "k_adj": "Dschasîrasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 20,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_jerusalem",
+          "name": "Palästîna",
+          "k_ipa": "[ˈpa.lɛs.tiː.na]",
+          "k_adj": "Palästînasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 8,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_mesopotamia",
+          "name": "Mesopotâmjen",
+          "k_ipa": "[ˈmɛ.zɔ.pɔ.taːm.jɛn]",
+          "k_adj": "Mesopotâmisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 20,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_persia",
+          "name": "Persîe",
+          "k_ipa": "[pɛr.ˈsiː.ɛ]",
+          "k_adj": "Persisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 38,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_yemen",
+          "name": "Jemen",
+          "k_ipa": "[ˈjɛ.mən]",
+          "k_adj": "Jemisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 16,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_azania": {
+      "empire_key": "e_azania",
+      "capital_kingdom": "k_zanj",
+      "capital_kingdom_v2_name": "Santsch",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "swahili",
+      "dominant_substrate_culture": "Somali-Swahili",
+      "dominant_transmission_culture": "Somali-Swahili",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 3
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_ajuraan",
+          "name": "Benâdir",
+          "k_ipa": "[ˈbɛ.naː.dɪr]",
+          "k_adj": "Benâdirisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 8,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_bale",
+          "name": "Bâle",
+          "k_ipa": "[ˈbaː.lɛ]",
+          "k_adj": "Bâlisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 9,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_zanj",
+          "name": "Santsch",
+          "k_ipa": "[santʃ]",
+          "k_adj": "Santschisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 19,
+          "is_capital_kingdom": true
+        }
+      ]
+    },
+    "e_bengal": {
+      "empire_key": "e_bengal",
+      "capital_kingdom": "k_bihar",
+      "capital_kingdom_v2_name": "Magada",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "bengali",
+      "dominant_substrate_culture": "bengali",
+      "dominant_transmission_culture": "sindhi",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 5
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_bengal",
+          "name": "Wanga",
+          "k_ipa": "[ˈwa.ŋa]",
+          "k_adj": "Wangasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 8,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_bihar",
+          "name": "Magada",
+          "k_ipa": "[ˈma.ɣa.da]",
+          "k_adj": "Magadasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 23,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_gondwana",
+          "name": "Gondwâna",
+          "k_ipa": "[ˈɡɔnd.waː.na]",
+          "k_adj": "Gondwânasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 5,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_kamarupa",
+          "name": "Kâmarûpa",
+          "k_ipa": "[ˈkaː.ma.ruː.pa]",
+          "k_adj": "Kâmarûpasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 12,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_orissa",
+          "name": "Kalinga",
+          "k_ipa": "[ˈka.lɪ.ŋa]",
+          "k_adj": "Kalingasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 16,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_britannia": {
+      "empire_key": "e_britannia",
+      "capital_kingdom": "k_scotland",
+      "capital_kingdom_v2_name": "Schotlant",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "gaelic",
+      "dominant_substrate_culture": "gaelic",
+      "dominant_transmission_culture": "gaelic",
+      "kingdom_track_counts": {
+        "Track_K_Anchor": 2
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_ireland",
+          "name": "Îrlant",
+          "k_ipa": "[ˈiːr.lant]",
+          "k_adj": "Îrlantsch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 14,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_scotland",
+          "name": "Schotlant",
+          "k_ipa": "[ˈʃɔt.lant]",
+          "k_adj": "Schotlantsch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 26,
+          "is_capital_kingdom": true
+        }
+      ]
+    },
+    "e_byzantium": {
+      "empire_key": "e_byzantium",
+      "capital_kingdom": "k_bulgaria",
+      "capital_kingdom_v2_name": "Bûlgarîe",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "greek",
+      "dominant_substrate_culture": "greek",
+      "dominant_transmission_culture": "greek",
+      "kingdom_track_counts": {
+        "Track_K_Anchor": 1,
+        "Track_K_Cap": 7,
+        "Track_K_Choronym": 3
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_bulgaria",
+          "name": "Bûlgarîe",
+          "k_ipa": "[buːl.ɡa.ˈriː.ɛ]",
+          "k_adj": "Bûlgarisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 21,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_cyprus",
+          "name": "Zîpern",
+          "k_ipa": "[ˈtsiː.pɛrn]",
+          "k_adj": "Zîperisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 2,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_krete",
+          "name": "Krêta",
+          "k_ipa": "[ˈkreː.ta]",
+          "k_adj": "Krêtasch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 2,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_nikaea",
+          "name": "Bitînjen",
+          "k_ipa": "[ˈbɪ.tiː.ɲən]",
+          "k_adj": "Bitînisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 13,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_pontus",
+          "name": "Kleinarmênjen",
+          "k_ipa": "[ˈklɛɪ.nar.meː.ɲən]",
+          "k_adj": "Kleinarmênisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 3,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_serbia",
+          "name": "Serbîe",
+          "k_ipa": "[sɛr.ˈbiː.ɛ]",
+          "k_adj": "Serbisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 12,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "x_script_4359",
+          "name": "Tessalîe",
+          "k_ipa": "[tɛ.sa.ˈliː.ɛ]",
+          "k_adj": "Tessalisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 4,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "x_script_4774",
+          "name": "Armeniakon",
+          "k_ipa": "[ar.mɛ.nɪ.a.ˈkɔn]",
+          "k_adj": "Armeniakonisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 6,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "x_script_6373",
+          "name": "Chaldêa",
+          "k_ipa": "[ˈxal.deː.a]",
+          "k_adj": "Chaldêasch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 4,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "x_script_6717",
+          "name": "Apulîe",
+          "k_ipa": "[a.pʊ.ˈliː.ɛ]",
+          "k_adj": "Apulisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 3,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "x_script_7238",
+          "name": "Strîmon",
+          "k_ipa": "[striː.ˈmɔn]",
+          "k_adj": "Strîmonisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 5,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_carpathia": {
+      "empire_key": "e_carpathia",
+      "capital_kingdom": "k_moldavia",
+      "capital_kingdom_v2_name": "Tiwerzjen",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "Tyrasian-Vlachs",
+      "dominant_substrate_culture": "Tyrasian-Vlachs",
+      "dominant_transmission_culture": "Pontic",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 2
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_dacia",
+          "name": "Dâzjen",
+          "k_ipa": "[ˈdaːts.jɛn]",
+          "k_adj": "Dâzisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 14,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_moldavia",
+          "name": "Tiwerzjen",
+          "k_ipa": "[ˈtɪ.wɛrts.jɛn]",
+          "k_adj": "Tiwerzisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 21,
+          "is_capital_kingdom": true
+        }
+      ]
+    },
+    "e_caspian-pontic_steppe": {
+      "empire_key": "e_caspian-pontic_steppe",
+      "capital_kingdom": "k_pontic_steppe",
+      "capital_kingdom_v2_name": "Sarmâtjen",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "norwegian",
+      "dominant_substrate_culture": "khazar",
+      "dominant_transmission_culture": "norwegian",
+      "kingdom_track_counts": {
+        "Track_K_Cap": 1,
+        "Track_K_Choronym": 4
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_caspian_steppe",
+          "name": "Saksîn",
+          "k_ipa": "[sak.ˈsiːn]",
+          "k_adj": "Saksînsch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 7,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_caucasus",
+          "name": "Ziskaukâsjen",
+          "k_ipa": "[ˈtsɪs.kaʊ.kaːs.jɛn]",
+          "k_adj": "Ziskaukâsisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 4,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_pontic_steppe",
+          "name": "Sarmâtjen",
+          "k_ipa": "[ˈsar.maːt.jɛn]",
+          "k_adj": "Sarmâtisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 44,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_qara_dala",
+          "name": "Torgai",
+          "k_ipa": "[tɔr.ˈɡaɪ]",
+          "k_adj": "Torgaisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 15,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "x_script_5503",
+          "name": "Chasârjen",
+          "k_ipa": "[ˈxa.zaːr.jɛn]",
+          "k_adj": "Chasârisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 3,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_deccan": {
+      "empire_key": "e_deccan",
+      "capital_kingdom": "k_maharastra",
+      "capital_kingdom_v2_name": "Mahârâschtra",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "kannada",
+      "dominant_substrate_culture": "Maratha-Kannada",
+      "dominant_transmission_culture": "kannada",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 6
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_andhra",
+          "name": "Andra",
+          "k_ipa": "[ˈan.dra]",
+          "k_adj": "Andrasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 5,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_karnata",
+          "name": "Karnâta",
+          "k_ipa": "[ˈkar.naː.ta]",
+          "k_adj": "Karnâtasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 14,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_lanka",
+          "name": "Lanka",
+          "k_ipa": "[ˈla.ŋka]",
+          "k_adj": "Lankasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 8,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_maharastra",
+          "name": "Mahârâschtra",
+          "k_ipa": "[ˈma.haː.raːʃ.tra]",
+          "k_adj": "Mahârâschtrasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 17,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_tamilakam",
+          "name": "Tamilakam",
+          "k_ipa": "[ˈta.mɪ.la.kam]",
+          "k_adj": "Tamilakamisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 17,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_telingana",
+          "name": "Telingâna",
+          "k_ipa": "[ˈtɛ.lɪ.ŋaː.na]",
+          "k_adj": "Telingânasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 7,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_france": {
+      "empire_key": "e_france",
+      "capital_kingdom": "k_france",
+      "capital_kingdom_v2_name": "Vrankrîch",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "french",
+      "dominant_substrate_culture": "french",
+      "dominant_transmission_culture": "french",
+      "kingdom_track_counts": {
+        "Track_K_Anchor": 1,
+        "Track_K_Cap": 1
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_brittany",
+          "name": "Bretagne",
+          "k_ipa": "[brɛ.ˈtaɡ.nə]",
+          "k_adj": "Bretagnisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 6,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_france",
+          "name": "Vrankrîch",
+          "k_ipa": "[vraŋk.ˈriːç]",
+          "k_adj": "Vrankrîchisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 92,
+          "is_capital_kingdom": true
+        }
+      ]
+    },
+    "e_germany": {
+      "empire_key": "e_germany",
+      "capital_kingdom": "k_east_francia",
+      "capital_kingdom_v2_name": "Tûtschlant",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "saxon",
+      "dominant_substrate_culture": "saxon",
+      "dominant_transmission_culture": "saxon",
+      "kingdom_track_counts": {
+        "Track_K_Anchor": 12,
+        "Track_K_Cap": 5,
+        "Track_K_Choronym": 4
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_andalusia",
+          "name": "Bêtika",
+          "k_ipa": "[ˈbeː.tɪ.ka]",
+          "k_adj": "Bêtikasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 19,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_badajoz",
+          "name": "Lusitânjen",
+          "k_ipa": "[ˈlʊ.zɪ.taː.ɲən]",
+          "k_adj": "Lusitânisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 11,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_bavaria",
+          "name": "Beiern",
+          "k_ipa": "[ˈbɛ.jɛrn]",
+          "k_adj": "Beierisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 42,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_burgundy",
+          "name": "Burgunt",
+          "k_ipa": "[ˈbʊr.ɡʊnt]",
+          "k_adj": "Burguntisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 23,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_castille",
+          "name": "Kastîljen",
+          "k_ipa": "[ˈkas.tiː.ʎən]",
+          "k_adj": "Kastîlisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 7,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_east_francia",
+          "name": "Tûtschlant",
+          "k_ipa": "[ˈtuːtʃ.lant]",
+          "k_adj": "Tûtschlantsch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 66,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_england",
+          "name": "Engellant",
+          "k_ipa": "[ˈɛ.ŋɛl.lant]",
+          "k_adj": "Englisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 53,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_frisia",
+          "name": "Frîslant",
+          "k_ipa": "[ˈfriːs.lant]",
+          "k_adj": "Frîslantsch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 12,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_hungary",
+          "name": "Ungern",
+          "k_ipa": "[ˈʊ.ŋɛrn]",
+          "k_adj": "Ungerner",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 34,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_italy",
+          "name": "Italîe",
+          "k_ipa": "[ɪ.ta.ˈliː.ɛ]",
+          "k_adj": "Italisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 22,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_leon",
+          "name": "Astûrjen",
+          "k_ipa": "[ˈas.tuːr.jɛn]",
+          "k_adj": "Astûrisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 7,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_lotharingia",
+          "name": "Lôtringen",
+          "k_ipa": "[ˈloː.trɪ.ŋɛn]",
+          "k_adj": "Lôtringisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 23,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_navarra",
+          "name": "Navarra",
+          "k_ipa": "[ˈna.va.ra]",
+          "k_adj": "Navarrasch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 5,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_pomerania",
+          "name": "Pommern",
+          "k_ipa": "[ˈpɔ.mɛrn]",
+          "k_adj": "Pommerisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 20,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_romagna",
+          "name": "Romanje",
+          "k_ipa": "[rɔ.ˈma.ɲə]",
+          "k_adj": "Romanjisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 15,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_sardinia",
+          "name": "Sardînjen",
+          "k_ipa": "[ˈsar.diː.ɲən]",
+          "k_adj": "Sardînisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 8,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_sorbia",
+          "name": "Sorbenlant",
+          "k_ipa": "[ˈsɔr.bɛn.lant]",
+          "k_adj": "Sorbenlantsch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 13,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_spanish_galicia",
+          "name": "Galîzjen",
+          "k_ipa": "[ˈɡa.liːts.jɛn]",
+          "k_adj": "Galîzisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 11,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_valencia",
+          "name": "Aragôn",
+          "k_ipa": "[a.ra.ˈɣoːn]",
+          "k_adj": "Aragônsch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 19,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "x_script_3965",
+          "name": "Brâbant",
+          "k_ipa": "[ˈbraː.bant]",
+          "k_adj": "Brâbantisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 4,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "x_script_4328",
+          "name": "Sizîljen",
+          "k_ipa": "[ˈsɪ.tsiː.ʎən]",
+          "k_adj": "Sizîlisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 5,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_goryeo": {
+      "empire_key": "e_goryeo",
+      "capital_kingdom": "k_silla",
+      "capital_kingdom_v2_name": "Schilla",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "silla",
+      "dominant_substrate_culture": "silla",
+      "dominant_transmission_culture": "Samhan",
+      "kingdom_track_counts": {
+        "Track_K_Sino": 3
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_baekje",
+          "name": "Bêkdsche",
+          "k_ipa": "[ˈbeːk.dʒə]",
+          "k_adj": "Bêkdschisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 11,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_goguryeo",
+          "name": "Gogurjô",
+          "k_ipa": "[ɡɔ.ɣʊr.ˈjoː]",
+          "k_adj": "Gogurjôsch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 16,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_silla",
+          "name": "Schilla",
+          "k_ipa": "[ˈʃɪl.la]",
+          "k_adj": "Schillasch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 21,
+          "is_capital_kingdom": true
+        }
+      ]
+    },
+    "e_guinea": {
+      "empire_key": "e_guinea",
+      "capital_kingdom": "k_guinea",
+      "capital_kingdom_v2_name": "Krûlant",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "Bobo-Akan",
+      "dominant_substrate_culture": "Yorubo-Guani-Gur",
+      "dominant_transmission_culture": "Yorubo-Guani-Gur",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 7
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_akan",
+          "name": "Akan",
+          "k_ipa": "[a.ˈkan]",
+          "k_adj": "Akanisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 17,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_borgu",
+          "name": "Barîba",
+          "k_ipa": "[ˈba.riː.ba]",
+          "k_adj": "Barîbasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 9,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_guinea",
+          "name": "Krûlant",
+          "k_ipa": "[ˈkruː.lant]",
+          "k_adj": "Krûlantsch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 21,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_gur",
+          "name": "Gurlant",
+          "k_ipa": "[ˈɡʊr.lant]",
+          "k_adj": "Gurlantsch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 8,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_igbo-benue",
+          "name": "Igbobenue",
+          "k_ipa": "[ɪɡ.bɔ.bɛ.ˈnʊ.ɛ]",
+          "k_adj": "Igbobenuisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 9,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_kong",
+          "name": "Senûfolant",
+          "k_ipa": "[ˈsɛ.nuː.fɔ.lant]",
+          "k_adj": "Senûfolantsch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 11,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_yorubaland",
+          "name": "Îfe",
+          "k_ipa": "[ˈiː.fə]",
+          "k_adj": "Îfeisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 14,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_illyria": {
+      "empire_key": "e_illyria",
+      "capital_kingdom": "k_croatia",
+      "capital_kingdom_v2_name": "Kroâtjen",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "serbian",
+      "dominant_substrate_culture": "serbian",
+      "dominant_transmission_culture": "greek",
+      "kingdom_track_counts": {
+        "Track_K_Cap": 3,
+        "Track_K_Choronym": 1
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_croatia",
+          "name": "Kroâtjen",
+          "k_ipa": "[ˈkrɔ.aːt.jɛn]",
+          "k_adj": "Kroâtisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 24,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_epirus",
+          "name": "Epîrus",
+          "k_ipa": "[ˈɛ.piː.rʊs]",
+          "k_adj": "Epîrusisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 11,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_sicily",
+          "name": "Sûtitalîe",
+          "k_ipa": "[suː.tɪ.ta.ˈliː.ɛ]",
+          "k_adj": "Sûtitalisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 9,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_venice",
+          "name": "Venezie",
+          "k_ipa": "[vɛ.nɛ.ˈtsɪ.ɛ]",
+          "k_adj": "Veneziisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 6,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_japan": {
+      "empire_key": "e_japan",
+      "capital_kingdom": "k_yamato",
+      "capital_kingdom_v2_name": "Jamato",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "japanese",
+      "dominant_substrate_culture": "japanese",
+      "dominant_transmission_culture": "japanese",
+      "kingdom_track_counts": {
+        "Track_K_Sino": 4
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_azuma",
+          "name": "Asuma",
+          "k_ipa": "[ˈa.zʊ.ma]",
+          "k_adj": "Asumasch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 23,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_hitakami",
+          "name": "Hitakami",
+          "k_ipa": "[ˈhɪ.ta.ka.mɪ]",
+          "k_adj": "Hitakamisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 7,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_tsukushi",
+          "name": "Zukuschi",
+          "k_ipa": "[ˈtsʊ.kʊ.ʃɪ]",
+          "k_adj": "Zukuschisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 10,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_yamato",
+          "name": "Jamato",
+          "k_ipa": "[ˈja.ma.tɔ]",
+          "k_adj": "Jamatosch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 26,
+          "is_capital_kingdom": true
+        }
+      ]
+    },
+    "e_jingyang": {
+      "empire_key": "e_jingyang",
+      "capital_kingdom": "k_shannan",
+      "capital_kingdom_v2_name": "Schannan",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "han",
+      "dominant_substrate_culture": "han",
+      "dominant_transmission_culture": "han",
+      "kingdom_track_counts": {
+        "Track_K_Sino": 7
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_fujian",
+          "name": "Fudschian",
+          "k_ipa": "[fʊ.dʒɪ.ˈan]",
+          "k_adj": "Fudschianisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 9,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_huainan",
+          "name": "Huainan",
+          "k_ipa": "[hʊ.aɪ.ˈnan]",
+          "k_adj": "Huainanisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 10,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_hunan",
+          "name": "Hunan",
+          "k_ipa": "[hʊ.ˈnan]",
+          "k_adj": "Hunanisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 9,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_jiangdong",
+          "name": "Dschiangdong",
+          "k_ipa": "[ˈdʒɪ.aŋ.dɔŋ]",
+          "k_adj": "Dschiangdongisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 8,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_jiangxi",
+          "name": "Dschiangschi",
+          "k_ipa": "[ˈdʒɪ.aŋ.ʃɪ]",
+          "k_adj": "Dschiangschisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 14,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_liangzhe",
+          "name": "Liangdsche",
+          "k_ipa": "[lɪ.ˈaŋ.dʒɛ]",
+          "k_adj": "Liangdschisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 11,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_shannan",
+          "name": "Schannan",
+          "k_ipa": "[ʃa.ˈnan]",
+          "k_adj": "Schannanisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 19,
+          "is_capital_kingdom": true
+        }
+      ]
+    },
+    "e_kambuja": {
+      "empire_key": "e_kambuja",
+      "capital_kingdom": "k_funan",
+      "capital_kingdom_v2_name": "Kambudscha",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "khmer",
+      "dominant_substrate_culture": "khmer",
+      "dominant_transmission_culture": "khmer",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 3
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_champa",
+          "name": "Tschampa",
+          "k_ipa": "[ˈtʃam.pa]",
+          "k_adj": "Tschampasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 6,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_chenla",
+          "name": "Tschenla",
+          "k_ipa": "[ˈtʃɛn.la]",
+          "k_adj": "Tschenlasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 8,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_funan",
+          "name": "Kambudscha",
+          "k_ipa": "[ˈkam.bʊ.dʒa]",
+          "k_adj": "Kambudschasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 18,
+          "is_capital_kingdom": true
+        }
+      ]
+    },
+    "e_kanem_bornu": {
+      "empire_key": "e_kanem_bornu",
+      "capital_kingdom": "k_darfur",
+      "capital_kingdom_v2_name": "Dâdschû",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "sao",
+      "dominant_substrate_culture": "Hausa-Mashriqi",
+      "dominant_transmission_culture": "Hausa-Mashriqi",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 4
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_darfur",
+          "name": "Dâdschû",
+          "k_ipa": "[daː.ˈdʒuː]",
+          "k_adj": "Dâdschûsch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 16,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_hausaland",
+          "name": "Hausalant",
+          "k_ipa": "[ˈhaʊ.za.lant]",
+          "k_adj": "Hausalantsch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 17,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_kanem",
+          "name": "Kanem",
+          "k_ipa": "[ˈka.nɛm]",
+          "k_adj": "Kanemisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 6,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_sao",
+          "name": "Sao",
+          "k_ipa": "[ˈsa.ɔ]",
+          "k_adj": "Saosch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 13,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_kirghiz_khanate": {
+      "empire_key": "e_kirghiz_khanate",
+      "capital_kingdom": "k_naimania",
+      "capital_kingdom_v2_name": "Kargassîa",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "mongol",
+      "dominant_substrate_culture": "mongol",
+      "dominant_transmission_culture": "Tagul",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 1
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_naimania",
+          "name": "Kargassîa",
+          "k_ipa": "[ˈkar.ɡa.siː.a]",
+          "k_adj": "Kargassîasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 32,
+          "is_capital_kingdom": true
+        }
+      ]
+    },
+    "e_liangyi": {
+      "empire_key": "e_liangyi",
+      "capital_kingdom": "k_kuizhou",
+      "capital_kingdom_v2_name": "Kuidschou",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "han",
+      "dominant_substrate_culture": "han",
+      "dominant_transmission_culture": "han",
+      "kingdom_track_counts": {
+        "Track_K_Sino": 6
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_dali",
+          "name": "Nandschao",
+          "k_ipa": "[ˈnan.dʒa.ɔ]",
+          "k_adj": "Nandschaosch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 17,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_dongchuan",
+          "name": "Dongtschuan",
+          "k_ipa": "[dɔŋ.tʃʊ.ˈan]",
+          "k_adj": "Dongtschuanisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 12,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_kuizhou",
+          "name": "Kuidschou",
+          "k_ipa": "[kʊ.ɪ.ˈdʒɔʊ]",
+          "k_adj": "Kuidschousch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 17,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_qianzhong",
+          "name": "Tschiandschong",
+          "k_ipa": "[ˈtʃɪ.an.dʒɔŋ]",
+          "k_adj": "Tschiandschongisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 18,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_xichuan",
+          "name": "Schitschuan",
+          "k_ipa": "[ʃɪ.tʃʊ.ˈan]",
+          "k_adj": "Schitschuanisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 12,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_xingyuan",
+          "name": "Schingjuan",
+          "k_ipa": "[ʃɪŋ.jʊ.ˈan]",
+          "k_adj": "Schingjuanisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 13,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_lingnan": {
+      "empire_key": "e_lingnan",
+      "capital_kingdom": "k_lingnan",
+      "capital_kingdom_v2_name": "Lingnan",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "han",
+      "dominant_substrate_culture": "Huixun",
+      "dominant_transmission_culture": "han",
+      "kingdom_track_counts": {
+        "Track_K_Sino": 3
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_lingnan",
+          "name": "Lingnan",
+          "k_ipa": "[lɪŋ.ˈnan]",
+          "k_adj": "Lingnanisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 22,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_lingxi",
+          "name": "Lingschi",
+          "k_ipa": "[ˈlɪŋ.ʃɪ]",
+          "k_adj": "Lingschisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 21,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_viet",
+          "name": "Namwiet",
+          "k_ipa": "[nam.wɪ.ˈɛt]",
+          "k_adj": "Namwietisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 9,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_macedonia": {
+      "empire_key": "e_macedonia",
+      "capital_kingdom": "k_hellas",
+      "capital_kingdom_v2_name": "Hellas",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "greek",
+      "dominant_substrate_culture": "greek",
+      "dominant_transmission_culture": "greek",
+      "kingdom_track_counts": {
+        "Track_K_Anchor": 1,
+        "Track_K_Choronym": 1
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_hellas",
+          "name": "Hellas",
+          "k_ipa": "[ˈhɛl.las]",
+          "k_adj": "Hellasisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 14,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_thessalonika",
+          "name": "Bizantjen",
+          "k_ipa": "[ˈbɪ.tsant.jɛn]",
+          "k_adj": "Bizantisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 3,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_maghreb": {
+      "empire_key": "e_maghreb",
+      "capital_kingdom": "k_africa",
+      "capital_kingdom_v2_name": "Îfrîkîja",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "butr",
+      "dominant_substrate_culture": "butr",
+      "dominant_transmission_culture": "butr",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 3
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_africa",
+          "name": "Îfrîkîja",
+          "k_ipa": "[ˈiː.friː.kiː.ja]",
+          "k_adj": "Îfrîkîjasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 21,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_anbiya",
+          "name": "Anbîja",
+          "k_ipa": "[ˈan.biː.ja]",
+          "k_adj": "Anbîjasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 10,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_sahara",
+          "name": "Sahâra",
+          "k_ipa": "[ˈsa.haː.ra]",
+          "k_adj": "Sahârasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 15,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_mali": {
+      "empire_key": "e_mali",
+      "capital_kingdom": "k_mali",
+      "capital_kingdom_v2_name": "Manding",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "butr",
+      "dominant_substrate_culture": "Soninke-Malinke-Butr",
+      "dominant_transmission_culture": "bedouin",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 7
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_ghana",
+          "name": "Wagadu",
+          "k_ipa": "[ˈwa.ɣa.dʊ]",
+          "k_adj": "Wagadusch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 16,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_gurma",
+          "name": "Gurma",
+          "k_ipa": "[ˈɡʊr.ma]",
+          "k_adj": "Gurmasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 11,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_jenne",
+          "name": "Mâsina",
+          "k_ipa": "[ˈmaː.zɪ.na]",
+          "k_adj": "Mâsinasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 6,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_kaabu",
+          "name": "Bainuklant",
+          "k_ipa": "[ˈbaɪ.nʊ.klant]",
+          "k_adj": "Bainuklantsch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 8,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_mali",
+          "name": "Manding",
+          "k_ipa": "[ˈman.dɪŋ]",
+          "k_adj": "Mandingisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 16,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_songhay",
+          "name": "Kawkaw",
+          "k_ipa": "[ˈkaw.kaw]",
+          "k_adj": "Kawkawisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 8,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_takrur",
+          "name": "Takrûr",
+          "k_ipa": "[ta.ˈkruːr]",
+          "k_adj": "Takrûrisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 10,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_mongolia": {
+      "empire_key": "e_mongolia",
+      "capital_kingdom": "k_buryatia",
+      "capital_kingdom_v2_name": "Kurîkan",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "Kopti",
+      "dominant_substrate_culture": "mongol",
+      "dominant_transmission_culture": "mongol",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 4
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_buryatia",
+          "name": "Kurîkan",
+          "k_ipa": "[kʊ.riː.ˈkan]",
+          "k_adj": "Kurîkanisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 63,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_gobi",
+          "name": "Gobi",
+          "k_ipa": "[ˈɡɔ.bɪ]",
+          "k_adj": "Gobisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 9,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_otuken",
+          "name": "Ötüken",
+          "k_ipa": "[ˈøː.tyː.kən]",
+          "k_adj": "Ötükisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 25,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_shiwei",
+          "name": "Schiwêi",
+          "k_ipa": "[ˈʃɪ.weː.ɪ]",
+          "k_adj": "Schiwêisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 3,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_nusantara": {
+      "empire_key": "e_nusantara",
+      "capital_kingdom": "k_maluku",
+      "capital_kingdom_v2_name": "Maluku",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "maluku",
+      "dominant_substrate_culture": "maluku",
+      "dominant_transmission_culture": "maluku",
+      "kingdom_track_counts": {
+        "Track_K_Cap": 3,
+        "Track_K_Choronym": 3
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_kabisay-an",
+          "name": "Kabisajan",
+          "k_ipa": "[ka.bɪ.za.ˈjan]",
+          "k_adj": "Kabisajanisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 14,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_liuqiu",
+          "name": "Liukiu",
+          "k_ipa": "[ˈlɪ.ʊ.kɪ.ʊ]",
+          "k_adj": "Liukiusch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 3,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_lusung",
+          "name": "Lusung",
+          "k_ipa": "[ˈlʊ.zʊŋ]",
+          "k_adj": "Lusungisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 13,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_maluku",
+          "name": "Maluku",
+          "k_ipa": "[ˈma.lʊ.kʊ]",
+          "k_adj": "Malukusch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 16,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_ruucuu",
+          "name": "Rûkû",
+          "k_ipa": "[ruː.ˈkuː]",
+          "k_adj": "Rûkûsch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 2,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_sulawesi",
+          "name": "Luwu",
+          "k_ipa": "[ˈlʊ.wʊ]",
+          "k_adj": "Luwusch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 14,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_oriens": {
+      "empire_key": "e_oriens",
+      "capital_kingdom": "k_syria",
+      "capital_kingdom_v2_name": "Sîrjen",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "levantine",
+      "dominant_substrate_culture": "levantine",
+      "dominant_transmission_culture": "Mashriqi-Armeno-Greek",
+      "kingdom_track_counts": {
+        "Track_K_Anchor": 1
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_syria",
+          "name": "Sîrjen",
+          "k_ipa": "[ˈsiːr.jɛn]",
+          "k_adj": "Sîrisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 22,
+          "is_capital_kingdom": true
+        }
+      ]
+    },
+    "e_persia": {
+      "empire_key": "e_persia",
+      "capital_kingdom": "k_khorasan",
+      "capital_kingdom_v2_name": "Chorâsân",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "turkish",
+      "dominant_substrate_culture": "tajik",
+      "dominant_transmission_culture": "daylamite",
+      "kingdom_track_counts": {
+        "Track_K_Cap": 1,
+        "Track_K_Choronym": 3
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_daylam",
+          "name": "Dêlam",
+          "k_ipa": "[ˈdeː.lam]",
+          "k_adj": "Dêlamisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 18,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_kabulistan",
+          "name": "Kabulistân",
+          "k_ipa": "[ka.bʊ.lɪs.ˈtaːn]",
+          "k_adj": "Kabulistânsch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 7,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_khorasan",
+          "name": "Chorâsân",
+          "k_ipa": "[xɔ.raː.ˈzaːn]",
+          "k_adj": "Chorâsânsch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 26,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_makran",
+          "name": "Makran",
+          "k_ipa": "[ma.ˈkran]",
+          "k_adj": "Makranisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 13,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_rajastan": {
+      "empire_key": "e_rajastan",
+      "capital_kingdom": "k_punjab",
+      "capital_kingdom_v2_name": "Takkadesa",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "sindhi",
+      "dominant_substrate_culture": "hindustani",
+      "dominant_transmission_culture": "sindhi",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 9
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_delhi",
+          "name": "Kuru",
+          "k_ipa": "[ˈkʊ.rʊ]",
+          "k_adj": "Kurusch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 12,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_gujarat",
+          "name": "Gudschârât",
+          "k_ipa": "[ɡʊ.dʒaː.ˈraːt]",
+          "k_adj": "Gudschârâtisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 13,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_himalaya",
+          "name": "Himâlaja",
+          "k_ipa": "[ˈhɪ.maː.la.ja]",
+          "k_adj": "Himâlajasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 16,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_kashmir",
+          "name": "Kaschmîr",
+          "k_ipa": "[kaʃ.ˈmiːr]",
+          "k_adj": "Kaschmîrisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 6,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_kosala",
+          "name": "Kosala",
+          "k_ipa": "[ˈkɔ.za.la]",
+          "k_adj": "Kosalasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 16,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_malwa",
+          "name": "Malwa",
+          "k_ipa": "[ˈmal.wa]",
+          "k_adj": "Malwasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 12,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_punjab",
+          "name": "Takkadesa",
+          "k_ipa": "[ˈta.ka.dɛ.za]",
+          "k_adj": "Takkadesasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 19,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_rajputana",
+          "name": "Mâru",
+          "k_ipa": "[ˈmaː.rʊ]",
+          "k_adj": "Mârusch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 15,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_sindh",
+          "name": "Sint",
+          "k_ipa": "[sɪnt]",
+          "k_adj": "Sintisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 12,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_russia": {
+      "empire_key": "e_russia",
+      "capital_kingdom": "k_white_rus",
+      "capital_kingdom_v2_name": "Polôtjen",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "Ruthenian",
+      "dominant_substrate_culture": "Ruthenian",
+      "dominant_transmission_culture": "Ruthenian",
+      "kingdom_track_counts": {
+        "Track_K_Anchor": 1,
+        "Track_K_Cap": 1,
+        "Track_K_Choronym": 3
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_bjarmaland",
+          "name": "Bjarmalant",
+          "k_ipa": "[ˈbjar.ma.lant]",
+          "k_adj": "Bjarmalantsch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 15,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_novgorod",
+          "name": "Novgorot",
+          "k_ipa": "[nɔv.ɡɔ.ˈrɔt]",
+          "k_adj": "Novgorotisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 11,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_opolye",
+          "name": "Opôlje",
+          "k_ipa": "[ɔ.ˈpoː.ʎə]",
+          "k_adj": "Opôljisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 11,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_ruthenia",
+          "name": "Rûssen",
+          "k_ipa": "[ˈruː.sən]",
+          "k_adj": "Rûssisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 19,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_white_rus",
+          "name": "Polôtjen",
+          "k_ipa": "[ˈpɔ.loːt.jɛn]",
+          "k_adj": "Polôtisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 21,
+          "is_capital_kingdom": true
+        }
+      ]
+    },
+    "e_scandinavia": {
+      "empire_key": "e_scandinavia",
+      "capital_kingdom": "k_norway",
+      "capital_kingdom_v2_name": "Norwêgen",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "norwegian",
+      "dominant_substrate_culture": "norwegian",
+      "dominant_transmission_culture": "norwegian",
+      "kingdom_track_counts": {
+        "Track_K_Anchor": 5
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_denmark",
+          "name": "Dênemarc",
+          "k_ipa": "[ˈdeː.nɛ.mark]",
+          "k_adj": "Dênemarcisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 14,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_finland",
+          "name": "Vinlant",
+          "k_ipa": "[ˈvɪn.lant]",
+          "k_adj": "Vinlantsch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 19,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_norway",
+          "name": "Norwêgen",
+          "k_ipa": "[ˈnɔr.weː.ɣən]",
+          "k_adj": "Norwêgisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 30,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_sapmi",
+          "name": "Finnmarch",
+          "k_ipa": "[ˈfɪn.marx]",
+          "k_adj": "Finnmarchisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 24,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_sweden",
+          "name": "Swêden",
+          "k_ipa": "[ˈsweː.dən]",
+          "k_adj": "Swêdisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 25,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_siberia": {
+      "empire_key": "e_siberia",
+      "capital_kingdom": "k_sibir",
+      "capital_kingdom_v2_name": "Sawîrjen",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "khanty",
+      "dominant_substrate_culture": "khanty",
+      "dominant_transmission_culture": "khanty",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 3
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_ob",
+          "name": "Oblant",
+          "k_ipa": "[ˈɔ.blant]",
+          "k_adj": "Oblantsch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 16,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_sibir",
+          "name": "Sawîrjen",
+          "k_ipa": "[ˈsa.wiːr.jɛn]",
+          "k_adj": "Sawîrisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 17,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_yugra",
+          "name": "Jugra",
+          "k_ipa": "[ˈjʊ.ɡra]",
+          "k_adj": "Jugrasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 12,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_srivijaya": {
+      "empire_key": "e_srivijaya",
+      "capital_kingdom": "k_malayadvipa",
+      "capital_kingdom_v2_name": "Malâjadwîpa",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "malay",
+      "dominant_substrate_culture": "malay",
+      "dominant_transmission_culture": "malay",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 4
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_hujung_medini",
+          "name": "Hudschungmedîni",
+          "k_ipa": "[ˈhʊ.dʒʊŋ.mɛ.diː.nɪ]",
+          "k_adj": "Hudschungmedînisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 11,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_malayadvipa",
+          "name": "Malâjadwîpa",
+          "k_ipa": "[ˈma.laː.jad.wiː.pa]",
+          "k_adj": "Malâjadwîpasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 26,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_tanjungnagara",
+          "name": "Kutai",
+          "k_ipa": "[kʊ.ˈtaɪ]",
+          "k_adj": "Kutaisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 21,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_yavakadvipa",
+          "name": "Jawakadwîpa",
+          "k_ipa": "[ˈja.wa.kad.wiː.pa]",
+          "k_adj": "Jawakadwîpasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 10,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_suvarnabhumi": {
+      "empire_key": "e_suvarnabhumi",
+      "capital_kingdom": "k_pagan",
+      "capital_kingdom_v2_name": "Pyûlant",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "burmese",
+      "dominant_substrate_culture": "burmese",
+      "dominant_transmission_culture": "burmese",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 2
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_dvaravati",
+          "name": "Dwârawatî",
+          "k_ipa": "[dwaː.ra.wa.ˈtiː]",
+          "k_adj": "Dwârawatîsch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 19,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_pagan",
+          "name": "Pyûlant",
+          "k_ipa": "[ˈpjuː.lant]",
+          "k_adj": "Pyûlantsch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 34,
+          "is_capital_kingdom": true
+        }
+      ]
+    },
+    "e_tartaria": {
+      "empire_key": "e_tartaria",
+      "capital_kingdom": "k_dzungaria",
+      "capital_kingdom_v2_name": "Bêting",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "kirghiz",
+      "dominant_substrate_culture": "Tagul",
+      "dominant_transmission_culture": "kirghiz",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 5
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_cuman",
+          "name": "Sakasteppe",
+          "k_ipa": "[sa.kas.ˈtɛ.pə]",
+          "k_adj": "Sakasteppisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 16,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_dzungaria",
+          "name": "Bêting",
+          "k_ipa": "[ˈbeː.tɪŋ]",
+          "k_adj": "Bêtingisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 25,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_kipchak",
+          "name": "Kimâken",
+          "k_ipa": "[ˈkɪ.maː.kən]",
+          "k_adj": "Kimâkisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 10,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_saryarka",
+          "name": "Irtîsch",
+          "k_ipa": "[ɪr.ˈtiːʃ]",
+          "k_adj": "Irtîschisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 32,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_zhetysu",
+          "name": "Karluklant",
+          "k_ipa": "[ˈkar.lʊ.klant]",
+          "k_adj": "Karluklantsch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 26,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_tibet": {
+      "empire_key": "e_tibet",
+      "capital_kingdom": "k_kham",
+      "capital_kingdom_v2_name": "Kam",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "han",
+      "dominant_substrate_culture": "sumpa",
+      "dominant_transmission_culture": "han",
+      "kingdom_track_counts": {
+        "Track_K_Cap": 1,
+        "Track_K_Choronym": 7
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_amdo",
+          "name": "Do-Smat",
+          "k_ipa": "[dɔ smat]",
+          "k_adj": "Do-Smatisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 27,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_guge",
+          "name": "Schangschung",
+          "k_ipa": "[ˈʃaŋ.ʃʊŋ]",
+          "k_adj": "Schangschungisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 15,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_gyalrong",
+          "name": "Sumpa",
+          "k_ipa": "[ˈsʊm.pa]",
+          "k_adj": "Sumpasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 19,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_kham",
+          "name": "Kam",
+          "k_ipa": "[kam]",
+          "k_adj": "Kamisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 27,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_lhomon",
+          "name": "Lhomon",
+          "k_ipa": "[lhɔ.ˈmɔn]",
+          "k_adj": "Lhomonisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 15,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_maryul",
+          "name": "Marjül",
+          "k_ipa": "[ˈmar.jyːl]",
+          "k_adj": "Marjülisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 16,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_tsang",
+          "name": "Zang",
+          "k_ipa": "[tsaŋ]",
+          "k_adj": "Zangisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 10,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_u",
+          "name": "Ü",
+          "k_ipa": "[yː]",
+          "k_adj": "Üisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 17,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_turan": {
+      "empire_key": "e_turan",
+      "capital_kingdom": "k_transoxiana",
+      "capital_kingdom_v2_name": "Sogdjen",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "turkish",
+      "dominant_substrate_culture": "sogdian",
+      "dominant_transmission_culture": "turkish",
+      "kingdom_track_counts": {
+        "Track_K_Choronym": 4
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_khotan",
+          "name": "Chotan",
+          "k_ipa": "[xɔ.ˈtan]",
+          "k_adj": "Chotanisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 20,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_oghuz_il",
+          "name": "Ogusil",
+          "k_ipa": "[ˈɔ.ɣʊ.zɪl]",
+          "k_adj": "Ogusilisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 30,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_syr_darya",
+          "name": "Sîrdarja",
+          "k_ipa": "[ˈsiːr.dar.ja]",
+          "k_adj": "Sîrdarjasch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 10,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_transoxiana",
+          "name": "Sogdjen",
+          "k_ipa": "[ˈsɔɡd.jɛn]",
+          "k_adj": "Sogdisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 35,
+          "is_capital_kingdom": true
+        }
+      ]
+    },
+    "e_volga-ural": {
+      "empire_key": "e_volga-ural",
+      "capital_kingdom": "k_bashkiria",
+      "capital_kingdom_v2_name": "Baschkîrjen",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "laktan",
+      "dominant_substrate_culture": "laktan",
+      "dominant_transmission_culture": "laktan",
+      "kingdom_track_counts": {
+        "Track_K_Cap": 2,
+        "Track_K_Choronym": 1
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_bashkiria",
+          "name": "Baschkîrjen",
+          "k_ipa": "[ˈbaʃ.kiːr.jɛn]",
+          "k_adj": "Baschkîrisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 30,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_permia",
+          "name": "Udmurtjen",
+          "k_ipa": "[ˈʊd.mʊrt.jɛn]",
+          "k_adj": "Udmurtisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 4,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_volga_bulgaria",
+          "name": "Wolgabûlgarîe",
+          "k_ipa": "[wɔl.ɡa.buːl.ɡa.ˈriː.ɛ]",
+          "k_adj": "Wolgabûlgarisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 12,
+          "is_capital_kingdom": false
+        }
+      ]
+    },
+    "e_wendish_empire": {
+      "empire_key": "e_wendish_empire",
+      "capital_kingdom": "k_lithuania",
+      "capital_kingdom_v2_name": "Litouwen",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "Russo-Lithuanian",
+      "dominant_substrate_culture": "Russo-Lithuanian",
+      "dominant_transmission_culture": "Russo-Lithuanian",
+      "kingdom_track_counts": {
+        "Track_K_Anchor": 1,
+        "Track_K_Cap": 1
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_esthonia",
+          "name": "Estlant",
+          "k_ipa": "[ˈɛst.lant]",
+          "k_adj": "Estlantsch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 7,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_lithuania",
+          "name": "Litouwen",
+          "k_ipa": "[ˈlɪ.tɔʊ.wən]",
+          "k_adj": "Litouwisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 26,
+          "is_capital_kingdom": true
+        }
+      ]
+    },
+    "e_west_slavia": {
+      "empire_key": "e_west_slavia",
+      "capital_kingdom": "k_poland",
+      "capital_kingdom_v2_name": "Polen",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "polish",
+      "dominant_substrate_culture": "polish",
+      "dominant_transmission_culture": "mogyer",
+      "kingdom_track_counts": {
+        "Track_K_Anchor": 1,
+        "Track_K_Cap": 2,
+        "Track_K_Choronym": 1
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_bohemia",
+          "name": "Bêhem",
+          "k_ipa": "[ˈbeː.hɛm]",
+          "k_adj": "Bêhemisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 8,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_galicia-volhynia",
+          "name": "Wolînjen",
+          "k_ipa": "[ˈwɔ.liː.ɲən]",
+          "k_adj": "Wolînisch",
+          "kingdom_track": "Track_K_Choronym",
+          "county_count": 11,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_moravia",
+          "name": "Mêren",
+          "k_ipa": "[ˈmeː.rən]",
+          "k_adj": "Mêrisch",
+          "kingdom_track": "Track_K_Cap",
+          "county_count": 15,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_poland",
+          "name": "Polen",
+          "k_ipa": "[ˈpɔ.lɛn]",
+          "k_adj": "Polisch",
+          "kingdom_track": "Track_K_Anchor",
+          "county_count": 36,
+          "is_capital_kingdom": true
+        }
+      ]
+    },
+    "e_yongliang": {
+      "empire_key": "e_yongliang",
+      "capital_kingdom": "k_xia",
+      "capital_kingdom_v2_name": "Schia",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "han",
+      "dominant_substrate_culture": "han",
+      "dominant_transmission_culture": "han",
+      "kingdom_track_counts": {
+        "Track_K_Sino": 3
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_guannei",
+          "name": "Guannei",
+          "k_ipa": "[ɡʊ.a.ˈnɛɪ]",
+          "k_adj": "Guanneisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 23,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_hexi",
+          "name": "Heschi",
+          "k_ipa": "[ˈhɛ.ʃɪ]",
+          "k_adj": "Heschisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 23,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_xia",
+          "name": "Schia",
+          "k_ipa": "[ˈʃɪ.a]",
+          "k_adj": "Schiasch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 27,
+          "is_capital_kingdom": true
+        }
+      ]
+    },
+    "e_zhongyuan": {
+      "empire_key": "e_zhongyuan",
+      "capital_kingdom": "k_qingxu",
+      "capital_kingdom_v2_name": "Tschingschü",
+      "chancellery_rank_frame": "Imperi",
+      "dominant_coinage_culture": "han",
+      "dominant_substrate_culture": "han",
+      "dominant_transmission_culture": "han",
+      "kingdom_track_counts": {
+        "Track_K_Sino": 6
+      },
+      "constituent_kingdoms_v2": [
+        {
+          "kingdom_key": "k_daibei",
+          "name": "Daibêi",
+          "k_ipa": "[ˈdaɪ.beː.ɪ]",
+          "k_adj": "Daibêisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 14,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_hebei",
+          "name": "Hebêi",
+          "k_ipa": "[ˈhɛ.beː.ɪ]",
+          "k_adj": "Hebêisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 15,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_hedong",
+          "name": "Hedong",
+          "k_ipa": "[ˈhɛ.dɔŋ]",
+          "k_adj": "Hedongisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 15,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_henan",
+          "name": "Henan",
+          "k_ipa": "[hɛ.ˈnan]",
+          "k_adj": "Henanisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 15,
+          "is_capital_kingdom": false
+        },
+        {
+          "kingdom_key": "k_qingxu",
+          "name": "Tschingschü",
+          "k_ipa": "[ˈtʃɪŋ.ʃyː]",
+          "k_adj": "Tschingschüisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 17,
+          "is_capital_kingdom": true
+        },
+        {
+          "kingdom_key": "k_youji",
+          "name": "Joudschi",
+          "k_ipa": "[ˈjɔʊ.dʒɪ]",
+          "k_adj": "Joudschisch",
+          "kingdom_track": "Track_K_Sino",
+          "county_count": 10,
+          "is_capital_kingdom": false
+        }
+      ]
+    }
+  }
+}
