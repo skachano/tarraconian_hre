@@ -9,12 +9,12 @@
     "phonotactic_failures_remaining": 0,
     "adjacent_barony_exact_remaining": 1,
     "stats": {
-      "adjacent_barony_disambiguated": 83,
+      "adjacent_barony_disambiguated": 82,
       "adjacent_county_disambiguated": 49,
-      "baronies_with_neighbor_flags": 637,
+      "baronies_with_neighbor_flags": 635,
       "intra_county_disambiguated": 553,
-      "method:step1_ntr_candidate_rank_1": 62,
-      "method:step1_ntr_candidate_rank_2": 344,
+      "method:step1_ntr_candidate_rank_1": 63,
+      "method:step1_ntr_candidate_rank_2": 343,
       "method:step1_ntr_candidate_rank_3": 81,
       "method:step2_holding_generic": 65,
       "method:step3_centroid_direction_NE": 1
@@ -14101,10 +14101,10 @@
     "b_JAV_Bojang_Menje": {
       "barony_key": "b_JAV_Bojang_Menje",
       "is_occupied": true,
-      "name": "Tangkuban Parahu",
-      "b_tarr_direct": "Tangkuban Parahu",
-      "b_tarr_hist": "Tangkuban Parahu",
-      "b_ipa": "[ta.ŋkʊ.ˈban ˈpa.ra.hʊ]",
+      "name": "Tangkuban",
+      "b_tarr_direct": "Tangkuban",
+      "b_tarr_hist": "Tangkuban",
+      "b_ipa": "[ta.ŋkʊ.ˈban]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -14121,11 +14121,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Tangkuban Parahu (javanese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Tangkuban Parahu",
+      "phonological_pathway": "Tangkuban Parahu (javanese) -> [Rule 3 single-word mythological oronym] -> Tangkuban",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Tangkuban Parahu (Sundanese, phonetic adaptation)",
+      "b_origin": "Tangkuban (source: Tangkuban Parahu [Sundanese], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_JAV_Borobodur": {
@@ -27278,10 +27278,10 @@
     "b_abauj": {
       "barony_key": "b_abauj",
       "is_occupied": true,
-      "name": "Zemplînske Werchy",
+      "name": "Zemplîner Berge",
       "b_tarr_direct": "Zemplînske Werchy",
-      "b_tarr_hist": "Zemplînske Werchy",
-      "b_ipa": "[tsɛm.ˈpliːn.skə ˈwɛr.xɪ]",
+      "b_tarr_hist": "Zemplîner Berge",
+      "b_ipa": "[ˈtsɛm.pliː.nər ˈbɛr.ɡə]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -27297,17 +27297,17 @@
         "name": "Predslav",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Zemplínske vrchy (slovien) -> [Phonetic Mediation: magyar_to_tarraconian] -> Zemplînske werchy",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Zemplínske vrchy (slovien) -> [Slavic relational -ské -> -er + 'Berge'] -> Zemplîner Berge",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": {
         "dialect": "Ungwârer",
-        "local_form": "Zemplînske Werchy",
-        "local_ipa": "[tsɛm.ˈpliːn.skə ˈwɛr.xɪ]",
+        "local_form": "Zemplîner Berge",
+        "local_ipa": "[ˈtsɛm.pliː.nər ˈbɛr.ɡə]",
         "phonological_note": "Germano-Magyar Carpathian register preserving circumflex length directly onto Old Hungarian long vowels."
       },
-      "b_origin": "Zemplînske Werchy (source: Zemplínske vrchy [Slovak], phonetic adaptation)",
+      "b_origin": "Zemplîner Berge (source: Zemplínske vrchy [Slovak], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_abaya": {
@@ -27775,10 +27775,10 @@
     "b_abingdon": {
       "barony_key": "b_abingdon",
       "is_occupied": true,
-      "name": "Hwîtan Horsan",
+      "name": "Wîzenhors",
       "b_tarr_direct": "Hwîtan Horsan",
-      "b_tarr_hist": "Hwîtan Horsan",
-      "b_ipa": "[hwiː.ˈtan hɔr.ˈsan]",
+      "b_tarr_hist": "Wîzenhors",
+      "b_ipa": "[ˈwiː.tsɛ.ɲɔrs]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -27794,12 +27794,12 @@
         "name": "Æthelred",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Hwītan Horsan (anglo_saxon) -> [Phonetic Mediation: west_germanic_to_tarraconian] -> Hwîtan Horsan",
+      "calque_mode": "full_semantic_calque",
+      "phonological_pathway": "Hwītan Horsan (anglo_saxon) -> [Multi-word adjectival/genitive calque: white + horse] -> Wîzenhors",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Hwîtan Horsan (source: Hwītan Horsan [Old English], phonetic adaptation)",
+      "b_origin": "Wîzenhors (source: Hwītan Horsan [Old English], full semantic calque)",
       "b_anachronism": ""
     },
     "b_abivard": {
@@ -28500,10 +28500,10 @@
     "b_achit_nuur": {
       "barony_key": "b_achit_nuur",
       "is_occupied": true,
-      "name": "Atschit Nûr",
+      "name": "Atschitsê",
       "b_tarr_direct": "Atschit Nûr",
-      "b_tarr_hist": "Atschit Nûr",
-      "b_ipa": "[a.ˈtʃɪt nuːr]",
+      "b_tarr_hist": "Atschitsê",
+      "b_ipa": "[a.tʃɪ.ˈtseː]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -28519,12 +28519,12 @@
         "name": "Kizil-ool",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Achit Nuur (laktan) -> [Phonetic Mediation: mongolic_to_tarraconian] -> Atschit Nûr",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Achit Nuur (laktan) -> [Multi-word adjectival/genitive calque: achit + lake] -> Atschitsê",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Atschit Nûr (source: Achit Nuur [Middle Mongolian], phonetic adaptation)",
+      "b_origin": "Atschitsê (source: Achit Nuur [Middle Mongolian], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_achu": {
@@ -46504,10 +46504,10 @@
     "b_ascoli_piceno": {
       "barony_key": "b_ascoli_piceno",
       "is_occupied": true,
-      "name": "Ascoli Pitschen",
+      "name": "Pitzênisches Ascoli",
       "b_tarr_direct": "Ascoli Pitschen",
-      "b_tarr_hist": "Ascoli Pitschen",
-      "b_ipa": "[ˈas.kɔ.lɪ ˈpɪ.tʃən]",
+      "b_tarr_hist": "Pitzênisches Ascoli",
+      "b_ipa": "[ˈpɪ.tseː.nɪ.ʃɛs ˈas.kɔ.lɪ]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -46523,12 +46523,12 @@
         "name": "Wido",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Ascoli Piceno (lombard) -> [Phonetic Mediation: italo_romance_to_tarraconian] -> Ascoli Pitschen",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Ascoli Piceno (lombard) -> [Multi-word adjectival/genitive calque: picene + ascoli] -> Pitzênisches Ascoli",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Ascoli Pitschen (source: Ascoli Piceno [Italian], phonetic adaptation)",
+      "b_origin": "Pitzênisches Ascoli (source: Ascoli Piceno [Italian], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_asfanjay": {
@@ -47284,10 +47284,10 @@
     "b_askot": {
       "barony_key": "b_askot",
       "is_occupied": true,
-      "name": "Gorî Gangâ",
+      "name": "Wîz-Gange",
       "b_tarr_direct": "Gorî Gangâ",
-      "b_tarr_hist": "Gorî Gangâ",
-      "b_ipa": "[ɡɔ.ˈriː ɡa.ˈŋaː]",
+      "b_tarr_hist": "Wîz-Gange",
+      "b_ipa": "[wiːts ˈɡa.ŋɛ]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -47303,12 +47303,12 @@
         "name": "Bhuvana",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Gorī Gaṅgā (Himalayan) -> [Phonetic Mediation: indic_to_tarraconian] -> Gorî Gangâ",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Gorī Gaṅgā (Himalayan) -> [Multi-word adjectival/genitive calque: white + ganga] -> Wîz-Gange",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Gorî Gangâ (source: Gorī Gaṅgā [Hindi], phonetic adaptation)",
+      "b_origin": "Wîz-Gange (source: Gorī Gaṅgā [Hindi], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_asmaak": {
@@ -58338,10 +58338,10 @@
     "b_bars": {
       "barony_key": "b_bars",
       "is_occupied": true,
-      "name": "Stiavnickê Werchy",
+      "name": "Stiawnitzer Berge",
       "b_tarr_direct": "Stiavnickê Werchy",
-      "b_tarr_hist": "Stiavnickê Werchy",
-      "b_ipa": "[stɪ.av.nɪ.ˈkeː ˈwɛr.xɪ]",
+      "b_tarr_hist": "Stiawnitzer Berge",
+      "b_ipa": "[ˈstɪ.aw.nɪ.tsər ˈbɛr.ɡə]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -58357,19 +58357,19 @@
         "name": "Svatopluk",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Štiavnické vrchy (slovien) -> [Phonetic Mediation: gallo_romance_to_tarraconian] -> Stiavnickê werchy",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Štiavnické vrchy (slovien) -> [Slavic relational -cké -> -tzer + 'Berge'] -> Stiawnitzer Berge",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_zolyom",
           "county": "c_zolyom",
-          "name": "Stiavnickê Werchy"
+          "name": "Stiawnitzer Berge"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Stiavnickê Werchy (source: Štiavnické vrchy [Slovak], phonetic adaptation)",
+      "b_origin": "Stiawnitzer Berge (source: Štiavnické vrchy [Slovak], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_barskhan": {
@@ -60256,10 +60256,10 @@
     "b_bayreuth": {
       "barony_key": "b_bayreuth",
       "is_occupied": true,
-      "name": "Roter Main",
+      "name": "Rôter Main",
       "b_tarr_direct": "Roter Main",
-      "b_tarr_hist": "Roter Main",
-      "b_ipa": "[ˈrɔ.tər maɪn]",
+      "b_tarr_hist": "Rôter Main",
+      "b_ipa": "[ˈroː.tər maɪn]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -60275,12 +60275,12 @@
         "name": "Ernst",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Roter Main (bavarian) -> [Phonetic Mediation: greek_to_tarraconian] -> Roter Main",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Roter Main (bavarian) -> [Multi-word adjectival/genitive calque: red + main] -> Rôter Main",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Roter Main (Middle High German, phonetic adaptation)",
+      "b_origin": "Rôter Main (source: Roter Main [Middle High German], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_baza": {
@@ -63427,14 +63427,7 @@
       "calque_mode": "semantic_rupture_phonetic",
       "phonological_pathway": "Costa Ártabra (galician) -> [Rupture >=50y via andalusian (arabic_to_tarraconian)] -> Coste Ârtabre",
       "disambiguation_applied": null,
-      "neighbor_duplicate_flags": [
-        {
-          "relation": "adjacent_county",
-          "barony": "b_ferrol",
-          "county": "c_coruna",
-          "name": "Coste Ârtabre"
-        }
-      ],
+      "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
       "b_origin": "Coste Ârtabre (source: Costa Ártabra [Galician], historical phonetic mediation)",
       "b_anachronism": ""
@@ -64181,10 +64174,10 @@
     "b_bhanvad": {
       "barony_key": "b_bhanvad",
       "is_occupied": true,
-      "name": "Katschano Achât",
+      "name": "Katscher Bucht",
       "b_tarr_direct": "Katschano Achât",
-      "b_tarr_hist": "Katschano Achât",
-      "b_ipa": "[ˈka.tʃa.nɔ a.ˈxaːt]",
+      "b_tarr_hist": "Katscher Bucht",
+      "b_ipa": "[ˈka.tʃər bʊxt]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -64200,19 +64193,19 @@
         "name": "Agguka",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Kacchano Akhāt (gujarati) -> [Phonetic Mediation: indic_to_tarraconian] -> Katschano Akhât",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Kacchano Akhāt (gujarati) -> [Multi-word adjectival/genitive calque: kutch_gen + gulf] -> Katscher Bucht",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_lakhota",
           "county": "c_dhamalpur",
-          "name": "Katschano Achât"
+          "name": "Katscher Bucht"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Katschano Achât (source: Kacchano Akhāt [Gujarati], phonetic adaptation)",
+      "b_origin": "Katscher Bucht (source: Kacchano Akhāt [Gujarati], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_bharatpur": {
@@ -65951,10 +65944,10 @@
     "b_binh_dai": {
       "barony_key": "b_binh_dai",
       "is_occupied": true,
-      "name": "Kambudscha Krom",
+      "name": "Nider-Kambudscha",
       "b_tarr_direct": "Kambudscha Krom",
-      "b_tarr_hist": "Kambudscha Krom",
-      "b_ipa": "[ˈkam.bʊ.dʒa krɔm]",
+      "b_tarr_hist": "Nider-Kambudscha",
+      "b_ipa": "[ˈnɪ.dər ˈkam.bʊ.dʒa]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -65970,12 +65963,12 @@
         "name": "Ansadeva",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Kampuchea Krom (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Kambudscha Krom",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Kampuchea Krom (khmer) -> [Multi-word adjectival/genitive calque: lower + kampuchea] -> Nider-Kambudscha",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Kambudscha Krom (source: Kampuchea Krom [Old Khmer], phonetic adaptation)",
+      "b_origin": "Nider-Kambudscha (source: Kampuchea Krom [Old Khmer], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_binh_long": {
@@ -67107,10 +67100,10 @@
     "b_bishops_castle": {
       "barony_key": "b_bishops_castle",
       "is_occupied": true,
-      "name": "Mynyt Hir",
+      "name": "Langberch",
       "b_tarr_direct": "Mynyt Hir",
-      "b_tarr_hist": "Mynyt Hir",
-      "b_ipa": "[ˈmɪ.nɪt hɪr]",
+      "b_tarr_hist": "Langberch",
+      "b_ipa": "[ˈlaŋ.bɛrx]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -67126,12 +67119,12 @@
         "name": "Rhodri",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Mynydd Hir (welsh) -> [Phonetic Mediation: celtic_to_tarraconian] -> Mynyt Hir",
+      "calque_mode": "full_semantic_calque",
+      "phonological_pathway": "Mynydd Hir (welsh) -> [Multi-word adjectival/genitive calque: long + mountain] -> Langberch",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Mynyt Hir (source: Mynydd Hir [Welsh], phonetic adaptation)",
+      "b_origin": "Langberch (source: Mynydd Hir [Welsh], full semantic calque)",
       "b_anachronism": ""
     },
     "b_biskra": {
@@ -76513,10 +76506,10 @@
     "b_campulung": {
       "barony_key": "b_campulung",
       "is_occupied": true,
-      "name": "Râul Târgului",
+      "name": "Marctflôz",
       "b_tarr_direct": "Râul Târgului",
-      "b_tarr_hist": "Râul Târgului",
-      "b_ipa": "[ˈraː.ʊl ˈtaːr.ɡʊ.lʊ.ɪ]",
+      "b_tarr_hist": "Marctflôz",
+      "b_ipa": "[ˈmarkt.floːts]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -76532,12 +76525,12 @@
         "name": "Vintila",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Râul Târgului (Tyrasian-Vlachs) -> [Phonetic Mediation: eastern_romance_to_tarraconian] -> Râul Târgului",
+      "calque_mode": "full_semantic_calque",
+      "phonological_pathway": "Râul Târgului (Tyrasian-Vlachs) -> [Multi-word adjectival/genitive calque: market + river] -> Marctflôz",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Râul Târgului (Romanian, phonetic adaptation)",
+      "b_origin": "Marctflôz (source: Râul Târgului [Romanian], full semantic calque)",
       "b_anachronism": ""
     },
     "b_campulung_moldovenesc": {
@@ -87691,10 +87684,10 @@
     "b_comana_pontica": {
       "barony_key": "b_comana_pontica",
       "is_occupied": true,
-      "name": "Comana Pontica",
+      "name": "Pontische Komâne",
       "b_tarr_direct": "Comana Pontica",
-      "b_tarr_hist": "Comana Pontica",
-      "b_ipa": "[ˈkɔ.ma.na ˈpɔn.tɪ.ka]",
+      "b_tarr_hist": "Pontische Komâne",
+      "b_ipa": "[pɔn.ˈtɪ.ʃə kɔ.ˈmaː.nə]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -87710,12 +87703,12 @@
         "name": "Ioannes",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Comana Pontica (greek) -> [Phonetic Mediation: greek_to_tarraconian] -> Comana Pontica",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Comana Pontica (greek) -> [Multi-word adjectival/genitive calque: pontic + comana] -> Pontische Komâne",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Comana Pontica (Greek, phonetic adaptation)",
+      "b_origin": "Pontische Komâne (source: Comana Pontica [Greek], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_combourg": {
@@ -91879,10 +91872,10 @@
     "b_damquka": {
       "barony_key": "b_damquka",
       "is_occupied": true,
-      "name": "Njan-Tschen Thang-Lha",
-      "b_tarr_direct": "Njan-Tschen Thang-Lha",
-      "b_tarr_hist": "Njan-Tschen Thang-Lha",
-      "b_ipa": "[ɲan tʃɛn thaŋ lha]",
+      "name": "Tangla",
+      "b_tarr_direct": "Tangla",
+      "b_tarr_hist": "Tangla",
+      "b_ipa": "[ˈtaŋ.la]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -91899,18 +91892,18 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Nyan-Chen Thang-Lha (bodpa) -> [Phonetic Mediation: tibetic_to_tarraconian] -> Njan-Tschen Thang-Lha",
+      "phonological_pathway": "Nyan-Chen Thang-Lha (bodpa) -> [Rule 3 single-word sacred mountain deity] -> Tangla",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_doilungdeqen",
           "county": "c_lhasa",
-          "name": "Njan-Tschen Thang-Lha"
+          "name": "Tangla"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Njan-Tschen Thang-Lha (source: Nyan-Chen Thang-Lha [Old Tibetan], phonetic adaptation)",
+      "b_origin": "Tangla (source: Nyan-Chen Thang-Lha [Old Tibetan], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_damzhung": {
@@ -94701,10 +94694,10 @@
     "b_deggendorf": {
       "barony_key": "b_deggendorf",
       "is_occupied": true,
-      "name": "Bayerischer Walt",
+      "name": "Beierischer Walt",
       "b_tarr_direct": "Bayerischer Walt",
-      "b_tarr_hist": "Bayerischer Walt",
-      "b_ipa": "[ˈba.jɛ.rɪ.ʃər walt]",
+      "b_tarr_hist": "Beierischer Walt",
+      "b_ipa": "[ˈbɛ.jɛ.rɪ.ʃər walt]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -94720,17 +94713,17 @@
         "name": "Aribo",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Bayerischer Wald (Frontenhausian) -> [Phonetic Mediation: high_german_to_tarraconian] -> Bayerischer walt",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Bayerischer Wald (Frontenhausian) -> [Multi-word adjectival/genitive calque: bavarian + forest] -> Beierischer Walt",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": {
         "dialect": "Alpine-Tarraconian",
-        "local_form": "Bayerischer Walt",
-        "local_ipa": "[ˈba.jɛ.rɪ.ʃər walt]",
+        "local_form": "Beierischer Walt",
+        "local_ipa": "[ˈbɛ.jɛ.rɪ.ʃər walt]",
         "phonological_note": "Gallo-Italic vocalic fronting (û -> [yː]) and final nasalization (-n -> [ŋ])."
       },
-      "b_origin": "Bayerischer Walt (source: Bayerischer Wald [Middle High German], phonetic adaptation)",
+      "b_origin": "Beierischer Walt (source: Bayerischer Wald [Middle High German], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_degou": {
@@ -99638,10 +99631,10 @@
     "b_doilungdeqen": {
       "barony_key": "b_doilungdeqen",
       "is_occupied": true,
-      "name": "Njan-Tschen Thang-Lha",
-      "b_tarr_direct": "Njan-Tschen Thang-Lha",
-      "b_tarr_hist": "Njan-Tschen Thang-Lha",
-      "b_ipa": "[ɲan tʃɛn thaŋ lha]",
+      "name": "Tangla",
+      "b_tarr_direct": "Tangla",
+      "b_tarr_hist": "Tangla",
+      "b_ipa": "[ˈtaŋ.la]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -99658,24 +99651,24 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Nyan-Chen Thang-Lha (Comai) -> [Phonetic Mediation: tibetic_to_tarraconian] -> Njan-Tschen Thang-Lha",
+      "phonological_pathway": "Nyan-Chen Thang-Lha (Comai) -> [Rule 3 single-word sacred mountain deity] -> Tangla",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_damquka",
           "county": "c_damxung",
-          "name": "Njan-Tschen Thang-Lha"
+          "name": "Tangla"
         },
         {
           "relation": "adjacent_county",
           "barony": "b_drigung",
           "county": "c_gyama",
-          "name": "Njan-Tschen Thang-Lha"
+          "name": "Tangla"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Njan-Tschen Thang-Lha (source: Nyan-Chen Thang-Lha [Old Tibetan], phonetic adaptation)",
+      "b_origin": "Tangla (source: Nyan-Chen Thang-Lha [Old Tibetan], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_dokecoring": {
@@ -101876,10 +101869,10 @@
     "b_dras": {
       "barony_key": "b_dras",
       "is_occupied": true,
-      "name": "Zangs-Kar Ri-Gyut",
+      "name": "Zangskarkamm",
       "b_tarr_direct": "Zangs-Kar Ri-Gyut",
-      "b_tarr_hist": "Zangs-Kar Ri-Gyut",
-      "b_ipa": "[tsaŋs kar rɪ ɡjʊt]",
+      "b_tarr_hist": "Zangskarkamm",
+      "b_ipa": "[ˈtsaŋ.skar.kam]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -101895,12 +101888,12 @@
         "name": "Abbas",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Zangs-Kar Ri-Gyud (Zhangzhungo-Kashmiri-Baloch) -> [Phonetic Mediation: iranian_to_tarraconian] -> Zangs-Kar Ri-Gyud",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Zangs-Kar Ri-Gyud (Zhangzhungo-Kashmiri-Baloch) -> [Multi-word adjectival/genitive calque: zanskar + mountain_range] -> Zangskarkamm",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Zangs-Kar Ri-Gyut (source: Zangs-Kar Ri-Gyud [Old Tibetan], phonetic adaptation)",
+      "b_origin": "Zangskarkamm (source: Zangs-Kar Ri-Gyud [Old Tibetan], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_dresden": {
@@ -102031,10 +102024,10 @@
     "b_drigung": {
       "barony_key": "b_drigung",
       "is_occupied": true,
-      "name": "Njan-Tschen Thang-Lha",
-      "b_tarr_direct": "Njan-Tschen Thang-Lha",
-      "b_tarr_hist": "Njan-Tschen Thang-Lha",
-      "b_ipa": "[ɲan tʃɛn thaŋ lha]",
+      "name": "Tangla",
+      "b_tarr_direct": "Tangla",
+      "b_tarr_hist": "Tangla",
+      "b_ipa": "[ˈtaŋ.la]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -102051,18 +102044,18 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Nyan-Chen Thang-Lha (Comai) -> [Phonetic Mediation: tibetic_to_tarraconian] -> Njan-Tschen Thang-Lha",
+      "phonological_pathway": "Nyan-Chen Thang-Lha (Comai) -> [Rule 3 single-word sacred mountain deity] -> Tangla",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_doilungdeqen",
           "county": "c_lhasa",
-          "name": "Njan-Tschen Thang-Lha"
+          "name": "Tangla"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Njan-Tschen Thang-Lha (source: Nyan-Chen Thang-Lha [Old Tibetan], phonetic adaptation)",
+      "b_origin": "Tangla (source: Nyan-Chen Thang-Lha [Old Tibetan], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_drijeva": {
@@ -110635,10 +110628,10 @@
     "b_ferrol": {
       "barony_key": "b_ferrol",
       "is_occupied": true,
-      "name": "Coste Ârtabre",
+      "name": "Ârtabrische Küste",
       "b_tarr_direct": "Coste Ârtabre",
-      "b_tarr_hist": "Coste Ârtabre",
-      "b_ipa": "[ˈkɔs.tə aːr.ˈta.brə]",
+      "b_tarr_hist": "Ârtabrische Küste",
+      "b_ipa": "[aːr.ta.ˈbrɪ.ʃə ˈkʏs.tə]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -110654,19 +110647,12 @@
         "name": "Gutierre",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Costa Ártabra (galician) -> [Phonetic Mediation: arabic_to_tarraconian] -> Coste Ârtabre",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Costa Ártabra (galician) -> [Multi-word adjectival/genitive calque: artabrian + coast] -> Ârtabrische Küste",
       "disambiguation_applied": null,
-      "neighbor_duplicate_flags": [
-        {
-          "relation": "adjacent_county",
-          "barony": "b_betanzos",
-          "county": "c_santiago",
-          "name": "Coste Ârtabre"
-        }
-      ],
+      "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Coste Ârtabre (source: Costa Ártabra [Galician], phonetic adaptation)",
+      "b_origin": "Ârtabrische Küste (source: Costa Ártabra [Galician], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_fes": {
@@ -137750,10 +137736,10 @@
     "b_hradec-nad-moravici": {
       "barony_key": "b_hradec-nad-moravici",
       "is_occupied": true,
-      "name": "Nîzkî Jesenîch",
+      "name": "Nider-Jesenîch",
       "b_tarr_direct": "Nîzkî Jesenîch",
-      "b_tarr_hist": "Nîzkî Jesenîch",
-      "b_ipa": "[niːts.ˈkiː jɛ.zɛ.ˈniːç]",
+      "b_tarr_hist": "Nider-Jesenîch",
+      "b_ipa": "[ˈnɪ.dər jɛ.zɛ.ˈniːç]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -137769,12 +137755,12 @@
         "name": "Slavomír",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Nízký Jeseník (slovien) -> [Phonetic Mediation: west_slavic_to_tarraconian] -> Nîzkî Jesenîk",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Nízký Jeseník (slovien) -> [Multi-word adjectival/genitive calque: low + jesenik] -> Nider-Jesenîch",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Nîzkî Jesenîch (source: Nízký Jeseník [Czech], phonetic adaptation)",
+      "b_origin": "Nider-Jesenîch (source: Nízký Jeseník [Czech], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_hradyzk": {
@@ -146771,10 +146757,10 @@
     "b_jalu": {
       "barony_key": "b_jalu",
       "is_occupied": true,
-      "name": "Al-Sahrâ al-Lîbiyya",
+      "name": "Lîbische Wûste",
       "b_tarr_direct": "Al-Sahrâ al-Lîbiyya",
-      "b_tarr_hist": "Al-Sahrâ al-Lîbiyya",
-      "b_ipa": "[al sah.ˈraː al ˈliː.bɪ.ɪ.ja]",
+      "b_tarr_hist": "Lîbische Wûste",
+      "b_ipa": "[liː.ˈbɪ.ʃə ˈwuːs.tə]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -146790,12 +146776,12 @@
         "name": "Muhammad",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "al-Ṣaḥrāʾ al-Lībiyya (levantine) -> [Phonetic Mediation: arabic_to_tarraconian] -> Al-Sahrâ Al-Lîbiyya",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "al-Ṣaḥrāʾ al-Lībiyya (levantine) -> [Multi-word adjectival/genitive calque: libyan + desert] -> Lîbische Wûste",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Al-Sahrâ al-Lîbiyya (source: al-Ṣaḥrāʾ al-Lībiyya [Arabic], phonetic adaptation)",
+      "b_origin": "Lîbische Wûste (source: al-Ṣaḥrāʾ al-Lībiyya [Arabic], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_jalula": {
@@ -147913,10 +147899,10 @@
     "b_jebel_ahmar": {
       "barony_key": "b_jebel_ahmar",
       "is_occupied": true,
-      "name": "Dschebel Ahmar",
+      "name": "Rôtberch",
       "b_tarr_direct": "Dschebel Ahmar",
-      "b_tarr_hist": "Dschebel Ahmar",
-      "b_ipa": "[dʒɛ.ˈbəl ˈah.mar]",
+      "b_tarr_hist": "Rôtberch",
+      "b_ipa": "[ˈroːt.bɛrx]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -147932,12 +147918,12 @@
         "name": "Semer",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Jebel Ahmar (ethiopian) -> [Phonetic Mediation: african_to_tarraconian] -> Dschebel Ahmar",
+      "calque_mode": "full_semantic_calque",
+      "phonological_pathway": "Jebel Ahmar (ethiopian) -> [Multi-word adjectival/genitive calque: red + mountain] -> Rôtberch",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Dschebel Ahmar (source: Jebel Ahmar [Arabic], phonetic adaptation)",
+      "b_origin": "Rôtberch (source: Jebel Ahmar [Arabic], full semantic calque)",
       "b_anachronism": ""
     },
     "b_jebel_geili": {
@@ -151030,10 +151016,10 @@
     "b_jinji": {
       "barony_key": "b_jinji",
       "is_occupied": true,
-      "name": "Dakschina Pinakini",
+      "name": "Sût-Pinakini",
       "b_tarr_direct": "Dakschina Pinakini",
-      "b_tarr_hist": "Dakschina Pinakini",
-      "b_ipa": "[ˈdak.ʃɪ.na ˈpɪ.na.kɪ.nɪ]",
+      "b_tarr_hist": "Sût-Pinakini",
+      "b_ipa": "[suːt ˈpɪ.na.kɪ.nɪ]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -151049,12 +151035,12 @@
         "name": "Pamatissa",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Dakshina Pinakini (sinhala) -> [Phonetic Mediation: indic_to_tarraconian] -> Dakschina Pinakini",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Dakshina Pinakini (sinhala) -> [Multi-word adjectival/genitive calque: south + pinakini] -> Sût-Pinakini",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Dakschina Pinakini (source: Dakshina Pinakini [Sanskrit], phonetic adaptation)",
+      "b_origin": "Sût-Pinakini (source: Dakshina Pinakini [Sanskrit], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_jinjiang": {
@@ -156464,10 +156450,10 @@
     "b_kamboika": {
       "barony_key": "b_kamboika",
       "is_occupied": true,
-      "name": "Chambhâtano Achât",
+      "name": "Kambâter Bucht",
       "b_tarr_direct": "Chambhâtano Achât",
-      "b_tarr_hist": "Chambhâtano Achât",
-      "b_ipa": "[ˈxamb.haː.ta.nɔ a.ˈxaːt]",
+      "b_tarr_hist": "Kambâter Bucht",
+      "b_ipa": "[ˈkam.baː.tər bʊxt]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -156483,12 +156469,12 @@
         "name": "Akadadeva",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Khaṁbhātano Akhāt (gujarati) -> [Phonetic Mediation: indic_to_tarraconian] -> Khambhâtano Akhât",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Khaṁbhātano Akhāt (gujarati) -> [Multi-word adjectival/genitive calque: khambhat_gen + gulf] -> Kambâter Bucht",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Chambhâtano Achât (source: Khaṁbhātano Akhāt [Gujarati], phonetic adaptation)",
+      "b_origin": "Kambâter Bucht (source: Khaṁbhātano Akhāt [Gujarati], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_kambu": {
@@ -157622,10 +157608,10 @@
     "b_kangmar": {
       "barony_key": "b_kangmar",
       "is_occupied": true,
-      "name": "Not-Jin Gangs-Zang",
-      "b_tarr_direct": "Not-Jin Gangs-Zang",
-      "b_tarr_hist": "Not-Jin Gangs-Zang",
-      "b_ipa": "[nɔt jɪn ɡaŋs tsaŋ]",
+      "name": "Gangzang",
+      "b_tarr_direct": "Gangzang",
+      "b_tarr_hist": "Gangzang",
+      "b_ipa": "[ˈɡaŋ.tsaŋ]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -157642,11 +157628,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Nod-Sbyin Gangs-Zang (tsangpa) -> [Phonetic Mediation: iranian_to_tarraconian] -> Nod-Sbyin Gangs-Zang",
+      "phonological_pathway": "Nod-Sbyin Gangs-Zang (tsangpa) -> [Rule 3 single-word sacred peak] -> Gangzang",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Not-Jin Gangs-Zang (source: Nod-Sbyin Gangs-Zang [Old Tibetan], phonetic adaptation)",
+      "b_origin": "Gangzang (source: Nod-Sbyin Gangs-Zang [Old Tibetan], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_kangos": {
@@ -158119,10 +158105,10 @@
     "b_kanthakota": {
       "barony_key": "b_kanthakota",
       "is_occupied": true,
-      "name": "Katschano Achât",
+      "name": "Katscher Bucht",
       "b_tarr_direct": "Katschano Achât",
-      "b_tarr_hist": "Katschano Achât",
-      "b_ipa": "[ˈka.tʃa.nɔ a.ˈxaːt]",
+      "b_tarr_hist": "Katscher Bucht",
+      "b_ipa": "[ˈka.tʃər bʊxt]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -158138,12 +158124,12 @@
         "name": "Phool",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Kacchano Akhāt (gujarati) -> [Phonetic Mediation: tibetic_to_tarraconian] -> Katschano Akhât",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Kacchano Akhāt (gujarati) -> [Multi-word adjectival/genitive calque: kutch_gen + gulf] -> Katscher Bucht",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Katschano Achât (source: Kacchano Akhāt [Gujarati], phonetic adaptation)",
+      "b_origin": "Katscher Bucht (source: Kacchano Akhāt [Gujarati], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_kantit": {
@@ -173760,18 +173746,18 @@
         "name": "Boris",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Stara planina (bulgarian) -> [Phonetic Mediation: italo_romance_to_tarraconian] -> Stara planina",
+      "calque_mode": "full_semantic_calque",
+      "phonological_pathway": "Stara planina (bulgarian) -> [Multi-word adjectival/genitive calque: old + mountain] -> Altberch",
       "disambiguation_applied": {
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_1",
-        "original_tarr_hist": "Stara Planina",
+        "original_tarr_hist": "Altberch",
         "resolved_tarr_hist": "Staraburch",
         "ntr_rank_used": 1
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Staraburch (source: Stara planina [Bulgarian], phonetic adaptation) [intra-county rank 1 NTR candidate: Stara Planina -> Staraburch]",
+      "b_origin": "Staraburch (source: Stara planina [Bulgarian], full semantic calque) [intra-county rank 1 NTR candidate: Altberch -> Staraburch]",
       "b_anachronism": ""
     },
     "b_kora": {
@@ -174693,10 +174679,10 @@
     "b_kosoge": {
       "barony_key": "b_kosoge",
       "is_occupied": true,
-      "name": "Samên Tarârâ",
+      "name": "Nortberch",
       "b_tarr_direct": "Samên Tarârâ",
-      "b_tarr_hist": "Samên Tarârâ",
-      "b_ipa": "[sa.ˈmeːn ta.raː.ˈraː]",
+      "b_tarr_hist": "Nortberch",
+      "b_ipa": "[ˈnɔrt.bɛrx]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -174712,12 +174698,12 @@
         "name": "Dawit",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Samén Tarārā (ethiopian) -> [Phonetic Mediation: semitic_to_tarraconian] -> Samên Tarârâ",
+      "calque_mode": "full_semantic_calque",
+      "phonological_pathway": "Samén Tarārā (ethiopian) -> [Multi-word adjectival/genitive calque: north + mountain] -> Nortberch",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Samên Tarârâ (source: Samén Tarārā [Ethiopic (Ge'ez)], phonetic adaptation)",
+      "b_origin": "Nortberch (source: Samén Tarārā [Ethiopic (Ge'ez)], full semantic calque)",
       "b_anachronism": ""
     },
     "b_kostanay": {
@@ -175486,10 +175472,10 @@
     "b_kovai": {
       "barony_key": "b_kovai",
       "is_occupied": true,
-      "name": "Kantschi Mahanadi",
+      "name": "Grôz-Kantschi",
       "b_tarr_direct": "Kantschi Mahanadi",
-      "b_tarr_hist": "Kantschi Mahanadi",
-      "b_ipa": "[ˈkan.tʃɪ ˈma.ha.na.dɪ]",
+      "b_tarr_hist": "Grôz-Kantschi",
+      "b_ipa": "[ɡroːts ˈkan.tʃɪ]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -175505,12 +175491,12 @@
         "name": "Varakunavarman",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Kanchi Mahanadi (tamil) -> [Phonetic Mediation: indic_to_tarraconian] -> Kantschi Mahanadi",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Kanchi Mahanadi (tamil) -> [Multi-word adjectival/genitive calque: great + kanchi] -> Grôz-Kantschi",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Kantschi Mahanadi (source: Kanchi Mahanadi [Tamil], phonetic adaptation)",
+      "b_origin": "Grôz-Kantschi (source: Kanchi Mahanadi [Tamil], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_kovaszna": {
@@ -175853,10 +175839,10 @@
     "b_kragujevac": {
       "barony_key": "b_kragujevac",
       "is_occupied": true,
-      "name": "Welika Morawa",
+      "name": "Grôz-Morawa",
       "b_tarr_direct": "Welika Morawa",
-      "b_tarr_hist": "Welika Morawa",
-      "b_ipa": "[ˈwɛ.lɪ.ka ˈmɔ.ra.wa]",
+      "b_tarr_hist": "Grôz-Morawa",
+      "b_ipa": "[ɡroːts ˈmɔ.ra.wa]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -175872,12 +175858,12 @@
         "name": "Gavril",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Velika Morava (bulgarian) -> [Phonetic Mediation: south_slavic_to_tarraconian] -> Welika Morawa",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Velika Morava (bulgarian) -> [Multi-word adjectival/genitive calque: great + morava] -> Grôz-Morawa",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Welika Morawa (source: Velika Morava [Serbian], phonetic adaptation)",
+      "b_origin": "Grôz-Morawa (source: Velika Morava [Serbian], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_krakow": {
@@ -175913,10 +175899,10 @@
     "b_kran": {
       "barony_key": "b_kran",
       "is_occupied": true,
-      "name": "Stara Planina",
+      "name": "Altberch",
       "b_tarr_direct": "Stara Planina",
-      "b_tarr_hist": "Stara Planina",
-      "b_ipa": "[ˈsta.ra ˈpla.nɪ.na]",
+      "b_tarr_hist": "Altberch",
+      "b_ipa": "[ˈalt.bɛrx]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -175932,19 +175918,19 @@
         "name": "Boris",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Stara planina (bulgarian) -> [Phonetic Mediation: italo_romance_to_tarraconian] -> Stara planina",
+      "calque_mode": "full_semantic_calque",
+      "phonological_pathway": "Stara planina (bulgarian) -> [Multi-word adjectival/genitive calque: old + mountain] -> Altberch",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_turnovo",
           "county": "c_turnovo",
-          "name": "Stara Planina"
+          "name": "Altberch"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Stara Planina (Bulgarian, phonetic adaptation)",
+      "b_origin": "Altberch (source: Stara planina [Bulgarian], full semantic calque)",
       "b_anachronism": ""
     },
     "b_kran_DZU": {
@@ -176990,10 +176976,10 @@
     "b_krung_poi_pet": {
       "barony_key": "b_krung_poi_pet",
       "is_occupied": true,
-      "name": "Mongkol Borey",
-      "b_tarr_direct": "Mongkol Borey",
-      "b_tarr_hist": "Mongkol Borey",
-      "b_ipa": "[ˈmɔ.ŋkɔl bɔ.ˈrɛɪ]",
+      "name": "Mongkol",
+      "b_tarr_direct": "Mongkol",
+      "b_tarr_hist": "Mongkol",
+      "b_ipa": "[ˈmɔ.ŋkɔl]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -177010,11 +176996,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Mongkol Borey (khmer) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Mongkol Borey",
+      "phonological_pathway": "Mongkol Borey (khmer) -> [Rule 3 single-word lexicalized eponym] -> Mongkol",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Mongkol Borey (Old Khmer, phonetic adaptation)",
+      "b_origin": "Mongkol (source: Mongkol Borey [Old Khmer], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_krupa": {
@@ -183713,10 +183699,10 @@
     "b_lakhota": {
       "barony_key": "b_lakhota",
       "is_occupied": true,
-      "name": "Katschano Achât",
+      "name": "Katscher Bucht",
       "b_tarr_direct": "Katschano Achât",
-      "b_tarr_hist": "Katschano Achât",
-      "b_ipa": "[ˈka.tʃa.nɔ a.ˈxaːt]",
+      "b_tarr_hist": "Katscher Bucht",
+      "b_ipa": "[ˈka.tʃər bʊxt]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -183732,19 +183718,19 @@
         "name": "Akadadeva",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Kacchano Akhāt (gujarati) -> [Phonetic Mediation: indic_to_tarraconian] -> Katschano Akhât",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Kacchano Akhāt (gujarati) -> [Multi-word adjectival/genitive calque: kutch_gen + gulf] -> Katscher Bucht",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_bhanvad",
           "county": "c_dvaraka",
-          "name": "Katschano Achât"
+          "name": "Katscher Bucht"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Katschano Achât (source: Kacchano Akhāt [Gujarati], phonetic adaptation)",
+      "b_origin": "Katscher Bucht (source: Kacchano Akhāt [Gujarati], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_laksmanavati": {
@@ -183876,15 +183862,15 @@
     "b_lalpur": {
       "barony_key": "b_lalpur",
       "is_occupied": true,
-      "name": "Bâdarstat",
-      "b_tarr_direct": "Bâdar",
-      "b_tarr_hist": "Bâdarstat",
-      "b_ipa": "[ˈbaː.dar.stat]",
+      "name": "Katschanostat",
+      "b_tarr_direct": "Katschano Achât",
+      "b_tarr_hist": "Katschanostat",
+      "b_ipa": "[ˈka.tʃa.nɔs.tat]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
       "pipeline_track": "Track_B_ntr_restitution",
-      "source_origin": "natural_tribal_replacements_867:hydronym:Bhādar",
+      "source_origin": "natural_tribal_replacements_867:hydronym:Kacchano Akhāt",
       "source_language_code": "guj",
       "coinage_culture": "gujarati",
       "substrate_culture": "gujarati",
@@ -183895,18 +183881,18 @@
         "name": "Agguka",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Kacchano Akhāt (gujarati) -> [Phonetic Mediation: indic_to_tarraconian] -> Katschano Akhât",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Kacchano Akhāt (gujarati) -> [Multi-word adjectival/genitive calque: kutch_gen + gulf] -> Katscher Bucht",
       "disambiguation_applied": {
         "scope": "intra_county",
-        "method": "step1_ntr_candidate_rank_2",
-        "original_tarr_hist": "Katschano Achât",
-        "resolved_tarr_hist": "Bâdarstat",
-        "ntr_rank_used": 2
+        "method": "step1_ntr_candidate_rank_1",
+        "original_tarr_hist": "Katscher Bucht",
+        "resolved_tarr_hist": "Katschanostat",
+        "ntr_rank_used": 1
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Bâdarstat (source: Bhādar [Gujarati], phonetic adaptation) [intra-county rank 2 NTR candidate: Katschano Achât -> Bâdarstat]",
+      "b_origin": "Katschanostat (source: Kacchano Akhāt [Gujarati], hybrid generic calque) [intra-county rank 1 NTR candidate: Katscher Bucht -> Katschanostat]",
       "b_anachronism": ""
     },
     "b_lam_son": {
@@ -193853,10 +193839,10 @@
     "b_lonigo": {
       "barony_key": "b_lonigo",
       "is_occupied": true,
-      "name": "Colli Beritschi",
+      "name": "Berîker Hügil",
       "b_tarr_direct": "Colli Beritschi",
-      "b_tarr_hist": "Colli Beritschi",
-      "b_ipa": "[ˈkɔl.lɪ ˈbɛ.rɪ.tʃɪ]",
+      "b_tarr_hist": "Berîker Hügil",
+      "b_ipa": "[ˈbɛ.riː.kər ˈhyː.ɣɪl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -193872,17 +193858,17 @@
         "name": "Berengario",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Colli Berici (cisalpine) -> [Phonetic Mediation: italo_romance_to_tarraconian] -> Colli Beritschi",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Colli Berici (cisalpine) -> [Multi-word adjectival/genitive calque: berici_adj + hills] -> Berîker Hügil",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": {
         "dialect": "Alpine-Tarraconian",
-        "local_form": "Colli Beritschi",
-        "local_ipa": "[ˈkɔl.lɪ ˈbɛ.rɪ.tʃɪ]",
+        "local_form": "Berîker Hügil",
+        "local_ipa": "[ˈbɛ.riː.kər ˈhyː.ɣɪl]",
         "phonological_note": "Gallo-Italic vocalic fronting (û -> [yː]) and final nasalization (-n -> [ŋ])."
       },
-      "b_origin": "Colli Beritschi (source: Colli Berici [Italian], phonetic adaptation)",
+      "b_origin": "Berîker Hügil (source: Colli Berici [Italian], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_lons_le_saunier": {
@@ -202022,10 +202008,10 @@
     "b_manujan": {
       "barony_key": "b_manujan",
       "is_occupied": true,
-      "name": "Dschebâl Bârez",
+      "name": "Hôchberge",
       "b_tarr_direct": "Dschebâl Bârez",
-      "b_tarr_hist": "Dschebâl Bârez",
-      "b_ipa": "[dʒɛ.ˈbaːl ˈbaː.rɛts]",
+      "b_tarr_hist": "Hôchberge",
+      "b_ipa": "[hoːx.ˈbɛr.ɡə]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -202041,12 +202027,12 @@
         "name": "Feraz",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Jebāl Bārez (brahui) -> [Phonetic Mediation: greek_to_tarraconian] -> Dschebâl Bârez",
+      "calque_mode": "full_semantic_calque",
+      "phonological_pathway": "Jebāl Bārez (brahui) -> [Multi-word adjectival/genitive calque: high + mountains] -> Hôchberge",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Dschebâl Bârez (source: Jebāl Bārez [Persian], phonetic adaptation)",
+      "b_origin": "Hôchberge (source: Jebāl Bārez [Persian], full semantic calque)",
       "b_anachronism": ""
     },
     "b_manyakheta": {
@@ -215944,10 +215930,10 @@
     "b_mueang_sing": {
       "barony_key": "b_mueang_sing",
       "is_occupied": true,
-      "name": "Kwä Noi",
+      "name": "Klein-Kwä",
       "b_tarr_direct": "Kwä Noi",
-      "b_tarr_hist": "Kwä Noi",
-      "b_ipa": "[kwɛ nɔɪ]",
+      "b_tarr_hist": "Klein-Kwä",
+      "b_ipa": "[klɛɪn kwɛ]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -215963,12 +215949,12 @@
         "name": "Zambudipa",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Khwae Noi (tai) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Kwä Noi",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Khwae Noi (tai) -> [Multi-word adjectival/genitive calque: little + khwae] -> Klein-Kwä",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Kwä Noi (source: Khwae Noi [Early Tai], phonetic adaptation)",
+      "b_origin": "Klein-Kwä (source: Khwae Noi [Early Tai], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_mueang_tak": {
@@ -229850,17 +229836,17 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Nyan-Chen Thang-Lha (bodpa) -> [Phonetic Mediation: tibetic_to_tarraconian] -> Njan-Tschen Thang-Lha",
+      "phonological_pathway": "Nyan-Chen Thang-Lha (bodpa) -> [Rule 3 single-word sacred mountain deity] -> Tangla",
       "disambiguation_applied": {
         "scope": "adjacent_barony",
         "method": "step1_ntr_candidate_rank_2",
-        "original_tarr_hist": "Njan-Tschen Thang-Lha",
+        "original_tarr_hist": "Tangla",
         "resolved_tarr_hist": "Yarlungburch",
         "ntr_rank_used": 2
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Yarlungburch (source: Yar-Lung Tsang-Po [Old Tibetan], phonetic adaptation) [cross-border neighbor rank 2 NTR candidate: Njan-Tschen Thang-Lha -> Yarlungburch]",
+      "b_origin": "Yarlungburch (source: Yar-Lung Tsang-Po [Old Tibetan], phonetic adaptation) [cross-border neighbor rank 2 NTR candidate: Tangla -> Yarlungburch]",
       "b_anachronism": ""
     },
     "b_nyen": {
@@ -232771,10 +232757,10 @@
     "b_ommen": {
       "barony_key": "b_ommen",
       "is_occupied": true,
-      "name": "Overîselsche Vecht",
+      "name": "Ôverîseler Vecht",
       "b_tarr_direct": "Overîselsche Vecht",
-      "b_tarr_hist": "Overîselsche Vecht",
-      "b_ipa": "[ɔ.vɛ.riː.ˈzɛl.ʃɛ vɛçt]",
+      "b_tarr_hist": "Ôverîseler Vecht",
+      "b_ipa": "[ˈoː.vɛ.riː.zɛ.lɛr vɛçt]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -232790,12 +232776,12 @@
         "name": "Adelbold",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Overijsselse Vecht (dutch) -> [Phonetic Mediation: west_germanic_to_tarraconian] -> Overîselsche Vecht",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Overijsselse Vecht (dutch) -> [Multi-word adjectival/genitive calque: overijssel_adj + vecht] -> Ôverîseler Vecht",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Overîselsche Vecht (source: Overijsselse Vecht [Old Low Franconian / Saxon], phonetic adaptation)",
+      "b_origin": "Ôverîseler Vecht (source: Overijsselse Vecht [Old Low Franconian / Saxon], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_omo": {
@@ -245036,10 +245022,10 @@
     "b_potala": {
       "barony_key": "b_potala",
       "is_occupied": true,
-      "name": "Marpo Ri",
+      "name": "Rôtbühil",
       "b_tarr_direct": "Marpo Ri",
-      "b_tarr_hist": "Marpo Ri",
-      "b_ipa": "[ˈmar.pɔ rɪ]",
+      "b_tarr_hist": "Rôtbühil",
+      "b_ipa": "[ˈroːt.byː.hɪl]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -245055,12 +245041,12 @@
         "name": "Tridé Yumten",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Marpo Ri (Comai) -> [Phonetic Mediation: tibetic_to_tarraconian] -> Marpo Ri",
+      "calque_mode": "full_semantic_calque",
+      "phonological_pathway": "Marpo Ri (Comai) -> [Multi-word adjectival/genitive calque: red + hill] -> Rôtbühil",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Marpo Ri (Tibetan imperial tradition attributing Songtsen Gampo's 637 CE fortress/palace to Marpo Ri ('Red Hill'), phonetic adaptation)",
+      "b_origin": "Rôtbühil (source: Marpo Ri [Tibetan imperial tradition attributing Songtsen Gampo's 637 CE fortress/palace to Marpo Ri ('Red Hill')], full semantic calque)",
       "b_anachronism": ""
     },
     "b_potamuskastel": {
@@ -245890,10 +245876,10 @@
     "b_preslav": {
       "barony_key": "b_preslav",
       "is_occupied": true,
-      "name": "Stara Planina",
+      "name": "Altberch",
       "b_tarr_direct": "Stara Planina",
-      "b_tarr_hist": "Stara Planina",
-      "b_ipa": "[ˈsta.ra ˈpla.nɪ.na]",
+      "b_tarr_hist": "Altberch",
+      "b_ipa": "[ˈalt.bɛrx]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -245909,19 +245895,19 @@
         "name": "Boris",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Stara planina (bulgarian) -> [Phonetic Mediation: south_slavic_to_tarraconian] -> Stara planina",
+      "calque_mode": "full_semantic_calque",
+      "phonological_pathway": "Stara planina (bulgarian) -> [Multi-word adjectival/genitive calque: old + mountain] -> Altberch",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_turnovo",
           "county": "c_turnovo",
-          "name": "Stara Planina"
+          "name": "Altberch"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Stara Planina (Bulgarian, phonetic adaptation)",
+      "b_origin": "Altberch (source: Stara planina [Bulgarian], full semantic calque)",
       "b_anachronism": ""
     },
     "b_prigoro_tabynsk": {
@@ -249182,11 +249168,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Nyan-Chen Thang-Lha (bodpa) -> [Phonetic Mediation: tibetic_to_tarraconian] -> Njan-Tschen Thang-Lha",
+      "phonological_pathway": "Nyan-Chen Thang-Lha (bodpa) -> [Rule 3 single-word sacred mountain deity] -> Tangla",
       "disambiguation_applied": {
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_1",
-        "original_tarr_hist": "Njan-Tschen Thang-Lha",
+        "original_tarr_hist": "Tangla",
         "resolved_tarr_hist": "Njantempel",
         "ntr_rank_used": 1
       },
@@ -249199,7 +249185,7 @@
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Njantempel (source: Nyan-Chen Thang-Lha [Old Tibetan], phonetic adaptation) [intra-county rank 1 NTR candidate: Njan-Tschen Thang-Lha -> Njantempel]",
+      "b_origin": "Njantempel (source: Nyan-Chen Thang-Lha [Old Tibetan], phonetic adaptation) [intra-county rank 1 NTR candidate: Tangla -> Njantempel]",
       "b_anachronism": ""
     },
     "b_qi": {
@@ -257461,10 +257447,10 @@
     "b_riqan": {
       "barony_key": "b_riqan",
       "is_occupied": true,
-      "name": "Dschebâlburch",
+      "name": "Dschebâl Bârez",
       "b_tarr_direct": "Dschebâl Bârez",
-      "b_tarr_hist": "Dschebâlburch",
-      "b_ipa": "[ˈdʒɛ.baːl.bʊrx]",
+      "b_tarr_hist": "Dschebâl Bârez",
+      "b_ipa": "[dʒɛ.ˈbaːl ˈbaː.rɛts]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -257482,16 +257468,10 @@
       },
       "calque_mode": "semantic_rupture_phonetic",
       "phonological_pathway": "Jebāl Bārez (brahui) -> [Rupture >=50y via Bedouin-Armeno-Greek (greek_to_tarraconian)] -> Dschebâl Bârez",
-      "disambiguation_applied": {
-        "scope": "adjacent_barony",
-        "method": "step1_ntr_candidate_rank_1",
-        "original_tarr_hist": "Dschebâl Bârez",
-        "resolved_tarr_hist": "Dschebâlburch",
-        "ntr_rank_used": 1
-      },
+      "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Dschebâlburch (source: Jebāl Bārez [Persian], historical phonetic mediation) [cross-border neighbor rank 1 NTR candidate: Dschebâl Bârez -> Dschebâlburch]",
+      "b_origin": "Dschebâl Bârez (source: Jebāl Bārez [Persian], historical phonetic mediation)",
       "b_anachronism": ""
     },
     "b_risan": {
@@ -259778,10 +259758,10 @@
     "b_rudnik": {
       "barony_key": "b_rudnik",
       "is_occupied": true,
-      "name": "Zapadna Morawa",
+      "name": "West-Morawa",
       "b_tarr_direct": "Zapadna Morawa",
-      "b_tarr_hist": "Zapadna Morawa",
-      "b_ipa": "[ˈtsa.pad.na ˈmɔ.ra.wa]",
+      "b_tarr_hist": "West-Morawa",
+      "b_ipa": "[wɛst ˈmɔ.ra.wa]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -259797,12 +259777,12 @@
         "name": "Gavril",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Zapadna Morava (bulgarian) -> [Phonetic Mediation: south_slavic_to_tarraconian] -> Zapadna Morawa",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Zapadna Morava (bulgarian) -> [Multi-word adjectival/genitive calque: west + morava] -> West-Morawa",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Zapadna Morawa (source: Zapadna Morava [Serbian], phonetic adaptation)",
+      "b_origin": "West-Morawa (source: Zapadna Morava [Serbian], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_rudolfswerde": {
@@ -265850,10 +265830,10 @@
     "b_sankt_blasien": {
       "barony_key": "b_sankt_blasien",
       "is_occupied": true,
-      "name": "Cella Alba",
+      "name": "Wîzenzelle",
       "b_tarr_direct": "Cella Alba",
-      "b_tarr_hist": "Cella Alba",
-      "b_ipa": "[ˈtsɛl.la ˈal.ba]",
+      "b_tarr_hist": "Wîzenzelle",
+      "b_ipa": "[wiː.tsən.ˈtsɛl.lɛ]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -265869,12 +265849,12 @@
         "name": "Udalrich",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Cella Alba (swabian) -> [Phonetic Mediation: high_german_to_tarraconian] -> Cella Alba",
+      "calque_mode": "full_semantic_calque",
+      "phonological_pathway": "Cella Alba (swabian) -> [Multi-word adjectival/genitive calque: white + cell] -> Wîzenzelle",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Cella Alba (Rheinau Abbey records (858 CE), phonetic adaptation)",
+      "b_origin": "Wîzenzelle (source: Cella Alba [Rheinau Abbey records (858 CE)], full semantic calque)",
       "b_anachronism": ""
     },
     "b_sankt_gallen": {
@@ -269691,10 +269671,10 @@
     "b_sedano": {
       "barony_key": "b_sedano",
       "is_occupied": true,
-      "name": "Cordiljere Cantâbrike",
+      "name": "Kantâbrische Kette",
       "b_tarr_direct": "Cordiljere Cantâbrike",
-      "b_tarr_hist": "Cordiljere Cantâbrike",
-      "b_ipa": "[kɔr.dɪ.ˈʎɛ.rə kan.taː.ˈbrɪ.kə]",
+      "b_tarr_hist": "Kantâbrische Kette",
+      "b_ipa": "[kan.taː.ˈbrɪ.ʃə ˈkɛ.tə]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -269710,12 +269690,12 @@
         "name": "Rodrigo",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Cordillera Cantábrica (castilian) -> [Phonetic Mediation: iranian_to_tarraconian] -> Cordiljere Cantâbrike",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Cordillera Cantábrica (castilian) -> [Multi-word adjectival/genitive calque: cantabrian + mountain_range] -> Kantâbrische Kette",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Cordiljere Cantâbrike (source: Cordillera Cantábrica [Spanish], phonetic adaptation)",
+      "b_origin": "Kantâbrische Kette (source: Cordillera Cantábrica [Spanish], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_sedlec": {
@@ -270905,10 +270885,10 @@
     "b_senkadagalapura": {
       "barony_key": "b_senkadagalapura",
       "is_occupied": true,
-      "name": "Mahaveli Gange",
+      "name": "Grôz-Sandflôz",
       "b_tarr_direct": "Mahaveli Gange",
-      "b_tarr_hist": "Mahaveli Gange",
-      "b_ipa": "[ˈma.ha.vɛ.lɪ ˈɡa.ŋɛ]",
+      "b_tarr_hist": "Grôz-Sandflôz",
+      "b_ipa": "[ɡroːts ˈsand.floːts]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -270924,12 +270904,12 @@
         "name": "Sena",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Mahaveli Ganga (sinhala) -> [Phonetic Mediation: indic_to_tarraconian] -> Mahaveli Gange",
+      "calque_mode": "full_semantic_calque",
+      "phonological_pathway": "Mahaveli Ganga (sinhala) -> [Multi-word adjectival/genitive calque: great + sand + river] -> Grôz-Sandflôz",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Mahaveli Gange (source: Mahaveli Ganga [Sinhala], phonetic adaptation)",
+      "b_origin": "Grôz-Sandflôz (source: Mahaveli Ganga [Sinhala], full semantic calque)",
       "b_anachronism": ""
     },
     "b_senlis": {
@@ -276614,10 +276594,10 @@
     "b_shravana_belgola": {
       "barony_key": "b_shravana_belgola",
       "is_occupied": true,
-      "name": "Schravana Belgole",
-      "b_tarr_direct": "Schravana Belgole",
-      "b_tarr_hist": "Schravana Belgole",
-      "b_ipa": "[ˈʃra.va.na bɛl.ˈɡɔ.lɛ]",
+      "name": "Belgole",
+      "b_tarr_direct": "Belgole",
+      "b_tarr_hist": "Belgole",
+      "b_ipa": "[bɛl.ˈɡɔ.lɛ]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -276634,11 +276614,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Shravana Belgola (kannada) -> [Phonetic Mediation: indic_to_tarraconian] -> Schravana Belgole",
+      "phonological_pathway": "Shravana Belgola (kannada) -> [Rule 3 single-word eponym (Belgola)] -> Belgole",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Schravana Belgole (source: Shravana Belgola [Kannada], phonetic adaptation)",
+      "b_origin": "Belgole (source: Shravana Belgola [Kannada], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_shrewsbury": {
@@ -288012,10 +287992,10 @@
     "b_sullum": {
       "barony_key": "b_sullum",
       "is_occupied": true,
-      "name": "Catabatmus Maior",
+      "name": "Grôz-Katabatmus",
       "b_tarr_direct": "Catabatmus Maior",
-      "b_tarr_hist": "Catabatmus Maior",
-      "b_ipa": "[ˈka.ta.bat.mʊs ma.ˈjɔr]",
+      "b_tarr_hist": "Grôz-Katabatmus",
+      "b_ipa": "[ɡroːts ˈka.ta.bat.mʊs]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -288031,12 +288011,12 @@
         "name": "Khumarawayh",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Catabathmus Maior (egyptian) -> [Phonetic Mediation: arabic_to_tarraconian] -> Catabatmus Maior",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Catabathmus Maior (egyptian) -> [Multi-word adjectival/genitive calque: great + catabathmus] -> Grôz-Katabatmus",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Catabatmus Maior (source: Catabathmus Maior [Polybius, World History 31.18.9 (162 BCE) mentioning Catabathmus; Strabo and Ptolemy.], phonetic adaptation)",
+      "b_origin": "Grôz-Katabatmus (source: Catabathmus Maior [Polybius, World History 31.18.9 (162 BCE) mentioning Catabathmus; Strabo and Ptolemy.], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_sully_sur_loire": {
@@ -307372,10 +307352,10 @@
     "b_tsageri": {
       "barony_key": "b_tsageri",
       "is_occupied": true,
-      "name": "Letschkumis Kedi",
+      "name": "Letschkumer Kamm",
       "b_tarr_direct": "Letschkumis Kedi",
-      "b_tarr_hist": "Letschkumis Kedi",
-      "b_ipa": "[ˈlɛtʃ.kʊ.mɪs ˈkɛ.dɪ]",
+      "b_tarr_hist": "Letschkumer Kamm",
+      "b_ipa": "[ˈlɛtʃ.kʊ.mər kam]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -307391,12 +307371,12 @@
         "name": "Demetre",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Lechkhumis Kedi (georgian) -> [Phonetic Mediation: caucasian_to_tarraconian] -> Letschkumis Kedi",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Lechkhumis Kedi (georgian) -> [Multi-word adjectival/genitive calque: lechkhumi_gen + ridge] -> Letschkumer Kamm",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Letschkumis Kedi (source: Lechkhumis Kedi [Georgian], phonetic adaptation)",
+      "b_origin": "Letschkumer Kamm (source: Lechkhumis Kedi [Georgian], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_tsalakert": {
@@ -307789,10 +307769,10 @@
     "b_tsongdu": {
       "barony_key": "b_tsongdu",
       "is_occupied": true,
-      "name": "Dscho-Mo Tsche-Ring-Ma",
-      "b_tarr_direct": "Dscho-Mo Tsche-Ring-Ma",
-      "b_tarr_hist": "Dscho-Mo Tsche-Ring-Ma",
-      "b_ipa": "[dʒɔ mɔ tʃɛ rɪŋ ma]",
+      "name": "Tscheringme",
+      "b_tarr_direct": "Tscheringme",
+      "b_tarr_hist": "Tscheringme",
+      "b_ipa": "[tʃɛ.ˈrɪŋ.mɛ]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -307809,11 +307789,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Jo-Mo Tsche-Ring-Ma (kirati) -> [Phonetic Mediation: iranian_to_tarraconian] -> Dscho-Mo Tsche-Ring-Ma",
+      "phonological_pathway": "Jo-Mo Tsche-Ring-Ma (kirati) -> [Rule 3 single-word sacred deity] -> Tscheringme",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Dscho-Mo Tsche-Ring-Ma (source: Jo-Mo Tsche-Ring-Ma [Old Tibetan], phonetic adaptation)",
+      "b_origin": "Tscheringme (source: Jo-Mo Tsche-Ring-Ma [Old Tibetan], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_tsugaru": {
@@ -309672,10 +309652,10 @@
     "b_turnovo": {
       "barony_key": "b_turnovo",
       "is_occupied": true,
-      "name": "Stara Planina",
+      "name": "Altberch",
       "b_tarr_direct": "Stara Planina",
-      "b_tarr_hist": "Stara Planina",
-      "b_ipa": "[ˈsta.ra ˈpla.nɪ.na]",
+      "b_tarr_hist": "Altberch",
+      "b_ipa": "[ˈalt.bɛrx]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -309691,25 +309671,25 @@
         "name": "Boris",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Stara planina (bulgarian) -> [Phonetic Mediation: south_slavic_to_tarraconian] -> Stara planina",
+      "calque_mode": "full_semantic_calque",
+      "phonological_pathway": "Stara planina (bulgarian) -> [Multi-word adjectival/genitive calque: old + mountain] -> Altberch",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_preslav",
           "county": "c_dorostorum",
-          "name": "Stara Planina"
+          "name": "Altberch"
         },
         {
           "relation": "adjacent_county",
           "barony": "b_kran",
           "county": "c_kran",
-          "name": "Stara Planina"
+          "name": "Altberch"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Stara Planina (Bulgarian, phonetic adaptation)",
+      "b_origin": "Altberch (source: Stara planina [Bulgarian], full semantic calque)",
       "b_anachronism": ""
     },
     "b_turnu": {
@@ -322571,10 +322551,10 @@
     "b_vranje": {
       "barony_key": "b_vranje",
       "is_occupied": true,
-      "name": "Juschna Morawa",
+      "name": "Sût-Morawa",
       "b_tarr_direct": "Juschna Morawa",
-      "b_tarr_hist": "Juschna Morawa",
-      "b_ipa": "[ˈjʊʃ.na ˈmɔ.ra.wa]",
+      "b_tarr_hist": "Sût-Morawa",
+      "b_ipa": "[suːt ˈmɔ.ra.wa]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -322590,12 +322570,12 @@
         "name": "Vladimir Rasate",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Južna Morava (bulgarian) -> [Phonetic Mediation: south_slavic_to_tarraconian] -> Juschna Morawa",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Južna Morava (bulgarian) -> [Multi-word adjectival/genitive calque: south + morava] -> Sût-Morawa",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Juschna Morawa (source: Južna Morava [Serbian], phonetic adaptation)",
+      "b_origin": "Sût-Morawa (source: Južna Morava [Serbian], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_vratsa": {
@@ -334859,11 +334839,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Nyan-Chen Thang-Lha (bodpa) -> [Phonetic Mediation: tibetic_to_tarraconian] -> Njan-Tschen Thang-Lha",
+      "phonological_pathway": "Nyan-Chen Thang-Lha (bodpa) -> [Rule 3 single-word sacred mountain deity] -> Tangla",
       "disambiguation_applied": {
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_1",
-        "original_tarr_hist": "Njan-Tschen Thang-Lha",
+        "original_tarr_hist": "Tangla",
         "resolved_tarr_hist": "Njantempel",
         "ntr_rank_used": 1
       },
@@ -334876,7 +334856,7 @@
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Njantempel (source: Nyan-Chen Thang-Lha [Old Tibetan], phonetic adaptation) [intra-county rank 1 NTR candidate: Njan-Tschen Thang-Lha -> Njantempel]",
+      "b_origin": "Njantempel (source: Nyan-Chen Thang-Lha [Old Tibetan], phonetic adaptation) [intra-county rank 1 NTR candidate: Tangla -> Njantempel]",
       "b_anachronism": ""
     },
     "b_yangqu": {
@@ -345101,10 +345081,10 @@
     "b_zolyom": {
       "barony_key": "b_zolyom",
       "is_occupied": true,
-      "name": "Stiavnickê Werchy",
+      "name": "Stiawnitzer Berge",
       "b_tarr_direct": "Stiavnickê Werchy",
-      "b_tarr_hist": "Stiavnickê Werchy",
-      "b_ipa": "[stɪ.av.nɪ.ˈkeː ˈwɛr.xɪ]",
+      "b_tarr_hist": "Stiawnitzer Berge",
+      "b_ipa": "[ˈstɪ.aw.nɪ.tsər ˈbɛr.ɡə]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -345120,19 +345100,19 @@
         "name": "Svatopluk",
         "archetype": "attested_retained"
       },
-      "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Štiavnické vrchy (slovien) -> [Phonetic Mediation: west_slavic_to_tarraconian] -> Stiavnickê werchy",
+      "calque_mode": "hybrid_generic_calque",
+      "phonological_pathway": "Štiavnické vrchy (slovien) -> [Slavic relational -cké -> -tzer + 'Berge'] -> Stiawnitzer Berge",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_bars",
           "county": "c_bars",
-          "name": "Stiavnickê Werchy"
+          "name": "Stiawnitzer Berge"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Stiavnickê Werchy (source: Štiavnické vrchy [Slovak], phonetic adaptation)",
+      "b_origin": "Stiawnitzer Berge (source: Štiavnické vrchy [Slovak], hybrid generic calque)",
       "b_anachronism": ""
     },
     "b_zondoma": {

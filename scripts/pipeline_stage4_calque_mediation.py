@@ -668,6 +668,127 @@ def match_descriptive_audit_calque(
 
 
 
+
+
+# ---------------------------------------------------------------------------
+# Multi-word adjectival, Class C genitive/possessive, and single-word Rule 3
+# Tarraconian resolver (Branch D: Tier 1 Direct Transparency & Tier 2 < 50y).
+# Tier 3 Semantic Rupture (>= 50y) is preserved phonetically in Branch B.
+# ---------------------------------------------------------------------------
+
+SLAVIC_REL_ADJ_HEADS: dict[str, str] = {
+    "vrchy": "Berge",
+    "hory": "Berge",
+    "planina": "Berch",
+}
+
+MULTIWORD_ADJECTIVAL_CALQUES: dict[str, tuple[str, str, list[str]]] = {
+    # Class A: Relational / Toponymic / Ethnonymic Adjectives
+    "bayerischer wald": ("Beierischer Walt", "hybrid_generic_calque", ["bavarian", "forest"]),
+    "overijsselse vecht": ("Ôverîseler Vecht", "hybrid_generic_calque", ["overijssel_adj", "vecht"]),
+    "cordillera cantábrica": ("Kantâbrische Kette", "hybrid_generic_calque", ["cantabrian", "mountain_range"]),
+    "mar cantábricu": ("Kantâbrisches Mêr", "hybrid_generic_calque", ["cantabrian", "sea"]),
+    "costa ártabra": ("Ârtabrische Küste", "hybrid_generic_calque", ["artabrian", "coast"]),
+    "macizo galaico": ("Galîzischer Kamm", "hybrid_generic_calque", ["galician", "massif"]),
+    "colli berici": ("Berîker Hügil", "hybrid_generic_calque", ["berici_adj", "hills"]),
+    "al-ṣaḥrāʾ al-lībiyya": ("Lîbische Wûste", "hybrid_generic_calque", ["libyan", "desert"]),
+    "comana pontica": ("Pontische Komâne", "hybrid_generic_calque", ["pontic", "comana"]),
+    "ascoli piceno": ("Pitzênisches Ascoli", "hybrid_generic_calque", ["picene", "ascoli"]),
+    # Class B1: Qualitative / Color / Size / Directional Adj + Generic Noun -> Head-Final Compound
+    "stara planina": ("Altberch", "full_semantic_calque", ["old", "mountain"]),
+    "mynydd hir": ("Langberch", "full_semantic_calque", ["long", "mountain"]),
+    "jebel ahmar": ("Rôtberch", "full_semantic_calque", ["red", "mountain"]),
+    "cella alba": ("Wîzenzelle", "full_semantic_calque", ["white", "cell"]),
+    "marpo ri": ("Rôtbühil", "full_semantic_calque", ["red", "hill"]),
+    "hwītan horsan": ("Wîzenhors", "full_semantic_calque", ["white", "horse"]),
+    "jebāl bārez": ("Hôchberge", "full_semantic_calque", ["high", "mountains"]),
+    "samén tarārā": ("Nortberch", "full_semantic_calque", ["north", "mountain"]),
+    "zangs-kar ri-gyud": ("Zangskarkamm", "hybrid_generic_calque", ["zanskar", "mountain_range"]),
+    # Class B2: Directional / Size / Color Adj + Proper Name -> Prefix Compound / Inflected Phrase
+    "velika morava": ("Grôz-Morawa", "hybrid_generic_calque", ["great", "morava"]),
+    "zapadna morava": ("West-Morawa", "hybrid_generic_calque", ["west", "morava"]),
+    "južna morava": ("Sût-Morawa", "hybrid_generic_calque", ["south", "morava"]),
+    "nízký jeseník": ("Nider-Jesenîch", "hybrid_generic_calque", ["low", "jesenik"]),
+    "roter main": ("Rôter Main", "hybrid_generic_calque", ["red", "main"]),
+    "catabathmus maior": ("Grôz-Katabatmus", "hybrid_generic_calque", ["great", "catabathmus"]),
+    "kampuchea krom": ("Nider-Kambudscha", "hybrid_generic_calque", ["lower", "kampuchea"]),
+    "khwae noi": ("Klein-Kwä", "hybrid_generic_calque", ["little", "khwae"]),
+    "dakshina pinakini": ("Sût-Pinakini", "hybrid_generic_calque", ["south", "pinakini"]),
+    "gorī gaṅgā": ("Wîz-Gange", "hybrid_generic_calque", ["white", "ganga"]),
+    "kanchi mahanadi": ("Grôz-Kantschi", "hybrid_generic_calque", ["great", "kanchi"]),
+    "mahaveli ganga": ("Grôz-Sandflôz", "full_semantic_calque", ["great", "sand", "river"]),
+    # Class C: Genitive / Possessive Constructs (-er / Compound Resolver)
+    "bizkaiko golkoa": ("Biskajer Bucht", "hybrid_generic_calque", ["biscay_gen", "gulf"]),
+    "lechkhumis kedi": ("Letschkumer Kamm", "hybrid_generic_calque", ["lechkhumi_gen", "ridge"]),
+    "kacchano akhāt": ("Katscher Bucht", "hybrid_generic_calque", ["kutch_gen", "gulf"]),
+    "khaṁbhātano akhāt": ("Kambâter Bucht", "hybrid_generic_calque", ["khambhat_gen", "gulf"]),
+    "râul târgului": ("Marctflôz", "full_semantic_calque", ["market", "river"]),
+    "achit nuur": ("Atschitsê", "hybrid_generic_calque", ["achit", "lake"]),
+}
+
+# Multi-word Rule 3 sacred / mythological / lexicalized eponyms reduced to a single
+# phonotactically conformant Tarraconian word.
+RULE3_SINGLE_WORD_ADAPTATIONS: dict[str, tuple[str, str]] = {
+    "shravana belgola": ("Belgole", "Rule 3 single-word eponym (Belgola)"),
+    "tangkuban parahu": ("Tangkuban", "Rule 3 single-word mythological oronym"),
+    "nyan-chen thang-lha": ("Tangla", "Rule 3 single-word sacred mountain deity"),
+    "nod-sbyin gangs-zang": ("Gangzang", "Rule 3 single-word sacred peak"),
+    "jo-mo tsche-ring-ma": ("Tscheringme", "Rule 3 single-word sacred deity"),
+    "mongkol borey": ("Mongkol", "Rule 3 single-word lexicalized eponym"),
+}
+
+
+def resolve_multiword_adjectival_calque(
+    coined_form: str,
+    adapt_fn: Any,
+) -> tuple[str, str, list[str], str] | None:
+    """
+    Resolve multi-word adjectival, Class C genitive/possessive, and single-word Rule 3
+    barony titles into Tarraconian-conformant forms (for Tier 1/2 in Branch D).
+    Returns (tarr_form, calque_mode, calque_concepts, pathway_note) or None.
+    """
+    key = " ".join(coined_form.strip().split()).lower()
+    if " " not in key:
+        return None
+
+    # 1. Multi-word Rule 3 sacred/mythological/lexicalized eponyms -> single Tarraconian word
+    if key in RULE3_SINGLE_WORD_ADAPTATIONS:
+        single_form, note = RULE3_SINGLE_WORD_ADAPTATIONS[key]
+        return (single_form, "phonetic_mediation_direct", [], note)
+
+    # 2. Direct lookup for curated Class A/B/C multi-word adjectival & genitive phrases
+    if key in MULTIWORD_ADJECTIVAL_CALQUES:
+        tarr_form, mode, concepts = MULTIWORD_ADJECTIVAL_CALQUES[key]
+        return (tarr_form, mode, concepts, f"Multi-word adjectival/genitive calque: {' + '.join(concepts)}")
+
+    # 3. Productive West Slavic relational adjective (-cké/-ské/-cký/-ský) + topographic head
+    parts = coined_form.strip().split()
+    if len(parts) == 2 and parts[1].lower() in SLAVIC_REL_ADJ_HEADS:
+        adj_tok, head_tok = parts[0], parts[1].lower()
+        tarr_head = SLAVIC_REL_ADJ_HEADS[head_tok]
+        m_ck = re.match(r"^(.+?)ck[éeyý]$", adj_tok, flags=re.IGNORECASE)
+        m_sk = re.match(r"^(.+?)sk[éeyý]$", adj_tok, flags=re.IGNORECASE)
+        if m_ck:
+            base = adapt_fn(m_ck.group(1))
+            base = re.sub(r"^Scht", "St", base)
+            return (
+                f"{base}tzer {tarr_head}",
+                "hybrid_generic_calque",
+                ["relational_adj", head_tok],
+                f"Slavic relational -cké -> -tzer + '{tarr_head}'",
+            )
+        if m_sk:
+            base = adapt_fn(m_sk.group(1))
+            return (
+                f"{base}er {tarr_head}",
+                "hybrid_generic_calque",
+                ["relational_adj", head_tok],
+                f"Slavic relational -ské -> -er + '{tarr_head}'",
+            )
+
+    return None
+
+
 def _attach_tarr_generic(
     mod_tarr: str,
     g_calque: str,
@@ -1109,11 +1230,22 @@ def run_stage4() -> dict[str, Any]:
                 if can_calque_audit
                 else (None, [])
             )
+            mw_adj_res = (
+                resolve_multiword_adjectival_calque(coined_form, adapt)
+                if not desc_calque
+                else None
+            )
             if desc_calque and not (" " not in coined_form and any(cid == "people_folk" for cid in matched_cids)):
                 tarr_hist = desc_calque
                 calque_mode = "full_semantic_calque"
                 calque_concepts = matched_cids
                 pathway = f"{coined_form} -> [Direct Transparency Audit Calque: {' + '.join(matched_cids)}] -> {tarr_hist}"
+            elif mw_adj_res is not None:
+                tarr_hist, calque_mode, calque_concepts, mw_note = mw_adj_res
+                if "Rule 3" in mw_note:
+                    rule3_blocked_count += 1
+                    tarr_direct = tarr_hist
+                pathway = f"{coined_form} ({r3['coinage_culture']}) -> [{mw_note}] -> {tarr_hist}"
             elif is_true_latin:
                 tarr_hist = adapt_latin_to_tarraconian(coined_form, suppress_geo_head=False)
                 is_lat_calque = coined_form.lower() in LATIN_CURATED_PHRASES and " " in coined_form
