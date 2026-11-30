@@ -139,6 +139,15 @@ from .sinosphere_non_s import (
     adapt_vietnamese_to_tarraconian,
     adapt_vietnamese_word,
 )
+from .tibeto_burman import (
+    BURMIC_ISOS,
+    TIBETIC_ISOS,
+    adapt_burmic_to_tarraconian,
+    adapt_burmic_word,
+    adapt_tibetic_to_tarraconian,
+    adapt_tibetic_word,
+    is_tibetic_stem,
+)
 from .turko_iranian import (
     IRANIAN_ISOS,
     TURKIC_ISOS,
@@ -232,6 +241,10 @@ def resolve_historical_decoder(
                 return ("indic_12c", adapt_indic_to_tarraconian, adapt_indic_word)
             if iso in DRAVIDIAN_ISOS:
                 return ("dravidian_12c", adapt_dravidian_to_tarraconian, adapt_dravidian_word)
+            if is_tibetic_stem(rec):
+                return ("tibetic_12c", adapt_tibetic_to_tarraconian, adapt_tibetic_word)
+            if iso in BURMIC_ISOS:
+                return ("burmic_12c", adapt_burmic_to_tarraconian, adapt_burmic_word)
         return None
 
     if is_byzantine_greek_stem(rec, trans_family):
@@ -342,6 +355,11 @@ def resolve_historical_decoder(
         return ("indic_12c", adapt_indic_to_tarraconian, adapt_indic_word)
     if iso in DRAVIDIAN_ISOS:
         return ("dravidian_12c", adapt_dravidian_to_tarraconian, adapt_dravidian_word)
+    # Wave 5: Tibeto-Burman (Tibetan & Pagan-era Old Burmese)
+    if is_tibetic_stem(rec):
+        return ("tibetic_12c", adapt_tibetic_to_tarraconian, adapt_tibetic_word)
+    if iso in BURMIC_ISOS:
+        return ("burmic_12c", adapt_burmic_to_tarraconian, adapt_burmic_word)
     return None
 
 

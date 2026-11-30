@@ -3789,3 +3789,23 @@ class TestWave5IndicDravidianPhonology:
         }
         for bk, exp in expected.items():
             assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"
+
+
+class TestWave5TibetoBurmanPhonology:
+    """Validates Wave 5 12th-century Tibeto-Burman decoders (Early Classical Tibetan & Pagan-era Old Burmese)."""
+
+    def test_wave5_tibeto_burman_resolutions(self):
+        baronies = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))["baronies"]
+        expected = {
+            "b_ava": "Irâwatî",
+            "b_bumangdian": "Irâwatîstat",
+            "b_an": "Rachaing",
+            "b_dawei": "Tanangsarî Taungdan",
+            "b_chihpwi": "Dschingpawtempel",
+            "b_askole": "Gya-Scher-Brum",
+            "b_damquka": "Njan-Tschen Thang-Lha",
+            "b_hor": "Ma-Pham-Yu-Tscho",
+            "b_gyirong": "Schiaojangtong",
+        }
+        for bk, exp in expected.items():
+            assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"

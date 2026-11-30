@@ -10,15 +10,14 @@
     "adjacent_barony_exact_remaining": 1,
     "stats": {
       "adjacent_barony_disambiguated": 83,
-      "adjacent_county_disambiguated": 50,
-      "baronies_with_neighbor_flags": 633,
-      "intra_county_disambiguated": 550,
+      "adjacent_county_disambiguated": 49,
+      "baronies_with_neighbor_flags": 635,
+      "intra_county_disambiguated": 547,
       "method:step1_ntr_candidate_rank_1": 63,
-      "method:step1_ntr_candidate_rank_2": 343,
-      "method:step1_ntr_candidate_rank_3": 81,
-      "method:step2_holding_generic": 61,
-      "method:step3_centroid_direction_NE": 1,
-      "method:step3_centroid_direction_W": 1
+      "method:step1_ntr_candidate_rank_2": 341,
+      "method:step1_ntr_candidate_rank_3": 80,
+      "method:step2_holding_generic": 62,
+      "method:step3_centroid_direction_NE": 1
     }
   },
   "baronies": {
@@ -38545,12 +38544,12 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "sinosphere_12c_phonetic",
-      "phonological_pathway": "Mdo-smad -> [sinosphere_12c_phonetic: sinosphere_1154_to_tarraconian] -> Mdo-smad",
+      "phonological_pathway": "Mdo-smad -> [sinosphere_12c_phonetic: sinosphere_1154_to_tarraconian] -> Mdo-Smad",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
       "b_origin": "Do-Smat (source: Do-Mad [Old Tibetan Dunhuang manuscripts (9th century CE)], Sinosphere 12th-century phonetic reading)",
-      "b_anachronism": "Sinosphere (1147.5.10) post-867 feudalization; native feudalization; mediated via Mdo-smad -> [sinosphere 12c phonetic: sinosphere 1154 to tarraconian] -> Mdo-smad."
+      "b_anachronism": "Sinosphere (1147.5.10) post-867 feudalization; native feudalization; mediated via Mdo-smad -> [sinosphere 12c phonetic: sinosphere 1154 to tarraconian] -> Mdo-Smad."
     },
     "b_amer": {
       "barony_key": "b_amer",
@@ -39195,10 +39194,10 @@
     "b_an": {
       "barony_key": "b_an",
       "is_occupied": true,
-      "name": "Rachine",
-      "b_tarr_direct": "Rachine",
-      "b_tarr_hist": "Rachine",
-      "b_ipa": "[ra.ˈxɪ.nə]",
+      "name": "Rachaing",
+      "b_tarr_direct": "Rachaing",
+      "b_tarr_hist": "Rachaing",
+      "b_ipa": "[ra.ˈxaɪŋ]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -39215,24 +39214,24 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Rakhine (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Rakhine",
+      "phonological_pathway": "Rakhine (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Rachaing",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_minbu",
           "county": "c_minbu",
-          "name": "Rachine"
+          "name": "Rachaing"
         },
         {
           "relation": "adjacent_county",
           "barony": "b_taungdwingyi",
           "county": "c_sriksetra",
-          "name": "Rachine"
+          "name": "Rachaing"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Rachine (source: Rakhine [Burmese], phonetic adaptation)",
+      "b_origin": "Rachaing (source: Rakhine [Burmese], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_an-nabak": {
@@ -49459,10 +49458,10 @@
     "b_ava": {
       "barony_key": "b_ava",
       "is_occupied": true,
-      "name": "Ayeyarwady",
-      "b_tarr_direct": "Ayeyarwady",
-      "b_tarr_hist": "Ayeyarwady",
-      "b_ipa": "[ˈa.jɛ.jar.wa.dɪ]",
+      "name": "Irâwatî",
+      "b_tarr_direct": "Irâwatî",
+      "b_tarr_hist": "Irâwatî",
+      "b_ipa": "[ɪ.raː.wa.ˈtiː]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -49479,24 +49478,24 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Ayeyarwady (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Ayeyarwady",
+      "phonological_pathway": "Ayeyarwady (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Irâwatî",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_momeik",
           "county": "c_madaya",
-          "name": "Ayeyarwady"
+          "name": "Irâwatî"
         },
         {
           "relation": "adjacent_county",
           "barony": "b_pagan",
           "county": "c_pagan",
-          "name": "Ayeyarwady"
+          "name": "Irâwatî"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Ayeyarwady (Burmese, phonetic adaptation)",
+      "b_origin": "Irâwatî (source: Ayeyarwady [Burmese], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_aval": {
@@ -73506,10 +73505,10 @@
     "b_bumangdian": {
       "barony_key": "b_bumangdian",
       "is_occupied": true,
-      "name": "Ayeyarwadystat",
-      "b_tarr_direct": "Ayeyarwady",
-      "b_tarr_hist": "Ayeyarwadystat",
-      "b_ipa": "[ˈa.jɛ.jar.wa.dɪs.tat]",
+      "name": "Irâwatîstat",
+      "b_tarr_direct": "Irâwatî",
+      "b_tarr_hist": "Irâwatîstat",
+      "b_ipa": "[ˈɪ.raː.wa.tiːs.tat]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -73531,12 +73530,12 @@
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_2",
         "original_tarr_hist": "Tapingstat",
-        "resolved_tarr_hist": "Ayeyarwadystat",
+        "resolved_tarr_hist": "Irâwatîstat",
         "ntr_rank_used": 2
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Ayeyarwadystat (source: Ayeyarwady [Burmese], hybrid generic calque) [intra-county rank 2 NTR candidate: Tapingstat -> Ayeyarwadystat]",
+      "b_origin": "Irâwatîstat (source: Ayeyarwady [Burmese], hybrid generic calque) [intra-county rank 2 NTR candidate: Tapingstat -> Irâwatîstat]",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Yathekyaung (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_bumbag_hayrhan_uul": {
@@ -74221,7 +74220,7 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Senggelhakhang -> [Hybrid Generic Calque: Seng-Ge Kha-Bab + -tempel] -> Senggetempel",
+      "phonological_pathway": "Senggelhakhang -> [Hybrid Generic Calque: Seng-Ge Cha-Bab + -tempel] -> Senggetempel",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
@@ -80421,10 +80420,10 @@
     "b_changmar": {
       "barony_key": "b_changmar",
       "is_occupied": true,
-      "name": "Dschangburch",
-      "b_tarr_direct": "Dschang-Dschung",
-      "b_tarr_hist": "Dschangburch",
-      "b_ipa": "[ˈdʒaŋ.bʊrx]",
+      "name": "Schangburch",
+      "b_tarr_direct": "Schang-Schung",
+      "b_tarr_hist": "Schangburch",
+      "b_ipa": "[ˈʃaŋ.bʊrx]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -80446,12 +80445,12 @@
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_2",
         "original_tarr_hist": "Panggongstein",
-        "resolved_tarr_hist": "Dschangburch",
+        "resolved_tarr_hist": "Schangburch",
         "ntr_rank_used": 2
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Dschangburch (source: Zhang-Zhung [Old Tibetan], hybrid generic calque) [intra-county rank 2 NTR candidate: Panggongstein -> Dschangburch]",
+      "b_origin": "Schangburch (source: Zhang-Zhung [Old Tibetan], hybrid generic calque) [intra-county rank 2 NTR candidate: Panggongstein -> Schangburch]",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Karma (Zhangzhungo-Kashmiri); resolved as post-867 newly chartered foundation."
     },
     "b_changning": {
@@ -83598,10 +83597,10 @@
     "b_chihpwi": {
       "barony_key": "b_chihpwi",
       "is_occupied": true,
-      "name": "Dschinghpawtempel",
-      "b_tarr_direct": "Dschinghpaw",
-      "b_tarr_hist": "Dschinghpawtempel",
-      "b_ipa": "[dʒɪŋh.paw.tɛm.ˈpəl]",
+      "name": "Dschingpawtempel",
+      "b_tarr_direct": "Dschingpaw",
+      "b_tarr_hist": "Dschingpawtempel",
+      "b_ipa": "[dʒɪŋ.paw.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -83618,17 +83617,17 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Paya Maykha -> [Hybrid Generic Calque: Maykha + -tempel] -> Maykhatempel",
+      "phonological_pathway": "Paya Maykha -> [Hybrid Generic Calque: Maytscha + -tempel] -> Maytschatempel",
       "disambiguation_applied": {
         "scope": "adjacent_barony",
         "method": "step1_ntr_candidate_rank_2",
-        "original_tarr_hist": "Maychatempel",
-        "resolved_tarr_hist": "Dschinghpawtempel",
+        "original_tarr_hist": "Maytschatempel",
+        "resolved_tarr_hist": "Dschingpawtempel",
         "ntr_rank_used": 2
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Dschinghpawtempel (source: Jinghpaw [Burmese], hybrid generic calque) [cross-border neighbor rank 2 NTR candidate: Maychatempel -> Dschinghpawtempel]",
+      "b_origin": "Dschingpawtempel (source: Jinghpaw [Burmese], hybrid generic calque) [cross-border neighbor rank 2 NTR candidate: Maytschatempel -> Dschingpawtempel]",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Yathekyaung (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_chik": {
@@ -93826,10 +93825,10 @@
     "b_dawei": {
       "barony_key": "b_dawei",
       "is_occupied": true,
-      "name": "Tanintharyi Taungdan",
-      "b_tarr_direct": "Tanintharyi Taungdan",
-      "b_tarr_hist": "Tanintharyi Taungdan",
-      "b_ipa": "[ˈta.nɪnt.har.jɪ taʊŋ.ˈdan]",
+      "name": "Tanangsarî Taungdan",
+      "b_tarr_direct": "Tanangsarî Taungdan",
+      "b_tarr_hist": "Tanangsarî Taungdan",
+      "b_ipa": "[ta.naŋ.sa.ˈriː taʊŋ.ˈdan]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -93846,11 +93845,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Tanintharyi Taungdan (karen) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Tanintharyi Taungdan",
+      "phonological_pathway": "Tanintharyi Taungdan (karen) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Tanangsarî Taungdan",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Tanintharyi Taungdan (Burmese, phonetic adaptation)",
+      "b_origin": "Tanangsarî Taungdan (source: Tanintharyi Taungdan [Burmese], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_dawin": {
@@ -100214,7 +100213,7 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "semantic_rupture_phonetic",
-      "phonological_pathway": "Lixie (saka) -> [Rupture >=50y via Sogdo-Oghuz (persian_to_turkic)] -> Lixie",
+      "phonological_pathway": "Lixie (saka) -> [Rupture >=50y via Sogdo-Oghuz (turkic_to_tarraconian)] -> Lixie",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
@@ -129315,10 +129314,10 @@
     "b_gyesarco": {
       "barony_key": "b_gyesarco",
       "is_occupied": true,
-      "name": "Kraristat",
+      "name": "Kreristat",
       "b_tarr_direct": "Krarigrong",
-      "b_tarr_hist": "Kraristat",
-      "b_ipa": "[ˈkra.rɪs.tat]",
+      "b_tarr_hist": "Kreristat",
+      "b_ipa": "[ˈkrɛ.rɪs.tat]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -129335,11 +129334,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Krarigrong -> [Hybrid Generic Calque: Kra-Ri + -stat] -> Kraristat",
+      "phonological_pathway": "Krarigrong -> [Hybrid Generic Calque: Kre-Ri + -stat] -> Kreristat",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Kraristat (source: Kra-Ri [Tibetan], hybrid generic calque)",
+      "b_origin": "Kreristat (source: Kra-Ri [Tibetan], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Zangwa (Zhangzhung); resolved as post-867 newly chartered foundation."
     },
     "b_gyezil": {
@@ -135630,10 +135629,10 @@
     "b_hinthada": {
       "barony_key": "b_hinthada",
       "is_occupied": true,
-      "name": "Ayeyarwady Myitwakyunpaw",
-      "b_tarr_direct": "Ayeyarwady Myitwakyunpaw",
-      "b_tarr_hist": "Ayeyarwady Myitwakyunpaw",
-      "b_ipa": "[ˈa.jɛ.jar.wa.dɪ ˈmjɪt.wak.jʊn.paw]",
+      "name": "Irâwatî Meritwakjunpaw",
+      "b_tarr_direct": "Irâwatî Meritwakjunpaw",
+      "b_tarr_hist": "Irâwatî Meritwakjunpaw",
+      "b_ipa": "[ɪ.raː.wa.ˈtiː ˈmɛ.rɪt.wak.jʊn.paw]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -135650,11 +135649,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "semantic_rupture_phonetic",
-      "phonological_pathway": "Ayeyarwady Myitwakyunpaw (mon) -> [Rupture >=50y via burmese (southeast_asian_to_tarraconian)] -> Ayeyarwady Myitwakyunpaw",
+      "phonological_pathway": "Ayeyarwady Myitwakyunpaw (mon) -> [Rupture >=50y via burmese (southeast_asian_to_tarraconian)] -> Irâwatî Mritwakjunpaw",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Ayeyarwady Myitwakyunpaw (Burmese, historical phonetic mediation)",
+      "b_origin": "Irâwatî Meritwakjunpaw (source: Ayeyarwady Myitwakyunpaw [Burmese], historical phonetic mediation)",
       "b_anachronism": ""
     },
     "b_hiraab": {
@@ -136022,10 +136021,10 @@
     "b_hkawlanghu": {
       "barony_key": "b_hkawlanghu",
       "is_occupied": true,
-      "name": "Malichastat",
-      "b_tarr_direct": "Myo Malicha",
-      "b_tarr_hist": "Malichastat",
-      "b_ipa": "[ˈma.lɪ.ças.tat]",
+      "name": "Malitschastat",
+      "b_tarr_direct": "Myo Malitscha",
+      "b_tarr_hist": "Malitschastat",
+      "b_ipa": "[ˈma.lɪ.tʃas.tat]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -136042,11 +136041,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Myo Malikha -> [Hybrid Generic Calque: Malikha + -stat] -> Malikhastat",
+      "phonological_pathway": "Myo Malikha -> [Hybrid Generic Calque: Malitscha + -stat] -> Malitschastat",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Malichastat (source: Malikha [Burmese], hybrid generic calque)",
+      "b_origin": "Malitschastat (source: Malikha [Burmese], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Haymar (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_hlaingbwe": {
@@ -137932,17 +137931,17 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Kyaung Ayeyarwady -> [Hybrid Generic Calque: Ayeyarwady + -wîe] -> Ayeyarwadywîe",
+      "phonological_pathway": "Kyaung Ayeyarwady -> [Hybrid Generic Calque: Irâwatî + -wîe] -> Irâwatîwîe",
       "disambiguation_applied": {
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_3",
-        "original_tarr_hist": "Ayeyarwadywîe",
+        "original_tarr_hist": "Irâwatîwîe",
         "resolved_tarr_hist": "Pyutempel",
         "ntr_rank_used": 3
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Pyutempel (source: Pyu [Burmese], hybrid generic calque) [intra-county rank 3 NTR candidate: Ayeyarwadywîe -> Pyutempel]",
+      "b_origin": "Pyutempel (source: Pyu [Burmese], hybrid generic calque) [intra-county rank 3 NTR candidate: Irâwatîwîe -> Pyutempel]",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Marlar (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_hua_muong": {
@@ -139097,10 +139096,10 @@
     "b_huichuan_1": {
       "barony_key": "b_huichuan_1",
       "is_occupied": true,
-      "name": "Chang Huitschuan",
-      "b_tarr_direct": "Chang Huitschuan",
-      "b_tarr_hist": "Chang Huitschuan",
-      "b_ipa": "[xaŋ hʊ.ɪ.tʃʊ.ˈan]",
+      "name": "Tschang Huitschuan",
+      "b_tarr_direct": "Tschang Huitschuan",
+      "b_tarr_hist": "Tschang Huitschuan",
+      "b_ipa": "[tʃaŋ hʊ.ɪ.tʃʊ.ˈan]",
       "b_hanzi": "会川",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -139117,11 +139116,11 @@
         "archetype": "martial_frontier"
       },
       "calque_mode": "semantic_rupture_phonetic",
-      "phonological_pathway": "Khang Huichuan -> [semantic_rupture_phonetic: sinosphere_1154_to_tarraconian] -> Khang Huitschuan",
+      "phonological_pathway": "Khang Huichuan -> [semantic_rupture_phonetic: sinosphere_1154_to_tarraconian] -> Tschang Huitschuan",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Chang Huitschuan (source: Huichuan [Burmese], historical phonetic mediation)",
+      "b_origin": "Tschang Huitschuan (source: Huichuan [Burmese], historical phonetic mediation)",
       "b_anachronism": "Pre-867 vanilla name overruled due to coinage/transmission shift (Huichuan / Semantic Rupture (>= 50y))."
     },
     "b_huichuan_2": {
@@ -171434,10 +171433,10 @@
     "b_kokang": {
       "barony_key": "b_kokang",
       "is_occupied": true,
-      "name": "Thanlwintempel",
-      "b_tarr_direct": "Thanlwin",
-      "b_tarr_hist": "Thanlwintempel",
-      "b_ipa": "[thanl.wɪn.tɛm.ˈpəl]",
+      "name": "Salwîntempel",
+      "b_tarr_direct": "Salwîn",
+      "b_tarr_hist": "Salwîntempel",
+      "b_ipa": "[sal.wiːn.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -171459,12 +171458,12 @@
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_2",
         "original_tarr_hist": "Schantempel",
-        "resolved_tarr_hist": "Thanlwintempel",
+        "resolved_tarr_hist": "Salwîntempel",
         "ntr_rank_used": 2
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Thanlwintempel (source: Thanlwin [Burmese], hybrid generic calque) [intra-county rank 2 NTR candidate: Schantempel -> Thanlwintempel]",
+      "b_origin": "Salwîntempel (source: Thanlwin [Burmese], hybrid generic calque) [intra-county rank 2 NTR candidate: Schantempel -> Salwîntempel]",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Yathekyaung (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_kokasu": {
@@ -180434,17 +180433,17 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Ayeyarwady Myitwakyunpaw (Mono-Sinhala) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Ayeyarwady Myitwakyunpaw",
+      "phonological_pathway": "Ayeyarwady Myitwakyunpaw (Mono-Sinhala) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Irâwatî Mritwakjunpaw",
       "disambiguation_applied": {
         "scope": "adjacent_barony",
         "method": "step1_ntr_candidate_rank_2",
-        "original_tarr_hist": "Ayeyarwady Myitwakyunpaw",
+        "original_tarr_hist": "Irâwatî Meritwakjunpaw",
         "resolved_tarr_hist": "Kusimatempel",
         "ntr_rank_used": 2
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Kusimatempel (source: Kusima [Mon], phonetic adaptation) [cross-border neighbor rank 2 NTR candidate: Ayeyarwady Myitwakyunpaw -> Kusimatempel]",
+      "b_origin": "Kusimatempel (source: Kusima [Mon], phonetic adaptation) [cross-border neighbor rank 2 NTR candidate: Irâwatî Meritwakjunpaw -> Kusimatempel]",
       "b_anachronism": ""
     },
     "b_kusunkotan": {
@@ -193794,7 +193793,7 @@
       "barony_key": "b_longzhi",
       "is_occupied": true,
       "name": "Drachenzelge",
-      "b_tarr_direct": "Longdschi",
+      "b_tarr_direct": "Longschi",
       "b_tarr_hist": "Drachenzelge",
       "b_ipa": "[dra.xən.ˈtsɛl.ɡɛ]",
       "b_hanzi": "龙支",
@@ -198667,10 +198666,10 @@
     "b_magwe": {
       "barony_key": "b_magwe",
       "is_occupied": true,
-      "name": "Bago",
-      "b_tarr_direct": "Bago",
-      "b_tarr_hist": "Bago",
-      "b_ipa": "[ˈba.ɣɔ]",
+      "name": "Paykô",
+      "b_tarr_direct": "Paykô",
+      "b_tarr_hist": "Paykô",
+      "b_ipa": "[paɪ.ˈkoː]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -198687,24 +198686,24 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Bago (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Bago",
+      "phonological_pathway": "Bago (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Paykô",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_toungoo",
           "county": "c_toungoo",
-          "name": "Bago"
+          "name": "Paykô"
         },
         {
           "relation": "adjacent_county",
           "barony": "b_yamethin",
           "county": "c_yamethin",
-          "name": "Bago"
+          "name": "Paykô"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Bago (Burmese, phonetic adaptation)",
+      "b_origin": "Paykô (source: Bago [Burmese], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_maha_rosei": {
@@ -199243,10 +199242,10 @@
     "b_maingmaw": {
       "barony_key": "b_maingmaw",
       "is_occupied": true,
-      "name": "Bamawîe",
+      "name": "Bamatempel",
       "b_tarr_direct": "Bama",
-      "b_tarr_hist": "Bamawîe",
-      "b_ipa": "[ba.ma.ˈwiː.ɛ]",
+      "b_tarr_hist": "Bamatempel",
+      "b_ipa": "[ba.ma.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -199265,15 +199264,15 @@
       "calque_mode": "hybrid_generic_calque",
       "phonological_pathway": "Kyaung Zawgyi -> [Hybrid Generic Calque: Zawgyi + -wîe] -> Zawgyiwîe",
       "disambiguation_applied": {
-        "scope": "adjacent_county",
-        "method": "step2_holding_generic",
-        "original_tarr_hist": "Bamatempel",
-        "resolved_tarr_hist": "Bamawîe",
-        "ntr_rank_used": null
+        "scope": "intra_county",
+        "method": "step1_ntr_candidate_rank_3",
+        "original_tarr_hist": "Zawgyiwîe",
+        "resolved_tarr_hist": "Bamatempel",
+        "ntr_rank_used": 3
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Bamawîe (source: Bama [Burmese], hybrid generic calque) [cross-border neighbor holding generic disambiguation: Bamatempel -> Bamawîe]",
+      "b_origin": "Bamatempel (source: Bama [Burmese], hybrid generic calque) [intra-county rank 3 NTR candidate: Zawgyiwîe -> Bamatempel]",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Arkar (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_mainling": {
@@ -209803,10 +209802,10 @@
     "b_minbu": {
       "barony_key": "b_minbu",
       "is_occupied": true,
-      "name": "Rachine",
-      "b_tarr_direct": "Rachine",
-      "b_tarr_hist": "Rachine",
-      "b_ipa": "[ra.ˈxɪ.nə]",
+      "name": "Rachaing",
+      "b_tarr_direct": "Rachaing",
+      "b_tarr_hist": "Rachaing",
+      "b_ipa": "[ra.ˈxaɪŋ]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -209823,24 +209822,24 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Rakhine (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Rakhine",
+      "phonological_pathway": "Rakhine (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Rachaing",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_an",
           "county": "c_sandoway",
-          "name": "Rachine"
+          "name": "Rachaing"
         },
         {
           "relation": "adjacent_county",
           "barony": "b_taungdwingyi",
           "county": "c_sriksetra",
-          "name": "Rachine"
+          "name": "Rachaing"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Rachine (source: Rakhine [Burmese], phonetic adaptation)",
+      "b_origin": "Rachaing (source: Rakhine [Burmese], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_minden": {
@@ -211312,10 +211311,10 @@
     "b_moeng_laem": {
       "barony_key": "b_moeng_laem",
       "is_occupied": true,
-      "name": "Thanlwintempel",
-      "b_tarr_direct": "Wat Thanlwin",
-      "b_tarr_hist": "Thanlwintempel",
-      "b_ipa": "[thanl.wɪn.tɛm.ˈpəl]",
+      "name": "Salwîntempel",
+      "b_tarr_direct": "Wat Salwîn",
+      "b_tarr_hist": "Salwîntempel",
+      "b_ipa": "[sal.wiːn.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -211332,11 +211331,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Wat Thanlwin -> [Hybrid Generic Calque: Thanlwin + -tempel] -> Thanlwintempel",
+      "phonological_pathway": "Wat Thanlwin -> [Hybrid Generic Calque: Salwîn + -tempel] -> Salwîntempel",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Thanlwintempel (source: Thanlwin [Burmese], hybrid generic calque)",
+      "b_origin": "Salwîntempel (source: Thanlwin [Burmese], hybrid generic calque)",
       "b_anachronism": "Post-867 feudalization (native feudalization) under coinage ruler Heyiyw (Tai); resolved as post-867 feudal foundation."
     },
     "b_moeng_long": {
@@ -212032,7 +212031,7 @@
       "barony_key": "b_momauk",
       "is_occupied": true,
       "name": "Tapingveste",
-      "b_tarr_direct": "Chang Taping",
+      "b_tarr_direct": "Tschang Taping",
       "b_tarr_hist": "Tapingveste",
       "b_ipa": "[ta.pɪŋ.ˈvɛs.tə]",
       "b_hanzi": "",
@@ -212091,10 +212090,10 @@
     "b_momeik": {
       "barony_key": "b_momeik",
       "is_occupied": true,
-      "name": "Ayeyarwady",
-      "b_tarr_direct": "Ayeyarwady",
-      "b_tarr_hist": "Ayeyarwady",
-      "b_ipa": "[ˈa.jɛ.jar.wa.dɪ]",
+      "name": "Irâwatî",
+      "b_tarr_direct": "Irâwatî",
+      "b_tarr_hist": "Irâwatî",
+      "b_ipa": "[ɪ.raː.wa.ˈtiː]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -212111,24 +212110,24 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Ayeyarwady (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Ayeyarwady",
+      "phonological_pathway": "Ayeyarwady (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Irâwatî",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_ava",
           "county": "c_ava",
-          "name": "Ayeyarwady"
+          "name": "Irâwatî"
         },
         {
           "relation": "adjacent_county",
           "barony": "b_takon",
           "county": "c_takon",
-          "name": "Ayeyarwady"
+          "name": "Irâwatî"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Ayeyarwady (Burmese, phonetic adaptation)",
+      "b_origin": "Irâwatî (source: Ayeyarwady [Burmese], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_momunofu": {
@@ -212469,10 +212468,10 @@
     "b_mong_pai": {
       "barony_key": "b_mong_pai",
       "is_occupied": true,
-      "name": "Bagotempel",
-      "b_tarr_direct": "Paya Bago",
-      "b_tarr_hist": "Bagotempel",
-      "b_ipa": "[ba.ɣɔ.tɛm.ˈpəl]",
+      "name": "Paykôtempel",
+      "b_tarr_direct": "Paya Paykô",
+      "b_tarr_hist": "Paykôtempel",
+      "b_ipa": "[paɪ.koː.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -212489,11 +212488,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Paya Bago -> [Hybrid Generic Calque: Bago + -tempel] -> Bagotempel",
+      "phonological_pathway": "Paya Bago -> [Hybrid Generic Calque: Paykô + -tempel] -> Paykôtempel",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Bagotempel (source: Bago [Burmese], hybrid generic calque)",
+      "b_origin": "Paykôtempel (source: Bago [Burmese], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Payang (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_mong_yang": {
@@ -218166,10 +218165,10 @@
     "b_myanaung": {
       "barony_key": "b_myanaung",
       "is_occupied": true,
-      "name": "Ayeyarwadytempel",
-      "b_tarr_direct": "Paya Ayeyarwady",
-      "b_tarr_hist": "Ayeyarwadytempel",
-      "b_ipa": "[a.jɛ.jar.wa.dɪ.tɛm.ˈpəl]",
+      "name": "Irâwatîtempel",
+      "b_tarr_direct": "Paya Irâwatî",
+      "b_tarr_hist": "Irâwatîtempel",
+      "b_ipa": "[ɪ.raː.wa.tiː.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -218186,11 +218185,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Paya Ayeyarwady -> [Hybrid Generic Calque: Ayeyarwady Myitwakyunpaw + -tempel] -> Ayeyarwadytempel",
+      "phonological_pathway": "Paya Ayeyarwady -> [Hybrid Generic Calque: Irâwatî Mritwakjunpaw + -tempel] -> Irâwatîtempel",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Ayeyarwadytempel (source: Ayeyarwady Myitwakyunpaw [Burmese], hybrid generic calque)",
+      "b_origin": "Irâwatîtempel (source: Ayeyarwady Myitwakyunpaw [Burmese], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Sithu (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_myangan_yamaat": {
@@ -218248,10 +218247,10 @@
     "b_myede": {
       "barony_key": "b_myede",
       "is_occupied": true,
-      "name": "Ayeyarwady",
-      "b_tarr_direct": "Ayeyarwady",
-      "b_tarr_hist": "Ayeyarwady",
-      "b_ipa": "[ˈa.jɛ.jar.wa.dɪ]",
+      "name": "Irâwatî",
+      "b_tarr_direct": "Irâwatî",
+      "b_tarr_hist": "Irâwatî",
+      "b_ipa": "[ɪ.raː.wa.ˈtiː]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -218268,25 +218267,25 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Ayeyarwady (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Ayeyarwady",
+      "phonological_pathway": "Ayeyarwady (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Irâwatî",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Ayeyarwady (Burmese, phonetic adaptation)",
+      "b_origin": "Irâwatî (source: Ayeyarwady [Burmese], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_myedu": {
       "barony_key": "b_myedu",
       "is_occupied": true,
-      "name": "Mumyittempel",
-      "b_tarr_direct": "Mu Myit",
-      "b_tarr_hist": "Mumyittempel",
-      "b_ipa": "[mʊm.jɪ.tɛm.ˈpəl]",
+      "name": "Irâwatîtempel",
+      "b_tarr_direct": "Paya Irâwatî",
+      "b_tarr_hist": "Irâwatîtempel",
+      "b_ipa": "[ɪ.raː.wa.tiː.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
       "pipeline_track": "Track_D2_post867_foundation",
-      "source_origin": "natural_tribal_replacements_867:hydronym:Mu Myit",
+      "source_origin": "natural_tribal_replacements_867:hydronym:Ayeyarwady",
       "source_language_code": "mya",
       "coinage_culture": "burmese",
       "substrate_culture": "burmese",
@@ -218298,31 +218297,32 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Paya Ayeyarwady -> [Hybrid Generic Calque: Ayeyarwady + -tempel] -> Ayeyarwadytempel",
-      "disambiguation_applied": {
-        "scope": "intra_county",
-        "method": "step1_ntr_candidate_rank_2",
-        "original_tarr_hist": "Ayeyarwadytempel",
-        "resolved_tarr_hist": "Mumyittempel",
-        "ntr_rank_used": 2
-      },
-      "neighbor_duplicate_flags": [],
+      "phonological_pathway": "Paya Ayeyarwady -> [Hybrid Generic Calque: Irâwatî + -tempel] -> Irâwatîtempel",
+      "disambiguation_applied": null,
+      "neighbor_duplicate_flags": [
+        {
+          "relation": "adjacent_county",
+          "barony": "b_myinmu",
+          "county": "c_sagaing",
+          "name": "Irâwatîtempel"
+        }
+      ],
       "daughter_dialect_variant": null,
-      "b_origin": "Mumyittempel (source: Mu Myit [Burmese], hybrid generic calque) [intra-county rank 2 NTR candidate: Ayeyarwadytempel -> Mumyittempel]",
+      "b_origin": "Irâwatîtempel (source: Ayeyarwady [Burmese], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Marlar (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_myinmu": {
       "barony_key": "b_myinmu",
       "is_occupied": true,
-      "name": "Mutempel",
-      "b_tarr_direct": "Mu",
-      "b_tarr_hist": "Mutempel",
-      "b_ipa": "[mʊ.tɛm.ˈpəl]",
+      "name": "Irâwatîtempel",
+      "b_tarr_direct": "Paya Irâwatî",
+      "b_tarr_hist": "Irâwatîtempel",
+      "b_ipa": "[ɪ.raː.wa.tiː.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
       "pipeline_track": "Track_D2_post867_foundation",
-      "source_origin": "natural_tribal_replacements_867:hydronym:Mu",
+      "source_origin": "natural_tribal_replacements_867:hydronym:Ayeyarwady",
       "source_language_code": "mya",
       "coinage_culture": "burmese",
       "substrate_culture": "burmese",
@@ -218334,17 +218334,24 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Paya Ayeyarwady -> [Hybrid Generic Calque: Ayeyarwady + -tempel] -> Ayeyarwadytempel",
-      "disambiguation_applied": {
-        "scope": "intra_county",
-        "method": "step1_ntr_candidate_rank_2",
-        "original_tarr_hist": "Ayeyarwadytempel",
-        "resolved_tarr_hist": "Mutempel",
-        "ntr_rank_used": 2
-      },
-      "neighbor_duplicate_flags": [],
+      "phonological_pathway": "Paya Ayeyarwady -> [Hybrid Generic Calque: Irâwatî + -tempel] -> Irâwatîtempel",
+      "disambiguation_applied": null,
+      "neighbor_duplicate_flags": [
+        {
+          "relation": "adjacent_county",
+          "barony": "b_taungbyon",
+          "county": "c_ava",
+          "name": "Irâwatîtempel"
+        },
+        {
+          "relation": "adjacent_county",
+          "barony": "b_myedu",
+          "county": "c_takon",
+          "name": "Irâwatîtempel"
+        }
+      ],
       "daughter_dialect_variant": null,
-      "b_origin": "Mutempel (source: Mu [Burmese], hybrid generic calque) [intra-county rank 2 NTR candidate: Ayeyarwadytempel -> Mutempel]",
+      "b_origin": "Irâwatîtempel (source: Ayeyarwady [Burmese], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Arkar (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_myitche": {
@@ -218370,26 +218377,26 @@
         "archetype": "pious_devotional"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Kyaung Ayeyarwady -> [Hybrid Generic Calque: Ayeyarwady + -wîe] -> Ayeyarwadywîe",
+      "phonological_pathway": "Kyaung Ayeyarwady -> [Hybrid Generic Calque: Irâwatî + -wîe] -> Irâwatîwîe",
       "disambiguation_applied": {
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_2",
-        "original_tarr_hist": "Ayeyarwadywîe",
+        "original_tarr_hist": "Irâwatîwîe",
         "resolved_tarr_hist": "Yawtempel",
         "ntr_rank_used": 2
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Yawtempel (source: Yaw [Burmese], hybrid generic calque) [intra-county rank 2 NTR candidate: Ayeyarwadywîe -> Yawtempel]",
+      "b_origin": "Yawtempel (source: Yaw [Burmese], hybrid generic calque) [intra-county rank 2 NTR candidate: Irâwatîwîe -> Yawtempel]",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Yathekyaung (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_myitkyina": {
       "barony_key": "b_myitkyina",
       "is_occupied": true,
-      "name": "Malicha",
-      "b_tarr_direct": "Malicha",
-      "b_tarr_hist": "Malicha",
-      "b_ipa": "[ˈma.lɪ.ça]",
+      "name": "Malitscha",
+      "b_tarr_direct": "Malitscha",
+      "b_tarr_hist": "Malitscha",
+      "b_ipa": "[ˈma.lɪ.tʃa]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -218406,11 +218413,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Malikha (kachin) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Malikha",
+      "phonological_pathway": "Malikha (kachin) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Malitscha",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Malicha (source: Malikha [Burmese], phonetic adaptation)",
+      "b_origin": "Malitscha (source: Malikha [Burmese], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_mylasa": {
@@ -223465,10 +223472,10 @@
     "b_negrais": {
       "barony_key": "b_negrais",
       "is_occupied": true,
-      "name": "Myitwakyunpawtempel",
-      "b_tarr_direct": "Prasat Myitwakyunpaw",
-      "b_tarr_hist": "Myitwakyunpawtempel",
-      "b_ipa": "[mjɪt.wak.jʊn.paw.tɛm.ˈpəl]",
+      "name": "Meritwakjunpawtempel",
+      "b_tarr_direct": "Prasat Meritwakjunpaw",
+      "b_tarr_hist": "Meritwakjunpawtempel",
+      "b_ipa": "[mɛ.rɪt.wak.jʊn.paw.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -223485,11 +223492,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Prasat Myitwakyunpaw -> [Hybrid Generic Calque: Ayeyarwady Myitwakyunpaw + -tempel] -> Myitwakyunpawtempel",
+      "phonological_pathway": "Prasat Myitwakyunpaw -> [Hybrid Generic Calque: Irâwatî Mritwakjunpaw + -tempel] -> Mritwakjunpawtempel",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Myitwakyunpawtempel (source: Ayeyarwady Myitwakyunpaw [Burmese], hybrid generic calque)",
+      "b_origin": "Meritwakjunpawtempel (source: Ayeyarwady Myitwakyunpaw [Burmese], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Zambudipa (Mono-Sinhala); resolved as post-867 newly chartered foundation."
     },
     "b_neihuang": {
@@ -224736,10 +224743,10 @@
     "b_ngape": {
       "barony_key": "b_ngape",
       "is_occupied": true,
-      "name": "Ayeyarwadystat",
-      "b_tarr_direct": "Myo Ayeyarwady",
-      "b_tarr_hist": "Ayeyarwadystat",
-      "b_ipa": "[ˈa.jɛ.jar.wa.dɪs.tat]",
+      "name": "Irâwatîstat",
+      "b_tarr_direct": "Myo Irâwatî",
+      "b_tarr_hist": "Irâwatîstat",
+      "b_ipa": "[ˈɪ.raː.wa.tiːs.tat]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -224756,11 +224763,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Myo Ayeyarwady -> [Hybrid Generic Calque: Ayeyarwady + -stat] -> Ayeyarwadystat",
+      "phonological_pathway": "Myo Ayeyarwady -> [Hybrid Generic Calque: Irâwatî + -stat] -> Irâwatîstat",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Ayeyarwadystat (source: Ayeyarwady [Burmese], hybrid generic calque)",
+      "b_origin": "Irâwatîstat (source: Ayeyarwady [Burmese], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Kalataingchandra (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_ngarnang": {
@@ -227392,15 +227399,15 @@
     "b_nongmun": {
       "barony_key": "b_nongmun",
       "is_occupied": true,
-      "name": "Katschintempel",
-      "b_tarr_direct": "Katschin",
-      "b_tarr_hist": "Katschintempel",
-      "b_ipa": "[ka.tʃɪn.tɛm.ˈpəl]",
+      "name": "Tschakabotempel",
+      "b_tarr_direct": "Paya Tschakaborazi",
+      "b_tarr_hist": "Tschakabotempel",
+      "b_ipa": "[tʃa.ka.bɔ.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
       "pipeline_track": "Track_D2_post867_foundation",
-      "source_origin": "natural_tribal_replacements_867:tribe:Kachin",
+      "source_origin": "natural_tribal_replacements_867:oronym:Hkakabo Razi",
       "source_language_code": "mya",
       "coinage_culture": "burmese",
       "substrate_culture": "kachin",
@@ -227412,17 +227419,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Paya Hkakaborazi -> [Hybrid Generic Calque: Hkakabo Razi + -tempel] -> Hkakaborazitempel",
-      "disambiguation_applied": {
-        "scope": "intra_county",
-        "method": "step1_ntr_candidate_rank_3",
-        "original_tarr_hist": "Hekakaborazitempel",
-        "resolved_tarr_hist": "Katschintempel",
-        "ntr_rank_used": 3
-      },
+      "phonological_pathway": "Paya Hkakaborazi -> [Hybrid Generic Calque: Tschakabo Razi + -tempel] -> Tschakabotempel",
+      "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Katschintempel (source: Kachin [Burmese], hybrid generic calque) [intra-county rank 3 NTR candidate: Hekakaborazitempel -> Katschintempel]",
+      "b_origin": "Tschakabotempel (source: Hkakabo Razi [Burmese], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Haymar (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_nontron": {
@@ -228692,10 +228693,10 @@
     "b_nujiang_lisu": {
       "barony_key": "b_nujiang_lisu",
       "is_occupied": true,
-      "name": "Thanlwinstat",
-      "b_tarr_direct": "Myo Thanlwin",
-      "b_tarr_hist": "Thanlwinstat",
-      "b_ipa": "[ˈthanl.wɪn.stat]",
+      "name": "Salwînstat",
+      "b_tarr_direct": "Myo Salwîn",
+      "b_tarr_hist": "Salwînstat",
+      "b_ipa": "[ˈsal.wiːn.stat]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -228712,11 +228713,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Myo Thanlwin -> [Hybrid Generic Calque: Thanlwin + -stat] -> Thanlwinstat",
+      "phonological_pathway": "Myo Thanlwin -> [Hybrid Generic Calque: Salwîn + -stat] -> Salwînstat",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Thanlwinstat (source: Thanlwin [Burmese], hybrid generic calque)",
+      "b_origin": "Salwînstat (source: Thanlwin [Burmese], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Yathekyaung (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_nukanobu": {
@@ -229759,17 +229760,17 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Ayeyarwady (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Ayeyarwady",
+      "phonological_pathway": "Ayeyarwady (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Irâwatî",
       "disambiguation_applied": {
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_2",
-        "original_tarr_hist": "Ayeyarwady",
+        "original_tarr_hist": "Irâwatî",
         "resolved_tarr_hist": "Mumyitstat",
         "ntr_rank_used": 2
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Mumyitstat (source: Mu Myit [Burmese], phonetic adaptation) [intra-county rank 2 NTR candidate: Ayeyarwady -> Mumyitstat]",
+      "b_origin": "Mumyitstat (source: Mu Myit [Burmese], phonetic adaptation) [intra-county rank 2 NTR candidate: Irâwatî -> Mumyitstat]",
       "b_anachronism": ""
     },
     "b_nyaungshwe": {
@@ -229939,7 +229940,7 @@
       "barony_key": "b_nyingchi",
       "is_occupied": true,
       "name": "Aiwerc",
-      "b_tarr_direct": "Aidschen",
+      "b_tarr_direct": "Aischen",
       "b_tarr_hist": "Aiwerc",
       "b_ipa": "[ˈaɪ.wɛrk]",
       "b_hanzi": "",
@@ -236362,10 +236363,10 @@
     "b_pagan": {
       "barony_key": "b_pagan",
       "is_occupied": true,
-      "name": "Ayeyarwady",
-      "b_tarr_direct": "Ayeyarwady",
-      "b_tarr_hist": "Ayeyarwady",
-      "b_ipa": "[ˈa.jɛ.jar.wa.dɪ]",
+      "name": "Irâwatî",
+      "b_tarr_direct": "Irâwatî",
+      "b_tarr_hist": "Irâwatî",
+      "b_ipa": "[ɪ.raː.wa.ˈtiː]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -236382,18 +236383,18 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Ayeyarwady (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Ayeyarwady",
+      "phonological_pathway": "Ayeyarwady (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Irâwatî",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_ava",
           "county": "c_ava",
-          "name": "Ayeyarwady"
+          "name": "Irâwatî"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Ayeyarwady (Burmese, phonetic adaptation)",
+      "b_origin": "Irâwatî (source: Ayeyarwady [Burmese], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_pagsum": {
@@ -239556,14 +239557,7 @@
       "calque_mode": "phonetic_mediation_direct",
       "phonological_pathway": "Bago (sinhala) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Bago",
       "disambiguation_applied": null,
-      "neighbor_duplicate_flags": [
-        {
-          "relation": "adjacent_county",
-          "barony": "b_toungoo",
-          "county": "c_toungoo",
-          "name": "Bago"
-        }
-      ],
+      "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
       "b_origin": "Bago (Mon, phonetic adaptation)",
       "b_anachronism": ""
@@ -239601,15 +239595,15 @@
     "b_peikthanomyo": {
       "barony_key": "b_peikthanomyo",
       "is_occupied": true,
-      "name": "Bagowîe",
-      "b_tarr_direct": "Kyaung Bago",
-      "b_tarr_hist": "Bagowîe",
-      "b_ipa": "[ba.ɣɔ.ˈwiː.ɛ]",
+      "name": "Pyutempel",
+      "b_tarr_direct": "Pyu",
+      "b_tarr_hist": "Pyutempel",
+      "b_ipa": "[pjʊ.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
       "pipeline_track": "Track_D2_post867_foundation",
-      "source_origin": "natural_tribal_replacements_867:oronym:Bago Yoma",
+      "source_origin": "natural_tribal_replacements_867:tribe:Pyu",
       "source_language_code": "mya",
       "coinage_culture": "burmese",
       "substrate_culture": "burmese",
@@ -239621,11 +239615,17 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Kyaung Bago -> [Hybrid Generic Calque: Bago + -wîe] -> Bagowîe",
-      "disambiguation_applied": null,
+      "phonological_pathway": "Kyaung Bago -> [Hybrid Generic Calque: Paykô + -wîe] -> Paykôwîe",
+      "disambiguation_applied": {
+        "scope": "intra_county",
+        "method": "step1_ntr_candidate_rank_3",
+        "original_tarr_hist": "Paykôwîe",
+        "resolved_tarr_hist": "Pyutempel",
+        "ntr_rank_used": 3
+      },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Bagowîe (source: Bago [Burmese], hybrid generic calque)",
+      "b_origin": "Pyutempel (source: Pyu [Burmese], hybrid generic calque) [intra-county rank 3 NTR candidate: Paykôwîe -> Pyutempel]",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Yathekyaung (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_peiting": {
@@ -242822,17 +242822,17 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Kyaung Ayeyarwady -> [Hybrid Generic Calque: Ayeyarwady + -wîe] -> Ayeyarwadywîe",
+      "phonological_pathway": "Kyaung Ayeyarwady -> [Hybrid Generic Calque: Irâwatî + -wîe] -> Irâwatîwîe",
       "disambiguation_applied": {
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_2",
-        "original_tarr_hist": "Ayeyarwadywîe",
+        "original_tarr_hist": "Irâwatîwîe",
         "resolved_tarr_hist": "Myitngetempel",
         "ntr_rank_used": 2
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Myitngetempel (source: Myitnge [Burmese], hybrid generic calque) [intra-county rank 2 NTR candidate: Ayeyarwadywîe -> Myitngetempel]",
+      "b_origin": "Myitngetempel (source: Myitnge [Burmese], hybrid generic calque) [intra-county rank 2 NTR candidate: Irâwatîwîe -> Myitngetempel]",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Kyit (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_piombino": {
@@ -245246,10 +245246,10 @@
     "b_powundaung": {
       "barony_key": "b_powundaung",
       "is_occupied": true,
-      "name": "Bamahalle",
+      "name": "Bamawîe",
       "b_tarr_direct": "Bama",
-      "b_tarr_hist": "Bamahalle",
-      "b_ipa": "[ba.ma.ˈhal.lɛ]",
+      "b_tarr_hist": "Bamawîe",
+      "b_ipa": "[ba.ma.ˈwiː.ɛ]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -245266,17 +245266,17 @@
         "archetype": "pious_devotional"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Paya Ayeyarwady -> [Hybrid Generic Calque: Ayeyarwady + -tempel] -> Ayeyarwadytempel",
+      "phonological_pathway": "Paya Ayeyarwady -> [Hybrid Generic Calque: Irâwatî + -tempel] -> Irâwatîtempel",
       "disambiguation_applied": {
         "scope": "adjacent_county",
         "method": "step2_holding_generic",
         "original_tarr_hist": "Bamatempel",
-        "resolved_tarr_hist": "Bamahalle",
+        "resolved_tarr_hist": "Bamawîe",
         "ntr_rank_used": null
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Bamahalle (source: Bama [Burmese], hybrid generic calque) [cross-border neighbor holding generic disambiguation: Bamatempel -> Bamahalle]",
+      "b_origin": "Bamawîe (source: Bama [Burmese], hybrid generic calque) [cross-border neighbor holding generic disambiguation: Bamatempel -> Bamawîe]",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Yathekyaung (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_poyang": {
@@ -247583,10 +247583,10 @@
     "b_putao": {
       "barony_key": "b_putao",
       "is_occupied": true,
-      "name": "Hekakabo Razi",
-      "b_tarr_direct": "Hekakabo Razi",
-      "b_tarr_hist": "Hekakabo Razi",
-      "b_ipa": "[ˈhɛ.ka.ka.bɔ ˈra.tsɪ]",
+      "name": "Tschakabo Razi",
+      "b_tarr_direct": "Tschakabo Razi",
+      "b_tarr_hist": "Tschakabo Razi",
+      "b_ipa": "[ˈtʃa.ka.bɔ ˈra.tsɪ]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -247603,11 +247603,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Hkakabo Razi (kachin) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Hkakabo Razi",
+      "phonological_pathway": "Hkakabo Razi (kachin) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Tschakabo Razi",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Hekakabo Razi (source: Hkakabo Razi [Burmese], phonetic adaptation)",
+      "b_origin": "Tschakabo Razi (source: Hkakabo Razi [Burmese], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_putian": {
@@ -261937,15 +261937,15 @@
     "b_sagaing": {
       "barony_key": "b_sagaing",
       "is_occupied": true,
-      "name": "Ayeyarwadytempel",
-      "b_tarr_direct": "Ayeyarwady",
-      "b_tarr_hist": "Ayeyarwadytempel",
-      "b_ipa": "[a.jɛ.jar.wa.dɪ.tɛm.ˈpəl]",
+      "name": "Mutempel",
+      "b_tarr_direct": "Mu",
+      "b_tarr_hist": "Mutempel",
+      "b_ipa": "[mʊ.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
       "pipeline_track": "Track_B_ntr_restitution",
-      "source_origin": "natural_tribal_replacements_867:hydronym:Ayeyarwady",
+      "source_origin": "natural_tribal_replacements_867:hydronym:Mu",
       "source_language_code": "mya",
       "coinage_culture": "burmese",
       "substrate_culture": "burmese",
@@ -261957,17 +261957,17 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Ayeyarwady (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Ayeyarwady",
+      "phonological_pathway": "Ayeyarwady (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Irâwatî",
       "disambiguation_applied": {
         "scope": "adjacent_barony",
-        "method": "step1_ntr_candidate_rank_1",
-        "original_tarr_hist": "Ayeyarwady",
-        "resolved_tarr_hist": "Ayeyarwadytempel",
-        "ntr_rank_used": 1
+        "method": "step1_ntr_candidate_rank_2",
+        "original_tarr_hist": "Irâwatî",
+        "resolved_tarr_hist": "Mutempel",
+        "ntr_rank_used": 2
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Ayeyarwadytempel (source: Ayeyarwady [Burmese], phonetic adaptation) [cross-border neighbor rank 1 NTR candidate: Ayeyarwady -> Ayeyarwadytempel]",
+      "b_origin": "Mutempel (source: Mu [Burmese], phonetic adaptation) [cross-border neighbor rank 2 NTR candidate: Irâwatî -> Mutempel]",
       "b_anachronism": ""
     },
     "b_sagalassus": {
@@ -263666,17 +263666,17 @@
         "archetype": "martial_frontier"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Khang Ayeyarwady -> [Hybrid Generic Calque: Ayeyarwady + -veste] -> Ayeyarwadyveste",
+      "phonological_pathway": "Khang Ayeyarwady -> [Hybrid Generic Calque: Irâwatî + -veste] -> Irâwatîveste",
       "disambiguation_applied": {
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_2",
-        "original_tarr_hist": "Ayeyarwadyveste",
+        "original_tarr_hist": "Irâwatîveste",
         "resolved_tarr_hist": "Yawtschaungburch",
         "ntr_rank_used": 2
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Yawtschaungburch (source: Yaw Chaung [Burmese], hybrid generic calque) [intra-county rank 2 NTR candidate: Ayeyarwadyveste -> Yawtschaungburch]",
+      "b_origin": "Yawtschaungburch (source: Yaw Chaung [Burmese], hybrid generic calque) [intra-county rank 2 NTR candidate: Irâwatîveste -> Yawtschaungburch]",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Kalataingchandra (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_salinis": {
@@ -268601,17 +268601,17 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Paya Maykha -> [Hybrid Generic Calque: Maykha + -tempel] -> Maykhatempel",
+      "phonological_pathway": "Paya Maykha -> [Hybrid Generic Calque: Maytscha + -tempel] -> Maytschatempel",
       "disambiguation_applied": {
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_2",
-        "original_tarr_hist": "Maychatempel",
+        "original_tarr_hist": "Maytschatempel",
         "resolved_tarr_hist": "Gaoligongtempel",
         "ntr_rank_used": 2
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Gaoligongtempel (source: Gaoligong Shan [Chinese], hybrid generic calque) [intra-county rank 2 NTR candidate: Maychatempel -> Gaoligongtempel]",
+      "b_origin": "Gaoligongtempel (source: Gaoligong Shan [Chinese], hybrid generic calque) [intra-county rank 2 NTR candidate: Maytschatempel -> Gaoligongtempel]",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Yathekyaung (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_sawran": {
@@ -277399,17 +277399,17 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Kyaung Rakhine -> [Hybrid Generic Calque: Rakhine + -wîe] -> Rakhinewîe",
+      "phonological_pathway": "Kyaung Rakhine -> [Hybrid Generic Calque: Rachaing + -wîe] -> Rachaingwîe",
       "disambiguation_applied": {
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_3",
-        "original_tarr_hist": "Rachinewîe",
+        "original_tarr_hist": "Rachaingwîe",
         "resolved_tarr_hist": "Bamatempel",
         "ntr_rank_used": 3
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Bamatempel (source: Bama [Burmese], hybrid generic calque) [intra-county rank 3 NTR candidate: Rachinewîe -> Bamatempel]",
+      "b_origin": "Bamatempel (source: Bama [Burmese], hybrid generic calque) [intra-county rank 3 NTR candidate: Rachaingwîe -> Bamatempel]",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Kalataingchandra (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_shyganak": {
@@ -288248,17 +288248,17 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Myo Malikha -> [Hybrid Generic Calque: Malikha + -stat] -> Malikhastat",
+      "phonological_pathway": "Myo Malikha -> [Hybrid Generic Calque: Malitscha + -stat] -> Malitschastat",
       "disambiguation_applied": {
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_2",
-        "original_tarr_hist": "Malichastat",
+        "original_tarr_hist": "Malitschastat",
         "resolved_tarr_hist": "Katschinstat",
         "ntr_rank_used": 2
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Katschinstat (source: Kachin [Burmese], hybrid generic calque) [intra-county rank 2 NTR candidate: Malichastat -> Katschinstat]",
+      "b_origin": "Katschinstat (source: Kachin [Burmese], hybrid generic calque) [intra-county rank 2 NTR candidate: Malitschastat -> Katschinstat]",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Damarakita (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_sumray": {
@@ -293119,10 +293119,10 @@
     "b_takon": {
       "barony_key": "b_takon",
       "is_occupied": true,
-      "name": "Ayeyarwady",
-      "b_tarr_direct": "Ayeyarwady",
-      "b_tarr_hist": "Ayeyarwady",
-      "b_ipa": "[ˈa.jɛ.jar.wa.dɪ]",
+      "name": "Irâwatî",
+      "b_tarr_direct": "Irâwatî",
+      "b_tarr_hist": "Irâwatî",
+      "b_ipa": "[ɪ.raː.wa.ˈtiː]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -293139,18 +293139,18 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Ayeyarwady (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Ayeyarwady",
+      "phonological_pathway": "Ayeyarwady (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Irâwatî",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_momeik",
           "county": "c_madaya",
-          "name": "Ayeyarwady"
+          "name": "Irâwatî"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Ayeyarwady (Burmese, phonetic adaptation)",
+      "b_origin": "Irâwatî (source: Ayeyarwady [Burmese], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_takrit": {
@@ -295125,10 +295125,10 @@
     "b_tantkyitaung": {
       "barony_key": "b_tantkyitaung",
       "is_occupied": true,
-      "name": "West-Ayeyarwadywîe",
-      "b_tarr_direct": "Kyaung Ayeyarwady",
-      "b_tarr_hist": "West-Ayeyarwadywîe",
-      "b_ipa": "[wɛst a.jɛ.jar.wa.dɪ.ˈwiː.ɛ]",
+      "name": "Irâwatîstein",
+      "b_tarr_direct": "Kyaung Irâwatî",
+      "b_tarr_hist": "Irâwatîstein",
+      "b_ipa": "[ɪ.raː.wa.tiːs.ˈtɛɪn]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -295145,17 +295145,17 @@
         "archetype": "pious_devotional"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Kyaung Ayeyarwady -> [Hybrid Generic Calque: Ayeyarwady + -wîe] -> Ayeyarwadywîe",
+      "phonological_pathway": "Kyaung Ayeyarwady -> [Hybrid Generic Calque: Irâwatî + -wîe] -> Irâwatîwîe",
       "disambiguation_applied": {
         "scope": "intra_county",
-        "method": "step3_centroid_direction_W",
-        "original_tarr_hist": "Ayeyarwadywîe",
-        "resolved_tarr_hist": "West-Ayeyarwadywîe",
+        "method": "step2_holding_generic",
+        "original_tarr_hist": "Irâwatîwîe",
+        "resolved_tarr_hist": "Irâwatîstein",
         "ntr_rank_used": null
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "West-Ayeyarwadywîe (source: Ayeyarwady [Burmese], hybrid generic calque) [intra-county step3 centroid direction W: Ayeyarwadywîe -> West-Ayeyarwadywîe]",
+      "b_origin": "Irâwatîstein (source: Ayeyarwady [Burmese], hybrid generic calque) [intra-county holding generic disambiguation: Irâwatîwîe -> Irâwatîstein]",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Yathekyaung (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_tanyang": {
@@ -296793,15 +296793,15 @@
     "b_taungbyon": {
       "barony_key": "b_taungbyon",
       "is_occupied": true,
-      "name": "Bamatempel",
-      "b_tarr_direct": "Bama",
-      "b_tarr_hist": "Bamatempel",
-      "b_ipa": "[ba.ma.tɛm.ˈpəl]",
+      "name": "Irâwatîtempel",
+      "b_tarr_direct": "Paya Irâwatî",
+      "b_tarr_hist": "Irâwatîtempel",
+      "b_ipa": "[ɪ.raː.wa.tiː.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
       "pipeline_track": "Track_D2_post867_foundation",
-      "source_origin": "natural_tribal_replacements_867:tribe:Bama",
+      "source_origin": "natural_tribal_replacements_867:hydronym:Ayeyarwady",
       "source_language_code": "mya",
       "coinage_culture": "burmese",
       "substrate_culture": "burmese",
@@ -296813,26 +296813,27 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Paya Ayeyarwady -> [Hybrid Generic Calque: Ayeyarwady + -tempel] -> Ayeyarwadytempel",
-      "disambiguation_applied": {
-        "scope": "intra_county",
-        "method": "step1_ntr_candidate_rank_3",
-        "original_tarr_hist": "Ayeyarwadytempel",
-        "resolved_tarr_hist": "Bamatempel",
-        "ntr_rank_used": 3
-      },
-      "neighbor_duplicate_flags": [],
+      "phonological_pathway": "Paya Ayeyarwady -> [Hybrid Generic Calque: Irâwatî + -tempel] -> Irâwatîtempel",
+      "disambiguation_applied": null,
+      "neighbor_duplicate_flags": [
+        {
+          "relation": "adjacent_county",
+          "barony": "b_myinmu",
+          "county": "c_sagaing",
+          "name": "Irâwatîtempel"
+        }
+      ],
       "daughter_dialect_variant": null,
-      "b_origin": "Bamatempel (source: Bama [Burmese], hybrid generic calque) [intra-county rank 3 NTR candidate: Ayeyarwadytempel -> Bamatempel]",
+      "b_origin": "Irâwatîtempel (source: Ayeyarwady [Burmese], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Kyit (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_taungdwingyi": {
       "barony_key": "b_taungdwingyi",
       "is_occupied": true,
-      "name": "Rachine",
-      "b_tarr_direct": "Rachine",
-      "b_tarr_hist": "Rachine",
-      "b_ipa": "[ra.ˈxɪ.nə]",
+      "name": "Rachaing",
+      "b_tarr_direct": "Rachaing",
+      "b_tarr_hist": "Rachaing",
+      "b_ipa": "[ra.ˈxaɪŋ]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -296849,24 +296850,24 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Rakhine (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Rakhine",
+      "phonological_pathway": "Rakhine (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Rachaing",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_minbu",
           "county": "c_minbu",
-          "name": "Rachine"
+          "name": "Rachaing"
         },
         {
           "relation": "adjacent_county",
           "barony": "b_an",
           "county": "c_sandoway",
-          "name": "Rachine"
+          "name": "Rachaing"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Rachine (source: Rakhine [Burmese], phonetic adaptation)",
+      "b_origin": "Rachaing (source: Rakhine [Burmese], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_taunggyi_south": {
@@ -299183,10 +299184,10 @@
     "b_thabeik_taung": {
       "barony_key": "b_thabeik_taung",
       "is_occupied": true,
-      "name": "Rachine",
-      "b_tarr_direct": "Rachine",
-      "b_tarr_hist": "Rachine",
-      "b_ipa": "[ra.ˈxɪ.nə]",
+      "name": "Rachaing",
+      "b_tarr_direct": "Rachaing",
+      "b_tarr_hist": "Rachaing",
+      "b_ipa": "[ra.ˈxaɪŋ]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -299203,11 +299204,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Rakhine (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Rakhine",
+      "phonological_pathway": "Rakhine (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Rachaing",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Rachine (source: Rakhine [Burmese], phonetic adaptation)",
+      "b_origin": "Rachaing (source: Rakhine [Burmese], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_thaj": {
@@ -299656,10 +299657,10 @@
     "b_thayetmyo": {
       "barony_key": "b_thayetmyo",
       "is_occupied": true,
-      "name": "Rachinetempel",
-      "b_tarr_direct": "Paya Rachine",
-      "b_tarr_hist": "Rachinetempel",
-      "b_ipa": "[ra.xɪ.nɛ.tɛm.ˈpəl]",
+      "name": "Rachaingtempel",
+      "b_tarr_direct": "Paya Rachaing",
+      "b_tarr_hist": "Rachaingtempel",
+      "b_ipa": "[ra.xaɪŋ.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -299676,11 +299677,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Paya Rakhine -> [Hybrid Generic Calque: Rakhine + -tempel] -> Rakhinetempel",
+      "phonological_pathway": "Paya Rakhine -> [Hybrid Generic Calque: Rachaing + -tempel] -> Rachaingtempel",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Rachinetempel (source: Rakhine [Burmese], hybrid generic calque)",
+      "b_origin": "Rachaingtempel (source: Rakhine [Burmese], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Nilar (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_the_uists": {
@@ -300016,10 +300017,10 @@
     "b_tholing": {
       "barony_key": "b_tholing",
       "is_occupied": true,
-      "name": "Dschangtempel",
-      "b_tarr_direct": "Dschang-Dschung",
-      "b_tarr_hist": "Dschangtempel",
-      "b_ipa": "[dʒaŋ.tɛm.ˈpəl]",
+      "name": "Schangtempel",
+      "b_tarr_direct": "Schang-Schung",
+      "b_tarr_hist": "Schangtempel",
+      "b_ipa": "[ʃaŋ.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -300041,12 +300042,12 @@
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_3",
         "original_tarr_hist": "Ka-Met",
-        "resolved_tarr_hist": "Dschangtempel",
+        "resolved_tarr_hist": "Schangtempel",
         "ntr_rank_used": 3
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Dschangtempel (source: Zhang-Zhung [Old Tibetan], historical phonetic mediation) [intra-county rank 3 NTR candidate: Ka-Met -> Dschangtempel]",
+      "b_origin": "Schangtempel (source: Zhang-Zhung [Old Tibetan], historical phonetic mediation) [intra-county rank 3 NTR candidate: Ka-Met -> Schangtempel]",
       "b_anachronism": ""
     },
     "b_thonon_les_bains": {
@@ -305365,10 +305366,10 @@
     "b_toungoo": {
       "barony_key": "b_toungoo",
       "is_occupied": true,
-      "name": "Bago",
-      "b_tarr_direct": "Bago",
-      "b_tarr_hist": "Bago",
-      "b_ipa": "[ˈba.ɣɔ]",
+      "name": "Paykô",
+      "b_tarr_direct": "Paykô",
+      "b_tarr_hist": "Paykô",
+      "b_ipa": "[paɪ.ˈkoː]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -305385,30 +305386,24 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Bago (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Bago",
+      "phonological_pathway": "Bago (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Paykô",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_magwe",
           "county": "c_magwe",
-          "name": "Bago"
-        },
-        {
-          "relation": "adjacent_county",
-          "barony": "b_pegu",
-          "county": "c_pegu",
-          "name": "Bago"
+          "name": "Paykô"
         },
         {
           "relation": "adjacent_county",
           "barony": "b_yamethin",
           "county": "c_yamethin",
-          "name": "Bago"
+          "name": "Paykô"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Bago (Burmese, phonetic adaptation)",
+      "b_origin": "Paykô (source: Bago [Burmese], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_tournai": {
@@ -323936,10 +323931,10 @@
     "b_waingmaw": {
       "barony_key": "b_waingmaw",
       "is_occupied": true,
-      "name": "Maychatempel",
-      "b_tarr_direct": "Paya Maycha",
-      "b_tarr_hist": "Maychatempel",
-      "b_ipa": "[maɪ.ça.tɛm.ˈpəl]",
+      "name": "Maytschatempel",
+      "b_tarr_direct": "Paya Maytscha",
+      "b_tarr_hist": "Maytschatempel",
+      "b_ipa": "[maɪ.tʃa.tɛm.ˈpəl]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -323956,11 +323951,11 @@
         "archetype": "topographic_default"
       },
       "calque_mode": "hybrid_generic_calque",
-      "phonological_pathway": "Paya Maykha -> [Hybrid Generic Calque: Maykha + -tempel] -> Maykhatempel",
+      "phonological_pathway": "Paya Maykha -> [Hybrid Generic Calque: Maytscha + -tempel] -> Maytschatempel",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Maychatempel (source: Maykha [Burmese], hybrid generic calque)",
+      "b_origin": "Maytschatempel (source: Maykha [Burmese], hybrid generic calque)",
       "b_anachronism": "Post-867 foundation (founded prior to imperial conquest) under coinage ruler Yathekyaung (Burmese); resolved as post-867 newly chartered foundation."
     },
     "b_waj": {
@@ -329882,17 +329877,17 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Ayeyarwady (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Ayeyarwady",
+      "phonological_pathway": "Ayeyarwady (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Irâwatî",
       "disambiguation_applied": {
         "scope": "intra_county",
         "method": "step1_ntr_candidate_rank_2",
-        "original_tarr_hist": "Ayeyarwady",
+        "original_tarr_hist": "Irâwatî",
         "resolved_tarr_hist": "Swelistat",
         "ntr_rank_used": 2
       },
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Swelistat (source: Shweli [Burmese], phonetic adaptation) [intra-county rank 2 NTR candidate: Ayeyarwady -> Swelistat]",
+      "b_origin": "Swelistat (source: Shweli [Burmese], phonetic adaptation) [intra-county rank 2 NTR candidate: Irâwatî -> Swelistat]",
       "b_anachronism": ""
     },
     "b_wuping": {
@@ -333622,10 +333617,10 @@
     "b_yagra": {
       "barony_key": "b_yagra",
       "is_occupied": true,
-      "name": "Nas-Mo Na-Nyi",
-      "b_tarr_direct": "Nas-Mo Na-Nyi",
-      "b_tarr_hist": "Nas-Mo Na-Nyi",
-      "b_ipa": "[nas mɔ na ɲɪ]",
+      "name": "Nas-Mo Ne-Nji",
+      "b_tarr_direct": "Nas-Mo Ne-Nji",
+      "b_tarr_hist": "Nas-Mo Ne-Nji",
+      "b_ipa": "[nas mɔ nɛ ɲɪ]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -333642,11 +333637,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Nas-Mo Na-Nyi (tsangpa) -> [Phonetic Mediation: indic_to_tarraconian] -> Nas-Mo Na-Nyi",
+      "phonological_pathway": "Nas-Mo Na-Nyi (tsangpa) -> [Phonetic Mediation: indic_to_tarraconian] -> Nas-Mo Ne-Nji",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Nas-Mo Na-Nyi (Tibetan, phonetic adaptation)",
+      "b_origin": "Nas-Mo Ne-Nji (source: Nas-Mo Na-Nyi [Tibetan], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_yahiko": {
@@ -334118,10 +334113,10 @@
     "b_yamethin": {
       "barony_key": "b_yamethin",
       "is_occupied": true,
-      "name": "Bago",
-      "b_tarr_direct": "Bago",
-      "b_tarr_hist": "Bago",
-      "b_ipa": "[ˈba.ɣɔ]",
+      "name": "Paykô",
+      "b_tarr_direct": "Paykô",
+      "b_tarr_hist": "Paykô",
+      "b_ipa": "[paɪ.ˈkoː]",
       "b_hanzi": "",
       "holding_type": "church",
       "b_color": "#3069a8",
@@ -334138,24 +334133,24 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Bago (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Bago",
+      "phonological_pathway": "Bago (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Paykô",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [
         {
           "relation": "adjacent_county",
           "barony": "b_magwe",
           "county": "c_magwe",
-          "name": "Bago"
+          "name": "Paykô"
         },
         {
           "relation": "adjacent_county",
           "barony": "b_toungoo",
           "county": "c_toungoo",
-          "name": "Bago"
+          "name": "Paykô"
         }
       ],
       "daughter_dialect_variant": null,
-      "b_origin": "Bago (Burmese, phonetic adaptation)",
+      "b_origin": "Paykô (source: Bago [Burmese], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_yamishevo": {
@@ -334284,7 +334279,7 @@
       "barony_key": "b_yanchuan",
       "is_occupied": true,
       "name": "Langdûrendebache",
-      "b_tarr_direct": "Jantschuan",
+      "b_tarr_direct": "Yantschuan",
       "b_tarr_hist": "Langdûrendebache",
       "b_ipa": "[ˈlaŋ.duː.rən.dɛ.ba.xə]",
       "b_hanzi": "延川",
@@ -334314,7 +334309,7 @@
       "barony_key": "b_yanchuan_1",
       "is_occupied": true,
       "name": "Edeljâdebache",
-      "b_tarr_direct": "Jantschuan",
+      "b_tarr_direct": "Yantschuan",
       "b_tarr_hist": "Edeljâdebache",
       "b_ipa": "[ˈɛ.dɛ.ʎaː.dɛ.ba.xə]",
       "b_hanzi": "琰川",
@@ -335768,10 +335763,10 @@
     "b_yasin": {
       "barony_key": "b_yasin",
       "is_occupied": true,
-      "name": "Brudscha",
-      "b_tarr_direct": "Brudscha",
-      "b_tarr_hist": "Brudscha",
-      "b_ipa": "[ˈbrʊ.dʒa]",
+      "name": "Bruscha",
+      "b_tarr_direct": "Bruscha",
+      "b_tarr_hist": "Bruscha",
+      "b_ipa": "[ˈbrʊ.ʃa]",
       "b_hanzi": "",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -335788,11 +335783,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "semantic_rupture_phonetic",
-      "phonological_pathway": "Bruzha (kashmiri) -> [Rupture >=50y via turkish (turkic_to_tarraconian)] -> Brudscha",
+      "phonological_pathway": "Bruzha (kashmiri) -> [Rupture >=50y via turkish (turkic_to_tarraconian)] -> Bruscha",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Brudscha (source: Bruzha [Tang dynasty records (721–722 CE) noting Tibetan campaigns against Gilgit and Bruzha], historical phonetic mediation)",
+      "b_origin": "Bruscha (source: Bruzha [Tang dynasty records (721–722 CE) noting Tibetan campaigns against Gilgit and Bruzha], historical phonetic mediation)",
       "b_anachronism": ""
     },
     "b_yasuna": {
@@ -337698,7 +337693,7 @@
       "barony_key": "b_yishui_2",
       "is_occupied": true,
       "name": "Flügelwazzer",
-      "b_tarr_direct": "Jischui",
+      "b_tarr_direct": "Yischui",
       "b_tarr_hist": "Flügelwazzer",
       "b_ipa": "[ˈflyː.ɣɛl.wats.tsər]",
       "b_hanzi": "翼水",
@@ -338049,10 +338044,10 @@
     "b_yongchang_qingdian": {
       "barony_key": "b_yongchang_qingdian",
       "is_occupied": true,
-      "name": "Thanlwin",
-      "b_tarr_direct": "Thanlwin",
-      "b_tarr_hist": "Thanlwin",
-      "b_ipa": "[thanl.ˈwɪn]",
+      "name": "Salwîn",
+      "b_tarr_direct": "Salwîn",
+      "b_tarr_hist": "Salwîn",
+      "b_ipa": "[sal.ˈwiːn]",
       "b_hanzi": "",
       "holding_type": "city",
       "b_color": "#3b824a",
@@ -338069,11 +338064,11 @@
         "archetype": "attested_retained"
       },
       "calque_mode": "phonetic_mediation_direct",
-      "phonological_pathway": "Thanlwin (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Thanlwin",
+      "phonological_pathway": "Thanlwin (burmese) -> [Phonetic Mediation: southeast_asian_to_tarraconian] -> Salwîn",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Thanlwin (Burmese, phonetic adaptation)",
+      "b_origin": "Salwîn (source: Thanlwin [Burmese], phonetic adaptation)",
       "b_anachronism": ""
     },
     "b_yongchang_shengxiang": {
@@ -339495,10 +339490,10 @@
     "b_yuexi": {
       "barony_key": "b_yuexi",
       "is_occupied": true,
-      "name": "Chang Jueschi",
-      "b_tarr_direct": "Chang Jueschi",
-      "b_tarr_hist": "Chang Jueschi",
-      "b_ipa": "[xaŋ ˈjʊ.ɛ.ʃɪ]",
+      "name": "Tschang Jueschi",
+      "b_tarr_direct": "Tschang Jueschi",
+      "b_tarr_hist": "Tschang Jueschi",
+      "b_ipa": "[tʃaŋ ˈjʊ.ɛ.ʃɪ]",
       "b_hanzi": "越嶲",
       "holding_type": "castle",
       "b_color": "#ab3348",
@@ -339515,11 +339510,11 @@
         "archetype": "martial_frontier"
       },
       "calque_mode": "semantic_rupture_phonetic",
-      "phonological_pathway": "Khang Yuexi -> [semantic_rupture_phonetic: sinosphere_1154_to_tarraconian] -> Khang Jueschi",
+      "phonological_pathway": "Khang Yuexi -> [semantic_rupture_phonetic: sinosphere_1154_to_tarraconian] -> Tschang Jueschi",
       "disambiguation_applied": null,
       "neighbor_duplicate_flags": [],
       "daughter_dialect_variant": null,
-      "b_origin": "Chang Jueschi (source: Yuexi [Burmese], historical phonetic mediation)",
+      "b_origin": "Tschang Jueschi (source: Yuexi [Burmese], historical phonetic mediation)",
       "b_anachronism": "Pre-867 vanilla name overruled due to coinage/transmission shift (Huichuan / Semantic Rupture (>= 50y))."
     },
     "b_yugan": {
