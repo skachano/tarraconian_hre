@@ -300,7 +300,7 @@ class TestCountiesGeoJSON:
         assert by_key["c_jerusalem"]["tarr_hist"] == 'Fridstat'
 
         assert "c_baghdad" in by_key
-        assert by_key["c_baghdad"]["tarr_hist"] == 'Baghdat'
+        assert by_key["c_baghdad"]["tarr_hist"] == 'Bagdat'
 
 
 class TestBaroniesGeoJSON:
@@ -3173,7 +3173,7 @@ class TestWave4SinosphereTurkoIranianAndColonial:
             "b_ranpur": "Nalsarovarsê",
             "b_bousaada": "Hudnasê",
             "b_hisn_lawata": "Scharkîsê",
-            "b_tessalit": "Adachburch",
+            "b_tessalit": "Adagburch",
             "b_uri": "Innîdîmarct",
             "b_gyirong": "Schiaojangtong",
             # SE Asian 3-4 word atlas prefixes trimmed
@@ -3738,4 +3738,33 @@ class TestWave5ContinentalGermanicPhonology:
             "b_altenburg": "Plîzestat",
         }
         for bk, exp in expected_wave5.items():
+            assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"
+
+
+class TestWave5AfroasiaticPhonology:
+    """Validates Wave 5 12th-century Afroasiatic decoders (Arabic, Berber, Ethiopic, Somali/Oromo/Cushitic)."""
+
+    def test_wave5_afroasiatic_resolutions(self):
+        baronies = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))["baronies"]
+        expected = {
+            "b_katata": "Intôtô",
+            "b_arusi": "Tschilâlô",
+            "b_fatagar": "Tschukkâlâ",
+            "b_gurage": "Wantschîribât",
+            "b_haylan": "Almadowmeschit",
+            "b_afgooye": "Schabêllestat",
+            "b_afar": "Ertâlêcastel",
+            "b_bada": "Kudâ",
+            "b_figuig": "Al-Kusûr",
+            "b_baquba": "Bakuba",
+            "b_faqus": "Fakus",
+            "b_al-kharj": "Chardschstat",
+            "b_ajadabiya": "Adschadabiya",
+            "b_air_route": "Azawâgwîe",
+            "b_al-haditha-furat": "Al-Hadita-Furat",
+            "b_agaw_meder": "Tschokê",
+            "b_baghdad": "Bagdat",
+            "b_tessalit": "Adagburch",
+        }
+        for bk, exp in expected.items():
             assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"

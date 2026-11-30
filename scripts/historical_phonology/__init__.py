@@ -5,6 +5,26 @@ from __future__ import annotations
 import re
 from typing import Any, Callable
 
+from .afroasiatic import (
+    ARABIC_ISOS,
+    BERBER_ISOS,
+    CUSHITIC_ISOS,
+    ETHIOPIC_ISOS,
+    OROMO_ISOS,
+    SOMALI_ISOS,
+    adapt_arabic_to_tarraconian,
+    adapt_arabic_word,
+    adapt_berber_to_tarraconian,
+    adapt_berber_word,
+    adapt_cushitic_generic_word,
+    adapt_cushitic_to_tarraconian,
+    adapt_ethiopic_to_tarraconian,
+    adapt_ethiopic_word,
+    adapt_oromo_to_tarraconian,
+    adapt_oromo_word,
+    adapt_somali_to_tarraconian,
+    adapt_somali_word,
+)
 from .byzantine_greek import (
     BYZANTINE_ISOS,
     adapt_byzantine_greek_to_tarraconian,
@@ -188,6 +208,18 @@ def resolve_historical_decoder(
                 return ("iranian_12c", adapt_iranian_to_tarraconian, adapt_iranian_word)
             if iso in CONTINENTAL_GERMANIC_ISOS:
                 return ("continental_germanic_12c", adapt_continental_germanic_to_tarraconian, adapt_continental_germanic_word)
+            if iso in ARABIC_ISOS:
+                return ("arabic_12c", adapt_arabic_to_tarraconian, adapt_arabic_word)
+            if iso in BERBER_ISOS:
+                return ("berber_12c", adapt_berber_to_tarraconian, adapt_berber_word)
+            if iso in ETHIOPIC_ISOS:
+                return ("ethiopic_12c", adapt_ethiopic_to_tarraconian, adapt_ethiopic_word)
+            if iso in SOMALI_ISOS:
+                return ("cushitic_12c", adapt_somali_to_tarraconian, adapt_somali_word)
+            if iso in OROMO_ISOS:
+                return ("cushitic_12c", adapt_oromo_to_tarraconian, adapt_oromo_word)
+            if iso in CUSHITIC_ISOS:
+                return ("cushitic_12c", adapt_cushitic_to_tarraconian, adapt_cushitic_generic_word)
         return None
 
     if is_byzantine_greek_stem(rec, trans_family):
@@ -280,6 +312,19 @@ def resolve_historical_decoder(
     # Wave 5: Continental West Germanic (Modern German/Alemannic/Bavarian/Dutch/Low German -> 12c MHG/Middle Dutch)
     if iso in CONTINENTAL_GERMANIC_ISOS:
         return ("continental_germanic_12c", adapt_continental_germanic_to_tarraconian, adapt_continental_germanic_word)
+    # Wave 5: Afroasiatic (Arabic, Berber, Ethiopic/Ge'ez, Somali/Oromo/Cushitic)
+    if iso in ARABIC_ISOS:
+        return ("arabic_12c", adapt_arabic_to_tarraconian, adapt_arabic_word)
+    if iso in BERBER_ISOS:
+        return ("berber_12c", adapt_berber_to_tarraconian, adapt_berber_word)
+    if iso in ETHIOPIC_ISOS:
+        return ("ethiopic_12c", adapt_ethiopic_to_tarraconian, adapt_ethiopic_word)
+    if iso in SOMALI_ISOS:
+        return ("cushitic_12c", adapt_somali_to_tarraconian, adapt_somali_word)
+    if iso in OROMO_ISOS:
+        return ("cushitic_12c", adapt_oromo_to_tarraconian, adapt_oromo_word)
+    if iso in CUSHITIC_ISOS:
+        return ("cushitic_12c", adapt_cushitic_to_tarraconian, adapt_cushitic_generic_word)
     return None
 
 
