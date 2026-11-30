@@ -25,6 +25,15 @@ from .afroasiatic import (
     adapt_somali_to_tarraconian,
     adapt_somali_word,
 )
+from .austronesian import (
+    AUSTRONESIAN_ISOS,
+    MALAYIC_NUSANTARA_ISOS,
+    PHILIPPINE_ISOS,
+    adapt_malayic_to_tarraconian,
+    adapt_malayic_word,
+    adapt_philippine_to_tarraconian,
+    adapt_philippine_word,
+)
 from .byzantine_greek import (
     BYZANTINE_ISOS,
     adapt_byzantine_greek_to_tarraconian,
@@ -245,6 +254,10 @@ def resolve_historical_decoder(
                 return ("tibetic_12c", adapt_tibetic_to_tarraconian, adapt_tibetic_word)
             if iso in BURMIC_ISOS:
                 return ("burmic_12c", adapt_burmic_to_tarraconian, adapt_burmic_word)
+            if iso in MALAYIC_NUSANTARA_ISOS:
+                return ("austronesian_12c", adapt_malayic_to_tarraconian, adapt_malayic_word)
+            if iso in PHILIPPINE_ISOS:
+                return ("austronesian_12c", adapt_philippine_to_tarraconian, adapt_philippine_word)
         return None
 
     if is_byzantine_greek_stem(rec, trans_family):
@@ -360,6 +373,11 @@ def resolve_historical_decoder(
         return ("tibetic_12c", adapt_tibetic_to_tarraconian, adapt_tibetic_word)
     if iso in BURMIC_ISOS:
         return ("burmic_12c", adapt_burmic_to_tarraconian, adapt_burmic_word)
+    # Wave 5: Austronesian (Malayic/Nusantara & Philippine)
+    if iso in MALAYIC_NUSANTARA_ISOS:
+        return ("austronesian_12c", adapt_malayic_to_tarraconian, adapt_malayic_word)
+    if iso in PHILIPPINE_ISOS:
+        return ("austronesian_12c", adapt_philippine_to_tarraconian, adapt_philippine_word)
     return None
 
 

@@ -3809,3 +3809,21 @@ class TestWave5TibetoBurmanPhonology:
         }
         for bk, exp in expected.items():
             assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"
+
+
+class TestWave5AustronesianPhonology:
+    """Validates Wave 5 12th-century Austronesian decoders (Malayic/Nusantara & Philippine)."""
+
+    def test_wave5_austronesian_resolutions(self):
+        baronies = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))["baronies"]
+        expected = {
+            "b_JAV_Kawali": "Tschiremai",
+            "b_JAV_Tangaram": "Walungan Tschisadane",
+            "b_MAL_Bacan": "Batschantempel",
+            "b_SUM_Barat": "Atscheh",
+            "b_SUM_Teba": "Kerintschimunde",
+            "b_SUM_Calang": "Banjaktempel",
+            "b_onge": "Duncantempel",
+        }
+        for bk, exp in expected.items():
+            assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"
