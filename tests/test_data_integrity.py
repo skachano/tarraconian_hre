@@ -333,9 +333,9 @@ class TestBaroniesGeoJSON:
         assert by_key["b_london"]["county"] == "c_middlesex"
         assert by_key["b_london"]["empire"] == "e_germany"
         assert by_key["b_london"]["e_tarr"] == "Dat Vrankische Imperi"
-        assert by_key["b_london"]["name"] == "London"
-        assert by_key["b_london"]["b_tarr"] == "London"
-        assert by_key["b_london"]["b_ipa"] == "[lɔn.ˈdɔn]"
+        assert by_key["b_london"]["name"] == "Lunden"
+        assert by_key["b_london"]["b_tarr"] == "Lunden"
+        assert by_key["b_london"]["b_ipa"] == "[ˈlʊn.dən]"
 
         # Verify v2 pipeline historical/feudal/restituted holdings
         assert by_key["b_zvenyhorod"]["name"] == "Denisterwat"
@@ -2142,7 +2142,7 @@ class TestBaronyCoinageAndContext:
                     assert len(rec["ranked_ntr_candidates"]) >= 1
 
         # Spot-check variant resolution and coastal vs inland ranking
-        assert baronies["b_london"]["selected_source_form"] == "London"
+        assert baronies["b_london"]["selected_source_form"] == "Lunden"
         assert baronies["b_southwark"]["selected_source_form"] == "Temes"
         assert baronies["b_southwark"]["selected_iso"] == "ang"
         assert baronies["b_woxbrigge"]["selected_source_form"] == "Colen"
@@ -2323,11 +2323,11 @@ class TestBaronyCoinageAndContext:
                         r = max(SequenceMatcher(None, p1, p2).ratio(), SequenceMatcher(None, p2, p1).ratio())
                         assert r < 0.75, f"Near-homophonic collision in {ck}: {bk1} vs {bk2} ({p1}/{p2} r={r:.3f})"
 
-        assert baronies["b_london"]["b_tarr_hist"] == "London"
+        assert baronies["b_london"]["b_tarr_hist"] == "Lunden"
         assert baronies["b_aachen"]["b_tarr_hist"] == "Âchen"
         assert baronies["b_chur"]["b_tarr_hist"] == "Chur"
         assert "parent_county_reconciled" not in baronies["b_aachen"]
-        assert baronies["b_cork"]["b_tarr_hist"] == "Cork"
+        assert baronies["b_cork"]["b_tarr_hist"] == "Corcai"
         assert baronies["b_tralee"]["b_tarr_hist"] == "Caer Cellachân"
         assert baronies["b_beyta"]["b_tarr_hist"] == "Sankaraniburch"
         assert baronies["b_qartajana"]["b_tarr_hist"] == "Nîeport"
@@ -2749,10 +2749,10 @@ class TestPhase0AndWave1HistoricalPhonology:
             "b_limoges": "Limodsches",
             "b_digne": "Dinje",
             "b_llivia": "Ljivie",
-            "b_lleida": "Ljeide",
+            "b_lleida": "Laridah",
             "b_limoux": "Limûs",
             "b_seu_d_urgell": "Seu de Urdschelj",
-            "b_menorca": "Minorke",
+            "b_menorca": "Manurka",
             "b_castellane": "Sinake",
             "b_quintanar": "Zigweleburch",
             "b_sedano": "Cordiljere Cantâbrike",
@@ -2802,7 +2802,7 @@ class TestWave2CelticAndGermanicPhonology:
             # Goidelic Celtic (incl. Tarraconian-held Gaelic NTR substrates)
             "b_adragh": "Iarainnwal",
             "b_ardee": "Nîhâven",
-            "b_armagh": "Armâ",
+            "b_armagh": "Art Vacha",
             "b_badenoch": "Liatcastel",
             "b_biggar": "Dailtuaikirchen",
             "b_clackmannan": "Devanstat",
@@ -2812,7 +2812,7 @@ class TestWave2CelticAndGermanicPhonology:
             "b_kilmarten": "Dunatwal",
             "b_meneith": "Keiteireinstat",
             "b_penicuick": "Pentlantstein",
-            "b_raphoe": "Rafô",
+            "b_raphoe": "Râ Vo",
             "b_tain": "Avainnmarch",
             "b_the_uists": "Beinnvôrkirchen",
             "b_wigtown": "Bâlûskirchen",
@@ -2829,16 +2829,16 @@ class TestWave2CelticAndGermanicPhonology:
             # Late Old / Early Middle English
             "b_ampthill": "Flêtwîch",
             "b_aylesbury": "Êlesburch",
-            "b_bamburgh": "Bamburch",
+            "b_bamburgh": "Bebbanburch",
             "b_banbury": "Tschearwelle",
             "b_berkhamsted": "Tschiltern",
             "b_boston": "Gewêschport",
             "b_bridlington": "Nortsêport",
-            "b_carlisle": "Carlîl",
+            "b_carlisle": "Carlôl",
             "b_chester": "Tschester",
             "b_evesham": "Evesheim",
             "b_jedburgh": "Jedburch",
-            "b_leeds": "Lêds",
+            "b_leeds": "Lôdis",
             "b_malmesbury": "Malmesbiri",
             "b_peterborough": "Medes-Heimstede",
             "b_pockington": "Waltstein",
@@ -3252,7 +3252,7 @@ class TestMultiWordBaronyHygiene:
         assert baronies["b_alba_di_monferrato"]["name"] == "Albastat"
         assert baronies["b_PHI_Binalbagan"]["name"] == "Kanlaontempel"
         assert " " not in baronies["b_berwick"]["name"]
-        assert baronies["b_alcacerdosal"]["name"] == "Alcâcer do Sal"
+        assert baronies["b_alcacerdosal"]["name"] == "Kasr Abi Danis"
         assert baronies["b_aintab"]["name"] == "Antiochia at Taurum"
 
 
@@ -3365,10 +3365,10 @@ class TestLatinizedGreekAndAeumAdaptation:
 
         expected_baronies = {
             "b_kerch": "Pantikapêe",
-            "b_midaeum": "Midêe",
+            "b_midaeum": "Midêon",
             "b_midaeum_OPSI": "Midêe",
             "b_catyaeum": "Kotyêe",
-            "b_adramyttium": "Adramytzjen",
+            "b_adramyttium": "Adramitti",
             "b_anemurium": "Anemurjen",
             "b_docimium": "Dokîmjen",
             "b_polemonium": "Polemonjen",
@@ -3377,7 +3377,7 @@ class TestLatinizedGreekAndAeumAdaptation:
             "b_buthrotum": "Butrînt",
             "b_miletus": "Milêt",
             "b_nazianzus": "Nazianz",
-            "b_cerasus": "Kerâs",
+            "b_cerasus": "Kerasus",
             "b_ierrisos": "Akant",
             "b_kaisum": "Kaisum",
             "b_abu_geili": "Astâpusmeschit",
@@ -3388,7 +3388,7 @@ class TestLatinizedGreekAndAeumAdaptation:
         expected_counties = {
             "c_kerch": "Pantikapêe",
             "c_buthrotum": "Butrînt",
-            "c_cerasus": "Kerâs",
+            "c_cerasus": "Kerasus",
             "c_siwa": "Ammonjen",
             "c_abruzzi": "Abruzzen",
             "c_aetolia": "Êtôlîe",
@@ -3452,7 +3452,7 @@ class TestPre867DoubleMarkingPrevention:
 
         expected_baronies = {
             "b_polotsk": "Polotzich",
-            "b_novgorod": "Novgorot",
+            "b_novgorod": "Naugardas",
             "b_doncaster": "Doncaster",
             "b_ilchester": "Iltschester",
             "b_rochester": "Rotschester",
@@ -3471,7 +3471,7 @@ class TestPre867DoubleMarkingPrevention:
             assert baronies[bk]["name"] == exp, f"{bk}: got {baronies[bk]['name']} != {exp}"
 
         assert counties["c_polotsk"]["name"] == "Polotzich"
-        assert counties["c_novgorod"]["name"] == "Novgorot"
+        assert counties["c_novgorod"]["name"] == "Naugardas"
 
 
 class TestDuchyNamingPipelineV2:
@@ -3914,3 +3914,34 @@ class TestPre867VanillaSubstrateOverrides:
         for bk, (exp_name, exp_iso) in expected.items():
             assert baronies[bk]["b_tarr_hist"] == exp_name, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp_name}"
             assert baronies[bk]["source_language_code"] == exp_iso, f"{bk}: got {baronies[bk]['source_language_code']} != {exp_iso}"
+
+    def test_pre867_vanilla_cultural_names_exonyms(self):
+        v2 = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))["baronies"]
+        s2 = json.loads(((REPO_DIR / "data") / "pipeline_stage2_variants.json").read_text(encoding="utf-8"))["baronies"]
+        expected = {
+            "b_vannes": ("Gwened", "bre"),
+            "b_trebizond": ("Trapezous", "grc"),
+            "b_armagh": ("Ard Mhacha", "sga"),
+            "b_london": ("Lunden", "ang"),
+            "b_cordoba": ("Qurtubah", "ara"),
+            "b_toledo": ("Tulaytulah", "ara"),
+            "b_novgorod": ("Naugardas", "lit"),
+            "b_vaisali": ("Waithali", "obr"),
+            "b_malaga": ("Malaqah", "ara"),
+            "b_lisboa": ("al-Ishbuna", "ber"),
+            "b_zadar": ("Diadora", "grc"),
+            "b_caceres": ("Hisn Qasras", "ara"),
+        }
+        for bk, (exp_name, exp_iso) in expected.items():
+            assert s2[bk]["selected_source_form"] == exp_name, f"{bk}: stage2 got {s2[bk]['selected_source_form']} != {exp_name}"
+            assert v2[bk]["source_language_code"] == exp_iso, f"{bk}: v2 got {v2[bk]['source_language_code']} != {exp_iso}"
+        # Traps excluded from override table
+        assert s2["b_docimium"]["selected_source_form"] == "Docimium"
+        assert s2["b_keltzine"]["selected_source_form"] == "Keltzine"
+        assert s2["b_lincoln"]["selected_source_form"] == "Lincoln"
+        assert s2["b_tarragona"]["selected_source_form"] == "Tarragona"
+        # Verify Stage 4-6 Tarraconian mediation outputs
+        assert v2["b_vannes"]["name"] == "Gwenet"
+        assert v2["b_rennes"]["name"] == "Roazon"
+        assert v2["b_armagh"]["name"] == "Art Vacha"
+        assert v2["b_malaga"]["name"] == "Malakah"

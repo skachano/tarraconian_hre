@@ -185,6 +185,9 @@ def _adapt_brythonic_core(tok: str, *, welsh_f_to_v: bool) -> str | None:
     s = re.sub(r"dd", lambda m: cap_match(m.group(0), "d"), s, flags=re.I)
     s = re.sub(r"rh", lambda m: cap_match(m.group(0), "r"), s, flags=re.I)
     s = re.sub(r"th", lambda m: cap_match(m.group(0), "t"), s, flags=re.I)
+    if not welsh_f_to_v:
+        # Breton interdialectal zh (< Middle Breton z) -> z (not Pinyin dsch)
+        s = re.sub(r"zh", lambda m: cap_match(m.group(0), "z"), s, flags=re.I)
     # 2. Protect Welsh ff as temporary marker, map single Welsh f -> v, restore ff -> f
     s = re.sub(r"ff", lambda m: "\uE030" if m.group(0)[0].isupper() else "\uE031", s, flags=re.I)
     if welsh_f_to_v:

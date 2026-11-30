@@ -185,6 +185,8 @@ def adapt_baltic_caucasus_word(token: str) -> str | None:
     s = re.sub(r"tx", lambda m: cap_match(m.group(0), "tsch"), s, flags=re.I)
     s = re.sub(r"(?<![stST])ch", lambda m: cap_match(m.group(0), "tsch"), s, flags=re.I)
     s = re.sub(r"v", lambda m: cap_match(m.group(0), "w"), s, flags=re.I)
+    # Baltic -ckas / -skas (< East Slavic -tsk / -sk, where Baltic c = [ts]) -> -tzich
+    s = re.sub(r"[cs]kas$", "tzich", s, flags=re.I)
     s = re.sub(r"tschtsch|ttsch", "tsch", s, flags=re.I)
 
     if s == base:
