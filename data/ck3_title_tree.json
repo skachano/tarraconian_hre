@@ -61,10 +61,10 @@
               },
               "c_tigre": {
                 "key": "c_tigre",
-                "tarr": "Aksumveste",
-                "tarr_direct": "Hisn Aksum",
-                "tarr_hist": "Aksumveste",
-                "ipa": "[ak.sʊm.ˈvɛs.tə]",
+                "tarr": "Aksum",
+                "tarr_direct": "Aksum",
+                "tarr_hist": "Aksum",
+                "ipa": "[ˈak.sʊm]",
                 "origin": "Aksûm (in-game: Tigré (Aksum)",
                 "anachronism": "County key matches post-867 anachronistic sub-barony b_tigre (high_late_medieval_attestation), while capital b_aksum (Aksumveste) is attested pre-867 (60); promote pre-867 capital.",
                 "color": "#783884",
@@ -75,7 +75,7 @@
                   "b_waldabba",
                   "b_joha"
                 ],
-                "adj": "Aksumvester",
+                "adj": "Aksumer",
                 "track": "Track_C_Cap"
               }
             },
@@ -129,10 +129,10 @@
               },
               "c_massawa": {
                 "key": "c_massawa",
-                "tarr": "Nîehâven",
+                "tarr": "Badiburch",
                 "tarr_direct": "Ketema Badi",
-                "tarr_hist": "Nîehâven",
-                "ipa": "[ˈniː.ɛ.haː.vən]",
+                "tarr_hist": "Badiburch",
+                "ipa": "[ˈba.dɪ.bʊrx]",
                 "origin": "Massawa",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_massawa.",
                 "color": "#3069a8",
@@ -140,7 +140,7 @@
                   "b_massawa",
                   "b_dehono"
                 ],
-                "adj": "Nîehâvener",
+                "adj": "Badiburcher",
                 "track": "Track_C_Cap"
               }
             },
@@ -1379,10 +1379,10 @@
               },
               "c_qurta": {
                 "key": "c_qurta",
-                "tarr": "Kurtaburch",
-                "tarr_direct": "Kalat Kurta",
-                "tarr_hist": "Kurtaburch",
-                "ipa": "[ˈkʊr.ta.bʊrx]",
+                "tarr": "Kurta",
+                "tarr_direct": "Kurta",
+                "tarr_hist": "Kurta",
+                "ipa": "[ˈkʊr.ta]",
                 "origin": "Qurta",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_qurta.",
                 "color": "#3069a8",
@@ -1391,7 +1391,7 @@
                   "b_ikhmindi",
                   "b_sayala"
                 ],
-                "adj": "Kurtaburcher",
+                "adj": "Kurtaer",
                 "track": "Track_C_Cap"
               }
             },
@@ -2185,10 +2185,10 @@
             "counties": {
               "c_badi": {
                 "key": "c_badi",
-                "tarr": "Badiburch",
-                "tarr_direct": "Kalat Badi",
-                "tarr_hist": "Badiburch",
-                "ipa": "[ˈba.dɪ.bʊrx]",
+                "tarr": "Badi",
+                "tarr_direct": "Badi",
+                "tarr_hist": "Badi",
+                "ipa": "[ˈba.dɪ]",
                 "origin": "Badi",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_badi.",
                 "color": "#c28b23",
@@ -2196,7 +2196,7 @@
                   "b_badi",
                   "b_ka'abir"
                 ],
-                "adj": "Badiburcher",
+                "adj": "Badier",
                 "track": "Track_C_Cap"
               },
               "c_bazin": {
@@ -2858,10 +2858,10 @@
               },
               "c_tadla": {
                 "key": "c_tadla",
-                "tarr": "Tadlaveste",
-                "tarr_direct": "Igrem Tadla",
-                "tarr_hist": "Tadlaveste",
-                "ipa": "[tad.la.ˈvɛs.tə]",
+                "tarr": "Tadla",
+                "tarr_direct": "Tadla",
+                "tarr_hist": "Tadla",
+                "ipa": "[ˈtad.la]",
                 "origin": "Tadla",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_tadla.",
                 "color": "#16717a",
@@ -2873,7 +2873,7 @@
                   "b_afza",
                   "b_aititab"
                 ],
-                "adj": "Tadlavester",
+                "adj": "Tadlaer",
                 "track": "Track_C_Cap"
               },
               "c_tamasna": {
@@ -5091,10 +5091,10 @@
               },
               "c_tbilisi": {
                 "key": "c_tbilisi",
-                "tarr": "Tbilisiburch",
-                "tarr_direct": "Tbilisibert",
-                "tarr_hist": "Tbilisiburch",
-                "ipa": "[ˈtbɪ.lɪ.zɪ.bʊrx]",
+                "tarr": "Tbilisi",
+                "tarr_direct": "Tbilisi",
+                "tarr_hist": "Tbilisi",
+                "ipa": "[ˈtbɪ.lɪ.zɪ]",
                 "origin": "Tbilisi",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_tbilisi.",
                 "color": "#783884",
@@ -5103,7 +5103,7 @@
                   "b_dmanisi",
                   "b_rustavi"
                 ],
-                "adj": "Tbilisiburcher",
+                "adj": "Tbilisier",
                 "track": "Track_C_Cap"
               }
             },
@@ -7377,10 +7377,10 @@
               },
               "c_samman": {
                 "key": "c_samman",
-                "tarr": "As-Sammanveste",
-                "tarr_direct": "Hisn as-Samman",
-                "tarr_hist": "As-Sammanveste",
-                "ipa": "[as sa.man.ˈvɛs.tə]",
+                "tarr": "As-Samman",
+                "tarr_direct": "As-Samman",
+                "tarr_hist": "As-Samman",
+                "ipa": "[as sa.ˈman]",
                 "origin": "Kasîme (in-game: Samman)",
                 "anachronism": "Article-stripped variant of pre-867 sub-barony b_as-samman.",
                 "color": "#783884",
@@ -7391,7 +7391,7 @@
                   "b_al-mawiya",
                   "b_as-samman"
                 ],
-                "adj": "As-Sammanvester",
+                "adj": "As-Sammaner",
                 "track": "Track_C_Anchor"
               },
               "c_uwal": {
@@ -7636,10 +7636,10 @@
               },
               "c_yanbu": {
                 "key": "c_yanbu",
-                "tarr": "Janbuburch",
-                "tarr_direct": "Janbukermen",
-                "tarr_hist": "Janbuburch",
-                "ipa": "[ˈjan.bʊ.bʊrx]",
+                "tarr": "Janbu",
+                "tarr_direct": "Janbu",
+                "tarr_hist": "Janbu",
+                "ipa": "[ˈjan.bʊ]",
                 "origin": "Yanbu",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_yanbu.",
                 "color": "#3069a8",
@@ -7648,7 +7648,7 @@
                   "b_al-jar",
                   "b_al-hawra"
                 ],
-                "adj": "Janbuburcher",
+                "adj": "Janbuer",
                 "track": "Track_C_Cap"
               }
             },
@@ -7951,10 +7951,10 @@
               },
               "c_tayma": {
                 "key": "c_tayma",
-                "tarr": "Taymaburch",
-                "tarr_direct": "Taymafrourjen",
-                "tarr_hist": "Taymaburch",
-                "ipa": "[ˈtaɪ.ma.bʊrx]",
+                "tarr": "Tayma",
+                "tarr_direct": "Tayma",
+                "tarr_hist": "Tayma",
+                "ipa": "[ˈtaɪ.ma]",
                 "origin": "Tayma'",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_tayma.",
                 "color": "#c28b23",
@@ -7963,7 +7963,7 @@
                   "b_al-aqra",
                   "b_al-muhdatha"
                 ],
-                "adj": "Taymaburcher",
+                "adj": "Taymaer",
                 "track": "Track_C_Cap"
               }
             },
@@ -8257,10 +8257,10 @@
             "counties": {
               "c_melitene": {
                 "key": "c_melitene",
-                "tarr": "Meliteneveste",
-                "tarr_direct": "Hisn Melitene",
-                "tarr_hist": "Meliteneveste",
-                "ipa": "[mɛ.lɪ.tɛ.nɛ.ˈvɛs.tə]",
+                "tarr": "Melitene",
+                "tarr_direct": "Melitene",
+                "tarr_hist": "Melitene",
+                "ipa": "[mɛ.lɪ.ˈtɛ.nə]",
                 "origin": "Melitene",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_melitene.",
                 "color": "#b84f18",
@@ -8270,7 +8270,7 @@
                   "b_arsamosata",
                   "b_arca"
                 ],
-                "adj": "Melitenevester",
+                "adj": "Melitener",
                 "track": "Track_C_Cap"
               },
               "c_mesopotamia": {
@@ -8450,10 +8450,10 @@
               },
               "c_hakkari": {
                 "key": "c_hakkari",
-                "tarr": "Hakkariwart",
-                "tarr_direct": "Ribat Hakkari",
-                "tarr_hist": "Hakkariwart",
-                "ipa": "[ˈha.ka.rɪ.wart]",
+                "tarr": "Hakkari",
+                "tarr_direct": "Hakkari",
+                "tarr_hist": "Hakkari",
+                "ipa": "[ˈha.ka.rɪ]",
                 "origin": "Hakkari",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_hakkari.",
                 "color": "#b84f18",
@@ -8464,7 +8464,7 @@
                   "b_saird",
                   "b_juza"
                 ],
-                "adj": "Hakkariwarter",
+                "adj": "Hakkarier",
                 "track": "Track_C_Cap"
               },
               "c_mayyafariqin": {
@@ -8811,10 +8811,10 @@
               },
               "c_shahrazur": {
                 "key": "c_shahrazur",
-                "tarr": "Schahrazurwart",
-                "tarr_direct": "Ribat Schahrazur",
-                "tarr_hist": "Schahrazurwart",
-                "ipa": "[ˈʃah.ra.tsʊr.wart]",
+                "tarr": "Schahrazur",
+                "tarr_direct": "Schahrazur",
+                "tarr_hist": "Schahrazur",
+                "ipa": "[ʃah.ra.ˈtsʊr]",
                 "origin": "Shahrazur",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_shahrazur.",
                 "color": "#16717a",
@@ -8823,7 +8823,7 @@
                   "b_khuftidkan",
                   "b_tiranshah"
                 ],
-                "adj": "Schahrazurwarter",
+                "adj": "Schahrazurer",
                 "track": "Track_C_Cap"
               }
             },
@@ -8927,10 +8927,10 @@
               },
               "c_jaffa": {
                 "key": "c_jaffa",
-                "tarr": "Yaffaburch",
-                "tarr_direct": "Kalat Yaffa",
-                "tarr_hist": "Yaffaburch",
-                "ipa": "[ˈja.fa.bʊrx]",
+                "tarr": "Yaffa",
+                "tarr_direct": "Yaffa",
+                "tarr_hist": "Yaffa",
+                "ipa": "[ˈja.fa]",
                 "origin": "Zêsarêe (in-game: Jaffa)",
                 "anachronism": "Western exonym of pre-867 capital b_yaffa.",
                 "color": "#783884",
@@ -8938,7 +8938,7 @@
                   "b_yaffa",
                   "b_cesarea"
                 ],
-                "adj": "Yaffaburcher",
+                "adj": "Yaffaer",
                 "track": "Track_C_Cap"
               },
               "c_jerusalem": {
@@ -9335,8 +9335,8 @@
           },
           "d_samarra": {
             "key": "d_samarra",
-            "tarr": "Samarrakastron",
-            "ipa": "[sa.ma.ra.kas.ˈtrɔn]",
+            "tarr": "Samarra",
+            "ipa": "[ˈsa.ma.ra]",
             "origin": "Samarra",
             "anachronism": "",
             "color": "#3b824a",
@@ -9379,10 +9379,10 @@
               },
               "c_samarra": {
                 "key": "c_samarra",
-                "tarr": "Samarrakastron",
-                "tarr_direct": "Samarrakastron",
-                "tarr_hist": "Samarrakastron",
-                "ipa": "[sa.ma.ra.kas.ˈtrɔn]",
+                "tarr": "Samarra",
+                "tarr_direct": "Samarra",
+                "tarr_hist": "Samarra",
+                "ipa": "[ˈsa.ma.ra]",
                 "origin": "Samarra",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_samarra.",
                 "color": "#3069a8",
@@ -9392,15 +9392,15 @@
                   "b_aiwana",
                   "b_hisn_al-mashuq"
                 ],
-                "adj": "Samarrakastroner",
+                "adj": "Samarraer",
                 "track": "Track_C_Cap"
               },
               "c_takrit": {
                 "key": "c_takrit",
-                "tarr": "Takritveste",
-                "tarr_direct": "Hisn Takrit",
-                "tarr_hist": "Takritveste",
-                "ipa": "[ta.krɪt.ˈvɛs.tə]",
+                "tarr": "Takrit",
+                "tarr_direct": "Takrit",
+                "tarr_hist": "Takrit",
+                "ipa": "[ta.ˈkrɪt]",
                 "origin": "Takrit",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_takrit.",
                 "color": "#3b824a",
@@ -9409,13 +9409,13 @@
                   "b_jabalta",
                   "b_barimma"
                 ],
-                "adj": "Takritvester",
+                "adj": "Takriter",
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Samarrakastron",
-            "tarr_direct": "Samarrakastron",
-            "adj": "Samarrakastroner",
+            "tarr_hist": "Samarra",
+            "tarr_direct": "Samarra",
+            "adj": "Samarraer",
             "track": "Track_D_Cap",
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_samarra."
@@ -9495,10 +9495,10 @@
             "counties": {
               "c_arrajan": {
                 "key": "c_arrajan",
-                "tarr": "Arradschancastel",
-                "tarr_direct": "Arradschankastron",
-                "tarr_hist": "Arradschancastel",
-                "ipa": "[a.ra.dʒa.ŋkas.ˈtɛl]",
+                "tarr": "Arradschan",
+                "tarr_direct": "Arradschan",
+                "tarr_hist": "Arradschan",
+                "ipa": "[a.ra.ˈdʒan]",
                 "origin": "Arrajan",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_arrajan.",
                 "color": "#3069a8",
@@ -9509,7 +9509,7 @@
                   "b_tawwaj",
                   "b_khubadan"
                 ],
-                "adj": "Arradschancasteler",
+                "adj": "Arradschaner",
                 "track": "Track_C_Cap"
               },
               "c_darabjerd": {
@@ -9533,10 +9533,10 @@
               },
               "c_irahistan": {
                 "key": "c_irahistan",
-                "tarr": "Karijanmeschit",
-                "tarr_direct": "Karijanmasdschit",
-                "tarr_hist": "Karijanmeschit",
-                "ipa": "[ka.rɪ.jan.mɛ.ˈʃɪt]",
+                "tarr": "Karijan",
+                "tarr_direct": "Karijan",
+                "tarr_hist": "Karijan",
+                "ipa": "[ka.rɪ.ˈjan]",
                 "origin": "Sirâf (in-game: Irahistan)",
                 "anachronism": "Late medieval Fars district; promote pre-867 sub-barony b_kariyan.",
                 "color": "#3069a8",
@@ -9545,7 +9545,7 @@
                   "b_siraf",
                   "b_kariyan"
                 ],
-                "adj": "Karijanmeschitisch",
+                "adj": "Karijanisch",
                 "track": "Track_C_Anchor"
               },
               "c_istakhr": {
@@ -9640,10 +9640,10 @@
             "counties": {
               "c_dinawar": {
                 "key": "c_dinawar",
-                "tarr": "Kalat Dinawar",
-                "tarr_direct": "Kalat Dinawar",
-                "tarr_hist": "Kalat Dinawar",
-                "ipa": "[ka.ˈlat ˈdɪ.na.war]",
+                "tarr": "Dinawar",
+                "tarr_direct": "Dinawar",
+                "tarr_hist": "Dinawar",
+                "ipa": "[ˈdɪ.na.war]",
                 "origin": "Dinawar",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_dinawar.",
                 "color": "#ab3348",
@@ -9653,7 +9653,7 @@
                   "b_sad_khaniya",
                   "b_sanda"
                 ],
-                "adj": "Kalat Dinawarer",
+                "adj": "Dinawarer",
                 "track": "Track_C_Cap"
               },
               "c_hamadan": {
@@ -9677,10 +9677,10 @@
               },
               "c_nihawand": {
                 "key": "c_nihawand",
-                "tarr": "Hisn Nihawant",
-                "tarr_direct": "Hisn Nihawant",
-                "tarr_hist": "Hisn Nihawant",
-                "ipa": "[hɪsn ˈnɪ.ha.want]",
+                "tarr": "Nihawant",
+                "tarr_direct": "Nihawant",
+                "tarr_hist": "Nihawant",
+                "ipa": "[ˈnɪ.ha.want]",
                 "origin": "Nihawand",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_nihawand.",
                 "color": "#16717a",
@@ -9689,7 +9689,7 @@
                   "b_abtaa",
                   "b_karaj-abu-dulad"
                 ],
-                "adj": "Hisn Nihawanter",
+                "adj": "Nihawanter",
                 "track": "Track_C_Cap"
               }
             },
@@ -9754,8 +9754,8 @@
           },
           "d_isfahan": {
             "key": "d_isfahan",
-            "tarr": "Isfahanburch",
-            "ipa": "[ˈɪs.fa.han.bʊrx]",
+            "tarr": "Isfahan",
+            "ipa": "[ɪs.fa.ˈhan]",
             "origin": "Isfahan",
             "anachronism": "",
             "color": "#ab3348",
@@ -9780,10 +9780,10 @@
               },
               "c_isfahan": {
                 "key": "c_isfahan",
-                "tarr": "Isfahanburch",
-                "tarr_direct": "Kalat Isfahan",
-                "tarr_hist": "Isfahanburch",
-                "ipa": "[ˈɪs.fa.han.bʊrx]",
+                "tarr": "Isfahan",
+                "tarr_direct": "Isfahan",
+                "tarr_hist": "Isfahan",
+                "ipa": "[ɪs.fa.ˈhan]",
                 "origin": "Isfahan",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_isfahan.",
                 "color": "#3069a8",
@@ -9793,7 +9793,7 @@
                   "b_gulpaygan",
                   "b_wazwan"
                 ],
-                "adj": "Isfahanburcher",
+                "adj": "Isfahaner",
                 "track": "Track_C_Cap"
               },
               "c_luristan": {
@@ -9832,27 +9832,27 @@
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Isfahanburch",
-            "tarr_direct": "Kalat Isfahan",
-            "adj": "Isfahanburcher",
+            "tarr_hist": "Isfahan",
+            "tarr_direct": "Isfahan",
+            "adj": "Isfahaner",
             "track": "Track_D_Cap",
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_isfahan."
           },
           "d_kermanshah": {
             "key": "d_kermanshah",
-            "tarr": "Kermanschahpirgos",
-            "ipa": "[ˈkɛr.man.ʃah.pɪr.ɡɔs]",
+            "tarr": "Kermanschah",
+            "ipa": "[ˈkɛr.man.ʃah]",
             "origin": "Kermanshah",
             "anachronism": "",
             "color": "#b84f18",
             "counties": {
               "c_kermanshah": {
                 "key": "c_kermanshah",
-                "tarr": "Kermanschahpirgos",
-                "tarr_direct": "Kermanschahpirgos",
-                "tarr_hist": "Kermanschahpirgos",
-                "ipa": "[ˈkɛr.man.ʃah.pɪr.ɡɔs]",
+                "tarr": "Kermanschah",
+                "tarr_direct": "Kermanschah",
+                "tarr_hist": "Kermanschah",
+                "ipa": "[ˈkɛr.man.ʃah]",
                 "origin": "Kermanshah",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_kermanshah.",
                 "color": "#c28b23",
@@ -9862,7 +9862,7 @@
                   "b_tazar",
                   "b_bisutun"
                 ],
-                "adj": "Kermanschahpirgoser",
+                "adj": "Kermanschaher",
                 "track": "Track_C_Cap"
               },
               "c_masabadhan": {
@@ -9900,9 +9900,9 @@
                 "track": "Track_C_Choronym"
               }
             },
-            "tarr_hist": "Kermanschahpirgos",
-            "tarr_direct": "Kermanschahpirgos",
-            "adj": "Kermanschahpirgoser",
+            "tarr_hist": "Kermanschah",
+            "tarr_direct": "Kermanschah",
+            "adj": "Kermanschaher",
             "track": "Track_D_Cap",
             "rank_frame": "March",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_kermanshah."
@@ -9917,10 +9917,10 @@
             "counties": {
               "c_abbadan": {
                 "key": "c_abbadan",
-                "tarr": "Abbadanpyrgos",
-                "tarr_direct": "Abbadanpyrgos",
-                "tarr_hist": "Abbadanpyrgos",
-                "ipa": "[ˈa.ba.dan.pɪr.ɡɔs]",
+                "tarr": "Abbadan",
+                "tarr_direct": "Abbadan",
+                "tarr_hist": "Abbadan",
+                "ipa": "[a.ba.ˈdan]",
                 "origin": "Abbadan",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_abbadan.",
                 "color": "#c28b23",
@@ -9929,15 +9929,15 @@
                   "b_bayan",
                   "b_basiyan"
                 ],
-                "adj": "Abbadanpyrgoser",
+                "adj": "Abbadaner",
                 "track": "Track_C_Cap"
               },
               "c_ahvaz": {
                 "key": "c_ahvaz",
-                "tarr": "Ahvazpyrgos",
-                "tarr_direct": "Ahvazpyrgos",
-                "tarr_hist": "Ahvazpyrgos",
-                "ipa": "[ˈah.vats.pɪr.ɡɔs]",
+                "tarr": "Ahvaz",
+                "tarr_direct": "Ahvaz",
+                "tarr_hist": "Ahvaz",
+                "ipa": "[ˈah.vats]",
                 "origin": "Ahvaz",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_ahvaz.",
                 "color": "#3b824a",
@@ -9948,7 +9948,7 @@
                   "b_huwaiza",
                   "b_jubba"
                 ],
-                "adj": "Ahvazpyrgoser",
+                "adj": "Ahvazer",
                 "track": "Track_C_Cap"
               },
               "c_dawraq": {
@@ -10004,10 +10004,10 @@
               },
               "c_tustar": {
                 "key": "c_tustar",
-                "tarr": "Tustarpirgos",
-                "tarr_direct": "Tustarpirgos",
-                "tarr_hist": "Tustarpirgos",
-                "ipa": "[ˈtʊs.tar.pɪr.ɡɔs]",
+                "tarr": "Tustar",
+                "tarr_direct": "Tustar",
+                "tarr_hist": "Tustar",
+                "ipa": "[ˈtʊs.tar]",
                 "origin": "Tustar",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_tustar.",
                 "color": "#c28b23",
@@ -10018,7 +10018,7 @@
                   "b_dizful",
                   "b_as-sus"
                 ],
-                "adj": "Tustarpirgoser",
+                "adj": "Tustarer",
                 "track": "Track_C_Cap"
               }
             },
@@ -10031,8 +10031,8 @@
           },
           "d_kirman": {
             "key": "d_kirman",
-            "tarr": "Kirmanveste",
-            "ipa": "[kɪr.man.ˈvɛs.tə]",
+            "tarr": "Kirman",
+            "ipa": "[kɪr.ˈman]",
             "origin": "Kirman",
             "anachronism": "",
             "color": "#16717a",
@@ -10093,10 +10093,10 @@
               },
               "c_kirman": {
                 "key": "c_kirman",
-                "tarr": "Kirmanveste",
-                "tarr_direct": "Hisn Kirman",
-                "tarr_hist": "Kirmanveste",
-                "ipa": "[kɪr.man.ˈvɛs.tə]",
+                "tarr": "Kirman",
+                "tarr_direct": "Kirman",
+                "tarr_hist": "Kirman",
+                "ipa": "[kɪr.ˈman]",
                 "origin": "Kirman",
                 "anachronism": "Both capital b_khabis (652) and eponymous sub-barony b_kirman (-500) are pre-867 attested; anchor county to its eponymous pre-867 seat Kirmanveste.",
                 "color": "#783884",
@@ -10108,7 +10108,7 @@
                   "b_rudhan",
                   "b_mashiz"
                 ],
-                "adj": "Kirmanvester",
+                "adj": "Kirmaner",
                 "track": "Track_C_Anchor"
               },
               "c_sirjan": {
@@ -10129,9 +10129,9 @@
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Kirmanveste",
-            "tarr_direct": "Hisn Kirman",
-            "adj": "Kirmanvester",
+            "tarr_hist": "Kirman",
+            "tarr_direct": "Kirman",
+            "adj": "Kirmaner",
             "track": "Track_D_Cap",
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_kirman."
@@ -10146,10 +10146,10 @@
             "counties": {
               "c_qain": {
                 "key": "c_qain",
-                "tarr": "Kainkerman",
-                "tarr_direct": "Kainkerman",
-                "tarr_hist": "Kainkerman",
-                "ipa": "[kaɪ.ŋkɛr.ˈman]",
+                "tarr": "Kain",
+                "tarr_direct": "Kain",
+                "tarr_hist": "Kain",
+                "ipa": "[kaɪn]",
                 "origin": "Qain",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_qain.",
                 "color": "#3069a8",
@@ -10160,7 +10160,7 @@
                   "b_barandud",
                   "b_junabid"
                 ],
-                "adj": "Kainkermaner",
+                "adj": "Kainer",
                 "track": "Track_C_Cap"
               },
               "c_tun": {
@@ -10192,8 +10192,8 @@
           },
           "d_rayy": {
             "key": "d_rayy",
-            "tarr": "Rayyveste",
-            "ipa": "[raɪ.ɪ.ˈvɛs.tə]",
+            "tarr": "Rayy",
+            "ipa": "[ˈraɪ.ɪ]",
             "origin": "Rayy",
             "anachronism": "",
             "color": "#3069a8",
@@ -10233,10 +10233,10 @@
               },
               "c_rayy": {
                 "key": "c_rayy",
-                "tarr": "Rayyveste",
-                "tarr_direct": "Hisn Rayy",
-                "tarr_hist": "Rayyveste",
-                "ipa": "[raɪ.ɪ.ˈvɛs.tə]",
+                "tarr": "Rayy",
+                "tarr_direct": "Rayy",
+                "tarr_hist": "Rayy",
+                "ipa": "[ˈraɪ.ɪ]",
                 "origin": "Rayy",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_rayy.",
                 "color": "#3b824a",
@@ -10247,13 +10247,13 @@
                   "b_mashkuya",
                   "b_qasran"
                 ],
-                "adj": "Rayyvester",
+                "adj": "Rayyer",
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Rayyveste",
-            "tarr_direct": "Hisn Rayy",
-            "adj": "Rayyvester",
+            "tarr_hist": "Rayy",
+            "tarr_direct": "Rayy",
+            "adj": "Rayyer",
             "track": "Track_D_Cap",
             "rank_frame": "March",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_rayy."
@@ -13393,10 +13393,10 @@
               },
               "c_dublin": {
                 "key": "c_dublin",
-                "tarr": "Dublinburch",
-                "tarr_direct": "Dublinburch",
-                "tarr_hist": "Dublinburch",
-                "ipa": "[ˈdʊ.blɪn.bʊrx]",
+                "tarr": "Dublin",
+                "tarr_direct": "Dublin",
+                "tarr_hist": "Dublin",
+                "ipa": "[dʊ.ˈblɪn]",
                 "origin": "Dublin",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_dublin.",
                 "color": "#16717a",
@@ -13407,7 +13407,7 @@
                   "b_trim",
                   "b_drogheda"
                 ],
-                "adj": "Dublinburcher",
+                "adj": "Dubliner",
                 "track": "Track_C_Cap"
               }
             },
@@ -13428,10 +13428,10 @@
             "counties": {
               "c_desmond": {
                 "key": "c_desmond",
-                "tarr": "Corkport",
-                "tarr_direct": "Port Cork",
-                "tarr_hist": "Corkport",
-                "ipa": "[ˈkɔrk.pɔrt]",
+                "tarr": "Cork",
+                "tarr_direct": "Cork",
+                "tarr_hist": "Cork",
+                "ipa": "[kɔrk]",
                 "origin": "Korch (in-game: Desmond)",
                 "anachronism": "1118 partition of Munster (Deas-Mhumhain); promote pre-867 sub-barony b_cork.",
                 "color": "#b84f18",
@@ -13441,7 +13441,7 @@
                   "b_kinsale",
                   "b_baltimore"
                 ],
-                "adj": "Corkportisch",
+                "adj": "Corkisch",
                 "track": "Track_C_Anchor"
               },
               "c_ennis": {
@@ -13733,10 +13733,10 @@
               },
               "c_ayrshire": {
                 "key": "c_ayrshire",
-                "tarr": "Kylewal",
-                "tarr_direct": "Râ Kyle",
-                "tarr_hist": "Kylewal",
-                "ipa": "[ˈkɪ.lɛ.wal]",
+                "tarr": "Kyle",
+                "tarr_direct": "Kyle",
+                "tarr_hist": "Kyle",
+                "ipa": "[ˈkɪ.lɛ]",
                 "origin": "Kîl (in-game: Ayrshire)",
                 "anachronism": "Post-1205 sheriffdom; promote pre-867 capital b_kyle (Kylewal).",
                 "color": "#3069a8",
@@ -13745,7 +13745,7 @@
                   "b_strathgryte",
                   "b_cunningham"
                 ],
-                "adj": "Kylewalisch",
+                "adj": "Kylisch",
                 "track": "Track_C_Cap"
               },
               "c_carrick": {
@@ -14415,10 +14415,10 @@
               },
               "c_zherkovo": {
                 "key": "c_zherkovo",
-                "tarr": "Rodopi",
+                "tarr": "Rodopiburch",
                 "tarr_direct": "Rodopi",
-                "tarr_hist": "Rodopi",
-                "ipa": "[ˈrɔ.dɔ.pɪ]",
+                "tarr_hist": "Rodopiburch",
+                "ipa": "[ˈrɔ.dɔ.pɪ.bʊrx]",
                 "origin": "Oustre (in-game: Zherkovo)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_zherkovo.",
                 "color": "#ab3348",
@@ -14429,7 +14429,7 @@
                   "b_ustra",
                   "b_byalgrad"
                 ],
-                "adj": "Rodopier",
+                "adj": "Rodopiburcher",
                 "track": "Track_C_Cap"
               }
             },
@@ -16896,8 +16896,8 @@
           },
           "d_pecheneg": {
             "key": "d_pecheneg",
-            "tarr": "Petschenegbühil",
-            "ipa": "[ˈpɛ.tʃɛ.nɛɡ.byː.hɪl]",
+            "tarr": "Petschenech",
+            "ipa": "[ˈpɛ.tʃɛ.nɛç]",
             "origin": "Pecheneg",
             "anachronism": "",
             "color": "#16717a",
@@ -16922,10 +16922,10 @@
               },
               "c_pecheneg": {
                 "key": "c_pecheneg",
-                "tarr": "Petschenegbühil",
-                "tarr_direct": "Petschenegtübe",
-                "tarr_hist": "Petschenegbühil",
-                "ipa": "[ˈpɛ.tʃɛ.nɛɡ.byː.hɪl]",
+                "tarr": "Petschenech",
+                "tarr_direct": "Petschenech",
+                "tarr_hist": "Petschenech",
+                "ipa": "[ˈpɛ.tʃɛ.nɛç]",
                 "origin": "Petschenêgen (in-game: Pecheneg)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_pecheneg.",
                 "color": "#3069a8",
@@ -16934,7 +16934,7 @@
                   "b_ilekskoi_gorodok",
                   "b_kamelik"
                 ],
-                "adj": "Petschenegbühiler",
+                "adj": "Petschenecher",
                 "track": "Track_C_Cap"
               },
               "c_qyzylyaitsk": {
@@ -16970,9 +16970,9 @@
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Petschenegbühil",
-            "tarr_direct": "Petschenegtübe",
-            "adj": "Petschenegbühiler",
+            "tarr_hist": "Petschenech",
+            "tarr_direct": "Petschenech",
+            "adj": "Petschenecher",
             "track": "Track_D_Anchor",
             "rank_frame": "March",
             "rationale": "No duchy_capital_building present (capital c_jambalar was a barony-count heuristic); anchor duchy to its eponymous constituent county c_pecheneg (Petschenegbühil)."
@@ -17037,10 +17037,10 @@
               },
               "c_samander": {
                 "key": "c_samander",
-                "tarr": "Samanderkerman",
-                "tarr_direct": "Samanderkerman",
-                "tarr_hist": "Samanderkerman",
-                "ipa": "[sa.man.dɛr.kɛr.ˈman]",
+                "tarr": "Samander",
+                "tarr_direct": "Samander",
+                "tarr_hist": "Samander",
+                "ipa": "[ˈsa.man.dər]",
                 "origin": "Samandâr (in-game: Sarir (Samander)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_samander.",
                 "color": "#16717a",
@@ -17049,7 +17049,7 @@
                   "b_durdzukia",
                   "b_sambalut"
                 ],
-                "adj": "Samanderkermaner",
+                "adj": "Samander",
                 "track": "Track_C_Cap"
               },
               "c_samiran": {
@@ -18463,10 +18463,10 @@
               },
               "c_sarkel": {
                 "key": "c_sarkel",
-                "tarr": "Sarkelburch",
-                "tarr_direct": "Sarkelkale",
-                "tarr_hist": "Sarkelburch",
-                "ipa": "[ˈsar.kɛl.bʊrx]",
+                "tarr": "Sarkel",
+                "tarr_direct": "Sarkel",
+                "tarr_hist": "Sarkel",
+                "ipa": "[sar.ˈkəl]",
                 "origin": "Sarkel",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_sarkel.",
                 "color": "#3b824a",
@@ -18475,7 +18475,7 @@
                   "b_aksay",
                   "b_semikarakary"
                 ],
-                "adj": "Sarkelburcher",
+                "adj": "Sarkeler",
                 "track": "Track_C_Cap"
               }
             },
@@ -19220,10 +19220,10 @@
               },
               "c_vatsagulma": {
                 "key": "c_vatsagulma",
-                "tarr": "Vatzagulmeveste",
-                "tarr_direct": "Vatzagulmakot",
-                "tarr_hist": "Vatzagulmeveste",
-                "ipa": "[va.tsa.ɣʊl.mɛ.ˈvɛs.tə]",
+                "tarr": "Vatzagulme",
+                "tarr_direct": "Vatzagulme",
+                "tarr_hist": "Vatzagulme",
+                "ipa": "[va.tsa.ˈɣʊl.mɛ]",
                 "origin": "Vatsagulma",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_vatsagulma.",
                 "color": "#ab3348",
@@ -19232,7 +19232,7 @@
                   "b_parnakheta",
                   "b_mekhar"
                 ],
-                "adj": "Vatzagulmevester",
+                "adj": "Vatzagulmer",
                 "track": "Track_C_Cap"
               }
             },
@@ -19497,10 +19497,10 @@
               },
               "c_ramagiri": {
                 "key": "c_ramagiri",
-                "tarr": "Ramagiristein",
-                "tarr_direct": "Ramagiridurch",
-                "tarr_hist": "Ramagiristein",
-                "ipa": "[ra.ma.ɣɪ.rɪs.ˈtɛɪn]",
+                "tarr": "Ramagiri",
+                "tarr_direct": "Ramagiri",
+                "tarr_hist": "Ramagiri",
+                "ipa": "[ˈra.ma.ɣɪ.rɪ]",
                 "origin": "Ramagiri",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_ramagiri.",
                 "color": "#3b824a",
@@ -19510,7 +19510,7 @@
                   "b_kherla",
                   "b_seoni"
                 ],
-                "adj": "Ramagiristeiner",
+                "adj": "Ramagirier",
                 "track": "Track_C_Cap"
               },
               "c_vairagara": {
@@ -20654,18 +20654,18 @@
           },
           "d_barcelona": {
             "key": "d_barcelona",
-            "tarr": "Barcelonaburch",
-            "ipa": "[ˈbar.tsɛ.lɔ.na.bʊrx]",
+            "tarr": "Barcelona",
+            "ipa": "[ˈbar.tsɛ.lɔ.na]",
             "origin": "Barcelona",
             "anachronism": "",
             "color": "#b84f18",
             "counties": {
               "c_barcelona": {
                 "key": "c_barcelona",
-                "tarr": "Barcelonaburch",
-                "tarr_direct": "Kalat Barcelona",
-                "tarr_hist": "Barcelonaburch",
-                "ipa": "[ˈbar.tsɛ.lɔ.na.bʊrx]",
+                "tarr": "Barcelona",
+                "tarr_direct": "Barcelona",
+                "tarr_hist": "Barcelona",
+                "ipa": "[ˈbar.tsɛ.lɔ.na]",
                 "origin": "Barshiluna",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_barcelona.",
                 "color": "#783884",
@@ -20676,7 +20676,7 @@
                   "b_vic",
                   "b_berga"
                 ],
-                "adj": "Barcelonaburcher",
+                "adj": "Barcelonaer",
                 "track": "Track_C_Cap"
               },
               "c_girona": {
@@ -20799,9 +20799,9 @@
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Barcelonaburch",
-            "tarr_direct": "Kalat Barcelona",
-            "adj": "Barcelonaburcher",
+            "tarr_hist": "Barcelona",
+            "tarr_direct": "Barcelona",
+            "adj": "Barcelonaer",
             "track": "Track_D_Anchor",
             "rank_frame": "Gubernat",
             "rationale": "Both capital c_urgell (Wazzerdal) and eponymous constituent county c_barcelona (Barcelonaburch) are pre-867 anchored; preserve eponymous duchy seat Barcelonaburch."
@@ -26840,10 +26840,10 @@
               },
               "c_west_riding": {
                 "key": "c_west_riding",
-                "tarr": "Lêdsburch",
-                "tarr_direct": "Leedsburch",
-                "tarr_hist": "Lêdsburch",
-                "ipa": "[ˈleːds.bʊrx]",
+                "tarr": "Lêds",
+                "tarr_direct": "Lêds",
+                "tarr_hist": "Lêds",
+                "ipa": "[leːds]",
                 "origin": "West Riding",
                 "anachronism": "Post-867 Danelaw riding; promote pre-867 capital b_leeds (Lêdsburch).",
                 "color": "#783884",
@@ -26855,7 +26855,7 @@
                   "b_bolton",
                   "b_ripon"
                 ],
-                "adj": "Lêdsburchisch",
+                "adj": "Lêdsisch",
                 "track": "Track_C_Cap"
               }
             },
@@ -26892,10 +26892,10 @@
             "counties": {
               "c_dokkum": {
                 "key": "c_dokkum",
-                "tarr": "Castel-Dokkum",
-                "tarr_direct": "Castel-Dokkum",
-                "tarr_hist": "Castel-Dokkum",
-                "ipa": "[kas.ˈtɛl ˈdɔ.kʊm]",
+                "tarr": "Dokkum",
+                "tarr_direct": "Dokkum",
+                "tarr_hist": "Dokkum",
+                "ipa": "[ˈdɔ.kʊm]",
                 "origin": "Dokkum",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_dokkum.",
                 "color": "#b84f18",
@@ -26904,7 +26904,7 @@
                   "b_appingedam",
                   "b_delfzijl"
                 ],
-                "adj": "Castel-Dokkumer",
+                "adj": "Dokkumer",
                 "track": "Track_C_Cap"
               },
               "c_frisia": {
@@ -28298,10 +28298,10 @@
             "counties": {
               "c_arezzo": {
                 "key": "c_arezzo",
-                "tarr": "Aretzstein",
-                "tarr_direct": "Rocca Aretz",
-                "tarr_hist": "Aretzstein",
-                "ipa": "[a.rɛts.ˈtɛɪn]",
+                "tarr": "Aretz",
+                "tarr_direct": "Aretz",
+                "tarr_hist": "Aretz",
+                "ipa": "[ˈa.rɛts]",
                 "origin": "Arezzo",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_arezzo.",
                 "color": "#c28b23",
@@ -28310,7 +28310,7 @@
                   "b_vallombrosa",
                   "b_cortona"
                 ],
-                "adj": "Aretzsteiner",
+                "adj": "Aretzer",
                 "track": "Track_C_Cap"
               },
               "c_firenze": {
@@ -28333,10 +28333,10 @@
               },
               "c_lucca": {
                 "key": "c_lucca",
-                "tarr": "Luckecastel",
-                "tarr_direct": "Castel Lucke",
-                "tarr_hist": "Luckecastel",
-                "ipa": "[lʊ.kɛ.kas.ˈtɛl]",
+                "tarr": "Lucke",
+                "tarr_direct": "Lucke",
+                "tarr_hist": "Lucke",
+                "ipa": "[ˈlʊ.kə]",
                 "origin": "Lucca",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_lucca.",
                 "color": "#b84f18",
@@ -28345,7 +28345,7 @@
                   "b_pistorja",
                   "b_prato"
                 ],
-                "adj": "Luckecasteler",
+                "adj": "Lucker",
                 "track": "Track_C_Cap"
               },
               "c_orbetello": {
@@ -31219,10 +31219,10 @@
               },
               "c_palermo": {
                 "key": "c_palermo",
-                "tarr": "Palermcastel",
-                "tarr_direct": "Castel Palerm",
-                "tarr_hist": "Palermcastel",
-                "ipa": "[pa.lɛrm.kas.ˈtɛl]",
+                "tarr": "Palerm",
+                "tarr_direct": "Palerm",
+                "tarr_hist": "Palerm",
+                "ipa": "[ˈpa.lɛrm]",
                 "origin": "Palermo",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_palermo.",
                 "color": "#3b824a",
@@ -31232,7 +31232,7 @@
                   "b_calatafimi",
                   "b_mazara"
                 ],
-                "adj": "Palermcasteler",
+                "adj": "Palermer",
                 "track": "Track_C_Cap"
               },
               "c_siracusa": {
@@ -35173,10 +35173,10 @@
             "counties": {
               "c_antipatreia": {
                 "key": "c_antipatreia",
-                "tarr": "Antipatreiastein",
-                "tarr_direct": "Gur Antipatreia",
-                "tarr_hist": "Antipatreiastein",
-                "ipa": "[an.tɪ.pa.trɛ.jas.ˈtɛɪn]",
+                "tarr": "Antipatreia",
+                "tarr_direct": "Antipatreia",
+                "tarr_hist": "Antipatreia",
+                "ipa": "[ˈan.tɪ.pa.trɛ.ja]",
                 "origin": "Antipatreia",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_antipatreia.",
                 "color": "#783884",
@@ -35187,7 +35187,7 @@
                   "b_kelycyre",
                   "b_valamara"
                 ],
-                "adj": "Antipatreiasteiner",
+                "adj": "Antipatreiaer",
                 "track": "Track_C_Cap"
               },
               "c_arbanon": {
@@ -35430,10 +35430,10 @@
             "counties": {
               "c_cosenza": {
                 "key": "c_cosenza",
-                "tarr": "Cosenzaburch",
-                "tarr_direct": "Cosenzafrurjen",
-                "tarr_hist": "Cosenzaburch",
-                "ipa": "[ˈkɔ.zən.tsa.bʊrx]",
+                "tarr": "Cosenza",
+                "tarr_direct": "Cosenza",
+                "tarr_hist": "Cosenza",
+                "ipa": "[ˈkɔ.zən.tsa]",
                 "origin": "Cosenza",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_cosenza.",
                 "color": "#ab3348",
@@ -35442,7 +35442,7 @@
                   "b_castrovillari",
                   "b_belvedere"
                 ],
-                "adj": "Cosenzaburcher",
+                "adj": "Cosenzaer",
                 "track": "Track_C_Cap"
               },
               "c_reggio_calabria": {
@@ -35464,10 +35464,10 @@
               },
               "c_rossano": {
                 "key": "c_rossano",
-                "tarr": "Rossanstein",
-                "tarr_direct": "Rocca Rossan",
-                "tarr_hist": "Rossanstein",
-                "ipa": "[rɔ.san.ˈstɛɪn]",
+                "tarr": "Rossan",
+                "tarr_direct": "Rossan",
+                "tarr_hist": "Rossan",
+                "ipa": "[rɔ.ˈsan]",
                 "origin": "Rossano",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_rossano.",
                 "color": "#c28b23",
@@ -35476,7 +35476,7 @@
                   "b_cotrone",
                   "b_catanzaro"
                 ],
-                "adj": "Rossansteiner",
+                "adj": "Rossaner",
                 "track": "Track_C_Cap"
               }
             },
@@ -41830,10 +41830,10 @@
             "counties": {
               "c_tesiin_gol": {
                 "key": "c_tesiin_gol",
-                "tarr": "Tesînburch",
-                "tarr_direct": "Tesînchota",
-                "tarr_hist": "Tesînburch",
-                "ipa": "[ˈtɛ.ziːn.bʊrx]",
+                "tarr": "Tesîn",
+                "tarr_direct": "Tesîn",
+                "tarr_hist": "Tesîn",
+                "ipa": "[tɛ.ˈziːn]",
                 "origin": "Tesiin Gol",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_tesiin_gol.",
                 "color": "#ab3348",
@@ -41842,7 +41842,7 @@
                   "b_bayan_UVS",
                   "b_altan_els"
                 ],
-                "adj": "Tesînburcher",
+                "adj": "Tesîner",
                 "track": "Track_C_Cap"
               },
               "c_ulaangom": {
@@ -46027,10 +46027,10 @@
             "counties": {
               "c_labda": {
                 "key": "c_labda",
-                "tarr": "Labdetorn",
-                "tarr_direct": "Torre Labde",
-                "tarr_hist": "Labdetorn",
-                "ipa": "[ˈlab.dɛ.tɔrn]",
+                "tarr": "Labde",
+                "tarr_direct": "Labde",
+                "tarr_hist": "Labde",
+                "ipa": "[ˈlab.də]",
                 "origin": "Labda",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_labda.",
                 "color": "#783884",
@@ -46039,7 +46039,7 @@
                   "b_tawurgha",
                   "b_misurata"
                 ],
-                "adj": "Labdetorner",
+                "adj": "Labder",
                 "track": "Track_C_Cap"
               },
               "c_syrte": {
@@ -48394,10 +48394,10 @@
               },
               "c_gao": {
                 "key": "c_gao",
-                "tarr": "Gaoburch",
-                "tarr_direct": "Agadir Gao",
-                "tarr_hist": "Gaoburch",
-                "ipa": "[ˈɡa.ɔ.bʊrx]",
+                "tarr": "Gao",
+                "tarr_direct": "Gao",
+                "tarr_hist": "Gao",
+                "ipa": "[ˈɡa.ɔ]",
                 "origin": "Kaukau (in-game: Gao)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_gao.",
                 "color": "#c28b23",
@@ -48408,7 +48408,7 @@
                   "b_koima",
                   "b_bourem"
                 ],
-                "adj": "Gaoburcher",
+                "adj": "Gaoer",
                 "track": "Track_C_Cap"
               },
               "c_kukiya": {
@@ -49742,10 +49742,10 @@
               },
               "c_selenga": {
                 "key": "c_selenga",
-                "tarr": "Selengeburch",
-                "tarr_direct": "Selengabalgas",
-                "tarr_hist": "Selengeburch",
-                "ipa": "[ˈsɛ.lɛ.ŋɛ.bʊrx]",
+                "tarr": "Selenge",
+                "tarr_direct": "Selenge",
+                "tarr_hist": "Selenge",
+                "ipa": "[sɛ.ˈlɛ.ŋɛ]",
                 "origin": "Selenga",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_selenga.",
                 "color": "#16717a",
@@ -49755,7 +49755,7 @@
                   "b_khamar_daban",
                   "b_galuut_nuur"
                 ],
-                "adj": "Selengeburcher",
+                "adj": "Selenger",
                 "track": "Track_C_Cap"
               },
               "c_tunka": {
@@ -50011,10 +50011,10 @@
               },
               "c_ulan_ude": {
                 "key": "c_ulan_ude",
-                "tarr": "Chamardavâburch",
-                "tarr_direct": "Chamar-Davâ",
-                "tarr_hist": "Chamardavâburch",
-                "ipa": "[ˈxa.mar.da.vaː.bʊrx]",
+                "tarr": "Selenggeburch",
+                "tarr_direct": "Selenggekerman",
+                "tarr_hist": "Selenggeburch",
+                "ipa": "[ˈsɛ.lɛŋ.ɡɛ.bʊrx]",
                 "origin": "Uda",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_ulan_ude.",
                 "color": "#c28b23",
@@ -50024,7 +50024,7 @@
                   "b_khudan_BUR",
                   "b_saranka"
                 ],
-                "adj": "Chamardavâburcher",
+                "adj": "Selenggeburcher",
                 "track": "Track_C_Cap"
               }
             },
@@ -50883,10 +50883,10 @@
               },
               "c_mumo": {
                 "key": "c_mumo",
-                "tarr": "Mumoburch",
-                "tarr_direct": "Mumobalgas",
-                "tarr_hist": "Mumoburch",
-                "ipa": "[ˈmʊ.mɔ.bʊrx]",
+                "tarr": "Mumo",
+                "tarr_direct": "Mumo",
+                "tarr_hist": "Mumo",
+                "ipa": "[ˈmʊ.mɔ]",
                 "origin": "Mumo",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_mumo.",
                 "color": "#16717a",
@@ -50896,7 +50896,7 @@
                   "b_erdenet",
                   "b_ishgent"
                 ],
-                "adj": "Mumoburcher",
+                "adj": "Mumoer",
                 "track": "Track_C_Cap"
               }
             },
@@ -52171,17 +52171,17 @@
             "counties": {
               "c_amami": {
                 "key": "c_amami",
-                "tarr": "Amamitempel",
-                "tarr_direct": "Tschandi Amami",
-                "tarr_hist": "Amamitempel",
-                "ipa": "[a.ma.mɪ.tɛm.ˈpəl]",
+                "tarr": "Amami",
+                "tarr_direct": "Amami",
+                "tarr_hist": "Amami",
+                "ipa": "[ˈa.ma.mɪ]",
                 "origin": "Amami",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_amami.",
                 "color": "#ab3348",
                 "baronies": [
                   "b_amami"
                 ],
-                "adj": "Amamitempeler",
+                "adj": "Amamier",
                 "track": "Track_C_Cap"
               },
               "c_ucinaa": {
@@ -52956,10 +52956,10 @@
             "counties": {
               "c_beirut": {
                 "key": "c_beirut",
-                "tarr": "Beirutstein",
-                "tarr_direct": "Beirutkaya",
-                "tarr_hist": "Beirutstein",
-                "ipa": "[bɛɪ.rʊts.ˈtɛɪn]",
+                "tarr": "Beirut",
+                "tarr_direct": "Beirut",
+                "tarr_hist": "Beirut",
+                "ipa": "[bɛɪ.ˈrʊt]",
                 "origin": "Beirut",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_beirut.",
                 "color": "#c28b23",
@@ -52967,7 +52967,7 @@
                   "b_beirut",
                   "b_saida"
                 ],
-                "adj": "Beirutsteiner",
+                "adj": "Beiruter",
                 "track": "Track_C_Cap"
               },
               "c_tripoli": {
@@ -53118,10 +53118,10 @@
               },
               "c_bailaqan": {
                 "key": "c_bailaqan",
-                "tarr": "Bailakanstein",
-                "tarr_direct": "Kale-Bailakan",
-                "tarr_hist": "Bailakanstein",
-                "ipa": "[baɪ.la.kan.ˈstɛɪn]",
+                "tarr": "Bailakan",
+                "tarr_direct": "Bailakan",
+                "tarr_hist": "Bailakan",
+                "ipa": "[baɪ.la.ˈkan]",
                 "origin": "Bailaqan",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_bailaqan.",
                 "color": "#b84f18",
@@ -53131,7 +53131,7 @@
                   "b_darband-qarabuli",
                   "b_basawa"
                 ],
-                "adj": "Bailakansteiner",
+                "adj": "Bailakaner",
                 "track": "Track_C_Cap"
               },
               "c_maragha": {
@@ -53176,10 +53176,10 @@
               },
               "c_talish": {
                 "key": "c_talish",
-                "tarr": "Talischtôr",
-                "tarr_direct": "Talischdarbant",
-                "tarr_hist": "Talischtôr",
-                "ipa": "[ta.lɪʃ.ˈtoːr]",
+                "tarr": "Talisch",
+                "tarr_direct": "Talisch",
+                "tarr_hist": "Talisch",
+                "ipa": "[ˈta.lɪʃ]",
                 "origin": "Talish",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_talish.",
                 "color": "#783884",
@@ -53187,15 +53187,15 @@
                   "b_talish",
                   "b_aparshahr"
                 ],
-                "adj": "Talischtôrer",
+                "adj": "Talischer",
                 "track": "Track_C_Cap"
               },
               "c_urmiya": {
                 "key": "c_urmiya",
-                "tarr": "Urmijadarbant",
-                "tarr_direct": "Urmijadarbant",
-                "tarr_hist": "Urmijadarbant",
-                "ipa": "[ˈʊr.mɪ.ja.dar.bant]",
+                "tarr": "Urmija",
+                "tarr_direct": "Urmija",
+                "tarr_hist": "Urmija",
+                "ipa": "[ˈʊr.mɪ.ja]",
                 "origin": "Urmiya",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_urmiya.",
                 "color": "#3069a8",
@@ -53205,7 +53205,7 @@
                   "b_salmas",
                   "b_gher"
                 ],
-                "adj": "Urmijadarbanter",
+                "adj": "Urmijaer",
                 "track": "Track_C_Cap"
               }
             },
@@ -53243,10 +53243,10 @@
               },
               "c_qazwin": {
                 "key": "c_qazwin",
-                "tarr": "Kazwinburch",
-                "tarr_direct": "Kazwingirt",
-                "tarr_hist": "Kazwinburch",
-                "ipa": "[ˈkats.wɪn.bʊrx]",
+                "tarr": "Kazwin",
+                "tarr_direct": "Kazwin",
+                "tarr_hist": "Kazwin",
+                "ipa": "[kats.ˈwɪn]",
                 "origin": "Qazwin",
                 "anachronism": "Spelling variant of pre-867 capital b_qazvin (Kazwinburch).",
                 "color": "#ab3348",
@@ -53255,7 +53255,7 @@
                   "b_alamut",
                   "b_abhar"
                 ],
-                "adj": "Kazwinburcher",
+                "adj": "Kazwiner",
                 "track": "Track_C_Cap"
               },
               "c_zanjan": {
@@ -53293,10 +53293,10 @@
             "counties": {
               "c_dihistan": {
                 "key": "c_dihistan",
-                "tarr": "Dihistanstat",
-                "tarr_direct": "Dihistankent",
-                "tarr_hist": "Dihistanstat",
-                "ipa": "[ˈdɪ.hɪs.tan.stat]",
+                "tarr": "Dihistan",
+                "tarr_direct": "Dihistan",
+                "tarr_hist": "Dihistan",
+                "ipa": "[dɪ.hɪs.ˈtan]",
                 "origin": "Dihistan",
                 "anachronism": "Matched sub-barony b_dihistan (Dihistanstat) is occupied and attested pre-867 (716), outranking post-867 capital b_kerend (Kopet-Dâch).",
                 "color": "#c28b23",
@@ -53306,7 +53306,7 @@
                   "b_khodzhakala",
                   "b_oboy"
                 ],
-                "adj": "Dihistanstater",
+                "adj": "Dihistaner",
                 "track": "Track_C_Anchor"
               },
               "c_gurgan": {
@@ -53337,8 +53337,8 @@
           },
           "d_shirvan": {
             "key": "d_shirvan",
-            "tarr": "Maskutmeschit",
-            "ipa": "[mas.kʊt.mɛ.ˈʃɪt]",
+            "tarr": "Maskut",
+            "ipa": "[mas.ˈkʊt]",
             "origin": "Shirvan",
             "anachronism": "",
             "color": "#3069a8",
@@ -53400,10 +53400,10 @@
               },
               "c_shirvan": {
                 "key": "c_shirvan",
-                "tarr": "Maskutmeschit",
-                "tarr_direct": "Maskutmasdschit",
-                "tarr_hist": "Maskutmeschit",
-                "ipa": "[mas.kʊt.mɛ.ˈʃɪt]",
+                "tarr": "Maskut",
+                "tarr_direct": "Maskut",
+                "tarr_hist": "Maskut",
+                "ipa": "[mas.ˈkʊt]",
                 "origin": "Bakû (in-game: Shirvan)",
                 "anachronism": "Matched sub-barony b_shirvan (Maskutmeschit) is occupied and attested pre-867 (650), outranking post-867 capital b_baku (Albanîveste).",
                 "color": "#c28b23",
@@ -53413,13 +53413,13 @@
                   "b_shirvan",
                   "b_salyan"
                 ],
-                "adj": "Maskutmeschiter",
+                "adj": "Maskuter",
                 "track": "Track_C_Anchor"
               }
             },
-            "tarr_hist": "Maskutmeschit",
-            "tarr_direct": "Maskutmasdschit",
-            "adj": "Maskutmeschiter",
+            "tarr_hist": "Maskut",
+            "tarr_direct": "Maskut",
+            "adj": "Maskuter",
             "track": "Track_D_Cap",
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_shirvan."
@@ -53933,10 +53933,10 @@
             "counties": {
               "c_amol": {
                 "key": "c_amol",
-                "tarr": "Amolburch",
-                "tarr_direct": "Amolkale",
-                "tarr_hist": "Amolburch",
-                "ipa": "[ˈa.mɔl.bʊrx]",
+                "tarr": "Amol-e-Schatt",
+                "tarr_direct": "Amol-e-Schatt",
+                "tarr_hist": "Amol-e-Schatt",
+                "ipa": "[ˈa.mɔl ɛ ʃat]",
                 "origin": "Amol (Amul-i Shatt",
                 "anachronism": "Short stem of pre-867 Oxus crossing capital b_amol-e-shatt.",
                 "color": "#3069a8",
@@ -53945,7 +53945,7 @@
                   "b_shagal",
                   "b_sayat"
                 ],
-                "adj": "Amolburcher",
+                "adj": "Amol-e-Schatter",
                 "track": "Track_C_Cap"
               },
               "c_guzgan": {
@@ -54075,10 +54075,10 @@
             "counties": {
               "c_abivard": {
                 "key": "c_abivard",
-                "tarr": "Abiwartburch",
-                "tarr_direct": "Abiwardkale",
-                "tarr_hist": "Abiwartburch",
-                "ipa": "[ˈa.bɪ.wart.bʊrx]",
+                "tarr": "Abiwart",
+                "tarr_direct": "Abiwart",
+                "tarr_hist": "Abiwart",
+                "ipa": "[ˈa.bɪ.wart]",
                 "origin": "Abivard",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_abivard.",
                 "color": "#783884",
@@ -54088,7 +54088,7 @@
                   "b_nasa",
                   "b_khabushan"
                 ],
-                "adj": "Abiwartburcher",
+                "adj": "Abiwarter",
                 "track": "Track_C_Cap"
               },
               "c_farava": {
@@ -54958,10 +54958,10 @@
             "counties": {
               "c_khetaka": {
                 "key": "c_khetaka",
-                "tarr": "Chetakeveste",
-                "tarr_direct": "Chetakakot",
-                "tarr_hist": "Chetakeveste",
-                "ipa": "[xɛ.ta.kɛ.ˈvɛs.tə]",
+                "tarr": "Chetake",
+                "tarr_direct": "Chetake",
+                "tarr_hist": "Chetake",
+                "ipa": "[xɛ.ˈta.kə]",
                 "origin": "Chetake (in-game: Khetaka)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_khetaka.",
                 "color": "#ab3348",
@@ -54971,7 +54971,7 @@
                   "b_dholka",
                   "b_ashaval"
                 ],
-                "adj": "Chetakevester",
+                "adj": "Chetaker",
                 "track": "Track_C_Cap"
               },
               "c_mohadavasaka": {
@@ -55028,10 +55028,10 @@
             "counties": {
               "c_daman": {
                 "key": "c_daman",
-                "tarr": "Damanveste",
-                "tarr_direct": "Damankot",
-                "tarr_hist": "Damanveste",
-                "ipa": "[da.man.ˈvɛs.tə]",
+                "tarr": "Daman",
+                "tarr_direct": "Daman",
+                "tarr_hist": "Daman",
+                "ipa": "[da.ˈman]",
                 "origin": "Daman (in-game: Daman)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_daman.",
                 "color": "#783884",
@@ -55039,7 +55039,7 @@
                   "b_daman",
                   "b_sanjan"
                 ],
-                "adj": "Damanvester",
+                "adj": "Damaner",
                 "track": "Track_C_Cap"
               },
               "c_navasarika": {
@@ -55064,10 +55064,10 @@
               },
               "c_vadodara": {
                 "key": "c_vadodara",
-                "tarr": "Vadodareburch",
-                "tarr_direct": "Vadodaragarh",
-                "tarr_hist": "Vadodareburch",
-                "ipa": "[ˈva.dɔ.da.rɛ.bʊrx]",
+                "tarr": "Vadodare",
+                "tarr_direct": "Vadodare",
+                "tarr_hist": "Vadodare",
+                "ipa": "[va.dɔ.ˈda.rə]",
                 "origin": "Wadodare (in-game: Vadodara)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_vadodara.",
                 "color": "#3b824a",
@@ -55076,7 +55076,7 @@
                   "b_kayavarohan",
                   "b_darbhavati"
                 ],
-                "adj": "Vadodareburcher",
+                "adj": "Vadodarer",
                 "track": "Track_C_Cap"
               }
             },
@@ -55134,10 +55134,10 @@
               },
               "c_valabhi": {
                 "key": "c_valabhi",
-                "tarr": "Valabhiveste",
-                "tarr_direct": "Valabhikot",
-                "tarr_hist": "Valabhiveste",
-                "ipa": "[va.lab.hɪ.ˈvɛs.tə]",
+                "tarr": "Valabhi",
+                "tarr_direct": "Valabhi",
+                "tarr_hist": "Valabhi",
+                "ipa": "[ˈva.lab.hɪ]",
                 "origin": "Walabhi (in-game: Valabhi)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_valabhi.",
                 "color": "#c28b23",
@@ -55147,15 +55147,15 @@
                   "b_dhandhuka",
                   "b_sihor"
                 ],
-                "adj": "Valabhivester",
+                "adj": "Valabhier",
                 "track": "Track_C_Cap"
               },
               "c_vardhamana": {
                 "key": "c_vardhamana",
-                "tarr": "Vardhamânakot",
-                "tarr_direct": "Vardhamânakot",
-                "tarr_hist": "Vardhamânakot",
-                "ipa": "[vard.ha.maː.na.ˈkɔt]",
+                "tarr": "Vardhamâna",
+                "tarr_direct": "Vardhamâna",
+                "tarr_hist": "Vardhamâna",
+                "ipa": "[ˈvard.ha.maː.na]",
                 "origin": "Wardhamâne (in-game: Vardhamāna)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_vardhamana.",
                 "color": "#16717a",
@@ -55164,7 +55164,7 @@
                   "b_ranpur",
                   "b_amarvalli"
                 ],
-                "adj": "Vardhamânakoter",
+                "adj": "Vardhamânaer",
                 "track": "Track_C_Cap"
               }
             },
@@ -55760,8 +55760,8 @@
           },
           "d_kanyakubja": {
             "key": "d_kanyakubja",
-            "tarr": "Kanyakubdschaburch",
-            "ipa": "[ˈka.ɲa.kʊb.dʒa.bʊrx]",
+            "tarr": "Kanyakubdscha",
+            "ipa": "[ˈka.ɲa.kʊb.dʒa]",
             "origin": "Kanyakubja",
             "anachronism": "",
             "color": "#b84f18",
@@ -55801,10 +55801,10 @@
               },
               "c_kanyakubja": {
                 "key": "c_kanyakubja",
-                "tarr": "Kanyakubdschaburch",
-                "tarr_direct": "Kanyakubdschagarh",
-                "tarr_hist": "Kanyakubdschaburch",
-                "ipa": "[ˈka.ɲa.kʊb.dʒa.bʊrx]",
+                "tarr": "Kanyakubdscha",
+                "tarr_direct": "Kanyakubdscha",
+                "tarr_hist": "Kanyakubdscha",
+                "ipa": "[ˈka.ɲa.kʊb.dʒa]",
                 "origin": "Kanyakubja",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_kanyakubja.",
                 "color": "#b84f18",
@@ -55813,7 +55813,7 @@
                   "b_jajmau",
                   "b_etawah"
                 ],
-                "adj": "Kanyakubdschaburcher",
+                "adj": "Kanyakubdschaer",
                 "track": "Track_C_Cap"
               },
               "c_lakhnau": {
@@ -55866,9 +55866,9 @@
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Kanyakubdschaburch",
-            "tarr_direct": "Kanyakubdschagarh",
-            "adj": "Kanyakubdschaburcher",
+            "tarr_hist": "Kanyakubdscha",
+            "tarr_direct": "Kanyakubdscha",
+            "adj": "Kanyakubdschaer",
             "track": "Track_D_Cap",
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_kanyakubja."
@@ -55948,10 +55948,10 @@
             "counties": {
               "c_ayodhya": {
                 "key": "c_ayodhya",
-                "tarr": "Ayodhyeveste",
-                "tarr_direct": "Ayodhyakot",
-                "tarr_hist": "Ayodhyeveste",
-                "ipa": "[a.jɔdh.jɛ.ˈvɛs.tə]",
+                "tarr": "Ayodhye",
+                "tarr_direct": "Ayodhye",
+                "tarr_hist": "Ayodhye",
+                "ipa": "[a.ˈjɔdh.jɛ]",
                 "origin": "Ayodhyā",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_ayodhya.",
                 "color": "#b84f18",
@@ -55960,15 +55960,15 @@
                   "b_faizabad",
                   "b_gonda"
                 ],
-                "adj": "Ayodhyevester",
+                "adj": "Ayodhyer",
                 "track": "Track_C_Cap"
               },
               "c_naimisa": {
                 "key": "c_naimisa",
-                "tarr": "Naimiseveste",
-                "tarr_direct": "Naimisakot",
-                "tarr_hist": "Naimiseveste",
-                "ipa": "[naɪ.mɪ.zɛ.ˈvɛs.tə]",
+                "tarr": "Naimise",
+                "tarr_direct": "Naimise",
+                "tarr_hist": "Naimise",
+                "ipa": "[naɪ.ˈmɪ.zə]",
                 "origin": "Naimisa",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_naimisa.",
                 "color": "#3069a8",
@@ -55977,15 +55977,15 @@
                   "b_bahraich",
                   "b_lakhimpur"
                 ],
-                "adj": "Naimisevester",
+                "adj": "Naimiser",
                 "track": "Track_C_Cap"
               },
               "c_sravasti": {
                 "key": "c_sravasti",
-                "tarr": "Schravastiveste",
-                "tarr_direct": "Schravastikot",
-                "tarr_hist": "Schravastiveste",
-                "ipa": "[ʃra.vas.tɪ.ˈvɛs.tə]",
+                "tarr": "Schravasti",
+                "tarr_direct": "Schravasti",
+                "tarr_hist": "Schravasti",
+                "ipa": "[ˈʃra.vas.tɪ]",
                 "origin": "Sravasti",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_sravasti.",
                 "color": "#3b824a",
@@ -55994,7 +55994,7 @@
                   "b_amorha",
                   "b_gorakhpur"
                 ],
-                "adj": "Schravastivester",
+                "adj": "Schravastier",
                 "track": "Track_C_Cap"
               }
             },
@@ -56117,10 +56117,10 @@
               },
               "c_vidisa": {
                 "key": "c_vidisa",
-                "tarr": "Vidiseburch",
-                "tarr_direct": "Vidisagarh",
-                "tarr_hist": "Vidiseburch",
-                "ipa": "[ˈvɪ.dɪ.zɛ.bʊrx]",
+                "tarr": "Vidise",
+                "tarr_direct": "Vidise",
+                "tarr_hist": "Vidise",
+                "ipa": "[vɪ.ˈdɪ.zə]",
                 "origin": "Widise (in-game: Vidisa)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_vidisa.",
                 "color": "#c28b23",
@@ -56131,7 +56131,7 @@
                   "b_sanchi",
                   "b_bhojpur"
                 ],
-                "adj": "Vidiseburcher",
+                "adj": "Vidiser",
                 "track": "Track_C_Cap"
               }
             },
@@ -56237,10 +56237,10 @@
             "counties": {
               "c_dhara": {
                 "key": "c_dhara",
-                "tarr": "Darakot",
-                "tarr_direct": "Darakot",
-                "tarr_hist": "Darakot",
-                "ipa": "[da.ra.ˈkɔt]",
+                "tarr": "Dare",
+                "tarr_direct": "Dare",
+                "tarr_hist": "Dare",
+                "ipa": "[ˈda.rə]",
                 "origin": "Dare (in-game: Dhara)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_dhara.",
                 "color": "#3b824a",
@@ -56250,7 +56250,7 @@
                   "b_depalpur",
                   "b_betma"
                 ],
-                "adj": "Darakoter",
+                "adj": "Darer",
                 "track": "Track_C_Cap"
               }
             },
@@ -56295,18 +56295,18 @@
           },
           "x_script_3406": {
             "key": "x_script_3406",
-            "tarr": "Udschjayiniburch",
-            "ipa": "[ˈʊdʒ.ja.jɪ.nɪ.bʊrx]",
+            "tarr": "Udschjayini",
+            "ipa": "[ˈʊdʒ.ja.jɪ.nɪ]",
             "origin": "Ujjayini",
             "anachronism": "",
             "color": "#ab3348",
             "counties": {
               "c_ujjayini": {
                 "key": "c_ujjayini",
-                "tarr": "Udschjayiniburch",
-                "tarr_direct": "Udschjayinigarh",
-                "tarr_hist": "Udschjayiniburch",
-                "ipa": "[ˈʊdʒ.ja.jɪ.nɪ.bʊrx]",
+                "tarr": "Udschjayini",
+                "tarr_direct": "Udschjayini",
+                "tarr_hist": "Udschjayini",
+                "ipa": "[ˈʊdʒ.ja.jɪ.nɪ]",
                 "origin": "Udschajinî (in-game: Ujjayini)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_ujjayini.",
                 "color": "#ab3348",
@@ -56317,16 +56317,16 @@
                   "b_maksi",
                   "b_dewas"
                 ],
-                "adj": "Udschjayiniburcher",
+                "adj": "Udschjayinier",
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Udschjayiniburch",
-            "tarr_direct": "Udschjayinigarh",
-            "adj": "Udschjayiniburcher",
+            "tarr_hist": "Udschjayini",
+            "tarr_direct": "Udschjayini",
+            "adj": "Udschjayinier",
             "track": "Track_D_Dynamic",
             "rank_frame": "Gubernat",
-            "rationale": "Dynamic campaign duchy inheriting capital county c_ujjayini (Udschjayiniburch)."
+            "rationale": "Dynamic campaign duchy inheriting capital county c_ujjayini (Udschjayini)."
           },
           "x_script_3434": {
             "key": "x_script_3434",
@@ -56437,10 +56437,10 @@
               },
               "c_udabhanda": {
                 "key": "c_udabhanda",
-                "tarr": "Udabhandaburch",
-                "tarr_direct": "Udabhandadiz",
-                "tarr_hist": "Udabhandaburch",
-                "ipa": "[ˈʊ.dab.han.da.bʊrx]",
+                "tarr": "Udabhanda",
+                "tarr_direct": "Udabhanda",
+                "tarr_hist": "Udabhanda",
+                "ipa": "[ˈʊ.dab.han.da]",
                 "origin": "Udabhanda",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_udabhanda.",
                 "color": "#3069a8",
@@ -56450,7 +56450,7 @@
                   "b_oddiyana",
                   "b_mankiala"
                 ],
-                "adj": "Udabhandaburcher",
+                "adj": "Udabhandaer",
                 "track": "Track_C_Cap"
               },
               "c_urgun": {
@@ -56505,10 +56505,10 @@
               },
               "c_gurjaratra": {
                 "key": "c_gurjaratra",
-                "tarr": "Gurdscharatraburch",
-                "tarr_direct": "Gurdscharatradiz",
-                "tarr_hist": "Gurdscharatraburch",
-                "ipa": "[ˈɡʊr.dʒa.ra.tra.bʊrx]",
+                "tarr": "Gurdscharatra",
+                "tarr_direct": "Gurdscharatra",
+                "tarr_hist": "Gurdscharatra",
+                "ipa": "[ˈɡʊr.dʒa.ra.tra]",
                 "origin": "Gurjaratra",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_gurjaratra.",
                 "color": "#3b824a",
@@ -56517,7 +56517,7 @@
                   "b_jhelum",
                   "b_kunjah"
                 ],
-                "adj": "Gurdscharatraburcher",
+                "adj": "Gurdscharatraer",
                 "track": "Track_C_Cap"
               },
               "c_kangra": {
@@ -57977,10 +57977,10 @@
             "counties": {
               "c_beloozero": {
                 "key": "c_beloozero",
-                "tarr": "Belôzeroburch",
-                "tarr_direct": "Belôzerolinna",
-                "tarr_hist": "Belôzeroburch",
-                "ipa": "[ˈbɛ.loː.tsɛ.rɔ.bʊrx]",
+                "tarr": "Belôzero",
+                "tarr_direct": "Belôzero",
+                "tarr_hist": "Belôzero",
+                "ipa": "[ˈbɛ.loː.tsɛ.rɔ]",
                 "origin": "Beloozero",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_beloozero.",
                 "color": "#c28b23",
@@ -57989,7 +57989,7 @@
                   "b_cherepovets",
                   "b_ves_yogonska"
                 ],
-                "adj": "Belôzeroburcher",
+                "adj": "Belôzeroer",
                 "track": "Track_C_Cap"
               },
               "c_tikhvin": {
@@ -58239,10 +58239,10 @@
             "counties": {
               "c_murom": {
                 "key": "c_murom",
-                "tarr": "Muromveste",
-                "tarr_direct": "Muromveste",
-                "tarr_hist": "Muromveste",
-                "ipa": "[mʊ.rɔm.ˈvɛs.tə]",
+                "tarr": "Murom",
+                "tarr_direct": "Murom",
+                "tarr_hist": "Murom",
+                "ipa": "[ˈmʊ.rɔm]",
                 "origin": "Murom",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_murom.",
                 "color": "#16717a",
@@ -58252,7 +58252,7 @@
                   "b_vyksa",
                   "b_pavlovo"
                 ],
-                "adj": "Muromvester",
+                "adj": "Muromer",
                 "track": "Track_C_Cap"
               },
               "c_ryazan": {
@@ -58470,8 +58470,8 @@
           },
           "d_kiev": {
             "key": "d_kiev",
-            "tarr": "Kijewveste",
-            "ipa": "[kɪ.jɛw.ˈvɛs.tə]",
+            "tarr": "Kijew",
+            "ipa": "[ˈkɪ.jɛw]",
             "origin": "Kyiv",
             "anachronism": "",
             "color": "#3b824a",
@@ -58495,10 +58495,10 @@
               },
               "c_kiev": {
                 "key": "c_kiev",
-                "tarr": "Kijewveste",
-                "tarr_direct": "Kijewfeste",
-                "tarr_hist": "Kijewveste",
-                "ipa": "[kɪ.jɛw.ˈvɛs.tə]",
+                "tarr": "Kijew",
+                "tarr_direct": "Kijew",
+                "tarr_hist": "Kijew",
+                "ipa": "[ˈkɪ.jɛw]",
                 "origin": "Kyiv",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_kiev.",
                 "color": "#783884",
@@ -58510,7 +58510,7 @@
                   "b_kaniv",
                   "b_zdvyzhen"
                 ],
-                "adj": "Kijewvester",
+                "adj": "Kijewer",
                 "track": "Track_C_Cap"
               },
               "c_korsun": {
@@ -58583,9 +58583,9 @@
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Kijewveste",
-            "tarr_direct": "Kijewfeste",
-            "adj": "Kijewvester",
+            "tarr_hist": "Kijew",
+            "tarr_direct": "Kijew",
+            "adj": "Kijewer",
             "track": "Track_D_Cap",
             "rank_frame": "Gubernat",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_kiev."
@@ -59507,10 +59507,10 @@
             "counties": {
               "c_ribe": {
                 "key": "c_ribe",
-                "tarr": "Ribeburch",
-                "tarr_direct": "Ribeborch",
-                "tarr_hist": "Ribeburch",
-                "ipa": "[ˈrɪ.bɛ.bʊrx]",
+                "tarr": "Ribe",
+                "tarr_direct": "Ribe",
+                "tarr_hist": "Ribe",
+                "ipa": "[ˈrɪ.bə]",
                 "origin": "Ribe",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_ribe.",
                 "color": "#c28b23",
@@ -59519,7 +59519,7 @@
                   "b_varde",
                   "b_strand"
                 ],
-                "adj": "Ribeburcher",
+                "adj": "Riber",
                 "track": "Track_C_Cap"
               },
               "c_slesvig": {
@@ -60564,10 +60564,10 @@
             "counties": {
               "c_raniriki": {
                 "key": "c_raniriki",
-                "tarr": "Rânarikiwîe",
-                "tarr_direct": "Rânarikiwîe",
-                "tarr_hist": "Rânarikiwîe",
-                "ipa": "[raː.na.rɪ.kɪ.ˈwiː.ɛ]",
+                "tarr": "Rânariki",
+                "tarr_direct": "Rânariki",
+                "tarr_hist": "Rânariki",
+                "ipa": "[ˈraː.na.rɪ.kɪ]",
                 "origin": "Elfinn",
                 "anachronism": "Orthographic variant of pre-867 sub-barony b_ranariki (Jordanes Ranii).",
                 "color": "#b84f18",
@@ -60576,7 +60576,7 @@
                   "b_ranariki",
                   "b_uddevalla"
                 ],
-                "adj": "Rânarikiwisch",
+                "adj": "Rânarikisch",
                 "track": "Track_C_Anchor"
               },
               "c_telemark": {
@@ -67682,10 +67682,10 @@
               },
               "c_suyab": {
                 "key": "c_suyab",
-                "tarr": "Sujabburch",
-                "tarr_direct": "Sujabgirt",
-                "tarr_hist": "Sujabburch",
-                "ipa": "[ˈsʊ.ja.bʊrx]",
+                "tarr": "Sujap",
+                "tarr_direct": "Sujap",
+                "tarr_hist": "Sujap",
+                "ipa": "[ˈsʊ.jap]",
                 "origin": "Suyab",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_suyab.",
                 "color": "#b84f18",
@@ -67694,15 +67694,15 @@
                   "b_nevaket",
                   "b_ashpara"
                 ],
-                "adj": "Sujabburcher",
+                "adj": "Sujaper",
                 "track": "Track_C_Cap"
               },
               "c_taraz": {
                 "key": "c_taraz",
-                "tarr": "Tarazstein",
-                "tarr_direct": "Kale-Taraz",
-                "tarr_hist": "Tarazstein",
-                "ipa": "[ta.rats.ˈtɛɪn]",
+                "tarr": "Taraz",
+                "tarr_direct": "Taraz",
+                "tarr_hist": "Taraz",
+                "ipa": "[ˈta.rats]",
                 "origin": "Taraz",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_taraz.",
                 "color": "#16717a",
@@ -67711,7 +67711,7 @@
                   "b_merke",
                   "b_sayaq"
                 ],
-                "adj": "Tarazsteiner",
+                "adj": "Tarazer",
                 "track": "Track_C_Cap"
               }
             },
@@ -71409,10 +71409,10 @@
               },
               "c_kucha": {
                 "key": "c_kucha",
-                "tarr": "Kutschaburch",
-                "tarr_direct": "Kutschagirt",
-                "tarr_hist": "Kutschaburch",
-                "ipa": "[ˈkʊ.tʃa.bʊrx]",
+                "tarr": "Kutscha",
+                "tarr_direct": "Kutscha",
+                "tarr_hist": "Kutscha",
+                "ipa": "[ˈkʊ.tʃa]",
                 "origin": "Kucha",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_kucha.",
                 "color": "#16717a",
@@ -71423,15 +71423,15 @@
                   "b_toksu",
                   "b_shayar"
                 ],
-                "adj": "Kutschaburcher",
+                "adj": "Kutschaer",
                 "track": "Track_C_Cap"
               },
               "c_luntai": {
                 "key": "c_luntai",
-                "tarr": "Luntaidiz",
-                "tarr_direct": "Luntaidiz",
-                "tarr_hist": "Luntaidiz",
-                "ipa": "[ˈlʊn.taɪ.dɪts]",
+                "tarr": "Luntai",
+                "tarr_direct": "Luntai",
+                "tarr_hist": "Luntai",
+                "ipa": "[lʊn.ˈtaɪ]",
                 "origin": "Luntai",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_luntai.",
                 "color": "#ab3348",
@@ -71442,7 +71442,7 @@
                   "b_shorchuk",
                   "b_nasi_erkule"
                 ],
-                "adj": "Luntaidizer",
+                "adj": "Luntaier",
                 "track": "Track_C_Cap"
               },
               "c_toksun": {
@@ -71556,8 +71556,8 @@
           },
           "d_khotan": {
             "key": "d_khotan",
-            "tarr": "Chotanchar",
-            "ipa": "[ˈxɔ.tan.xar]",
+            "tarr": "Chotan",
+            "ipa": "[xɔ.ˈtan]",
             "origin": "Khotan",
             "anachronism": "",
             "color": "#3069a8",
@@ -71632,10 +71632,10 @@
               },
               "c_khotan": {
                 "key": "c_khotan",
-                "tarr": "Chotanchar",
-                "tarr_direct": "Chotanchar",
-                "tarr_hist": "Chotanchar",
-                "ipa": "[ˈxɔ.tan.xar]",
+                "tarr": "Chotan",
+                "tarr_direct": "Chotan",
+                "tarr_hist": "Chotan",
+                "ipa": "[xɔ.ˈtan]",
                 "origin": "Khotan",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_khotan.",
                 "color": "#783884",
@@ -71646,13 +71646,13 @@
                   "b_domoko",
                   "b_yuetgan"
                 ],
-                "adj": "Chotancharer",
+                "adj": "Chotaner",
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Chotanchar",
-            "tarr_direct": "Chotanchar",
-            "adj": "Chotancharer",
+            "tarr_hist": "Chotan",
+            "tarr_direct": "Chotan",
+            "adj": "Chotaner",
             "track": "Track_D_Cap",
             "rank_frame": "March",
             "rationale": "Metropolis/seat duchy (exact_capital_county) inheriting capital county c_khotan."
@@ -72108,18 +72108,18 @@
           },
           "d_itil": {
             "key": "d_itil",
-            "tarr": "Itilburch",
-            "ipa": "[ˈɪ.tɪl.bʊrx]",
+            "tarr": "Itil",
+            "ipa": "[ˈɪ.tɪl]",
             "origin": "Itil",
             "anachronism": "",
             "color": "#783884",
             "counties": {
               "c_itil": {
                 "key": "c_itil",
-                "tarr": "Itilburch",
-                "tarr_direct": "Itilkerman",
-                "tarr_hist": "Itilburch",
-                "ipa": "[ˈɪ.tɪl.bʊrx]",
+                "tarr": "Itil",
+                "tarr_direct": "Itil",
+                "tarr_hist": "Itil",
+                "ipa": "[ˈɪ.tɪl]",
                 "origin": "Itil (in-game: Itil)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_itil.",
                 "color": "#ab3348",
@@ -72129,7 +72129,7 @@
                   "b_nikolaievsk",
                   "b_chyorny_yar"
                 ],
-                "adj": "Itilburcher",
+                "adj": "Itiler",
                 "track": "Track_C_Cap"
               },
               "c_saqsin": {
@@ -72183,9 +72183,9 @@
                 "track": "Track_C_Cap"
               }
             },
-            "tarr_hist": "Itilburch",
-            "tarr_direct": "Itilkerman",
-            "adj": "Itilburcher",
+            "tarr_hist": "Itil",
+            "tarr_direct": "Itil",
+            "adj": "Itiler",
             "track": "Track_D_Anchor",
             "rank_frame": "March",
             "rationale": "No duchy_capital_building present (capital c_uzen was a barony-count heuristic); anchor duchy to its eponymous constituent county c_itil (Itilburch)."
@@ -72700,10 +72700,10 @@
               },
               "c_shughnan": {
                 "key": "c_shughnan",
-                "tarr": "Kale-Schugnân",
-                "tarr_direct": "Kale-Schugnân",
-                "tarr_hist": "Kale-Schugnân",
-                "ipa": "[ˈka.lɛ ʃʊɡ.ˈnaːn]",
+                "tarr": "Schugnân",
+                "tarr_direct": "Schugnân",
+                "tarr_hist": "Schugnân",
+                "ipa": "[ʃʊɡ.ˈnaːn]",
                 "origin": "Shughnan",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_shughnan.",
                 "color": "#b84f18",
@@ -72714,7 +72714,7 @@
                   "b_muji",
                   "b_badakhshan_TARIM"
                 ],
-                "adj": "Kale-Schugnâner",
+                "adj": "Schugnâner",
                 "track": "Track_C_Cap"
               },
               "c_wakhan": {
@@ -73158,10 +73158,10 @@
             "counties": {
               "c_bukhara": {
                 "key": "c_bukhara",
-                "tarr": "Bucharaburch",
-                "tarr_direct": "Bucharakale",
-                "tarr_hist": "Bucharaburch",
-                "ipa": "[ˈbʊ.xa.ra.bʊrx]",
+                "tarr": "Buchara",
+                "tarr_direct": "Buchara",
+                "tarr_hist": "Buchara",
+                "ipa": "[ˈbʊ.xa.ra]",
                 "origin": "Bukhara",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_bukhara.",
                 "color": "#3b824a",
@@ -73172,7 +73172,7 @@
                   "b_ghujduvan",
                   "b_tavavis"
                 ],
-                "adj": "Bucharaburcher",
+                "adj": "Bucharaer",
                 "track": "Track_C_Cap"
               },
               "c_dabusiya": {
@@ -73195,10 +73195,10 @@
               },
               "c_firabr": {
                 "key": "c_firabr",
-                "tarr": "Firabrstat",
-                "tarr_direct": "Firabrbalych",
-                "tarr_hist": "Firabrstat",
-                "ipa": "[ˈfɪ.rabr.stat]",
+                "tarr": "Firaber",
+                "tarr_direct": "Firaber",
+                "tarr_hist": "Firaber",
+                "ipa": "[ˈfɪ.ra.bər]",
                 "origin": "Paikênt (in-game: Firabr)",
                 "anachronism": "Both capital b_paykend (706) and eponymous sub-barony b_firabr (867) are pre-867 attested; anchor county to its eponymous pre-867 seat Firabrstat.",
                 "color": "#783884",
@@ -73208,7 +73208,7 @@
                   "b_barzam",
                   "b_nevida"
                 ],
-                "adj": "Firabrstater",
+                "adj": "Firaber",
                 "track": "Track_C_Anchor"
               },
               "c_kalif": {
@@ -73230,10 +73230,10 @@
               },
               "c_kishsh": {
                 "key": "c_kishsh",
-                "tarr": "Kischburch",
-                "tarr_direct": "Kischkale",
-                "tarr_hist": "Kischburch",
-                "ipa": "[ˈkɪʃ.bʊrx]",
+                "tarr": "Kisch",
+                "tarr_direct": "Kisch",
+                "tarr_hist": "Kisch",
+                "ipa": "[kɪʃ]",
                 "origin": "Kishsh",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_kishsh.",
                 "color": "#ab3348",
@@ -73242,15 +73242,15 @@
                   "b_kandak",
                   "b_al_musala"
                 ],
-                "adj": "Kischburcher",
+                "adj": "Kischer",
                 "track": "Track_C_Cap"
               },
               "c_nakhshab": {
                 "key": "c_nakhshab",
-                "tarr": "Nachschabburch",
-                "tarr_direct": "Nachschabkerman",
-                "tarr_hist": "Nachschabburch",
-                "ipa": "[ˈnax.ʃa.bʊrx]",
+                "tarr": "Nachschap",
+                "tarr_direct": "Nachschap",
+                "tarr_hist": "Nachschap",
+                "ipa": "[ˈnax.ʃap]",
                 "origin": "Nakhshab",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_nakhshab.",
                 "color": "#c28b23",
@@ -73260,7 +73260,7 @@
                   "b_ribat_malik",
                   "b_bezda"
                 ],
-                "adj": "Nachschabburcher",
+                "adj": "Nachschaper",
                 "track": "Track_C_Cap"
               },
               "c_samarkand": {
@@ -76532,10 +76532,10 @@
               },
               "c_opole": {
                 "key": "c_opole",
-                "tarr": "Opoletwert",
-                "tarr_direct": "Opoletwert",
-                "tarr_hist": "Opoletwert",
-                "ipa": "[ˈɔ.pɔ.lɛt.wɛrt]",
+                "tarr": "Opole",
+                "tarr_direct": "Opole",
+                "tarr_hist": "Opole",
+                "ipa": "[ɔ.ˈpɔ.lɛ]",
                 "origin": "Opole (in-game: Oppeln)",
                 "anachronism": "Capital-seat metonymy (exact_capital) inheriting regenerated capital b_opole.",
                 "color": "#783884",
@@ -76544,7 +76544,7 @@
                   "b_kreuzburg",
                   "b_strehlitz"
                 ],
-                "adj": "Opoletwerter",
+                "adj": "Opoler",
                 "track": "Track_C_Cap"
               },
               "c_ratibor": {

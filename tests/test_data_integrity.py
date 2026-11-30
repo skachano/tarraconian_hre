@@ -2327,7 +2327,7 @@ class TestBaronyCoinageAndContext:
         assert baronies["b_aachen"]["b_tarr_hist"] == "Âchen"
         assert baronies["b_chur"]["b_tarr_hist"] == "Chur"
         assert "parent_county_reconciled" not in baronies["b_aachen"]
-        assert baronies["b_cork"]["b_tarr_hist"] == "Corkport"
+        assert baronies["b_cork"]["b_tarr_hist"] == "Cork"
         assert baronies["b_tralee"]["b_tarr_hist"] == "Caer Cellachân"
         assert baronies["b_beyta"]["b_tarr_hist"] == "Sankaraniburch"
         assert baronies["b_qartajana"]["b_tarr_hist"] == "Nîeport"
@@ -2337,7 +2337,7 @@ class TestBaronyCoinageAndContext:
         # Regression checks for quality remediation fixes
         assert baronies["b_kos"]["b_tarr_hist"] == "Kos"
         assert baronies["b_canterbury"]["b_tarr_hist"] == "Canterbury"
-        assert baronies["b_admont"]["b_tarr_hist"] == "Admontkirchen"
+        assert baronies["b_admont"]["b_tarr_hist"] == "Admont"
         assert baronies["b_BOR_Badak"]["b_tarr_hist"] == "Bugistempel"
         assert baronies["b_Liao_Haibeizhou"]["b_tarr_hist"] == "Yîwûlüschântempel"
         assert baronies["b_spas"]["b_tarr_hist"] == "Zant-Andrêas"
@@ -2345,7 +2345,7 @@ class TestBaronyCoinageAndContext:
         assert baronies["b_iyo"]["b_tarr_hist"] == "Iyo"
         assert baronies["b_kinasir"]["b_tarr_hist"] == "Nemurokaikyôburch"
         assert baronies["b_xi"]["b_tarr_hist"] == "Schi"
-        assert baronies["b_dublin"]["b_tarr_hist"] == "Dublinburch"
+        assert baronies["b_dublin"]["b_tarr_hist"] == "Dublin"
         assert baronies["b_kildare"]["b_tarr_hist"] == "Brigidmunster"
         assert baronies["b_dungannon"]["b_tarr_hist"] == "Nechachwal"
         assert baronies["b_satama-sokoro"]["b_tarr_hist"] == "Inzistat"
@@ -2359,7 +2359,7 @@ class TestBaronyCoinageAndContext:
         # Round-4 polish regression checks
         assert baronies["b_lidou"]["b_tarr_hist"] == "Jueschipalz"
         assert baronies["b_ijesha"]["b_tarr_hist"] == "Oduduwawîe"
-        assert baronies["b_al-hajar"]["b_tarr_hist"] == "Hadscharmeschit"
+        assert baronies["b_al-hajar"]["b_tarr_hist"] == "Al-Hadschar"
         assert baronies["b_PHI_Sugbu"]["b_tarr_hist"] == "Basîliclôster"
         assert baronies["b_kofuku_ji"]["b_tarr_hist"] == "Upgancsêlichtempel"
         assert baronies["b_simeulue"]["b_tarr_hist"] == "Hinakotempel"
@@ -2705,9 +2705,9 @@ class TestPhase0AndWave1HistoricalPhonology:
         # Wave 1A: Spoken Byzantine Greek (12th c. itacism, ou->u, au/eu->av/ev/af/ef, intervocalic b->v, exonyms kept, c->k, th/ph->t/f, -polis->-pel)
         expected_byz = {
             "b_abydos": "Avîdos",
-            "b_agranai": "Agranêkirchen",
+            "b_agranai": "Agranê",
             "b_aigialos": "Êgial",
-            "b_aila": "Êlavurt",
+            "b_aila": "Êla",
             "b_ainos": "Ênos",
             "b_akhaltsikhe": "Môschentorn",
             "b_abu_geili": "Astâpusmeschit",
@@ -2716,7 +2716,7 @@ class TestPhase0AndWave1HistoricalPhonology:
             "b_claudiopolis_SELEUCIA": "Claudiopel",
             "b_aqmescit": "Neâpelcastel",
             "b_athens": "Atên",
-            "b_ephesos": "Efêstorn",
+            "b_ephesos": "Efês",
             "b_ankyra": "Ankira",
             "b_seleukia": "Selefkia",
             "b_chalcedon": "Chalket",
@@ -2727,7 +2727,7 @@ class TestPhase0AndWave1HistoricalPhonology:
             "b_qalat_ar-rum": "Efrâtês",
             "b_dedoplitskhara": "Kambîsêsveste",
             "b_wolqayt": "Atagaûburch",
-            "b_arrajan": "Arradschancastel",
+            "b_arrajan": "Arradschan",
             "b_lezhe": "Lesche",
         }
         for bk, exp in expected_byz.items():
@@ -2741,9 +2741,9 @@ class TestPhase0AndWave1HistoricalPhonology:
             "b_bonifacio": "Bonifatsch",
             "b_cagliari": "Caljari",
             "b_cagli": "Calj",
-            "b_arezzo": "Aretzstein",
+            "b_arezzo": "Aretz",
             "b_ascoli_piceno": "Ascoli Pitschen",
-            "b_omis": "Kiese Omisch",
+            "b_omis": "Omisch",
             "b_girona": "Dschirôn",
             "b_foix": "Foisch",
             "b_limoges": "Limodsches",
@@ -2838,8 +2838,8 @@ class TestWave2CelticAndGermanicPhonology:
             "b_chester": "Tschester",
             "b_evesham": "Evesheim",
             "b_jedburgh": "Jedburch",
-            "b_leeds": "Lêdsburch",
-            "b_malmesbury": "Malmesbiricastel",
+            "b_leeds": "Lêds",
+            "b_malmesbury": "Malmesbiri",
             "b_peterborough": "Medes-Heimstede",
             "b_pockington": "Waltstein",
             "b_reading": "Kynete",
@@ -2971,7 +2971,7 @@ class TestWave3SlavicAndMagyarPhonology:
             # West Slavic Czech/Slovak (Option A pre-fricative ř -> rj/r; -ke/ca preserved)
             "b_kromeriz": "Chribystat",
             "b_bethen": "Opolanêtwert",
-            "b_opole": "Opoletwert",
+            "b_opole": "Opole",
             "b_abauj": "Zemplînske Werchy",
             "b_arva": "Orawa",
             "b_zolyom": "Stiavnickê Werchy",
@@ -3097,8 +3097,8 @@ class TestWave4SinosphereTurkoIranianAndColonial:
             "b_niya": "Teklimakanstat",
             "b_biia": "Bijaburch",
             "b_bulun-tok": "Ilameschit",
-            "b_salmas": "Salmasmeschit",
-            "b_pecheneg": "Petschenegbühil",
+            "b_salmas": "Salmas",
+            "b_pecheneg": "Petschenech",
             "b_jitikul": "Dschetikölbühil",
             "b_julym": "Tschulîmburch",
             "b_argan": "Talimuhêmarct",
@@ -3117,12 +3117,12 @@ class TestWave4SinosphereTurkoIranianAndColonial:
             "b_jarquh": "Dscharkûh",
             "b_basawa": "Kurdstein",
             "b_loralai": "Kale-Keigobadît",
-            "b_shughnan": "Kale-Schugnân",
+            "b_shughnan": "Schugnân",
             "b_nasrabad": "Kale-Challuch",
             "b_dun": "Dschazîre-je Lârach",
             "b_jask": "Rûdchâneh-je Dschâgîn",
             "b_riqan": "Dschebâlburch",
-            "b_qazvin": "Kazwinburch",
+            "b_qazvin": "Kazwin",
             # Colonial Wrapper Hygiene (West Africa, Flanders, Iberia, North Russia)
             "b_accra": "Densumeschit",
             "b_arondo": "Karakoromeschit",
@@ -3365,12 +3365,12 @@ class TestLatinizedGreekAndAeumAdaptation:
 
         expected_baronies = {
             "b_kerch": "Pantikapêe",
-            "b_midaeum": "Midêeburch",
+            "b_midaeum": "Midêe",
             "b_midaeum_OPSI": "Midêe",
             "b_catyaeum": "Kotyêe",
             "b_adramyttium": "Adramytzjen",
-            "b_anemurium": "Anemurjenkirchen",
-            "b_docimium": "Dokîmjentorn",
+            "b_anemurium": "Anemurjen",
+            "b_docimium": "Dokîmjen",
             "b_polemonium": "Polemonjen",
             "b_gordium": "Gordjen",
             "b_siwa": "Ammonjen",
@@ -3727,7 +3727,7 @@ class TestWave5ContinentalGermanicPhonology:
             "b_szigetvar": "Drâwestat",
             "b_dahme": "Dâmemarct",
             "b_luchow": "Drawênkirchen",
-            "b_vehringen": "Vêringenstat",
+            "b_vehringen": "Vêringen",
             "b_amsterdam": "Îe",
             "b_zutphen": "Îsel",
             "b_ommen": "Overîselsche Vecht",
@@ -3758,7 +3758,7 @@ class TestWave5AfroasiaticPhonology:
             "b_figuig": "Al-Kusûr",
             "b_baquba": "Bakuba",
             "b_faqus": "Fakus",
-            "b_al-kharj": "Chardschstat",
+            "b_al-kharj": "Al-Chartsch",
             "b_ajadabiya": "Adschadabiya",
             "b_air_route": "Azawâgwîe",
             "b_al-haditha-furat": "Al-Hadita-Furat",
@@ -3899,14 +3899,14 @@ class TestPre867VanillaSubstrateOverrides:
     def test_pre867_vanilla_unmasked_exonyms(self):
         baronies = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))["baronies"]
         expected = {
-            "b_kiev": ("Kijewveste", "orv"),
+            "b_kiev": ("Kijew", "orv"),
             "b_daquqa": ("Dakuka", "ara"),
             "b_clogher": ("Clochar", "sga"),
             "b_derry": ("Daire", "sga"),
             "b_sligo": ("Sligech", "sga"),
             "b_slemish": ("Slîap Mis", "sga"),
             "b_uisneach": ("Uisnech", "sga"),
-            "b_kerkinitis": ("Kerkinitisburch", "grc"),
+            "b_kerkinitis": ("Kerkinitis", "grc"),
             "b_wadeilannen": ("Wadden", "osx"),
             "b_faustinopolis": ("Faustinopolis", "grc"),
             "b_sagalassus": ("Sagalassos", "grc"),

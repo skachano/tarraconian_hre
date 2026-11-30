@@ -791,7 +791,6 @@ def run_stage3() -> dict[str, Any]:
             )
             is_standalone_pre867_settlement = (
                 bool(r2.get("is_historical_867"))
-                and r2.get("stem_category") == "attested_historical"
                 and r2.get("stem_source") == "pre867_attested_vanilla"
                 and r2.get("stage1_track") in {
                     "Track_A_coinage_overrule",
@@ -800,7 +799,6 @@ def run_stage3() -> dict[str, Any]:
                 }
                 and bool(land_stem)
                 and " " not in land_stem
-                and _has_explicit_settlement_suffix
             ) or _is_tautological_sino_suffix
 
             def make_landscape_record() -> tuple[str, dict[str, Any]]:
