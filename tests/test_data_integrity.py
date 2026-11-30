@@ -3464,7 +3464,7 @@ class TestPre867DoubleMarkingPrevention:
             "b_firuzabad": "Firuzâbât",
             "b_baibalik": "Baibalich",
             "b_purushapura": "Puruschapura",
-            "b_acalapura": "Acalapure",
+            "b_acalapura": "Atschalapura",
             "b_Goryeo_Jeolla_Boseong": "Bosông",
         }
         for bk, exp in expected_baronies.items():
@@ -3765,6 +3765,27 @@ class TestWave5AfroasiaticPhonology:
             "b_agaw_meder": "Tschokê",
             "b_baghdad": "Bagdat",
             "b_tessalit": "Adagburch",
+        }
+        for bk, exp in expected.items():
+            assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"
+
+
+class TestWave5IndicDravidianPhonology:
+    """Validates Wave 5 12th-century Indo-Aryan and Dravidian decoders."""
+
+    def test_wave5_indic_dravidian_resolutions(self):
+        baronies = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))["baronies"]
+        expected = {
+            "b_acalapura": "Atschalapura",
+            "b_agra": "Tschambalburch",
+            "b_amroha": "Pântschâlatempel",
+            "b_baroli": "Tschambala",
+            "b_bhanvad": "Katschano Achât",
+            "b_agmahl": "Gangâvurt",
+            "b_dindigul": "Palani Malai",
+            "b_nellore": "Palaverkadu",
+            "b_vizhinjam": "Vilindscham",
+            "b_burhanpur": "Rikschavat",
         }
         for bk, exp in expected.items():
             assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"

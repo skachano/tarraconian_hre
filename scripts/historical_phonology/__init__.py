@@ -60,6 +60,14 @@ from .common import (
     adapt_colonial_wrapper_word,
     is_colonial_wrapper_stem,
 )
+from .indic_dravidian import (
+    DRAVIDIAN_ISOS,
+    INDIC_ISOS,
+    adapt_dravidian_to_tarraconian,
+    adapt_dravidian_word,
+    adapt_indic_to_tarraconian,
+    adapt_indic_word,
+)
 from .gallo_romance import (
     GALLO_ROMANCE_IRREGULAR_STEMS,
     GALLO_ROMANCE_ISOS,
@@ -220,6 +228,10 @@ def resolve_historical_decoder(
                 return ("cushitic_12c", adapt_oromo_to_tarraconian, adapt_oromo_word)
             if iso in CUSHITIC_ISOS:
                 return ("cushitic_12c", adapt_cushitic_to_tarraconian, adapt_cushitic_generic_word)
+            if iso in INDIC_ISOS:
+                return ("indic_12c", adapt_indic_to_tarraconian, adapt_indic_word)
+            if iso in DRAVIDIAN_ISOS:
+                return ("dravidian_12c", adapt_dravidian_to_tarraconian, adapt_dravidian_word)
         return None
 
     if is_byzantine_greek_stem(rec, trans_family):
@@ -325,6 +337,11 @@ def resolve_historical_decoder(
         return ("cushitic_12c", adapt_oromo_to_tarraconian, adapt_oromo_word)
     if iso in CUSHITIC_ISOS:
         return ("cushitic_12c", adapt_cushitic_to_tarraconian, adapt_cushitic_generic_word)
+    # Wave 5: South Asian Indo-Aryan & Dravidian
+    if iso in INDIC_ISOS:
+        return ("indic_12c", adapt_indic_to_tarraconian, adapt_indic_word)
+    if iso in DRAVIDIAN_ISOS:
+        return ("dravidian_12c", adapt_dravidian_to_tarraconian, adapt_dravidian_word)
     return None
 
 
