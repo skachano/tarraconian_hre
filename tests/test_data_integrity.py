@@ -257,7 +257,7 @@ class TestCountiesGeoJSON:
         mun = by_key["c_munchen"]
         assert "Freising" in mun["c_origin"]
         assert "München" in mun["c_origin"]
-        assert mun["tarr_hist"] == "Isura"
+        assert mun["tarr_hist"] == "Isure"
         assert "b_munchen" in mun["c_anachronism"]
 
         assert "c_innsbruck" in by_key
@@ -588,7 +588,7 @@ class TestTitleInfoAndIpa:
         assert cleves["tarr_hist"] == "Rîn"
         assert cleves["tarr_direct"] == "Rîn"
         assert cleves["c_ipa"] == "[riːn]"
-        assert cleves["k_ipa"] == "[ˈloː.trɪ.ŋɛn]"
+        assert cleves["k_ipa"] == "[ˈloː.trɪ.ŋən]"
         assert "d_ipa" in cleves
         assert "e_ipa" in cleves
 
@@ -600,7 +600,7 @@ class TestTitleInfoAndIpa:
     def test_title_tree_ipa_and_tarr(self, tree_data):
         germany = tree_data["e_germany"]
         loth = germany["kingdoms"]["k_lotharingia"]
-        assert loth["ipa"] == "[ˈloː.trɪ.ŋɛn]"
+        assert loth["ipa"] == "[ˈloː.trɪ.ŋən]"
         cleves = loth["duchies"]["d_julich"]["counties"]["c_cleves"]
         assert cleves["tarr"] == "Rîn"
         assert cleves["tarr_hist"] == "Rîn"
@@ -609,7 +609,7 @@ class TestTitleInfoAndIpa:
 
         for emp in tree_data.values():
             if "k_france" in emp.get("kingdoms", {}):
-                assert emp["kingdoms"]["k_france"]["ipa"] == "[vraŋk.ˈriːç]"
+                assert emp["kingdoms"]["k_france"]["ipa"] == "[ˈfraŋk.riːç]"
                 break
 
         white_rus = None
@@ -620,7 +620,7 @@ class TestTitleInfoAndIpa:
         assert white_rus is not None
         assert white_rus["tarr"] == "Polôtjen"
         assert "Polôtzich" in white_rus["origin"]
-        assert white_rus["ipa"] == "[ˈpɔ.loːt.jɛn]"
+        assert white_rus["ipa"] == "[ˈpɔ.loːt.jən]"
 
 
 class TestSinosphereLinguistics:
@@ -2333,7 +2333,7 @@ class TestBaronyCoinageAndContext:
         assert baronies["b_qartajana"]["b_tarr_hist"] == "Nîeport"
         assert baronies["b_EMan_Huligai"]["b_tarr_hist"] == "Hûchânflôz"
         assert baronies["b_ka'abir"]["b_tarr_hist"] == "Hawâkilhâven"
-        assert baronies["b_mansa'l-kharaz"]["b_tarr_hist"] == "Maridscha"
+        assert baronies["b_mansa'l-kharaz"]["b_tarr_hist"] == "Maridsche"
         # Regression checks for quality remediation fixes
         assert baronies["b_kos"]["b_tarr_hist"] == "Kos"
         assert baronies["b_canterbury"]["b_tarr_hist"] == "Canterbury"
@@ -2341,7 +2341,7 @@ class TestBaronyCoinageAndContext:
         assert baronies["b_BOR_Badak"]["b_tarr_hist"] == "Bugistempel"
         assert baronies["b_Liao_Haibeizhou"]["b_tarr_hist"] == "Yîwûlüschântempel"
         assert baronies["b_spas"]["b_tarr_hist"] == "Zant-Andrêas"
-        assert baronies["b_debrc"]["b_tarr_hist"] == "Sawagaj"
+        assert baronies["b_debrc"]["b_tarr_hist"] == "Sawagai"
         assert baronies["b_iyo"]["b_tarr_hist"] == "Iyo"
         assert baronies["b_kinasir"]["b_tarr_hist"] == "Nemurokaikyôburch"
         assert baronies["b_xi"]["b_tarr_hist"] == "Schi"
@@ -2368,19 +2368,19 @@ class TestBaronyCoinageAndContext:
         assert baronies["b_eketorp"]["b_tarr_hist"] == "Kârlshâven"
         assert baronies["b_datong"]["b_tarr_hist"] == "Tschîliânschân"
         assert baronies["b_Liao_Liping"]["b_tarr_hist"] == "Mengruhof"
-        assert baronies["b_marrong"]["b_tarr_hist"] == "Trideiöpolhachang"
+        assert baronies["b_marrong"]["b_tarr_hist"] == "Tridejöpolhachang"
         assert baronies["b_alexandretta"]["b_tarr_hist"] == "Alexandriacastel"
         assert baronies["b_potamuskastel"]["b_tarr_hist"] == "Potamucastel"
         # Round-5 polish regression checks
         assert baronies["b_altenburg"]["b_tarr_hist"] == "Plîzestat"
         assert baronies["b_tecso"]["b_tarr_hist"] == "Theissmarct"
         assert baronies["b_wusuta"]["b_tarr_hist"] == "Eveawôveste"
-        assert baronies["b_hor"]["b_tarr_hist"] == "Ma-Pham-Yu-Tscho"
+        assert baronies["b_hor"]["b_tarr_hist"] == "Ma-Fam-Yu-Tscho"
         assert baronies["b_linjing"]["b_tarr_hist"] == "Bî-dem-Dsching"
         assert baronies["b_linjing"]["b_hanzi"] == "临泾"
-        assert baronies["b_utsunomiya"]["b_tarr_hist"] == "Futâra"
+        assert baronies["b_utsunomiya"]["b_tarr_hist"] == "Futâre"
         assert baronies["b_utsunomiya"]["b_hanzi"] == "二荒山"
-        assert baronies["b_wakasa"]["b_tarr_hist"] == "Wakasa"
+        assert baronies["b_wakasa"]["b_tarr_hist"] == "Wakase"
         assert baronies["b_wolong"]["b_tarr_hist"] == "Yalumarct"
         assert baronies["b_stcatherine"]["b_tarr_hist"] == "Verclêrungeclôster"
         assert baronies["b_athy"]["b_tarr_hist"] == "Allenmarct"
@@ -2402,9 +2402,9 @@ class TestBaronyCoinageAndContext:
         assert baronies["b_halifax"]["b_tarr_hist"] == "Jôhanstat"
         assert baronies["b_pteria"]["b_tarr_hist"] == "Thêôdôrclôster"
         assert baronies["b_rozhyshche"]["b_tarr_hist"] == "Zant-Andrêas"
-        assert baronies["b_sokol"]["b_tarr_hist"] == "Sveti-Lûkas"
+        assert baronies["b_sokol"]["b_tarr_hist"] == "Sweti-Lûkas"
         assert baronies["b_st_andrews"]["b_tarr_hist"] == "Andrêasmunster"
-        assert baronies["b_lemisele"]["b_tarr_hist"] == "Helga-Nîkôlôs"
+        assert baronies["b_lemisele"]["b_tarr_hist"] == "Helge-Nîkôlôs"
         assert baronies["b_lublin"]["b_tarr_hist"] == "Âgostonsburch"
         # Mary Magdalene & faith_saints Chancellery canonical stem checks
         assert baronies["b_morvan"]["b_tarr_hist"] == "Magdalênemunster"
@@ -2431,7 +2431,7 @@ class TestBaronyCoinageAndContext:
         assert baronies["b_douz"]["b_tarr_hist"] == "Tritônkirchen"
         assert baronies["b_kraszna"]["b_tarr_hist"] == "Sâmstein"
         assert baronies["b_feher"]["b_tarr_hist"] == "Apûlvâr"
-        assert baronies["b_kolomyia"]["b_tarr_hist"] == "Pyrêtkirkja"
+        assert baronies["b_kolomyia"]["b_tarr_hist"] == "Pyrêtkirkje"
         assert baronies["b_al-hajar_nubia"]["b_tarr_hist"] == "Nîlmarct"
         assert baronies["b_abrantes"]["b_tarr_hist"] == "Ozecarmeschit"
         assert baronies["b_qasr_ash-shams"]["b_tarr_hist"] == "Marmarike"
@@ -2447,7 +2447,7 @@ class TestBaronyCoinageAndContext:
         assert baronies["b_kandat_uul"]["b_tarr_hist"] == "Kandatstein"
         assert baronies["b_leiyang"]["b_tarr_hist"] == "Plûgsunnen"
         assert baronies["b_momunofu"]["b_tarr_hist"] == "Pirsichlêvende"
-        assert baronies["b_mtskheta"]["b_tarr_hist"] == "Metzcheta"
+        assert baronies["b_mtskheta"]["b_tarr_hist"] == "Metzchete"
         assert baronies["b_claudiopolis"]["b_tarr_hist"] == "Claudiobolu"
         assert baronies["b_aqmescit"]["b_tarr_hist"] == "Neâpelcastel"
         assert baronies["b_battambang"]["b_tarr_hist"] == "Penomsamkostempel"
@@ -2512,7 +2512,7 @@ class TestTarraconianPhonotacticsSpec:
         )
 
         val = TarraconianPhonotacticsValidator()
-        assert val.spec["schema_version"] == "2.1.0"
+        assert val.spec["schema_version"] == "2.2.0"
 
         # Clean valid Tarraconian names & compound boundaries
         for good in (
@@ -2619,6 +2619,78 @@ class TestTarraconianPhonotacticsSpec:
         assert "dʒ" in generate_tarraconian_ipa("Sitges")
         assert "ɲ" in generate_tarraconian_ipa("Armanhac")
 
+    def test_v22_diphthongs_triphthongs_codas_refinements(self):
+        import sys
+        sys.path.insert(0, str(REPO_DIR / "scripts"))
+        from tarraconian_phonotactics import TarraconianPhonotacticsValidator, ValidationContext
+
+        val = TarraconianPhonotacticsValidator()
+        assert val.spec["schema_version"] == "2.2.0"
+
+        # 1. Doubled ee/ii and hybrid eê/aâ trigger L1_DOUBLE_VOWEL; circumflex-in-diphthong triggers L1_CIRCUMFLEX_IN_DIPHTHONG
+        for bad in ("Geestekirchen", "Ongiinveste", "Fridkeêre", "Baraâila"):
+            ids = {v.rule_id for v in val.validate(bad, include_warnings=False)}
+            assert "L1_DOUBLE_VOWEL" in ids, f"{bad} failed to trigger L1_DOUBLE_VOWEL: {ids}"
+        for bad_diph in ("Hêilôngtscheng", "Dschângguangcâi", "Nâolihê", "Lûgôuhê", "Suîfênhê"):
+            ids = {v.rule_id for v in val.validate(bad_diph, include_warnings=False)}
+            assert "L1_CIRCUMFLEX_IN_DIPHTHONG" in ids, f"{bad_diph} failed to trigger L1_CIRCUMFLEX_IN_DIPHTHONG: {ids}"
+
+        # 2. Final aspirates (-dh, -th, -dschh) and English -tch trigger L2_FINAL_ASPIRATE_CODA
+        for bad_coda in ("Sindh", "Achsikath", "Al-Wadschh", "Kutch"):
+            ids = {v.rule_id for v in val.validate(bad_coda, include_warnings=False)}
+            assert "L2_FINAL_ASPIRATE_CODA" in ids, f"{bad_coda} failed to trigger L2_FINAL_ASPIRATE_CODA: {ids}"
+
+        # 3. Unsegmented triphthongs warn under L3_ILLICIT_TRIPHTHONG, while Kîouwe and Sinosphere iao/uai pass
+        assert "L3_ILLICIT_TRIPHTHONG" in {v.rule_id for v in val.validate("Mueangju", include_warnings=True)}
+        assert "L3_ILLICIT_TRIPHTHONG" in {v.rule_id for v in val.validate("Mueangju", include_warnings=True)}
+        assert not any(v.rule_id == "L3_ILLICIT_TRIPHTHONG" for v in val.validate("Kîouwe", include_warnings=True))
+        assert not any(v.rule_id == "L3_ILLICIT_TRIPHTHONG" for v in val.validate("Schiaowîe", include_warnings=True))
+
+        # 4. Binnenrîshû genuine -s+h- seam passes with 0 errors
+        assert not val.validate("Binnenrîshû", include_warnings=False)
+
+    def test_v22_refactored_ipa_and_g2p_sync(self):
+        import sys
+        sys.path.insert(0, str(REPO_DIR / "scripts"))
+        from resolve_barony_titles import generate_tarraconian_ipa
+        from tarraconian_phonotactics import TarraconianPhonotacticsValidator
+
+        val = TarraconianPhonotacticsValidator()
+        # Native v- -> [f] vs. Romance [v]
+        assert generate_tarraconian_ipa("Vrankrîch") == "[ˈfraŋk.riːç]"
+        assert generate_tarraconian_ipa("Vurt") == "[fʊrt]"
+        assert generate_tarraconian_ipa("Clêve") == "[ˈkleː.və]"
+        # Prevocalic s -> [z] & coda dark L [ɫ]
+        assert generate_tarraconian_ipa("Sachsen") == "[ˈzax.sən]"
+        assert generate_tarraconian_ipa("Elsass") == "[ˈɛɫ.zas]"
+        assert generate_tarraconian_ipa("Castel") == "[kas.ˈtɛɫ]"
+        # MHG post-vocalic z/zz -> [s] vs. tz/z- -> [ts]
+        assert generate_tarraconian_ipa("Grôz") == "[ɡroːs]"
+        assert generate_tarraconian_ipa("Wazzer") == "[ˈwas.sər]"
+        assert generate_tarraconian_ipa("Palz") == "[paɫts]"
+        # Front vs. back ch allophony & silent lengthening h
+        assert generate_tarraconian_ipa("Burch") == "[bʊrx]"
+        assert generate_tarraconian_ipa("Berch") == "[bɛrç]"
+        assert generate_tarraconian_ipa("Böhmisch") == "[ˈbøː.mɪʃ]"
+        # Lenition (g -> ɣ/ʝ, b -> β), final -ng -> [ŋk], nasal assimilation
+        assert generate_tarraconian_ipa("Prâge") == "[ˈpraː.ɣə]"
+        assert generate_tarraconian_ipa("Berge") == "[ˈbɛr.ʝə]"
+        assert generate_tarraconian_ipa("Raben") == "[ˈra.βən]"
+        assert generate_tarraconian_ipa("Lang") == "[laŋk]"
+        assert generate_tarraconian_ipa("Anberch") == "[ˈam.bɛrç]"
+        # G2P sync checks
+        assert val.phonology.to_phonemes("Berch")[-1].symbol == "ç"
+        assert val.phonology.to_phonemes("Burch")[-1].symbol == "x"
+        assert val.phonology.to_phonemes("Grôz")[-1].symbol == "s"
+        assert val.phonology.to_phonemes("Vrankrîch")[0].symbol == "f"
+        # Hybrid whole-token onset/vowelless checks catch Schtlant, Kwrtburch, Du-L-Marwe
+        for bad_onset in ("Schtlant", "Kwrtburch", "Du-L-Marwe"):
+            ids = {v.rule_id for v in val.validate(bad_onset, include_warnings=False)}
+            assert "L3_ILLICIT_ONSET_CLUSTER" in ids, f"{bad_onset} failed to trigger L3_ILLICIT_ONSET_CLUSTER: {ids}"
+        # Valid compound seams still pass without false positives
+        for seam_ok in ("Arayatstein", "Kimanishâven", "Binnenrîshû", "Grôzhîe"):
+            assert not val.validate(seam_ok, include_warnings=False), f"False positive on {seam_ok}"
+
 
 class TestOldFrenchToTarraconianRevision:
     def test_french_draft_reorganized_away(self):
@@ -2693,10 +2765,10 @@ class TestPhase0AndWave1HistoricalPhonology:
             baronies = json.load(f)["baronies"]
 
         # Phase 0: Slavic -ica/-c -> -tz-, Slovak vrchy preserved, Hungarian ő/ű preserved, Arabic/Slavic uncorrupted
-        assert baronies["b_banjaluka"]["b_tarr_hist"] == "Tschemernitza"
+        assert baronies["b_banjaluka"]["b_tarr_hist"] == "Tschemernitze"
         assert baronies["b_bars"]["b_tarr_hist"] == "Stiawnitzberge"
         assert baronies["b_bekes"]["b_tarr_hist"] == "Köröschör"
-        assert baronies["b_constanta"]["b_tarr_hist"] == "Constanta"
+        assert baronies["b_constanta"]["b_tarr_hist"] == "Constante"
         assert baronies["b_akik"]["b_tarr_hist"] == "Mukawwarkirchen"
         assert baronies["b_al-janad"]["b_tarr_hist"] == "Al-Dschanat"
         assert baronies["b_cherykaw"]["b_tarr_hist"] == "Suschimarct"
@@ -2707,7 +2779,7 @@ class TestPhase0AndWave1HistoricalPhonology:
             "b_abydos": "Avîdos",
             "b_agranai": "Agranê",
             "b_aigialos": "Êgial",
-            "b_aila": "Êla",
+            "b_aila": "Êle",
             "b_ainos": "Ênos",
             "b_akhaltsikhe": "Môschentorn",
             "b_abu_geili": "Astâpusmeschit",
@@ -2717,8 +2789,8 @@ class TestPhase0AndWave1HistoricalPhonology:
             "b_aqmescit": "Neâpelcastel",
             "b_athens": "Atên",
             "b_ephesos": "Efês",
-            "b_ankyra": "Ankira",
-            "b_seleukia": "Selefkia",
+            "b_ankyra": "Ankire",
+            "b_seleukia": "Selefkîe",
             "b_chalcedon": "Chalket",
             "b_kaisereia": "Kaisarêe",
             "b_nikaea": "Nîkêe",
@@ -2752,7 +2824,7 @@ class TestPhase0AndWave1HistoricalPhonology:
             "b_lleida": "Laridah",
             "b_limoux": "Limûs",
             "b_seu_d_urgell": "Seu de Urdschelj",
-            "b_menorca": "Manurka",
+            "b_menorca": "Manurke",
             "b_castellane": "Sinake",
             "b_quintanar": "Zigweleburch",
             "b_sedano": "Kantâbrien",
@@ -2808,7 +2880,7 @@ class TestWave2CelticAndGermanicPhonology:
             "b_clackmannan": "Devanstat",
             "b_gairloch": "Maruivehâven",
             "b_kilcudbrite": "Gallgêlburch",
-            "b_kilkenny": "Killwerêanail",
+            "b_kilkenny": "Killvrêanail",
             "b_kilmarten": "Dunatwal",
             "b_meneith": "Keiteireinstat",
             "b_penicuick": "Pentlantstein",
@@ -2863,7 +2935,7 @@ class TestWave2CelticAndGermanicPhonology:
             "b_messukyla": "Näsijärviwerc",
             "b_norwegian_lister": "Fedjafjörthâven",
             "b_olafsvik": "Breidafjörthâven",
-            "b_porvoo": "Svartsôvirki",
+            "b_porvoo": "Swartsôvirki",
             "b_ragunda": "Indalsälfkirchen",
             "b_roskilde": "Îsafjortwerc",
             "b_rounala": "Felsamenberch",
@@ -2941,7 +3013,7 @@ class TestWave3SlavicAndMagyarPhonology:
             "b_vajdahunyad": "Ruskahawaschör",
             "b_elesd": "Erdêljiburch",
             "b_nysa": "Nysastein",
-            "b_wolgast": "Peenestromburch",
+            "b_wolgast": "Pênestromburch",
             # Proto-Slavic (sla-pro) nasals, x->ch, c->tz, no Magyar s->sch leakage
             "b_stezyca": "Wepriburch",
             "b_cherven_VOL": "Lendzanenstein",
@@ -2973,24 +3045,24 @@ class TestWave3SlavicAndMagyarPhonology:
             "b_bethen": "Opolanêtwert",
             "b_opole": "Opole",
             "b_abauj": "Zemplînberge",
-            "b_arva": "Orawa",
+            "b_arva": "Orawe",
             "b_zolyom": "Stiawnitzberge",
             "b_turoc": "Turôtz",
             # South Slavic
-            "b_bihac": "Plêeschiwitza",
+            "b_bihac": "Plêeschiwitze",
             "b_blagaj": "Weleschburch",
             "b_breznica": "Durmitorzelle",
             "b_elena": "Jantraburch",
             "b_lapusna": "Lepuschnaveste",
             "b_nevropkop": "Nicopel at Nestum",
-            "b_shumen": "Kamtschija",
+            "b_shumen": "Kamtschije",
             "b_szerem": "Serem",
-            "b_vranje": "Sût-Morawa",
+            "b_vranje": "Sût-Morawe",
             "b_kalyatta": "Wutschapel",
             "b_kavurskotokale": "Wutschacastel",
             "b_philippopolis": "Filippopel",
             "b_ribnica": "Kotschewskikirchen",
-            "b_visoki": "Fojnitza",
+            "b_visoki": "Fojnitze",
             # East Slavic (incl. Tarraconian-held Far East NTR, 12c yers, Y->J/ii->i)
             "b_gomel": "Castel-Suschi",
             "b_unenezh": "Wustribrücke",
@@ -3065,7 +3137,7 @@ class TestWave4SinosphereTurkoIranianAndColonial:
         expected_wave4 = {
             # Chinese Pinyin / Non-Track-S / Phonetic Sinosphere
             "b_limu": "Wantschuânhê",
-            "b_ariksar": "Tschüeêrschân",
+            "b_ariksar": "Tschüjêrschân",
             "b_nakhon_pathom": "Dôlôbôdî",
             "b_FIC_Amur_Heisenlin": "Dschingbeitôr",
             "b_FIC_Amur_Xijiadamo": "Schindschinmarct",
@@ -3082,7 +3154,7 @@ class TestWave4SinosphereTurkoIranianAndColonial:
             "b_Goryeo_Yanggwan_Jukju": "Limarct",
             # Japanese Early Middle Japanese
             "b_pogibi": "Mamijaberch",
-            "b_zenko_ji": "Togakuschi-Jama",
+            "b_zenko_ji": "Togakuschi-Jame",
             "b_ochi": "Sahimejamaburch",
             "b_nukanobu": "Zuhohâven",
             # Lý Dynasty Sino-Vietnamese & Middle Vietnamese
@@ -3147,7 +3219,7 @@ class TestWave4SinosphereTurkoIranianAndColonial:
             # Stripped-head NTRs fixed
             "b_almaraz": "Gredos",
             "b_atapuerca": "Demandamarch",
-            "b_ballater": "Gâirestat",
+            "b_ballater": "Gairestat",
             "b_guinala": "Bubahâven",
             "b_chom_thong": "Angkawîe",
             "b_phrao": "Yonakatempel",
@@ -3179,7 +3251,7 @@ class TestWave4SinosphereTurkoIranianAndColonial:
             # SE Asian 3-4 word atlas prefixes trimmed
             "b_maha_sarakham": "Chorat",
             "b_nong_bua": "Chorattempel",
-            "b_ban_pang": "Prasatchouay",
+            "b_ban_pang": "Prasatschuai",
             "b_kompong_saom": "Kampongsom",
             "b_mondulkiri": "Annamtempel",
             "b_tribhuvanamaheshvara": "Sap",
@@ -3244,7 +3316,7 @@ class TestMultiWordBaronyHygiene:
         assert baronies["b_rusa"]["name"] == "Sloweneostroch"
         assert " " not in baronies["b_ajlu"]["name"]
         assert baronies["b_aqmescit"]["name"] == "Neâpelcastel"
-        assert baronies["b_nako"]["name"] == "Purgyalla"
+        assert baronies["b_nako"]["name"] == "Purgyalle"
         assert baronies["b_lubeck"]["name"] == "Günthersmarch"
         assert "-" not in baronies["b_millerovo"]["name"]
         assert "-" not in baronies["b_afshar"]["name"]
@@ -3252,8 +3324,8 @@ class TestMultiWordBaronyHygiene:
         assert baronies["b_alba_di_monferrato"]["name"] == "Albastat"
         assert baronies["b_PHI_Binalbagan"]["name"] == "Kanlaontempel"
         assert " " not in baronies["b_berwick"]["name"]
-        assert baronies["b_alcacerdosal"]["name"] == "Kasr Abi Danis"
-        assert baronies["b_aintab"]["name"] == "Antiochia at Taurum"
+        assert baronies["b_alcacerdosal"]["name"] == "Kaser Abi Danis"
+        assert baronies["b_aintab"]["name"] == "Antiochîe at Taurum"
 
 
 class TestTribalEthnonymHygiene:
@@ -3416,7 +3488,7 @@ class TestCountyChoronymMediationAndEthnonymHygiene:
             "c_apulia": "Apulîe",
             "c_veneto": "Venetîe",
             "c_yamato": "Jamato",
-            "c_al-gharbiya": "Garbija",
+            "c_al-gharbiya": "Garbije",
             "c_suenik": "Sjunich",
         }
         for ck, exp in expected.items():
@@ -3463,8 +3535,8 @@ class TestPre867DoubleMarkingPrevention:
             "b_didymoteichon": "Didimotîch",
             "b_firuzabad": "Firuzâbât",
             "b_baibalik": "Baibalich",
-            "b_purushapura": "Puruschapura",
-            "b_acalapura": "Atschalapura",
+            "b_purushapura": "Puruschapure",
+            "b_acalapura": "Atschalapure",
             "b_Goryeo_Jeolla_Boseong": "Bosông",
         }
         for bk, exp in expected_baronies.items():
@@ -3719,7 +3791,7 @@ class TestWave5ContinentalGermanicPhonology:
         expected_wave5 = {
             "b_kleve": "Rîn",
             "b_essen": "Rûr",
-            "b_freiburg": "Dreisama",
+            "b_freiburg": "Dreisame",
             "b_katzenelnbogen": "Tûnuskirchen",
             "b_kitzbuhel": "Grôzache",
             "b_kamenz": "Lûsitzerkirchen",
@@ -3756,12 +3828,12 @@ class TestWave5AfroasiaticPhonology:
             "b_afar": "Ertâlêcastel",
             "b_bada": "Kudâ",
             "b_figuig": "Al-Kusûr",
-            "b_baquba": "Bakuba",
+            "b_baquba": "Bakube",
             "b_faqus": "Fakus",
             "b_al-kharj": "Al-Chartsch",
-            "b_ajadabiya": "Adschadabiya",
+            "b_ajadabiya": "Adschadabiye",
             "b_air_route": "Azawâgwîe",
-            "b_al-haditha-furat": "Al-Hadita-Furat",
+            "b_al-haditha-furat": "Al-Hadite-Furat",
             "b_agaw_meder": "Tschokê",
             "b_baghdad": "Bagdat",
             "b_tessalit": "Adagburch",
@@ -3776,10 +3848,10 @@ class TestWave5IndicDravidianPhonology:
     def test_wave5_indic_dravidian_resolutions(self):
         baronies = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))["baronies"]
         expected = {
-            "b_acalapura": "Atschalapura",
+            "b_acalapura": "Atschalapure",
             "b_agra": "Tschambalburch",
             "b_amroha": "Pântschâlatempel",
-            "b_baroli": "Tschambala",
+            "b_baroli": "Tschambale",
             "b_bhanvad": "Katscherbucht",
             "b_agmahl": "Gangâvurt",
             "b_dindigul": "Palani",
@@ -3803,8 +3875,8 @@ class TestWave5TibetoBurmanPhonology:
             "b_dawei": "Tanangsarî",
             "b_chihpwi": "Dschingpawtempel",
             "b_askole": "Gya-Scher-Brum",
-            "b_damquka": "Tangla",
-            "b_hor": "Ma-Pham-Yu-Tscho",
+            "b_damquka": "Tangle",
+            "b_hor": "Ma-Fam-Yu-Tscho",
             "b_gyirong": "Schiaojangtong",
         }
         for bk, exp in expected.items():
@@ -3840,8 +3912,8 @@ class TestWave5MainlandSEAPhonology:
             "b_ayuthia": "Tschaopraye",
             "b_bangkok": "Tatschintempel",
             "b_dong_si_mahosot": "Sankampäng",
-            "b_binh_dai": "Nider-Kambudscha",
-            "b_canasapura": "Tschanasapura",
+            "b_binh_dai": "Nider-Kambudsche",
+            "b_canasapura": "Tschanasapure",
             "b_choam_khsant": "Sän",
             "b_dinh_tuong": "Vealpoktempel",
         }
@@ -3856,12 +3928,12 @@ class TestWave5RegionalPhonology:
         baronies = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))["baronies"]
         expected = {
             "b_baghras": "Bagras",
-            "b_jugha": "Dschuga",
-            "b_bichvinta": "Bitschvinta",
+            "b_jugha": "Dschuge",
+            "b_bichvinta": "Bitschvinte",
             "b_jahkamakke": "Jôhkômôhkkeburch",
             "b_achit_nuur": "Atschitsê",
             "b_burqin": "Burkinburch",
-            "b_mtskheta": "Metzcheta",
+            "b_mtskheta": "Metzchete",
         }
         for bk, exp in expected.items():
             assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"
@@ -3900,7 +3972,7 @@ class TestPre867VanillaSubstrateOverrides:
         baronies = json.loads(((REPO_DIR / "data") / "barony_resolutions_v2.json").read_text(encoding="utf-8"))["baronies"]
         expected = {
             "b_kiev": ("Kîouwe", "orv"),
-            "b_daquqa": ("Dakuka", "ara"),
+            "b_daquqa": ("Dakuke", "ara"),
             "b_clogher": ("Clochar", "sga"),
             "b_derry": ("Daire", "sga"),
             "b_sligo": ("Sligech", "sga"),
@@ -3981,13 +4053,13 @@ class TestMultiwordAdjectivalResolver:
             "b_kosoge": "Nortberch",
             "b_dras": "Zangskarkamm",
             # Class B2: Directional / Size / Color Adj + Proper Name
-            "b_kragujevac": "Grôz-Morawa",
-            "b_rudnik": "West-Morawa",
-            "b_vranje": "Sût-Morawa",
+            "b_kragujevac": "Grôz-Morawe",
+            "b_rudnik": "West-Morawe",
+            "b_vranje": "Sût-Morawe",
             "b_hradec-nad-moravici": "Nider-Jesenîch",
             "b_bayreuth": "Rôtmain",
             "b_sullum": "Grôz-Katabatmus",
-            "b_binh_dai": "Nider-Kambudscha",
+            "b_binh_dai": "Nider-Kambudsche",
             "b_mueang_sing": "Klein-Kwä",
             "b_jinji": "Sût-Pinakini",
             "b_askot": "Wîz-Gange",
@@ -4004,9 +4076,9 @@ class TestMultiwordAdjectivalResolver:
             # Multi-word Rule 3 -> Single-Word Tarraconian-Conformant
             "b_shravana_belgola": "Belgole",
             "b_JAV_Bojang_Menje": "Tangkuban",
-            "b_damquka": "Tangla",
-            "b_doilungdeqen": "Tangla",
-            "b_drigung": "Tangla",
+            "b_damquka": "Tangle",
+            "b_doilungdeqen": "Tangle",
+            "b_drigung": "Tangle",
             "b_kangmar": "Gangzang",
             "b_tsongdu": "Tscheringme",
             "b_krung_poi_pet": "Mongkol",
@@ -4024,8 +4096,8 @@ class TestMultiwordAdjectivalResolver:
             "b_saburkhawasht": "Dez-e Sîâh",
             "b_launceston": "Gônbrenn",
             "b_kilmallock": "Treriavach",
-            "b_izurum": "Bizkaiko Golkoa",
-            "b_buipe": "Swartz-Volta",
+            "b_izurum": "Bizkaiko Golkoe",
+            "b_buipe": "Swartz-Volte",
         }
         for bk, exp in expected_tier3_phonetic.items():
             assert baronies[bk]["b_tarr_hist"] == exp, f"{bk}: got {baronies[bk]['b_tarr_hist']} != {exp}"

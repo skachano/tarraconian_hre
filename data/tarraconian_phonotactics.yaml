@@ -10,7 +10,7 @@
 #              scripts/pipeline_stage6_disambiguation.py (disambiguation gate),
 #              tests/test_data_integrity.py (regression suite)
 
-schema_version: "2.1.0"
+schema_version: "2.2.0"
 standard: "1194 Chancellery Standard"
 source_guides:
   - "tarraconian_linguistics_guide.md"
@@ -27,7 +27,7 @@ inventory:
     long: ["â", "ê", "î", "ô", "û"]
     umlaut: ["ä", "ö", "ü"]
     diaeresis: ["ï", "ë"]
-    diphthongs: ["ei", "ai", "ay", "oi", "ou", "au", "eu", "öu", "iu", "îe", "ie", "oe"]
+    diphthongs: ["ei", "ai", "ay", "oi", "ou", "au", "ao", "ui", "eu", "öu", "iu", "îe", "ie", "oe"]
 
   # Ordered longest-first for greedy Grapheme-to-Phoneme (G2P) tokenization
   grapheme_to_phoneme:
@@ -52,6 +52,8 @@ inventory:
     - { grapheme: "oi",   phoneme: "ɔɪ", kind: "V", weight: 2 }   # 12th-c. Old French (Blois, Loire)
     - { grapheme: "ou",   phoneme: "ɔʊ", kind: "V", weight: 2 }   # Native MHG diphthong
     - { grapheme: "au",   phoneme: "aʊ", kind: "V", weight: 2 }   # Romance / Arabic / foreign diphthong
+    - { grapheme: "ao",   phoneme: "aʊ", kind: "V", weight: 2 }   # Sinosphere / Southeast Asian closing diphthong
+    - { grapheme: "ui",   phoneme: "ʊɪ", kind: "V", weight: 2 }   # Sinosphere / Low Franconian diphthong
     - { grapheme: "öu",   phoneme: "øʏ", kind: "V", weight: 2 }   # 12th-c. MHG umlauted ou
     - { grapheme: "eu",   phoneme: "øʏ", kind: "V", weight: 2 }   # Pre-ENHG umlauted diphthong (not NHG ɔʏ)
     - { grapheme: "iu",   phoneme: "yː", kind: "V", weight: 2 }
@@ -192,6 +194,7 @@ morphology:
   compound_suffixes:
     # H-initial generics (protects -z+h- / -s+h- seams)
     - "hêilichdom"
+    - "heilichdom"
     - "hôfstat"
     - "haffburch"
     - "hâven"
@@ -216,6 +219,7 @@ morphology:
     - "hûs"
     - "hêl"
     - "hîa"
+    - "hîe"
     - "hal"
     # S-initial generics (protects -t+s- seams like Ôstsachsen, Altsôl, Buchtsunnen, Geistschatz)
     - "sachsen"
@@ -327,6 +331,10 @@ morphology:
     - "amt"
     - "veit"
     - "wîe"
+    - "fjört"
+    - "klätt"
+    - "strôza"
+    - "ström"
 
   # Short Sino-only suffixes gated to Sinosphere contexts to avoid false splits on non-Sino stems
   sinosphere_only_suffixes:
@@ -368,6 +376,8 @@ morphology:
     - "Sût"
     - "Alt"
     - "Nîe"
+    - "Êrst"
+    - "Binnenrîs"
 
 # ---------------------------------------------------------------------------
 # 3. Syllable Template & Cluster Phonotactics (§ 3 Rule 4 & Rule 5)
@@ -537,7 +547,12 @@ rules:
     layer: "L1_orthography"
     severity: "error"
     guide_ref: "§ 2.1"
-    description: "Doubled vowels (aa, oo, uu outside qu-) must be written with circumflexes (â, ô, û)."
+    description: "Doubled or hybrid same-quality vowels (aa, ee, ii, oo, uu outside qu-, eê, aâ, âa, oô, uû) must be written with a single circumflex (â, ê, î, ô, û)."
+  L1_CIRCUMFLEX_IN_DIPHTHONG:
+    layer: "L1_orthography"
+    severity: "error"
+    guide_ref: "§ 2.1"
+    description: "Spurious circumflex inside a bimoraic diphthong (êi, âi, âo, ôu, uî from Pinyin tone macrons); use plain diphthong (ei, ai, ao, ou, ui)."
   L1_PINYIN_ZH:
     layer: "L1_orthography"
     severity: "error"
@@ -610,6 +625,11 @@ rules:
     severity: "error"
     guide_ref: "§ 3 Rule 1.3 & 5.2"
     description: "Word-final voiced '-dz' violates universal Auslautverhärtung (must devoice to '-tz')."
+  L2_FINAL_ASPIRATE_CODA:
+    layer: "L2_positional"
+    severity: "error"
+    guide_ref: "§ 3 Rule 1.3 & 5.2"
+    description: "Word-final aspirated stop/affricate (-dh, -th, -bh, -gh, -dschh, -schh, -chh) or English -tch violates Auslautverhärtung / Chancellery orthography."
   L2_FINAL_VOICED_V:
     layer: "L2_positional"
     severity: "warning"
@@ -707,6 +727,11 @@ rules:
     severity: "warning"
     guide_ref: "§ 3 Rule 5.3"
     description: "Unsegmented medial syllable boundary violates the Syllable Contact Law (steep sonority rise across coda->onset)."
+  L3_ILLICIT_TRIPHTHONG:
+    layer: "L3_syllable_cluster"
+    severity: "warning"
+    guide_ref: "§ 2.1, § 3 Rule 3"
+    description: "Unsegmented 3+ pure-vowel sequence (triphthong or fused hiatus) outside attested Kîouwe / Sinosphere iao/uai."
 
   # --- Layer 4: Metrical, Prosodic & Stratum Consistency ---
   L4_STRESS_TO_WEIGHT:
@@ -759,15 +784,3 @@ exemptions:
       - "exeter"
       - "oxford"
       - "fênix"
-    L2_FINAL_VOICED_D: []
-    L2_FINAL_VOICED_G: []
-    L3_ILLICIT_ONSET_CLUSTER:
-      # Pre-regeneration attested stems in barony_resolutions_v2.json (remove after Stage 5 rerun)
-      - "tbilisi"
-      - "schtip"
-      - "hristina"
-      - "hron"
-      - "hrôlf"
-    L4_FINAL_UNREDUCED_A:
-      - "gênua"
-      - "futa"

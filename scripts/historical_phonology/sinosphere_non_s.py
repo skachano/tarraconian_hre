@@ -77,7 +77,7 @@ def adapt_chinese_word(tok: str) -> str | None:
     if low in {"shān", "shan", "schân"}:
         return "Schân" + suf
     if low in {"shìwéi", "schiwêi", "shiwei"}:
-        return "Schiwêi" + suf
+        return "Schiwei" + suf
     if low == "duoluobodi":
         return "Dôlôbôdî" + suf
     if low in {"mòhé", "mohe"}:

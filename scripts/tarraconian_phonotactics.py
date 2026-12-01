@@ -241,8 +241,39 @@ class MorphemeSegmenter:
         s = self._title_prefix_re.sub("", s)
         return s.strip("()*,; ")
 
+    _SPLIT_HYPHEN_PREFIXES = {
+        "zant", "sankt", "san", "santa", "nort", "sût", "ôst", "west",
+        "alt", "nîe", "klein", "grôz", "ober", "nider", "mittel", "hôch",
+        "swartz", "wîz", "rôt", "drî", "chên", "bî", "bi",
+    }
+    _CLASSIFIER_HYPHEN_TAILS = {
+        "hjôn", "gun", "dschu", "tscho", "tscheng", "jama", "dschi", "guch", "soguch", "po",
+    }
+
     def tokenize(self, cleaned_title: str) -> list[str]:
-        return [tok for tok in re.split(r"[\s\-]+", cleaned_title) if tok]
+        out: list[str] = []
+        for raw_tok in re.split(r"\s+", cleaned_title):
+            if not raw_tok:
+                continue
+            if "-" not in raw_tok:
+                out.append(raw_tok)
+                continue
+            parts = [p for p in raw_tok.split("-") if p]
+            if len(parts) <= 1:
+                out.extend(parts)
+                continue
+            has_particle = any(p.lower() in self.particles for p in parts)
+            has_split_pref = parts[0].lower() in self._SPLIT_HYPHEN_PREFIXES
+            is_classifier_tail = len(parts) == 2 and parts[1].lower() in self._CLASSIFIER_HYPHEN_TAILS
+            # Multi-place-name hyphenated titles: 3+ parts, or 2 distinct place names (both >= 3 chars, not classifier)
+            is_multi_place = (len(parts) >= 3) or (
+                len(parts) == 2 and not is_classifier_tail and len(parts[0]) >= 3 and len(parts[1]) >= 3 and parts[1][0].isupper()
+            )
+            if has_particle or has_split_pref or is_multi_place:
+                out.extend(parts)
+            else:
+                out.append(raw_tok.replace("-", ""))
+        return out
 
     def segment_compound(self, token: str, *, is_sinosphere: bool = False) -> list[str]:
         """
@@ -255,7 +286,7 @@ class MorphemeSegmenter:
         low = token.lower()
 
         for pref in self.prefixes:
-            if low.startswith(pref) and len(token) - len(pref) >= 3:
+            if low.startswith(pref) and (len(token) - len(pref) >= 3 or low[len(pref) :] in self.suffixes):
                 left = token[: len(pref)]
                 right = token[len(pref) :]
                 return [left] + self.segment_compound(right, is_sinosphere=is_sinosphere)
@@ -333,19 +364,28 @@ class PhonologyEngine:
                 if s.startswith(g, i):
                     sym = entry["phoneme"]
                     weight = int(entry.get("weight", 0))
-                    # Palatal allophone ç after front vowel
-                    if g == "ch" and out and out[-1].kind == "V" and out[-1].symbol in {"ɪ", "iː", "i", "ɛ", "eː", "e", "ʏ", "yː", "œ", "øː", "aɪ", "ɛɪ", "øʏ", "ɔɪ"}:
+                    # Palatal allophone ç after front vowel, front diphthong, or l/r/n (synced with generate_tarraconian_ipa)
+                    front_syms = {"ɪ", "iː", "i", "ɛ", "eː", "e", "ʏ", "yː", "œ", "øː", "iə", "aɪ", "ɛɪ", "øʏ", "ɔɪ"}
+                    if g == "ch" and out and (
+                        (out[-1].kind == "V" and out[-1].symbol in front_syms)
+                        or (out[-1].symbol in {"l", "r", "n"} and len(out) >= 2 and out[-2].kind == "V" and out[-2].symbol in front_syms)
+                    ):
                         sym = "ç"
-                    # Native MHG initial v- before liquid or in Franconian vurt/velt/veste -> [f]
+                    # Native MHG initial v- before liquid or in Franconian stems -> [f]
                     elif g == "v" and i == 0 and (
                         (i + 1 < n and s[i + 1] in "rl")
-                        or s in {"vurt", "velt", "veste", "van"}
+                        or s.startswith(("vurt", "velt", "veste", "van", "vom", "von", "vrank", "vrîs", "vog", "vôr", "vast", "ver", "volk", "vrid", "vrou"))
                     ):
                         sym = "f"
-                    # Short vs. long ö / ü: closed syllable (2+ following consonants) stays short [œ]/[ʏ] (weight 1);
-                    # open syllable or single final consonant lengthens to [øː]/[yː] (weight 2) per Guide § 2.1.
+                    # Post-vocalic MHG z (from PGmc *t) -> voiceless laminal fricative [s] vs. initial/post-C [ts]
+                    elif g == "z" and out and (out[-1].kind == "V" or (out[-1].grapheme == "z" and out[-1].symbol == "s")):
+                        sym = "s"
+                    # Short vs. long ö / ü: ignore silent lengthening h; closed syllable (2+ consonants) -> [œ]/[ʏ] (weight 1);
+                    # open syllable or single final consonant -> [øː]/[yː] (weight 2) per Guide § 2.1.
                     elif g in {"ö", "ü"}:
                         rest = s[i + 1 :]
+                        if rest.startswith("h") and len(rest) >= 2 and rest[1] not in all_vowels:
+                            rest = rest[1:]
                         c_run = 0
                         for ch in rest:
                             if ch in all_vowels:
@@ -613,8 +653,9 @@ class TarraconianPhonotacticsValidator:
             if low_tok in self.segmenter.particles:
                 continue
 
-            morphemes = self.segmenter.segment_compound(token, is_sinosphere=(ctx.is_sinosphere or ctx.pipeline_track.startswith('Track_S')))
+            morphemes = self.segmenter.segment_compound(token, is_sinosphere=(ctx.is_sinosphere or ctx.pipeline_track.startswith(('Track_S', 'Track_C_Sino', 'Track_D_Sino', 'Track_K_Sino', 'Track_E_Sino'))))
 
+            self._check_l1_whole_token(token, ctx, violations)
             for morph in morphemes:
                 self._check_l1_morpheme(token, morph, ctx, violations)
                 self._check_l2_morpheme(token, morph, ctx, violations)
@@ -628,13 +669,21 @@ class TarraconianPhonotacticsValidator:
         return violations
 
     # --- Layer 1: Orthography ---
+    def _check_l1_whole_token(
+        self, token: str, ctx: ValidationContext, out: list[Violation]
+    ) -> None:
+        low = token.lower()
+        if re.search(r"(aa|ee|ii|oo|(?<!q)uu|eê|aâ|âa|iî|îi|oô|ôo|uû|ûu)", low):
+            self._add(out, self._make_violation("L1_DOUBLE_VOWEL", token, token, ctx))
+        if re.search(r"(êi|âi|âo|ôu|uî)", low):
+            self._add(out, self._make_violation("L1_CIRCUMFLEX_IN_DIPHTHONG", token, token, ctx, suggestion="Remove spurious circumflex inside diphthong (ei/ai/ao/ou/ui)."))
+        if re.search(r"([a-zâêîôûäöü])\1\1", low):
+            self._add(out, self._make_violation("L1_TRIPLE_LETTER", token, token, ctx))
+
     def _check_l1_morpheme(
         self, token: str, morph: str, ctx: ValidationContext, out: list[Violation]
     ) -> None:
         low = morph.lower()
-
-        if re.search(r"(aa|oo|(?<!q)uu)", low):
-            self._add(out, self._make_violation("L1_DOUBLE_VOWEL", token, morph, ctx))
 
         if "zh" in low:
             self._add(out, self._make_violation("L1_PINYIN_ZH", token, morph, ctx, suggestion="Use 'dsch'."))
@@ -646,18 +695,17 @@ class TarraconianPhonotacticsValidator:
             self._add(out, self._make_violation("L1_PINYIN_Q", token, morph, ctx, suggestion="Use 'tsch'/'ch' or 'k'."))
 
         if "x" in low:
-            sev = "error" if (ctx.is_sinosphere or ctx.pipeline_track.startswith("Track_S")) else "warning"
+            sev = "error" if (ctx.is_sinosphere or ctx.pipeline_track.startswith(("Track_S", "Track_C_Sino", "Track_D_Sino", "Track_K_Sino", "Track_E_Sino"))) else "warning"
             self._add(out, self._make_violation("L1_PINYIN_X", token, morph, ctx, severity_override=sev))
 
         if "eo" in low:
             self._add(out, self._make_violation("L1_KOREAN_RR_DIGRAPH", token, morph, ctx, suggestion="Replace 'eo' with 'ô' or 'o'."))
 
-        if (ctx.is_sinosphere or ctx.pipeline_track.startswith("Track_S")) and re.search(r"(ae|eu)", low):
+        if (ctx.is_sinosphere or ctx.pipeline_track.startswith(("Track_S", "Track_C_Sino", "Track_D_Sino", "Track_K_Sino", "Track_E_Sino"))) and re.search(r"(ae|eu)", low):
             if not low.endswith("euwe"):
                 self._add(out, self._make_violation("L1_SINOSPHERE_RR_VOWEL", token, morph, ctx))
 
-        if re.search(r"([a-zâêîôûäöü])\1\1", low):
-            self._add(out, self._make_violation("L1_TRIPLE_LETTER", token, morph, ctx))
+
 
     # --- Layer 2: Positional & Allophonic ---
     def _check_l2_morpheme(
@@ -706,6 +754,8 @@ class TarraconianPhonotacticsValidator:
             self._add(out, self._make_violation("L2_FINAL_VOICED_DSCH", token, last_m, ctx, suggestion="Devoice to '-tsch'."))
         elif low.endswith("dz"):
             self._add(out, self._make_violation("L2_FINAL_VOICED_DZ", token, last_m, ctx, suggestion="Devoice to '-tz'."))
+        elif re.search(r"(?:dh|th|bh|gh|dschh|schh|chh)$", low) or re.search(r"(?<!s)tch$", low):
+            self._add(out, self._make_violation("L2_FINAL_ASPIRATE_CODA", token, last_m, ctx, suggestion="Deaspirate/devoice final coda (-t/-p/-ch/-tsch)."))
         elif low.endswith("b"):
             self._add(out, self._make_violation("L2_FINAL_VOICED_B", token, last_m, ctx, suggestion="Devoice to '-p'."))
         elif low.endswith("d"):
@@ -741,15 +791,27 @@ class TarraconianPhonotacticsValidator:
         if re.search(r"[bcdfgkpqtvz][lr]$", low_tok):
             self._add(out, self._make_violation("L3_FINAL_SYLLABIC_LIQUID", token, morphemes[-1], ctx, suggestion="Insert epenthetic vowel (-er/-el) or adapt to -ouwe."))
 
-        first_ph = self.phonology.to_phonemes(morphemes[0])
-        first_syls = self.phonology.syllabify(first_ph)
-        if first_syls:
-            onset = first_syls[0].onset
+        full_ph = self.phonology.to_phonemes(token)
+        full_syls = self.phonology.syllabify(full_ph)
+        already_onset_err = any(
+            v.token == token and v.rule_id in {"L3_ILLICIT_ONSET_CLUSTER", "L3_INIT_VELAR_NASAL", "L2_NHG_SCH_SONORANT", "L2_UPPER_GERMAN_PF", "L2_INDIC_ASPIRATE", "L2_FOREIGN_KH"}
+            for v in out
+        )
+        if not full_syls:
+            if not already_onset_err and full_ph:
+                self._add(
+                    out,
+                    self._make_violation(
+                        "L3_ILLICIT_ONSET_CLUSTER",
+                        token,
+                        token,
+                        ctx,
+                        detail=f"Vowelless token '{token}' ({[p.symbol for p in full_ph]}) has no syllabic nucleus.",
+                    ),
+                )
+        else:
+            onset = full_syls[0].onset
             onset_syms = tuple(p.symbol for p in onset)
-            already_onset_err = any(
-                v.token == token and v.rule_id in {"L3_ILLICIT_ONSET_CLUSTER", "L3_INIT_VELAR_NASAL", "L2_NHG_SCH_SONORANT", "L2_UPPER_GERMAN_PF", "L2_INDIC_ASPIRATE", "L2_FOREIGN_KH"}
-                for v in out
-            )
             if not already_onset_err:
                 if len(onset) > self.max_onset:
                     self._add(
@@ -757,7 +819,7 @@ class TarraconianPhonotacticsValidator:
                         self._make_violation(
                             "L3_ILLICIT_ONSET_CLUSTER",
                             token,
-                            morphemes[0],
+                            token,
                             ctx,
                             detail=f"Onset {list(onset_syms)} exceeds #C0^{self.max_onset} template.",
                         ),
@@ -768,16 +830,13 @@ class TarraconianPhonotacticsValidator:
                         self._make_violation(
                             "L3_ILLICIT_ONSET_CLUSTER",
                             token,
-                            morphemes[0],
+                            token,
                             ctx,
                             detail=f"Unpermitted initial onset cluster {list(onset_syms)}.",
                         ),
                     )
 
-        last_ph = self.phonology.to_phonemes(morphemes[-1])
-        last_syls = self.phonology.syllabify(last_ph)
-        if last_syls:
-            coda = last_syls[-1].coda
+            coda = full_syls[-1].coda
             if len(coda) > self.max_coda:
                 self._add(
                     out,
@@ -815,6 +874,28 @@ class TarraconianPhonotacticsValidator:
                             detail=f"Final coda {[p.symbol for p in coda]} violates falling sonority / coronal-appendix template.",
                         ),
                     )
+
+        # Check for unsegmented 3+ adjacent vowel phonemes (true triphthongs / 3-vowel hiatus)
+        full_phs = self.phonology.to_phonemes(token)
+        v_run: list[str] = []
+        for p in full_phs:
+            if p.kind == "V":
+                v_run.append(p.grapheme)
+                if len(v_run) >= 3:
+                    seq = "".join(v_run)
+                    self._add(
+                        out,
+                        self._make_violation(
+                            "L3_ILLICIT_TRIPHTHONG",
+                            token,
+                            morphemes[-1],
+                            ctx,
+                            detail=f"Unsegmented 3+ vowel-phoneme sequence '{seq}' in '{token}'.",
+                        ),
+                    )
+                    break
+            else:
+                v_run = []
 
         for morph in morphemes:
             phs = self.phonology.to_phonemes(morph)

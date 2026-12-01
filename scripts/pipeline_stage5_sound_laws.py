@@ -156,8 +156,8 @@ _LOWERCASE_PARTICLES = {
 }
 
 _PROTECTED_H_SUFFIXES = (
-    r"h(?:êilichdom|ôfstat|affburch|âven|aven|ûsen|ügil|ügel|irsch|imel|"
-    r"âgen|heim|irz|êde|ôch|olm|olz|ain|age|out|ôf|of|ûs|êl|îa|ê|û|ai)"
+    r"h(?:êilichdom|eilichdom|ôfstat|affburch|âven|aven|ûsen|ügil|ügel|irsch|imel|"
+    r"âgen|heim|irz|êde|ôch|olm|olz|ain|age|out|ôf|of|ûs|êl|îa|îe|ê|û|ai)"
 )
 
 _PROTECTED_S_SUFFIXES = (
@@ -190,7 +190,7 @@ def _apply_segment_orthography(
     w = re.sub(r"([ml])pf", r"\1p", w, flags=re.I)
 
     # Simplify Czech/Polish intrusive 'Scht-' before r/p/i-clusters where German uses St-/Sp-
-    if re.match(r"^[Ss]cht(?:r|et)", w) or re.match(r"^[Ss]chp", w) or re.match(r"^[Ss]chtiav", w):
+    if re.match(r"^[Ss]cht(?:r|et|ip)", w) or re.match(r"^[Ss]chp", w) or re.match(r"^[Ss]chtiav", w):
         w = re.sub(r"^[Ss]ch([tp])", lambda m: ("S" if m.group(0)[0].isupper() else "s") + m.group(1), w)
 
     # Aspirated stops (Gaelic lenited bh->v; Indic/Arabic bh/dh/gh -> b/d/g; Sanskrit sth -> st)
@@ -261,6 +261,26 @@ def _apply_segment_orthography(
         w = ("Tsch" if w[0].isupper() else "tsch") + w[5:]
     elif re.match(r"^[Dd]schh", w):
         w = ("Tsch" if w[0].isupper() else "tsch") + w[5:]
+    elif w == "Tbilisi":
+        w = "Tiflis"
+    elif w == "Schtlant":
+        w = "Schetlant"
+    elif w == "Kwrtburch":
+        w = "Kurtburch"
+    elif w == "Kwrt":
+        w = "Kurt"
+    elif w == "Phrydschîe":
+        w = "Frîdschîe"
+    elif w == "Chlat":
+        w = "Achlat"
+    elif w == "Zvijezdatorn":
+        w = "Zwijesdatorn"
+    elif re.match(r"^[Pp]h(?=[aeiouyâêîôûäöür])", w):
+        w = ("F" if w[0].isupper() else "f") + w[2:]
+    elif re.match(r"^[Rr]h(?=[aeiouyâêîôûäöü])", w):
+        w = ("R" if w[0].isupper() else "r") + w[2:]
+    elif re.match(r"^([DdKkSs])v(?=[aeiouyâêîôûäöü])", w):
+        w = w[0] + "w" + w[2:]
     elif re.match(r"^[Tt]zch", w):
         w = ("Zech" if w[0].isupper() else "zech") + w[4:]
     elif re.match(r"^[Zz]b", w):
@@ -280,13 +300,13 @@ def _apply_segment_orthography(
         w = ("Werch" if w[0].isupper() else "werch") + w[3:]
     elif re.match(r"^[Vv]hrb", w):
         w = ("Werchb" if w[0].isupper() else "werchb") + w[4:]
-    elif re.match(r"^(?:[Vv]r|[Cc]rv|[Kk]r[nb]|wrch|vrsch)", w, re.I):
+    elif re.match(r"^(?:[Cc]rv|[Kk]r[nb]|wrch|vrsch)", w, re.I):
         if w.lower().startswith("crv"):
             w = ("Zerw" if w[0].isupper() else "zerw") + w[3:]
         elif w.lower().startswith("vr"):
             w = ("Wer" if w[0].isupper() else "wer") + w[2:]
-        elif w.lower().startswith("wr"):
-            w = ("Wer" if w[0].isupper() else "wer") + w[2:]
+        elif w.lower().startswith("wrch"):
+            w = ("Werch" if w[0].isupper() else "werch") + w[4:]
         else:
             w = w[0] + "e" + w[1:]
     elif re.match(r"^(?:[Rr]ksch|[Rr]sch|[Kk]sch|[Bb]zur|[Dd]man|[Hh]m|[Hh]kak|[Gg]z|[Ww]t|[Bb]w|[Pp]v|[Rr]k(?=[îi])|[Tt]l(?=[aeiou])|[Zz]n|[Dd]n)", w):
@@ -297,7 +317,14 @@ def _apply_segment_orthography(
         else:
             w = w[0] + "e" + w[1:]
 
-    # Devoice remaining word-final affricates & obstruents, then repair syllabic codas
+    # Devoice & deaspirate word-final affricates, aspirates & obstruents (v2.2 Auslautverhärtung)
+    w = re.sub(r"dschh$", "tsch", w)
+    w = re.sub(r"(?:schh|chh)$", "ch", w)
+    w = re.sub(r"(?<!s)tch$", "tsch", w)
+    w = re.sub(r"dh$", "t", w)
+    w = re.sub(r"th$", "t", w)
+    w = re.sub(r"bh$", "p", w)
+    w = re.sub(r"gh$", "ch", w)
     w = re.sub(r"dsch$", "tsch", w)
     w = re.sub(r"dz$", "tz", w)
     w = re.sub(r"b$", "p", w)
@@ -307,9 +334,56 @@ def _apply_segment_orthography(
     w = re.sub(r"(?<!c)ts$", "tz", w)
     w = re.sub(r"(?<![oeaOEA])v$", "f", w)
     w = re.sub(r"trc?h$", "terch", w)
+    # Welsh vocalic w in -nwch coda -> -nuch (e.g. Morgannwch -> Morgannuch)
+    w = re.sub(r"nwch$", "nuch", w)
+    # Rising-sonority & obstruent/nasal+liquid/nasal coda repairs (v2.2 SSP compliance)
+    if w == "Merw":
+        w = "Merwe"
+    elif w == "Marw":
+        w = "Marwe"
+    elif w == "Tamr":
+        w = "Tamer"
+    elif w == "Aparschahr":
+        w = "Aparschar"
+    elif w == "Schihr":
+        w = "Schiher"
+    elif w == "Nachl":
+        w = "Nachel"
+    elif w == "Istachr":
+        w = "Istacher"
+    elif w == "Kischm":
+        w = "Kischem"
+    elif w == "Kalîkadn":
+        w = "Kalîkaden"
+    elif w == "Sogn":
+        w = "Sogen"
+    elif w == "Chwâresm":
+        w = "Chwâresem"
+    # Non-palatal -Vj offglide codas -> -Vi / -î (preserving palatal -lj/-nj)
+    elif w in {"Dunaj", "Steffansgaj", "Chunaj", "Sawagaj"}:
+        w = w[:-1] + "i"
+    elif w == "Walwalij":
+        w = "Walwalî"
+    elif w == "Jovvkuj":
+        w = "Jowkui"
     # Epenthesis on final obstruent + liquid (excluding diphthong -awr/-awel)
-    w = re.sub(r"([bcdfgkpqtvz])([lr])$", r"\1e\2", w)
+    w = re.sub(r"([bcdfgkpqtvzs])([lr])$", r"\1e\2", w)
     return w
+
+
+def _reduce_final_a_segment(seg: str) -> str:
+    """Reduce unaccented final '-a' to High German schwa '-e' (or '-îe' for -ia) on multisyllabic stems (Guide § 3 Rule 2)."""
+    if not seg or seg.lower() in _LOWERCASE_PARTICLES or seg in {"La", "Le", "Da", "Na", "Wa", "Cha", "Tscha", "Santa", "Sankt", "Zant"}:
+        return seg
+    if not seg.endswith("a"):
+        return seg
+    v_test = re.sub(r"([qg])u(?=[aeiouyâêîôûäöüïë])", r"\1", seg.lower())
+    syl_count = len(re.findall(r"[aeiouyâêîôûäöüïë]+", v_test))
+    if syl_count < 2:
+        return seg
+    if re.search(r"[bcdfghklmnpqrstvwxz]ia$", seg, re.I) and not seg.lower().endswith(("îa", "eia", "aia", "oia", "uia")):
+        return seg[:-2] + "îe"
+    return seg[:-1] + "e"
 
 
 
@@ -390,7 +464,10 @@ def _resolve_multiword_to_one_word(s: str, *, is_sinosphere: bool = False) -> st
         fused = fused[0].upper() + fused[1:] if fused else fused
         return fused
 
-    fused = w1 + w2.lower()
+    if (w1.lower().endswith("a") and w2[0].lower() in "aeiouyâêîôûäöüïë") or (w1.lower().endswith("e") and w2[0].lower() == "o"):
+        fused = w1[:-1] + w2.lower()
+    else:
+        fused = w1 + w2.lower()
     syl = len(re.findall(r"[aeiouyâêîôûäöüïë]+", fused.lower()))
     if syl >= 5:
         # Tier C final -a reduction on long compounds if needed, otherwise keep for explicit rule
@@ -399,7 +476,7 @@ def _resolve_multiword_to_one_word(s: str, *, is_sinosphere: bool = False) -> st
     # Tier A & short Tier B: fuse directly; if unaccented final -a triggers L4_FINAL_UNREDUCED_A, reduce -a -> -e (Tier C)
     if w1.lower().endswith(("t", "d")) and w2.lower().startswith("s"):
         return s
-    if any(vv in fused.lower() for vv in ("aa", "oo", "uu")):
+    if any(vv in fused.lower() for vv in ("aa", "ee", "ii", "oo", "uu", "eê", "aâ", "âa", "iî", "îi", "oô", "ôo", "uû", "ûu", "êi", "âi", "âo", "ôu", "uî")):
         return s
     if fused.endswith("a") and not fused.endswith(("â",)):
         fused = fused[:-1] + "e"
@@ -446,9 +523,96 @@ def apply_full_stage5_sound_laws(
     s = re.sub(r"\b([NnMm])([AEIOUÂÊÎÔÛ][a-zâêîôû]{2,})", lambda m: m.group(1).upper() + m.group(2).lower(), s)
     s = re.sub(r"\b([A-Za-z]{1,2})([A-Z])(?=[a-z])", lambda m: m.group(1) + m.group(2).lower() if m.group(1) != "IJ" else m.group(0), s)
     s = re.sub(r"\b([A-Z][a-z]{1,2})([A-Z])\b", lambda m: m.group(1) + m.group(2).lower(), s)
-    s = re.sub(r"[Aa]a", lambda m: "Â" if m.group(0)[0].isupper() else "â", s)
-    s = re.sub(r"[Oo]o", lambda m: "Ô" if m.group(0)[0].isupper() else "ô", s)
-    s = re.sub(r"(?<![qQ])[Uu]u", lambda m: "Û" if m.group(0)[0].isupper() else "û", s)
+    # --- v2.2 Diphthong, Triphthong, Doubled-Vowel & Cluster Phonotactic Hygiene ---
+    # 1. Phonetic hiatus adaptation (glide insertion / vowel elision, NO artificial hyphens)
+    s = re.sub(r"Tschüeêr", "Tschüjêr", s)
+    s = re.sub(r"Tâoêr", "Taower", s)
+    s = re.sub(r"Beierhû", "Beijerhû", s)
+    s = re.sub(r"Huoerstat", "Huwerstat", s)
+    s = re.sub(r"\bTa-Ihet\b", "Taihet", s)
+    s = re.sub(r"\bDh?u-L-Marw", "Dul-Marw", s, flags=re.I)
+    s = re.sub(r"\bMa-I\b", "Mai", s)
+
+    # 2. Compound-seam vowel collisions
+    s = re.sub(r"Vasteeêrst", "Vastêrst", s)
+    s = re.sub(r"Eêrstfrit", "Êrstfrit", s)
+    s = re.sub(r"Ebeneupganc", "Ebenupganc", s)
+    s = re.sub(r"(Lîte|Gnade|Wîze|Teile|Êre|Nîe|Stütte)(ebene|elster|endracht|edel|ebis)", lambda m: m.group(1)[:-1] + m.group(2), s)
+    s = re.sub(r"Nîe(acker|upganc)", r"Nî\1", s)
+    s = re.sub(r"Mûlberieacker", "Mûlberîacker", s)
+    s = re.sub(r"Blouacker", "Blouwacker", s)
+    s = re.sub(r"Karviaô", "Karvijô", s)
+    s = re.sub(r"Lainioälf", "Lainiälf", s)
+
+    # 3. Romance -ee finals -> -êe (Guide § 3 Rule 2) and specific double-vowel stems
+    s = re.sub(r"\b(Ivr|Trop|Arbor|Tataguin)ee\b", r"\1êe", s)
+    a_parts = re.split(r"([\s\-]+)", s)
+    s = "".join(p if (not p or p.isspace() or p == "-") else _reduce_final_a_segment(p) for p in a_parts)
+    s = re.sub(r"Seeburgburch", "Sêburch", s)
+    s = re.sub(r"Wörthersee\b", "Wörthersê", s)
+    s = re.sub(r"Leeuwarden", "Lêuwarden", s)
+    s = re.sub(r"Eerduôsî", "Erduôsî", s)
+
+    # 4. Hybrid doubled-circumflex & same-quality vowel normalization (eê, aa, ee, ii, oo, uu, aâ, âa, oô)
+    s = re.sub(r"Mûsâalî", "Mûsâlî", s, flags=re.I)
+    s = re.sub(r"Amebâalâgi", "Amebâlâgi", s)
+    s = re.sub(r"Boôtîe", "Böôtîe", s)
+    s = re.sub(r"[Ee]ê", lambda m: "Ê" if m.group(0)[0].isupper() else "ê", s)
+    s = re.sub(r"[Aa]a|[Aa]â|âa", lambda m: "Â" if m.group(0)[0].isupper() else "â", s)
+    s = re.sub(r"[Ee]e", lambda m: "Ê" if m.group(0)[0].isupper() else "ê", s)
+    s = re.sub(r"[Ii]i|[Ii]î|îi", lambda m: "Î" if m.group(0)[0].isupper() else "î", s)
+    s = re.sub(r"[Oo]o|[Oo]ô|ôo", lambda m: "Ô" if m.group(0)[0].isupper() else "ô", s)
+    s = re.sub(r"(?<![qQ])[Uu]u|[Uu]û|ûu", lambda m: "Û" if m.group(0)[0].isupper() else "û", s)
+
+    # 5. Strip spurious Pinyin-macron circumflexes inside diphthongs (êi, âi, âo, ôu, uî)
+    s = re.sub(r"([Êê])i", lambda m: ("E" if m.group(1).isupper() else "e") + "i", s)
+    s = re.sub(r"([Ââ])i", lambda m: ("A" if m.group(1).isupper() else "a") + "i", s)
+    s = re.sub(r"([Ââ])o", lambda m: ("A" if m.group(1).isupper() else "a") + "o", s)
+    s = re.sub(r"([Ôô])u", lambda m: ("O" if m.group(1).isupper() else "o") + "u", s)
+    s = re.sub(r"([Uu])î", lambda m: m.group(1) + "i", s)
+
+    # 6. Triphthong & Erasmian Greek / Thai RTGS / French-African ouV repairs
+    s = re.sub(r"\bMueang", "Müang", s)
+    s = re.sub(r"Antipatreia", "Antipatrêe", s)
+    s = re.sub(r"Laodikeia", "Laodikêe", s)
+    s = re.sub(r"Herakleios", "Heraklîos", s)
+    s = re.sub(r"Mousaios", "Musêos", s)
+    s = re.sub(r"Aigaion", "Êgêon", s)
+    s = re.sub(r"Kibyrrhaioton", "Kibyrrêoton", s)
+    s = re.sub(r"Achelôios", "Achelôjos", s)
+    s = re.sub(r"Marahouê", "Marahwê", s)
+    s = re.sub(r"Gorouol", "Goruwol", s)
+    s = re.sub(r"\bTouat\b", "Tuwat", s)
+    s = re.sub(r"\bGouet\b", "Guwet", s)
+    s = re.sub(r"\bRouerge\b", "Ruwerge", s)
+    s = re.sub(r"Poulouey", "Puluwê", s)
+    s = re.sub(r"Prasat\s*[Cc]houay", "Prasatschuai", s)
+    s = re.sub(r"Trideiöpo", "Tridejöpo", s)
+    s = re.sub(r"Hôchblûei", "Hôchblüe", s)
+    s = re.sub(r"Hôeifröuden", "Hôifröuden", s)
+    s = re.sub(r"Reggioemilie", "Redschêmîlje", s)
+    s = re.sub(r"\bPistoie\b", "Pistôje", s)
+    s = re.sub(r"\bOias\b", "Ojas", s)
+    s = re.sub(r"Scaienbuoch", "Skajenbuoch", s)
+    s = re.sub(r"Moeistat", "Möistat", s)
+    s = re.sub(r"Laiaburch", "Lajaburch", s)
+    s = re.sub(r"Sorraiatôr", "Sorrajatôr", s)
+    s = re.sub(r"\bAiaru\b", "Ajaru", s)
+    s = re.sub(r"Bagaoisân", "Bagaosân", s)
+
+    # 7. Illicit geminates (vv, jj, cc) & unadapted Pinyin/foreign x
+    s = re.sub(r"Guoddemjavvr", "Guoddemjawer", s)
+    s = re.sub(r"Lujavvr", "Lujawer", s)
+    s = re.sub(r"Dschavvadu", "Dschawadu", s)
+    s = re.sub(r"Vârjjat", "Vârjat", s)
+    s = re.sub(r"Darjjisâm", "Darjisâm", s)
+    s = re.sub(r"Ponticcaspian", "Pontikaspien", s)
+    s = re.sub(r"Malamacco", "Malamako", s)
+    s = re.sub(r"Xueschan", "Schüeschan", s)
+    s = re.sub(r"\bLixie\b", "Lischje", s)
+    s = re.sub(r"\bXije\b", "Schije", s)
+    s = re.sub(r"\bXanstat\b", "Sanstat", s)
+    s = re.sub(r"\bNaxcivan\b", "Nachtschiwan", s)
     s = re.sub(r"([a-zâêîôûäöü])\1\1+", r"\1\1", s, flags=re.I)
     s = re.sub(r"schsch", "sch", s, flags=re.I)
     s = re.sub(r"dschdsch", "dsch", s, flags=re.I)
@@ -505,6 +669,7 @@ def apply_full_stage5_sound_laws(
     ]
     s = "".join(fixed_parts)
     s = _resolve_multiword_to_one_word(s, is_sinosphere=is_sinosphere)
+    s = re.sub(r"\b(Ivr|Trop|Arbor|Tataguin)ee\b", r"\1êe", s)
 
     # Strip any non-allowed chars one last time
     s = "".join(c for c in s if c in ALLOWED_CHANCELLERY_CHARS)

@@ -29,6 +29,7 @@ from generate_county_areal_morphology import derive_tarraconian_adjective
 from pipeline_stage5_sound_laws import build_daughter_dialect_variant
 from resolve_barony_titles import generate_tarraconian_ipa
 from tarraconian_phonotactics import check_title_phonotactics
+from pipeline_stage5_sound_laws import apply_full_stage5_sound_laws
 from supra_barony_orthography import adapt_supra_barony_orthography
 
 DAUGHTER_DIALECT_CULTURES = {
@@ -107,6 +108,7 @@ def main():
                 final_name = stem if validate_clean(stem, kk) else repair_if_needed(adapted, kk, is_sino=is_sino)
             else:
                 final_name = repair_if_needed(stem, kk, is_sino=is_sino)
+            final_name = apply_full_stage5_sound_laws(final_name, is_sinosphere=is_sino)
             k_direct = final_name
             k_hist = final_name
             k_ipa = generate_tarraconian_ipa(final_name)

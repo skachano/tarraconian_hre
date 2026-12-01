@@ -80,7 +80,7 @@ CANONICAL_SUPRA_CHORONYMS = {
     "Ferghana": "Fergâna",
     "Kasmira": "Kaschmîr",
     "Badghis": "Badgîs",
-    "Khorezm": "Chwâresm",
+    "Khorezm": "Chwâresem",
     "Khuzestan": "Chûsestân",
     "Makuria": "Makûrjen",
     "Nobatia": "Nobâtjen",

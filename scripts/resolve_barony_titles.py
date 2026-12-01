@@ -266,238 +266,334 @@ def normalize_phonetic_stem(s: str) -> str:
 
 
 def generate_tarraconian_ipa(name: str) -> str:
-    """Generates phonetic transcription in IPA according to tarraconian_linguistics_guide.md."""
+    """
+    Generates 1194 Tarraconian Chancellery IPA (Moselle/Rhine Franconian + Old Catalan substrate)
+    aligned with tarraconian_linguistics_guide.md and tarraconian_phonotactics.py:
+      - Native Germanic v- -> [f] vs. Romance/intervocalic [v]
+      - Prevocalic s -> [z] (initial Germanic, intervocalic, post-sonorant) vs. ss/coda [s]
+      - MHG post-vocalic z/zz -> laminal fricative [s] vs. initial/post-consonantal z/tz -> [ts]
+      - Silent lengthening h (e.g. Böhmisch [ˈbøː.mɪʃ]); post-front/liquid/nasal ch -> [ç]
+      - Intervocalic/post-liquid lenition: g -> [ɣ]/[ʝ], b -> [β]
+      - Coda l-velarization -> [ɫ], word-final -ng -> [ŋk], syllable-final Auslautverhärtung
+      - Nasal place assimilation (n -> [m] before p/b, [ŋ] before k/g)
+      - 1194 pre-OSL/pre-ENHG vowels: ie -> [iə], iu -> [yː], ao/au -> [aʊ], ui -> [ʊɪ],
+        unstressed Nebensilbenabschwächung (ge-/be-/ver- and -e/-en/-er/-el/-es -> [ə])
+      - Ambisyllabic geminates preserved across syllable breaks; compound secondary stress [ˌ]
+    """
     if not name:
         return ""
     s = name.strip()
-    
+
     # Remove title / administrative prefixes
-    s = re.sub(r"^(Magistrat|Gubernat|Kûnincrich|Keiserrîch|Erzbisdom|Fürstbisdom)\s+van\s+(dem\s+|der\s+|den\s+)?", "", s, flags=re.IGNORECASE)
+    s = re.sub(
+        r"^(Magistrat|Gubernat|Kûnincrich|Keiserrîch|Erzbisdom|Fürstbisdom|Regenat|Veguerîe|Herzogamt|Bisbalîe)\s+van\s+(dem\s+|der\s+|den\s+)?",
+        "",
+        s,
+        flags=re.IGNORECASE,
+    )
     s = re.sub(r"^van\s+(dem\s+|der\s+|den\s+)?", "", s, flags=re.IGNORECASE)
-    
-    # If there is an alternative separated by slash, take the primary (first)
+
     if "/" in s:
         s = s.split("/")[0].strip()
-        
-    # Expand Saint abbreviations (requiring dot or whitespace before capital to prevent matching Stendal, Stade, etc.)
+
     s = re.sub(r"\bSt\.(?:\s+|-)?", "Zant-", s)
     s = re.sub(r"\bSt\s+(?=[A-Z])", "Zant-", s)
     s = re.sub(r"\bSaint[\s\-]+", "Zant-", s, flags=re.IGNORECASE)
-    
-    # Store original stripped name to detect Romance/Germanic patterns for stress
-    raw_stem = s
-    
-    res = s.lower()
-    
-    # Clean apostrophes
-    res = res.replace("'", "")
-    
-    # Regularize y in onsets, glides, diphthongs, and vocalic codas
-    res = re.sub(r"y(?=[aeiouâêîôûäöü])", "j", res)
-    res = re.sub(r"(?<=[aeiouâêîôûäöü])i(?=[aeiouâêîôûäöü])", "j", res)
-    res = re.sub(r"ey", "ei", res)
-    res = re.sub(r"ay", "ai", res)
-    res = re.sub(r"oy", "eu", res)
-    res = re.sub(r"uy", "ui", res)
-    res = re.sub(r"y\b", "i", res)
-    res = re.sub(r"y", "i", res)
-    
-    # Convert foreign diacritics / non-Tarraconian orthography
-    res = res.replace("š", "sch").replace("ž", "sch").replace("č", "tsch")
-    res = res.replace("ð", "d").replace("þ", "t")
-    res = res.replace("æ", "e").replace("ä", "e").replace("å", "o").replace("ë", "e").replace("ï", "i")
-    res = res.replace("ñ", "nj").replace("ý", "î")
-    res = res.replace("qu", "kw").replace("q", "k")
-    # Catalan/Romance gu before front vowels -> ɡ (velar stop digraph)
-    res = re.sub(r"gu(?=[eiêîy])", "ɡ", res)
-    res = res.replace("x", "ks")
-    res = res.replace("ā", "aː").replace("ī", "iː").replace("ū", "uː")
-    res = res.replace("ă", "ə").replace("ș", "ʃ").replace("ț", "ts")
-    res = res.replace("ő", "øː").replace("ű", "yː")
-    res = res.replace("ã", "a")
-    
-    # Hiatus with circumflex in loanwords (aî -> a.iː, aû -> a.uː, eî -> e.iː)
-    res = res.replace("aî", "a.iː").replace("aû", "a.uː").replace("eî", "e.iː")
-    
-    # Chancellery consonants & clusters (FIRST, before c -> k)
-    res = re.sub(r"dsch|tg", "dʒ", res)
-    res = re.sub(r"tsch", "tʃ", res)
-    res = re.sub(r"sch", "ʃ", res)
-    
-    # ch after front vowels / diphthongs -> ç, after back vowels -> x
-    res = re.sub(r"([iîeêyüö]|eː|iː|yː|øː|aɪ|ɛɪ|ɔʏ)ch", r"\1ç", res)
-    res = res.replace("ch", "x")
-    
-    # Catalan/Latin c -> ts before e/i/ê/î/y, k elsewhere
-    res = re.sub(r"c(?=[eiêîy])", "ts", res)
-    res = res.replace("c", "k")
-    
-    # Palatal nj / ny / nh (before vowel) / lj (leave plain double ll in French/German names as [l])
-    res = re.sub(r"nj|ny|nh(?=[aeiouâêîôûäöü])", "ɲ", res)
-    res = re.sub(r"lj", "ʎ", res)
-    
-    # Long vowels (from circumflexes) and quantity-sensitive ö / ü (short [œ]/[ʏ] in closed syllables)
-    res = res.replace("â", "aː").replace("ê", "eː").replace("î", "iː").replace("ô", "oː").replace("û", "uː")
-    res = re.sub(r"öu", "øʏ", res)
-    res = re.sub(r"ö(?=[bdfɡkmnprstvwxzʃçʎɲ]{2})", "œ", res)
-    res = re.sub(r"ü(?=[bdfɡkmnprstvwxzʃçʎɲ]{2})", "ʏ", res)
-    res = res.replace("ö", "øː").replace("ü", "yː")
-    
-    # Diphthongs: ei [ɛɪ] (MHG), ai [aɪ], oi [ɔɪ], ou [ɔʊ] (MHG), au [aʊ] (Romance/foreign), eu [øʏ] (pre-ENHG)
-    res = re.sub(r"ei", "ɛɪ", res)
-    res = re.sub(r"ai", "aɪ", res)
-    res = re.sub(r"oi", "ɔɪ", res)
-    res = re.sub(r"ou", "ɔʊ", res)
-    res = re.sub(r"au", "aʊ", res)
-    res = re.sub(r"eu", "øʏ", res)
-    
-    # z / tz -> ts
-    res = re.sub(r"\bz", "ts", res)
-    res = res.replace("tz", "ts")
-    res = res.replace("z", "ts")
-    
-    # ng / nk
-    res = re.sub(r"ng", "ŋ", res)
-    res = re.sub(r"nk", "ŋk", res)
-    
-    # Short vowels: protect long vowels (followed by ː) and diphthongs
-    res = re.sub(r"a(?!ː)", "a", res)
-    res = re.sub(r"e(?!ː)", "ɛ", res)
-    res = re.sub(r"i(?!ː)", "ɪ", res)
-    res = re.sub(r"o(?!ː)", "ɔ", res)
-    res = re.sub(r"u(?!ː)", "ʊ", res)
-    
-    # g: [ɡ]
-    res = res.replace("g", "ɡ")
-    
-    # Reduced vowel [ə] in unstressed Germanic inflectional endings (-en, -er, -el, -e)
-    # Only in multisyllabic words (must be preceded by a vowel in the stem)
-    # But preserve stressed Romance -el, -et, -at, -on, -an
-    v_regex = r"(?:[aːeːiːoːuːøːyːaɛɪɔʊʏœə]|aɪ|ɛɪ|ɔɪ|ɔʊ|aʊ|øʏ|ɔʏ)"
-    C_SET = r"[bdfɡɣkmnprstvwxzʒʃçʎɲ]"
-    res = re.sub(f"({v_regex}{C_SET}*?)({C_SET})ɛn\\b", r"\1\2ən", res)
-    res = re.sub(f"({v_regex}{C_SET}*?)({C_SET})ɛr\\b", r"\1\2ər", res)
-    res = re.sub(f"({v_regex}{C_SET}*?)({C_SET})ɛl\\b", r"\1\2əl", res)
-    # Medial -en- in compounds (e.g. Plintenburch) - must be between syllables
-    res = re.sub(f"({v_regex}{C_SET}*?)({C_SET})ɛn({C_SET}+?{v_regex})", r"\1\2ən\3", res)
-    
-    # Romance words ending in -tel, -del, -pel with oxytone stress keep [ɛl] if root is Romance
-    if re.search(r"(castel|kastel|montpel|bordel)", raw_stem, re.IGNORECASE):
-        res = re.sub(r"əl\b|əl(?=\s|-)", "ɛl", res)
-        
-    res = re.sub(f"({v_regex}{C_SET}*?)({C_SET})ɛ\\b", r"\1\2ə", res)
-    
-    # Intervocalic s -> z (single s only between vowels)
-    res = re.sub(f"(?<![s])({v_regex})s({v_regex})(?![s])", r"\1z\2", res)
-    
-    # Intervocalic lenition of [ɡ] -> [ɣ] between vowels
-    res = re.sub(f"({v_regex})ɡ({v_regex})", r"\1ɣ\2", res)
-    
-    # Double consonants reduction in IPA
-    res = re.sub(r"([bdfkmnprst])\1+", r"\1", res)
-    
-    # Clean hyphens to spaces
-    res = res.replace("-", " ")
-    
-    # Helper to process single word syllabification & stress
-    def process_word(w: str, raw_w: str) -> str:
-        if not w:
+
+    # Hyphen-aware tokenization (synced with MorphemeSegmenter.tokenize in tarraconian_phonotactics.py)
+    _particles = {
+        "van", "vom", "von", "am", "an", "in", "im", "der", "dem", "den", "dat",
+        "ende", "und", "al", "el", "de", "del", "della", "di", "da", "do", "du",
+        "des", "es", "er", "et", "at", "ad", "na", "no", "n", "wa", "cha", "tscha",
+        "ibn", "je", "i", "a", "zu", "op",
+    }
+    _split_prefs = {
+        "zant", "sankt", "san", "santa", "nort", "sût", "ôst", "west",
+        "alt", "nîe", "klein", "grôz", "ober", "nider", "mittel", "hôch",
+        "swartz", "wîz", "rôt", "drî", "chên", "bî", "bi",
+    }
+    _cls_tails = {"hjôn", "gun", "dschu", "tscho", "tscheng", "jama", "dschi", "guch", "soguch", "po"}
+
+    raw_tokens: list[str] = []
+    for raw_tok in re.split(r"\s+", s):
+        if not raw_tok:
+            continue
+        if "-" not in raw_tok:
+            raw_tokens.append(raw_tok)
+            continue
+        parts = [p for p in raw_tok.split("-") if p]
+        if len(parts) <= 1:
+            raw_tokens.extend(parts)
+            continue
+        has_particle = any(p.lower() in _particles for p in parts)
+        has_split_pref = parts[0].lower() in _split_prefs
+        is_cls = len(parts) == 2 and parts[1].lower() in _cls_tails
+        is_multi_place = (len(parts) >= 3) or (
+            len(parts) == 2 and not is_cls and len(parts[0]) >= 3 and len(parts[1]) >= 3 and parts[1][0].isupper()
+        )
+        if has_particle or has_split_pref or is_multi_place:
+            raw_tokens.extend(parts)
+        else:
+            raw_tokens.append(raw_tok.replace("-", ""))
+
+    _native_v_stems = (
+        "vurt", "velt", "veste", "van", "vom", "von", "vrank", "vrîs",
+        "vog", "vôr", "vast", "ver", "volk", "vrid", "vrou", "vater", "vels", "vîr",
+    )
+    _protected_h_heads = (
+        "hâven", "haven", "heim", "hûsen", "hügel", "hügil", "hôf", "hof",
+        "holz", "hûs", "hâgen", "hage", "hain", "holm", "hôch", "hêde", "hirsch", "hirz", "himel", "heilich",
+    )
+    _germanic_suffixes = (
+        "burch", "stat", "lant", "munster", "dorp", "dorf", "gouwe", "gou",
+        "velt", "feld", "veit", "berch", "vurt", "furt", "hâven", "haven",
+        "bâch", "bach", "bache", "flôz", "wazzer", "sticht", "ward", "wart",
+        "wald", "walt", "eck", "berg", "kirchen", "clôster", "stein", "marct",
+        "werc", "veste", "tempel", "meschit", "tôrn", "torn", "wîler", "hûsen",
+        "heim", "rîch", "rich", "zelle", "brücke", "brunn", "bucht", "spitz", "stede",
+    )
+    _romance_oxytone = (
+        "el", "êl", "at", "et", "it", "ot", "ut",
+        "on", "ôn", "an", "ân", "in", "în", "ier", "êr", "ur", "or",
+    )
+    _front_v_set = {"ɪ", "iː", "ɛ", "eː", "ʏ", "yː", "œ", "øː", "iə", "ɛɪ", "aɪ", "øʏ", "ɔɪ"}
+    _back_v_set = {"a", "aː", "ɔ", "oː", "ʊ", "uː", "aʊ", "ɔʊ", "ʊɪ"}
+    _voiceless_obs = {"p", "t", "k", "f", "s", "ʃ", "ç", "x", "ts", "tʃ"}
+    _devoice_map = {"b": "p", "d": "t", "ɡ": "k", "v": "f", "z": "s", "dʒ": "tʃ", "dz": "ts", "ɣ": "x", "ʝ": "ç", "β": "f"}
+
+    vowel_phones = [
+        "aː", "eː", "iː", "oː", "uː", "øː", "yː",
+        "aɪ", "ɛɪ", "ɔɪ", "ɔʊ", "aʊ", "øʏ", "ɔʏ", "ʊɪ", "iə",
+        "a", "ɛ", "ɪ", "ɔ", "ʊ", "ʏ", "œ", "ə",
+    ]
+    consonant_phones = [
+        "dʒ", "tʃ", "ts", "dz", "ʃ", "ç", "x", "ŋk", "ŋ",
+        "b", "d", "ɡ", "ɣ", "ʝ", "β", "ð", "p", "t", "k",
+        "f", "v", "s", "z", "h", "m", "n", "l", "ɫ", "r", "j", "w", "ʎ", "ɲ",
+    ]
+    all_phones_ordered = vowel_phones + consonant_phones
+    vowel_phone_set = set(vowel_phones)
+
+    v_regex = r"(?:aː|eː|iː|oː|uː|øː|yː|aɪ|ɛɪ|ɔɪ|ɔʊ|aʊ|øʏ|ɔʏ|ʊɪ|iə|[aɛɪɔʊʏœə])"
+    c_regex = r"[bdfɡɣʝβðhkjlɫmnŋɲprstvwxzʒʃçʎ\uE010\uE011]"
+
+    def transcribe_token(raw_w: str) -> str:
+        res = raw_w.lower().replace("'", "")
+        if not res:
             return ""
-        
-        vowel_phones = ["aː", "eː", "iː", "oː", "uː", "øː", "yː", "aɪ", "ɛɪ", "ɔɪ", "ɔʊ", "aʊ", "øʏ", "ɔʏ", "a", "ɛ", "ɪ", "ɔ", "ʊ", "ʏ", "œ", "ə"]
-        consonant_phones = [
-            "dʒ", "tʃ", "ts", "ʃ", "ç", "x", "ŋk", "ŋ",
-            "b", "d", "ɡ", "ɣ", "p", "t", "k", "f", "v", "s", "z", "h",
-            "m", "n", "l", "r", "j", "w", "ʎ", "ɲ"
-        ]
-        
-        # If w already contains explicit hiatus dots from aî / aû / eî, split by dot first
-        subparts = w.split(".")
-        syllables = []
+
+        # 1. Regularize y / glides / foreign diacritics
+        res = re.sub(r"y(?=[aeiouâêîôûäöü])", "j", res)
+        res = re.sub(r"(?<=[aeiouâêîôûäöü])i(?=[aeiouâêîôûäöü])", "j", res)
+        res = res.replace("ey", "ei").replace("ay", "ai").replace("oy", "oi").replace("uy", "ui")
+        res = res.replace("y", "i")
+
+        res = res.replace("š", "sch").replace("ž", "sch").replace("č", "tsch")
+        res = res.replace("ð", "d").replace("þ", "t")
+        res = res.replace("æ", "e").replace("ä", "e").replace("å", "o").replace("ë", "e").replace("ï", "i")
+        res = res.replace("ñ", "nj").replace("ý", "î")
+        res = res.replace("ā", "â").replace("ī", "î").replace("ū", "û")
+        res = res.replace("ă", "ə").replace("ș", "sch").replace("ț", "tz")
+        res = res.replace("ő", "ö").replace("ű", "ü").replace("ã", "a")
+
+        # qu: [kw] in Latin/Germanic; [k] before e/i in Catalan/Romance loans
+        res = re.sub(r"qu(?=[aeiouâêîôûäöü])", "kw", res)
+        res = res.replace("q", "k")
+        res = re.sub(r"gu(?=[eiêî])", "ɡ", res)
+        res = res.replace("x", "ks")
+
+        # Hiatus with circumflex in loanwords
+        res = res.replace("aî", "a.iː").replace("aû", "a.uː").replace("eî", "e.iː")
+
+        # 2. Protect genuine morpheme-initial h- before stripping silent lengthening h
+        for hh in _protected_h_heads:
+            if hh in res and not res.startswith(hh):
+                res = res.replace(hh, "" + hh[1:])
+        # Protect ch / sch / tsch / dsch / nh / th / ph / rh / lh before silent-h drop
+        res = re.sub(r"dsch|tg", "dʒ", res)
+        res = re.sub(r"tsch", "tʃ", res)
+        res = re.sub(r"sch", "ʃ", res)
+        res = re.sub(r"nj|ny|nh(?=[aeiouâêîôûäöü])", "ɲ", res)
+        res = re.sub(r"lj", "ʎ", res)
+        res = res.replace("ch", "")
+
+        # Silent pre-consonantal / intervocalic lengthening h (keep word-initial h- and word-final -h)
+        res = re.sub(r"(?<=[aeiouâêîôûäöü])h(?=[bcdfɡklmnprstvwzʃ])", "", res)
+        res = re.sub(r"(?<=[âêîôûöü])h(?=[aeiou])", "", res)
+        res = res.replace("", "h")
+
+        # 3. Native Germanic v- -> [f] (initial vr-/vl- or native Franconian stems; final -v -> f)
+        if res.startswith(("vr", "vl")) or any(res.startswith(st) for st in _native_v_stems):
+            res = "f" + res[1:]
+        res = re.sub(r"v$", "f", res)
+
+        # 4. Catalan/Latin c -> ts before front vowel, k elsewhere
+        res = re.sub(r"c(?=[eiêî])", "ts", res)
+        res = res.replace("c", "k")
+
+        # 5. MHG z / zz / tz split BEFORE vowel conversion
+        res = res.replace("tz", "")
+        res = re.sub(r"^z", "", res)
+        res = re.sub(r"(?<=[bcdfɡklmnprstvwʃ])z", "", res)
+        # Post-vocalic z/zz (MHG shifted *t fricative, e.g. Grôz, Wazzer, Flôz, Wîz) -> laminal [s]
+        res = re.sub(r"zz", "", res)
+        res = re.sub(r"(?<=[aeiouâêîôûäöü])z", "", res)
+        res = res.replace("z", "")
+
+        # Protect geminate ss so it stays voiceless [s]
+        res = res.replace("ss", "")
+
+        # 6. Vowels & Diphthongs (1194 pre-OSL / pre-ENHG)
+        res = res.replace("îe", "iː.ə").replace("êe", "eː.ə")
+        res = res.replace("â", "aː").replace("ê", "eː").replace("î", "iː").replace("ô", "oː").replace("û", "uː")
+        res = res.replace("öu", "øʏ").replace("eu", "øʏ").replace("oe", "øː").replace("iu", "yː").replace("ie", "iə")
+        # Quantity-sensitive ö / ü (closed syllable with 2+ consonants -> short œ/ʏ; else long øː/yː)
+        res = re.sub(r"ö(?=[bdfɡklmnprstvwxʃʎɲ]{2})", "œ", res)
+        res = re.sub(r"ü(?=[bdfɡklmnprstvwxʃʎɲ]{2})", "ʏ", res)
+        res = res.replace("ö", "øː").replace("ü", "yː")
+
+        res = res.replace("ei", "ɛɪ").replace("ai", "aɪ").replace("oi", "ɔɪ")
+        res = res.replace("ou", "ɔʊ").replace("au", "aʊ").replace("ao", "aʊ").replace("ui", "ʊɪ")
+
+        # Short vowels (protect long vowels followed by ː and diphthongs)
+        res = re.sub(r"e(?!ː)", "ɛ", res)
+        res = re.sub(r"i(?!ː|ə)", "ɪ", res)
+        res = re.sub(r"o(?!ː)", "ɔ", res)
+        res = re.sub(r"u(?!ː)", "ʊ", res)
+
+        # 7. CH allophony AFTER vowel & diphthong conversion (front vowels/diphthongs + l,r,n -> ç; back -> x)
+        res = re.sub(r"(?:(?:ɪ|iː|ɛ|eː|ʏ|yː|œ|øː|iə|ɛɪ|aɪ|øʏ|ɔɪ)[lrn]?)\uE013", lambda m: m.group(0)[:-1] + "ç", res)
+        res = res.replace("", "x")
+
+        # Restore ts () and voiceless single s from post-vocalic z ()
+        res = res.replace("", "ts")
+
+        # 8. ng / nk & nasal place assimilation
+        res = re.sub(r"ng$", "ŋk", res)
+        res = res.replace("ng", "ŋ").replace("nk", "ŋk")
+        res = re.sub(r"n(?=[pb])", "m", res)
+        res = res.replace("g", "ɡ")
+
+        # 9. Unstressed Nebensilbenabschwächung (prefixes ge-/be-/ver- and suffixes -e/-en/-er/-el/-es)
+        if len(re.findall(v_regex, res)) >= 2:
+            res = re.sub(r"^(ɡ|b)ɛ(?=(?!r[ɡɣʝxç])[bcdfɡhklmnprstvwzʃ](?:aː|eː|iː|oː|uː|øː|yː|[aɛɪɔʊʏœ]))", r"\1ə", res)
+            res = re.sub(r"^fɛr(?=" + c_regex + r")", "fər", res)
+        res = re.sub(f"({v_regex}{c_regex}*?)({c_regex})ɛn$", r"\1\2ən", res)
+        res = re.sub(f"({v_regex}{c_regex}*?)({c_regex})ɛr$", r"\1\2ər", res)
+        res = re.sub(f"({v_regex}{c_regex}*?)({c_regex})ɛl$", r"\1\2əl", res)
+        res = re.sub(f"({v_regex}{c_regex}*?)({c_regex})ɛs$", r"\1\2əs", res)
+        res = re.sub(f"({v_regex}{c_regex}*?)({c_regex})ɛn({c_regex}+?{v_regex})", r"\1\2ən\3", res)
+        if re.search(r"(castel|kastel|montpel|bordel)", raw_w, re.IGNORECASE):
+            res = re.sub(r"əl$", "ɛl", res)
+        res = re.sub(f"({v_regex}{c_regex}*?)({c_regex})ɛ$", r"\1\2ə", res)
+
+        # 10. Prevocalic s voicing (initial Germanic sV, intervocalic VsV, post-sonorant [lrn]sV)
+        # Protect Romance initial s- on well-known Romance/non-Germanic stems? Guide § 2.2: voiced [z] initially before vowels & between vowels
+        res = re.sub(f"^s(?={v_regex})", "z", res)
+        res = re.sub(f"({v_regex})s(?={v_regex})", r"\1z", res)
+        res = re.sub(f"([lrn])s(?={v_regex})", r"\1z", res)
+        # Restore voiceless s from post-vocalic z () and geminate ss ()
+        res = res.replace("\uE011", "s").replace("\uE010", "ss")
+        res = re.sub(r"([bcdfɡklmnprstvwz])\1$", r"\1", res)
+
+        # 11. Intervocalic & post-liquid lenition (g -> ʝ/ɣ, b -> β)
+        front_or_liq = r"(?:ɪ|iː|ɛ|eː|ʏ|yː|œ|øː|iə|ɛɪ|aɪ|øʏ|ɔɪ|[lr])"
+        back_v = r"(?:aː|oː|uː|aʊ|ɔʊ|ʊɪ|[aɔʊ])"
+        res = re.sub(f"({front_or_liq})ɡ(?={v_regex})", r"\1ʝ", res)
+        res = re.sub(f"({back_v})ɡ(?={v_regex})", r"\1ɣ", res)
+        res = re.sub(f"({v_regex})b(?={v_regex})", r"\1β", res)
+
+        # 12. Syllabification into structured (onset, nucleus, coda)
+        subparts = res.split(".")
+        syl_structs: list[tuple[list[str], str, list[str]]] = []
+        muta_liquida = {
+            ("b", "r"), ("p", "r"), ("d", "r"), ("t", "r"), ("ɡ", "r"), ("k", "r"),
+            ("b", "l"), ("p", "l"), ("ɡ", "l"), ("k", "l"), ("f", "r"), ("f", "l"),
+            ("v", "r"), ("v", "l"),
+        }
+
         for sp in subparts:
-            phones = []
+            phones: list[tuple[str, str]] = []
             i = 0
             while i < len(sp):
                 matched = False
-                for v in vowel_phones + consonant_phones:
-                    if sp.startswith(v, i):
-                        phones.append((v, "V" if v in vowel_phones else "C"))
-                        i += len(v)
+                for ph in all_phones_ordered:
+                    if sp.startswith(ph, i):
+                        phones.append((ph, "V" if ph in vowel_phone_set else "C"))
+                        i += len(ph)
                         matched = True
                         break
                 if not matched:
                     if sp[i].isalpha():
                         phones.append((sp[i], "C"))
                     i += 1
-                    
-            v_indices = [idx for idx, (p, typ) in enumerate(phones) if typ == "V"]
-            num_sylls = len(v_indices)
-            
-            if num_sylls <= 1:
+
+            v_indices = [idx for idx, (_, typ) in enumerate(phones) if typ == "V"]
+            if not v_indices:
                 if phones:
-                    syllables.append("".join(p for p, typ in phones))
+                    syl_structs.append(([p for p, _ in phones], "", []))
                 continue
-                
-            muta_liquida = {
-                ("b", "r"), ("p", "r"), ("d", "r"), ("t", "r"), ("ɡ", "r"), ("k", "r"),
-                ("b", "l"), ("p", "l"), ("ɡ", "l"), ("k", "l"), ("f", "r"), ("f", "l"),
-                ("v", "r"), ("v", "l")
-            }
-            
-            breaks = set()
-            for v_idx_i in range(num_sylls - 1):
-                v1 = v_indices[v_idx_i]
-                v2 = v_indices[v_idx_i + 1]
-                inter = phones[v1+1 : v2]
-                n_c = len(inter)
-                if n_c == 0:
+
+            breaks: set[int] = set()
+            for k in range(len(v_indices) - 1):
+                v1, v2 = v_indices[k], v_indices[k + 1]
+                inter = phones[v1 + 1 : v2]
+                nc = len(inter)
+                if nc <= 1:
                     breaks.add(v1 + 1)
-                elif n_c == 1:
-                    breaks.add(v1 + 1)
-                elif n_c == 2:
-                    c1, c2 = inter[0][0], inter[1][0]
-                    if (c1, c2) in muta_liquida:
+                elif nc == 2:
+                    pair = (inter[0][0], inter[1][0])
+                    if pair in muta_liquida:
                         breaks.add(v1 + 1)
                     else:
-                        breaks.add(v1 + 1 + 1)
+                        breaks.add(v1 + 2)
                 else:
                     c_penult, c_last = inter[-2][0], inter[-1][0]
                     if (c_penult, c_last) in muta_liquida or (c_penult, c_last) in {("s", "t"), ("s", "p"), ("s", "k"), ("ʃ", "t"), ("ʃ", "p"), ("ʃ", "k")}:
                         breaks.add(v2 - 2)
                     else:
                         breaks.add(v2 - 1)
-                        
-            cur_syl = []
-            for idx, (p, typ) in enumerate(phones):
-                if idx in breaks:
-                    syllables.append("".join(cur_syl))
-                    cur_syl = []
-                cur_syl.append(p)
-            if cur_syl:
-                syllables.append("".join(cur_syl))
-                
+
+            cur: list[tuple[str, str]] = []
+            for idx, item in enumerate(phones):
+                if idx in breaks and cur:
+                    vp = next(j for j, (_, t) in enumerate(cur) if t == "V")
+                    syl_structs.append(([p for p, _ in cur[:vp]], cur[vp][0], [p for p, _ in cur[vp + 1 :]]))
+                    cur = []
+                cur.append(item)
+            if cur:
+                vp = next(j for j, (_, t) in enumerate(cur) if t == "V")
+                syl_structs.append(([p for p, _ in cur[:vp]], cur[vp][0], [p for p, _ in cur[vp + 1 :]]))
+
+        # 13. Coda phonological rules: dark L [ɫ] + word-final / pre-obstruent Auslautverhärtung
+        for idx_s, (ons, nuc, cod) in enumerate(syl_structs):
+            next_ons = syl_structs[idx_s + 1][0] if idx_s + 1 < len(syl_structs) else []
+            is_word_final = idx_s == len(syl_structs) - 1
+            before_voiceless = bool(next_ons) and next_ons[0] in _voiceless_obs
+            for j in range(len(cod)):
+                # Coda l-velarization (except before geminate l onset like Zel.le)
+                if cod[j] == "l" and not (j == len(cod) - 1 and next_ons and next_ons[0] == "l"):
+                    cod[j] = "ɫ"
+                # Devoicing in word-final coda or before voiceless obstruent
+                if (is_word_final or before_voiceless) and cod[j] in _devoice_map:
+                    if cod[j] == "ɡ" and j == 0 and (nuc in _front_v_set or nuc in _back_v_set):
+                        cod[j] = "k"
+                    else:
+                        cod[j] = _devoice_map[cod[j]]
+
+        syllables = ["".join(o) + n + "".join(c) for o, n, c in syl_structs]
         if len(syllables) <= 1:
             return "".join(syllables)
-            
-        # Determine Stress Position
-        germanic_suffixes = (
-            "burch", "stat", "lant", "munster", "dorp", "gouwe", "gou",
-            "velt", "veit", "berch", "vurt", "furt", "haven", "bach", "bache",
-            "flôz", "wazzer", "sticht", "ward", "wald", "walt", "eck", "berg"
-        )
-        is_germanic_compound = any(raw_w.lower().endswith(sfx) for sfx in germanic_suffixes)
-        
-        romance_oxytone = (
-            "el", "êl", "at", "et", "it", "ot", "ut",
-            "on", "ôn", "an", "ân", "in", "în", "ier", "êr", "ur", "or"
-        )
-        ends_oxytone = (not is_germanic_compound) and any(raw_w.lower().endswith(sfx) for sfx in romance_oxytone)
-        
+
+        # 14. Stress assignment (primary ˈ + secondary ˌ on heavy Germanic compound head)
+        low_rw = raw_w.lower()
+        matched_sfx = next((sfx for sfx in _germanic_suffixes if low_rw.endswith(sfx) and len(low_rw) > len(sfx) + 1), None)
+        is_germanic_compound = matched_sfx is not None
+        ends_oxytone = (not is_germanic_compound) and any(low_rw.endswith(sfx) for sfx in _romance_oxytone)
         final_syl = syllables[-1]
-        has_final_long = any(lv in final_syl for lv in ["aː", "eː", "iː", "oː", "uː", "aɪ", "ɛɪ", "ɔʊ", "ɔʏ"])
-        
-        ends_schwa = syllables[-1].endswith("ə") or raw_w.lower().endswith("e")
-        
+        has_final_long = any(lv in final_syl for lv in ("aː", "eː", "iː", "oː", "uː", "aɪ", "ɛɪ", "ɔʊ", "ɔʏ"))
+        ends_schwa = final_syl.endswith("ə") or low_rw.endswith("e")
+
         if is_germanic_compound:
             stress_idx = 0
         elif ends_schwa:
@@ -506,21 +602,16 @@ def generate_tarraconian_ipa(name: str) -> str:
             stress_idx = len(syllables) - 1
         else:
             stress_idx = 0
-            
+
         syllables[stress_idx] = "ˈ" + syllables[stress_idx]
+        if is_germanic_compound and len(syllables) >= 3:
+            sec_idx = len(syllables) - 1 if not matched_sfx.endswith(("en", "er", "el", "e")) else len(syllables) - 2
+            if sec_idx > stress_idx:
+                syllables[sec_idx] = "ˌ" + syllables[sec_idx]
         return ".".join(syllables)
 
-    # Process all words
-    words = res.split()
-    raw_words = raw_stem.replace("-", " ").split()
-    
-    out_words = []
-    for i, w in enumerate(words):
-        rw = raw_words[i] if i < len(raw_words) else w
-        out_words.append(process_word(w, rw))
-        
-    final_ipa = " ".join(out_words)
-    return f"[{final_ipa}]"
+    out_words = [transcribe_token(rw) for rw in raw_tokens]
+    return "[" + " ".join(w for w in out_words if w) + "]"
 
 
 # ==============================================================================
