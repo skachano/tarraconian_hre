@@ -65,12 +65,17 @@ ISLAMIC_COLOR_PAIRS: list[tuple[str, str]] = [
     ("vert", "or"), ("azure", "or"), ("sable", "or"),
     ("argent", "vert"), ("gules", "or"), ("vert", "argent"),
     ("azure", "argent"), ("sable", "argent"), ("or", "vert"),
+    ("gules", "argent"), ("purpure", "or"), ("or", "sable"),
+    ("or", "azure"),
 ]
 
 ISLAMIC_ANICONIC_CHARGES = [
     "star_six_pointed", "crescent_moon", "sun_radiant", "wheel_spoked",
     "castrum", "roman_gate", "column_roman", "waves", "mount_triple",
     "oak_branch", "rose_seeded", "sword_crossed", "spear", "anchor",
+    "bridge", "bell", "flanged_mace", "war_hammer", "battleaxe",
+    "wheatsheaf_garb", "grape_cluster", "fleur_de_lis", "crown",
+    "ship", "shield_escutcheon",
 ]
 
 WESTERN_FALLBACK_CHARGES = [
@@ -105,6 +110,8 @@ INDIC_CHARGES = [
     "wheel_spoked", "sun_radiant", "star_six_pointed", "lion_rampant",
     "bow_and_arrow", "sword_crossed", "spear", "castrum", "mount_triple",
     "waves", "rose_seeded", "tree_chestnut", "bell", "column_roman",
+    "bridge", "anchor", "falcon_perched", "stag_attired", "horse_courant",
+    "bear_rampant", "dragon", "war_hammer", "flanged_mace", "wheatsheaf_garb",
 ]
 
 JAPANESE_CHARGES = [
@@ -123,6 +130,9 @@ def log(msg: str) -> None:
 
 def det_hash_int(seed: str) -> int:
     return int(hashlib.sha256(seed.encode("utf-8")).hexdigest()[:8], 16)
+
+
+CHRISTIAN_ONLY_CHARGES = {"cross", "cross_patriarchal", "cross_jerusalem", "cross_byzantine", "keys_st_peter", "crozier"}
 
 
 def collision_key(rec: dict[str, Any]) -> tuple[Any, ...]:
@@ -156,6 +166,7 @@ def collision_key(rec: dict[str, Any]) -> tuple[Any, ...]:
             b["field"],
             b["charge"],
             b["charge_tincture"],
+            b["charge_count"],
             sp.get("geometric_order"),
         )
 
@@ -204,16 +215,24 @@ def mutate_to_resolve(
     rec: dict[str, Any],
     forbidden_keys: set[tuple[Any, ...]],
     is_aniconic: bool,
+    is_non_christian: bool = False,
 ) -> str | None:
     """
     Mutate `rec` in-place to a deterministic candidate whose collision_key is not
-    in `forbidden_keys`, strictly honoring Era Grammar, Rule of Tincture, and
-    Aniconism. Returns a short description of the cadency applied, or None if failed.
+    in `forbidden_keys`, strictly honoring Era Grammar, Rule of Tincture,
+    Confessional alignment, and Aniconism. Returns a short description of the cadency applied, or None if failed.
     """
     med = rec["medium"]
     b = rec["blazon"]
     sp = rec.get("sphere_payload")
     seed_off = det_hash_int(f"disambig:{tkey}")
+
+    def _charge_ok(chg: str) -> bool:
+        if is_aniconic and chg in ANIMATE_CHARGES:
+            return False
+        if is_non_christian and chg in CHRISTIAN_ONLY_CHARGES:
+            return False
+        return True
 
     # --- 1. Sinosphere Chop Disambiguation ---
     if med.startswith("sinosphere_"):
@@ -261,13 +280,15 @@ def mutate_to_resolve(
                     return f"Differenced steppe standard ({nf}/{nct}, branch {bs})"
         for ti in range(len(STEPPE_TAMGA_BASES)):
             tb = STEPPE_TAMGA_BASES[(seed_off + ti) % len(STEPPE_TAMGA_BASES)]
-            for bi in range(len(STEPPE_BRANCH_STROKES)):
-                bs = STEPPE_BRANCH_STROKES[(seed_off + bi) % len(STEPPE_BRANCH_STROKES)]
-                sp["tamga_base"], sp["branch_stroke"] = tb, bs
-                b["field"], b["charge_tincture"] = orig_f, orig_ct
-                if collision_key(rec) not in forbidden_keys:
-                    rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
-                    return f"Differenced tamga glyph ({tb}, {bs})"
+            for fi in range(len(WESTERN_COLOR_PAIRS)):
+                nf, nct = WESTERN_COLOR_PAIRS[(seed_off + fi) % len(WESTERN_COLOR_PAIRS)]
+                for bi in range(len(STEPPE_BRANCH_STROKES)):
+                    bs = STEPPE_BRANCH_STROKES[(seed_off + bi) % len(STEPPE_BRANCH_STROKES)]
+                    sp["tamga_base"], sp["branch_stroke"] = tb, bs
+                    b["field"], b["charge_tincture"] = nf, nct
+                    if collision_key(rec) not in forbidden_keys:
+                        rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
+                        return f"Differenced tamga glyph ({tb}, {bs}, {nf}/{nct})"
         return None
 
     # --- 3. Byzantine Lead Molybdobulla ---
@@ -276,7 +297,7 @@ def mutate_to_resolve(
             sp = {"monogram_letters": "ΘΚΕ", "seal_metal": "antique_lead"}
             rec["sphere_payload"] = sp
         orig_m = sp.get("monogram_letters") or "ΘΚΕ"
-        pool = [c for c in BYZ_LEAD_CHARGES if not (is_aniconic and c in ANIMATE_CHARGES)]
+        pool = [c for c in BYZ_LEAD_CHARGES if _charge_ok(c)] or ["star_six_pointed"]
         for i in range(len(pool)):
             b["charge"] = pool[(seed_off + i) % len(pool)]
             if collision_key(rec) not in forbidden_keys:
@@ -288,6 +309,12 @@ def mutate_to_resolve(
             if collision_key(rec) not in forbidden_keys:
                 rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
                 return f"Byzantine monogram differentiated ({sp['monogram_letters']})"
+        for s1 in suffixes:
+            for s2 in suffixes:
+                sp["monogram_letters"] = f"{orig_m[:2]}{s1}{s2}"
+                if collision_key(rec) not in forbidden_keys:
+                    rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
+                    return f"Byzantine monogram differentiated ({sp['monogram_letters']})"
         return None
 
     # --- 4. Islamic Aniconic Medallion ---
@@ -295,7 +322,6 @@ def mutate_to_resolve(
         if sp is None:
             sp = {"calligraphy_style": "kufic_medallion", "geometric_order": 8}
             rec["sphere_payload"] = sp
-        # 4a. Vary geometric order + Islamic palette
         for go in (6, 8, 10, 12):
             sp["geometric_order"] = go
             if collision_key(rec) not in forbidden_keys:
@@ -309,22 +335,24 @@ def mutate_to_resolve(
                 if collision_key(rec) not in forbidden_keys:
                     rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
                     return f"Aniconic medallion palette & rosette differentiated ({nf}/{nct}, {go}-fold)"
-        # 4b. Swap to an alternate strictly non-animate charge
-        for ci in range(len(ISLAMIC_ANICONIC_CHARGES)):
-            nchg = ISLAMIC_ANICONIC_CHARGES[(seed_off + ci) % len(ISLAMIC_ANICONIC_CHARGES)]
-            for pi in range(len(ISLAMIC_COLOR_PAIRS)):
-                nf, nct = ISLAMIC_COLOR_PAIRS[(seed_off + pi) % len(ISLAMIC_COLOR_PAIRS)]
-                b["charge"], b["field"], b["charge_tincture"] = nchg, nf, nct
-                if collision_key(rec) not in forbidden_keys:
-                    rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
-                    return f"Aniconic motif & palette differentiated ({nchg}, {nf}/{nct})"
+        for cnt, lay in ((1, "center"), (2, "flanked"), (3, "two_and_one")):
+            for ci in range(len(ISLAMIC_ANICONIC_CHARGES)):
+                nchg = ISLAMIC_ANICONIC_CHARGES[(seed_off + ci) % len(ISLAMIC_ANICONIC_CHARGES)]
+                for pi in range(len(ISLAMIC_COLOR_PAIRS)):
+                    nf, nct = ISLAMIC_COLOR_PAIRS[(seed_off + pi) % len(ISLAMIC_COLOR_PAIRS)]
+                    for go in (6, 8, 10, 12):
+                        b["charge"], b["charge_count"], b["charge_layout"] = nchg, cnt, lay
+                        b["field"], b["charge_tincture"] = nf, nct
+                        sp["geometric_order"] = go
+                        if collision_key(rec) not in forbidden_keys:
+                            rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
+                            return f"Aniconic motif & palette differentiated ({cnt}x {nchg}, {nf}/{nct}, {go}-fold)"
         return None
 
     # --- 5. Indic Lāñchana & Japanese Kamon ---
     if med in ("indic_lanchana", "japanese_kamon"):
-        pool_c = INDIC_CHARGES if med == "indic_lanchana" else JAPANESE_CHARGES
-        if is_aniconic:
-            pool_c = [c for c in pool_c if c not in ANIMATE_CHARGES]
+        raw_pool = INDIC_CHARGES if med == "indic_lanchana" else JAPANESE_CHARGES
+        pool_c = [c for c in raw_pool if _charge_ok(c)]
         rings = ["maru_ring", "plain_roundel", "double_ring"] if med == "japanese_kamon" else [None]
         for r in rings:
             if med == "japanese_kamon" and sp is not None:
@@ -338,14 +366,16 @@ def mutate_to_resolve(
         for ci in range(len(pool_c)):
             nchg = pool_c[(seed_off + ci) % len(pool_c)]
             for cnt, lay in ((1, "center"), (2, "flanked"), (3, "two_and_one")):
-                b["charge"], b["charge_count"], b["charge_layout"] = nchg, cnt, lay
-                if collision_key(rec) not in forbidden_keys:
-                    rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
-                    return f"{med} motif differentiated ({cnt}x {nchg})"
+                for pi in range(len(WESTERN_COLOR_PAIRS)):
+                    nf, nct = WESTERN_COLOR_PAIRS[(seed_off + pi) % len(WESTERN_COLOR_PAIRS)]
+                    b["field"], b["charge_tincture"] = nf, nct
+                    b["charge"], b["charge_count"], b["charge_layout"] = nchg, cnt, lay
+                    if collision_key(rec) not in forbidden_keys:
+                        rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
+                        return f"{med} motif differentiated ({cnt}x {nchg}, {nf}/{nct})"
         return None
 
     # --- 6. Western / Tarraconian Administrative / Chrysobull / African Heraldic Media ---
-    # Strict Era Grammar + Strict Rule of Tincture!
     legal_patterns = HIGH_MEDIEVAL_PATTERNS if rec["era_grammar"] == "high_medieval_heraldic" else PRE_HERALDIC_PATTERN_LIST
     orig_f = b["field"]
     orig_pat = b["pattern"]
@@ -361,21 +391,18 @@ def mutate_to_resolve(
             b["field"], b["charge_tincture"] = orig_ct, orig_f
             if collision_key(rec) not in forbidden_keys:
                 rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
-                return f"Tinctures counterchanged ({orig_ct}/{orig_f}) to prevent neighbor collision"
+                return f"Tinctures counterchanged ({orig_ct}/{orig_f}) to prevent collision"
             b["field"], b["charge_tincture"] = orig_f, orig_ct
 
     # Step 6b: Alternate Rule-of-Tincture-compliant (field, charge_tincture) pair keeping charge & pattern
     for pi in range(len(WESTERN_COLOR_PAIRS)):
         nf, nct = WESTERN_COLOR_PAIRS[(seed_off + pi) % len(WESTERN_COLOR_PAIRS)]
         nsec = contrasting_tincture(nf, orig_sec) if orig_pat != "solid" else None
-        if orig_chg != "none":
-            nct_use = contrasting_tincture(nf, nct, avoid=nsec)
-        else:
-            nct_use = None
+        nct_use = contrasting_tincture(nf, nct, avoid=nsec) if orig_chg != "none" else None
         b["field"], b["secondary_tincture"], b["charge_tincture"] = nf, nsec, nct_use
         if collision_key(rec) not in forbidden_keys:
             rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
-            return f"Field/charge tinctures cadenced ({nf}/{nct_use or nsec}) for spatial clarity"
+            return f"Field/charge tinctures cadenced ({nf}/{nct_use or nsec})"
     b["field"], b["secondary_tincture"], b["charge_tincture"] = orig_f, orig_sec, orig_ct
 
     # Step 6c: Era-legal field division (pre_heraldic -> ONLY per_pale/per_fess!)
@@ -404,25 +431,43 @@ def mutate_to_resolve(
                 return f"Charge count cadenced to {cnt} ({lay.replace('_', ' ')})"
     b["charge_count"], b["charge_layout"] = orig_cnt, orig_lay
 
-    # Step 6e: Combined era-legal division + color pair + deterministic secondary local charge (guaranteed convergence)
-    chg_pool = [c for c in WESTERN_FALLBACK_CHARGES if not (is_aniconic and c in ANIMATE_CHARGES)]
-    for ci in range(len(chg_pool)):
-        nchg = chg_pool[(seed_off + ci) % len(chg_pool)]
-        for pi in range(len(WESTERN_COLOR_PAIRS)):
-            nf, nct = WESTERN_COLOR_PAIRS[(seed_off + pi) % len(WESTERN_COLOR_PAIRS)]
-            for pat in legal_patterns:
-                nsec = contrasting_tincture(nf, "argent" if nct == "or" else "or") if pat != "solid" else None
-                nct_use = contrasting_tincture(nf, nct, avoid=nsec)
-                b["field"] = nf
-                b["pattern"] = pat
-                b["secondary_tincture"] = nsec
-                b["charge"] = nchg
-                b["charge_tincture"] = nct_use
-                b["charge_count"] = 1
-                b["charge_layout"] = "center"
-                if collision_key(rec) not in forbidden_keys:
-                    rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
-                    return f"Secondary territorial motif ({nchg}, {nf}/{nct_use}) assigned for spatial disambiguation"
+    # Step 6e: Combined era-legal division + color pair + count + deterministic secondary local charge
+    chg_pool = [c for c in WESTERN_FALLBACK_CHARGES if _charge_ok(c)]
+    for cnt, lay in ((1, "center"), (2, "flanked"), (3, "two_and_one"), (1, "in_chief")):
+        for pat in legal_patterns:
+            for ci in range(len(chg_pool)):
+                nchg = chg_pool[(seed_off + ci) % len(chg_pool)]
+                if cnt > 1 and nchg in ("waves", "bridge", "mount_triple", "keys_st_peter", "fish_twin", "sword_crossed"):
+                    continue
+                for pi in range(len(WESTERN_COLOR_PAIRS)):
+                    nf, nct = WESTERN_COLOR_PAIRS[(seed_off + pi) % len(WESTERN_COLOR_PAIRS)]
+                    if pat == "solid":
+                        b["field"] = nf
+                        b["pattern"] = "solid"
+                        b["secondary_tincture"] = None
+                        b["charge"] = nchg
+                        b["charge_tincture"] = contrasting_tincture(nf, nct)
+                        b["charge_count"] = cnt
+                        b["charge_layout"] = lay
+                        if collision_key(rec) not in forbidden_keys:
+                            rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
+                            return f"Secondary territorial motif ({cnt}x {nchg}, {nf}/{b['charge_tincture']}) assigned"
+                    else:
+                        for si in range(len(sec_candidates)):
+                            sc = sec_candidates[(seed_off + si) % len(sec_candidates)]
+                            if not is_rule_of_tincture_valid(nf, sc):
+                                continue
+                            nct_use = contrasting_tincture(nf, nct, avoid=sc)
+                            b["field"] = nf
+                            b["pattern"] = pat
+                            b["secondary_tincture"] = sc
+                            b["charge"] = nchg
+                            b["charge_tincture"] = nct_use
+                            b["charge_count"] = cnt
+                            b["charge_layout"] = lay
+                            if collision_key(rec) not in forbidden_keys:
+                                rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
+                                return f"Secondary territorial motif ({cnt}x {nchg}, {pat}, {nf}/{sc}) assigned"
 
     return None
 
@@ -439,19 +484,22 @@ def main() -> None:
     faiths = eccl_data["faiths"]
     rites = eccl_data.get("rites", {})
 
-    # Precompute aniconism lookup per title
+    # Precompute aniconism & non-Christian confessional lookup per title
     title_aniconic: dict[str, bool] = {}
+    title_non_christian: dict[str, bool] = {}
     for tk, trec in stage0.items():
         hier = trec["hierarchy"]
         ci = prov_counties.get(tk) or prov_counties.get(hier.get("county") or "") or prov_counties.get(hier.get("capital_county") or "") or {}
         fid = ci.get("faith_id_1194")
         rid = ci.get("rite_id_1194")
+        rel_t = ci.get("religion_type_1194") or trec.get("religion_type")
         title_aniconic[tk] = (
             stage3[tk]["sphere"] == "islamic"
-            or ci.get("religion_type_1194") == "islam_religion"
+            or rel_t == "islam_religion"
             or (fid is not None and bool(faiths.get(str(fid), {}).get("is_aniconic")))
             or (rid is not None and bool(rites.get(str(rid), {}).get("is_aniconic")))
         )
+        title_non_christian[tk] = bool(rel_t and rel_t != "christianity_religion")
 
     # Build combined adjacency graph across all 5 tiers + intra-county sibling baronies + same-tier cliques (hegemony/HoF)
     neighbors: dict[str, set[str]] = defaultdict(set)
@@ -542,11 +590,11 @@ def main() -> None:
             target = v if pu >= pv else u
             other = u if target == v else v
             forb = {collision_key(stage3[nb]) for nb in neighbors[target]}
-            note = mutate_to_resolve(target, stage3[target], forb, title_aniconic[target])
+            note = mutate_to_resolve(target, stage3[target], forb, title_aniconic[target], title_non_christian[target])
             if note is None:
                 # Fallback: try mutating the other endpoint
                 forb2 = {collision_key(stage3[nb]) for nb in neighbors[other]}
-                note2 = mutate_to_resolve(other, stage3[other], forb2, title_aniconic[other])
+                note2 = mutate_to_resolve(other, stage3[other], forb2, title_aniconic[other], title_non_christian[other])
                 if note2 is not None:
                     stage3[other]["provenance"]["disambiguated"] = True
                     stage3[other]["rationale"]["splits"] += f" [Disambiguated: {note2}]"
@@ -561,8 +609,63 @@ def main() -> None:
         if resolved_in_round == 0:
             break
 
+    # Pass 2: Enforce 100% Global Within-Tier Uniqueness for ALL Upper Tiers (4,801 titles)
+    # + Global Sinosphere Chop Uniqueness (across all 2,409 Sinosphere titles)
+    GLOBAL_UNIQUE_UPPER_TIERS = ("hegemony", "head_of_faith", "empire", "kingdom", "archdiocese", "duchy", "county")
+    global_tier_resolved = 0
+    for tr in GLOBAL_UNIQUE_UPPER_TIERS:
+        tkeys = sorted(
+            (tk for tk, r in stage3.items() if r["tier"] == tr),
+            key=lambda k: (-protection_priority(stage3[k]), k),
+        )
+        used_keys: set[tuple[Any, ...]] = set()
+        for tk in tkeys:
+            ck = collision_key(stage3[tk])
+            if ck not in used_keys:
+                used_keys.add(ck)
+                continue
+            forb = used_keys | {collision_key(stage3[nb]) for nb in neighbors[tk]}
+            note = mutate_to_resolve(tk, stage3[tk], forb, title_aniconic[tk], title_non_christian[tk])
+            assert note is not None, f"Failed global within-tier disambiguation for {tr}:{tk}"
+            stage3[tk]["provenance"]["disambiguated"] = True
+            stage3[tk]["rationale"]["splits"] += f" [Global {tr} uniqueness: {note}]"
+            mutated_titles.add(tk)
+            used_keys.add(collision_key(stage3[tk]))
+            global_tier_resolved += 1
+
+    # Also ensure all Sinosphere baronies (sinosphere_zhuji) have unique Hanzi legends
+    sino_baronies = sorted(
+        (tk for tk, r in stage3.items() if r["tier"] == "barony" and r["medium"].startswith("sinosphere_")),
+        key=lambda k: (-protection_priority(stage3[k]), k),
+    )
+    used_sino_b: set[tuple[Any, ...]] = set()
+    for tk in sino_baronies:
+        ck = collision_key(stage3[tk])
+        if ck not in used_sino_b:
+            used_sino_b.add(ck)
+            continue
+        forb = used_sino_b | {collision_key(stage3[nb]) for nb in neighbors[tk]}
+        note = mutate_to_resolve(tk, stage3[tk], forb, title_aniconic[tk], title_non_christian[tk])
+        assert note is not None, f"Failed global Sinosphere barony uniqueness for {tk}"
+        stage3[tk]["provenance"]["disambiguated"] = True
+        stage3[tk]["rationale"]["splits"] += f" [Global Sinosphere uniqueness: {note}]"
+        mutated_titles.add(tk)
+        used_sino_b.add(collision_key(stage3[tk]))
+        global_tier_resolved += 1
+
+    log(f"  Global within-tier & Sinosphere uniqueness pass: {global_tier_resolved} titles cadenced")
+
     final_collisions = find_colliding_edges()
     assert len(final_collisions) == 0, f"Unresolved collisions remain: {len(final_collisions)} sample={final_collisions[:5]}"
+
+    # Assert 0 global within-tier duplicates across all 7 upper tiers
+    for tr in GLOBAL_UNIQUE_UPPER_TIERS:
+        seen_t: dict[tuple[Any, ...], str] = {}
+        for tk, r in stage3.items():
+            if r["tier"] == tr:
+                k = collision_key(r)
+                assert k not in seen_t, f"Global within-tier collision in {tr}: {seen_t[k]} vs {tk} ({k})"
+                seen_t[k] = tk
 
     # Final hard invariant checks across all 16,098 titles
     rot_violations = 0

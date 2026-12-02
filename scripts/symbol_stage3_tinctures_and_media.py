@@ -88,6 +88,14 @@ LITURGICAL_PAIRS: list[tuple[str, str]] = [
     ("purpure", "or"),
     ("azure", "or"),
     ("argent", "azure"),
+    ("gules", "argent"),
+    ("sable", "or"),
+    ("sable", "argent"),
+    ("or", "gules"),
+    ("or", "azure"),
+    ("argent", "sable"),
+    ("purpure", "argent"),
+    ("vert", "or"),
 ]
 
 ISLAMIC_PAIRS: list[tuple[str, str]] = [
@@ -295,13 +303,30 @@ def build_legend(
     return f"+ S. CIVITATIS • {clean_name[:28]} •"
 
 
-def build_sinosphere_hanzi(trec: dict[str, Any], tier: str) -> str:
-    raw = (trec.get("hanzi") or "").strip()
-    # Keep CJK characters if present
-    cjk = "".join(ch for ch in raw if "\u4e00" <= ch <= "\u9fff")
+SINO_DIRECTIONAL_SUFFIXES = ["東", "西", "南", "北", "上", "下", "中", "新"]
+
+
+def _extract_cjk(raw: str | None) -> str:
+    return "".join(ch for ch in (raw or "").strip() if "\u4e00" <= ch <= "\u9fff")
+
+
+def build_sinosphere_hanzi(trec: dict[str, Any], tier: str, stage0: dict[str, Any]) -> str:
+    cjk = _extract_cjk(trec.get("hanzi"))
     if not cjk:
-        # Deterministic phonetic fallback if no Hanzi on title
-        cjk = "都督" if tier in ("hegemony", "empire") else ("州府" if tier in ("kingdom", "duchy") else ("縣" if tier == "county" else "鎮"))
+        # Derive from parent county/duchy Hanzi + deterministic cardinal/station suffix rather than bare '鎮'
+        hier = trec.get("hierarchy", {})
+        parent_cjk = ""
+        for pk in ("county", "duchy", "kingdom", "empire"):
+            p_key = hier.get(pk)
+            if p_key and p_key in stage0:
+                parent_cjk = _extract_cjk(stage0[p_key].get("hanzi"))
+                if parent_cjk:
+                    break
+        if parent_cjk:
+            dir_ch = det_pick(f"sino_dir:{trec['title_key']}", SINO_DIRECTIONAL_SUFFIXES)
+            cjk = f"{parent_cjk[:3]}{dir_ch}"
+        else:
+            cjk = "都督" if tier in ("hegemony", "empire") else ("州府" if tier in ("kingdom", "duchy") else ("縣" if tier == "county" else "戍鎮"))
     if tier in ("hegemony", "empire"):
         return cjk if cjk.endswith("寶") else f"{cjk}之寶"
     if tier in ("kingdom", "duchy", "county"):
@@ -392,6 +417,14 @@ def main() -> None:
 
         medium, medium_label = determine_medium(trec, s2rec, rel_t)
         charge = motif.get("charge") or "none"
+        # Guard non-Sinosphere non-solid/medallion media against empty charge=='none' inheritance
+        if not medium.startswith("sinosphere_") and charge == "none" and not isinstance(motif.get("attested_colors"), dict):
+            if medium == "indic_lanchana":
+                charge = det_pick(f"ind_fb:{tkey}", ["wheel_spoked", "sun_radiant", "lion_rampant", "castrum", "mount_triple", "star_six_pointed"])
+            elif medium == "islamic_medallion":
+                charge = det_pick(f"isl_fb:{tkey}", ["star_six_pointed", "crescent_moon", "sun_radiant", "column_roman"])
+            elif medium != "byzantine_molybdobulla":
+                charge = det_pick(f"gen_fb:{tkey}", ["castrum", "star_six_pointed", "sun_radiant", "oak_branch", "mount_triple"])
         charge_count = 0 if charge == "none" else 1
         charge_layout = "center"
         pattern = "solid"
@@ -403,7 +436,7 @@ def main() -> None:
 
         # --- Case 1: Procedure 1 Sinosphere Chops ---
         if medium.startswith("sinosphere_"):
-            hanzi = build_sinosphere_hanzi(trec, tier)
+            hanzi = build_sinosphere_hanzi(trec, tier, stage0)
             border_style = "double_imperial" if medium == "sinosphere_bao" else ("thick_single" if medium == "sinosphere_yin_high" else ("single" if medium == "sinosphere_yin_county" else "thin_rectangular"))
             fold_density = "nine_fold" if medium == "sinosphere_bao" else ("dense" if medium == "sinosphere_yin_high" else ("medium" if medium == "sinosphere_yin_county" else "loose"))
             sphere_payload = {

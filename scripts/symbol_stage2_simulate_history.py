@@ -325,15 +325,45 @@ def sino_seal_rank(tier: str) -> str:
     return "zhuji_barony"
 
 
-def sanitize_aniconic_charge(charge: str, religion_type: str | None, is_aniconic: bool) -> str:
+def non_christian_ecclesiastical_charge(tk: str, religion_type: str | None, is_aniconic: bool = False) -> str:
+    """Return an authentic non-Christian sacred/institutional charge for a non-Christian faith."""
+    if religion_type == "islam_religion":
+        return det_pick(f"sac_isl:{tk}", ["crescent_moon", "star_six_pointed", "column_roman"])
+    if religion_type == "judaism_religion":
+        return det_pick(f"sac_jud:{tk}", ["star_six_pointed", "column_roman", "chalice", "mount_triple"])
+    if religion_type in ("buddhism_religion", "hinduism_religion", "jainism_religion", "bon_religion"):
+        pool = ["wheel_spoked", "sun_radiant", "rose_seeded", "mount_triple"]
+        if not is_aniconic:
+            pool.append("lion_rampant")
+        return det_pick(f"sac_dh:{tk}", pool)
+    if religion_type in ("zoroastrianism_religion", "dualism_religion", "yazidism_religion"):
+        return det_pick(f"sac_zor:{tk}", ["sun_radiant", "star_six_pointed", "mount_triple"])
+    # Confucian, Taoist, Shinto, Siberian, Tengri, Pagan
+    return det_pick(f"sac_oth:{tk}", ["sun_radiant", "star_six_pointed", "oak_branch", "mount_triple", "chalice"])
+
+
+def christian_ecclesiastical_charge(tk: str, tier: str, is_aniconic: bool = False) -> str:
+    """Diversify Christian cathedral/church charges so baronies & churches do not clone plain crosses."""
+    if tier in ("archdiocese", "head_of_faith"):
+        return det_pick(f"chr_hi:{tk}", ["cross_patriarchal", "crozier", "chalice", "cross"])
+    pool = ["cross", "crozier", "chalice", "bell", "cross_patriarchal", "fleur_de_lis"]
     if not is_aniconic:
-        return charge
-    if charge in ANIMATE_CHARGES:
+        pool.append("escallop")
+    return det_pick(f"chr_lo:{tk}", pool)
+
+
+def sanitize_aniconic_charge(charge: str, religion_type: str | None, is_aniconic: bool, tk: str = "") -> str:
+    # 1. Strip animate charges under aniconism / iconoclasm
+    if is_aniconic and charge in ANIMATE_CHARGES:
         if religion_type == "christianity_religion":
-            return "cross"
-        return "star_six_pointed"
-    if religion_type == "islam_religion" and charge in CHRISTIAN_CONFESSIONAL_CHARGES:
-        return "crescent_moon"
+            charge = "cross"
+        elif religion_type == "islam_religion":
+            charge = "crescent_moon"
+        else:
+            charge = "star_six_pointed"
+    # 2. Strip Christian confessional charges from non-Christian titles/characters
+    if religion_type and religion_type != "christianity_religion" and charge in CHRISTIAN_CONFESSIONAL_CHARGES:
+        return non_christian_ecclesiastical_charge(tk or religion_type, religion_type, is_aniconic)
     return charge
 
 
@@ -351,13 +381,13 @@ def pick_geographic_charge(trec: dict[str, Any], is_aniconic: bool, religion_typ
     tk = trec["title_key"]
 
     if flags.get("has_saint_shrine") and not is_aniconic:
-        return "cross_patriarchal" if trec["tier"] in ("archdiocese", "head_of_faith") else "cross"
+        if not religion_type or religion_type == "christianity_religion":
+            return christian_ecclesiastical_charge(tk, trec["tier"], is_aniconic)
+        return non_christian_ecclesiastical_charge(tk, religion_type, is_aniconic)
     if flags.get("has_cathedral") or ht == "church":
-        if religion_type == "islam_religion":
-            return "crescent_moon"
-        if religion_type in ("buddhism_religion", "hinduism_religion", "jainism_religion"):
-            return "wheel_spoked"
-        return "cross" if not is_aniconic else ("cross" if religion_type == "christianity_religion" else "star_six_pointed")
+        if not religion_type or religion_type == "christianity_religion":
+            return christian_ecclesiastical_charge(tk, trec["tier"], is_aniconic)
+        return non_christian_ecclesiastical_charge(tk, religion_type, is_aniconic)
     if flags.get("has_mine"):
         return "war_hammer"
     if flags.get("has_tradeport") or flags.get("is_sea_coast"):
@@ -381,14 +411,14 @@ def pick_geographic_charge(trec: dict[str, Any], is_aniconic: bool, religion_typ
     pool = ["castrum", "mount_triple", "oak_branch", "wheatsheaf_garb", "star_six_pointed", "sun_radiant", "rose_seeded", "waves", "column_roman"]
     if not is_aniconic:
         pool.extend(["stag_attired", "falcon_perched", "lion_rampant", "wolf_statant", "alerion"])
-    return sanitize_aniconic_charge(det_pick(tk, pool), religion_type, is_aniconic)
+    return sanitize_aniconic_charge(det_pick(tk, pool), religion_type, is_aniconic, tk)
 
 
 def infer_relic_charge(art: dict[str, Any], is_aniconic: bool, religion_type: str | None) -> str:
     nl = (art.get("name") or "").lower()
     dl = (art.get("description") or "").lower()
     if "crozier" in nl or "staff" in nl or "pallium" in nl:
-        return "crozier"
+        return sanitize_aniconic_charge("crozier", religion_type, is_aniconic, nl)
     if "sword" in nl or "dhulfiqar" in nl:
         return "sword_crossed"
     if "lance" in nl or "spear" in nl or "trishul" in nl:
@@ -400,7 +430,7 @@ def infer_relic_charge(art: dict[str, Any], is_aniconic: bool, religion_type: st
     if "miraculous water" in dl or "spring" in dl:
         return "waves"
     if "cross" in nl:
-        return "cross_patriarchal"
+        return sanitize_aniconic_charge("cross_patriarchal", religion_type, is_aniconic, nl)
     if "tooth" in nl or "vajrasana" in nl or "wheel" in nl or "buddha" in nl:
         return "wheel_spoked"
     if "derafsh kaviani" in nl:
@@ -413,7 +443,7 @@ def infer_relic_charge(art: dict[str, Any], is_aniconic: bool, religion_type: st
         return "sun_radiant"
     if religion_type == "islam_religion":
         return "crescent_moon"
-    return sanitize_aniconic_charge("cross_patriarchal", religion_type, is_aniconic)
+    return sanitize_aniconic_charge("cross_patriarchal", religion_type, is_aniconic, nl)
 
 
 def main() -> None:
@@ -722,16 +752,17 @@ def main() -> None:
                 source_signals.append("trait:confucian_education")
             elif vetted_traits & TRAIT_ECCLESIASTICAL:
                 motif_type = "devotional_seal"
-                if rel_t == "islam_religion":
-                    charge = "crescent_moon"
-                elif vetted_traits & {"cleric", "lifestyle_seasoned_pastor"}:
-                    charge = "crozier"
-                elif vetted_traits & {"pilgrim", "hajjaj"}:
-                    charge = "escallop" if rel_t == "christianity_religion" else "crescent_moon"
-                elif vetted_traits & {"faith_warrior", "order_member"}:
-                    charge = "cross_jerusalem" if rel_t == "christianity_religion" else "sword_crossed"
+                if rel_t == "christianity_religion" or not rel_t:
+                    if vetted_traits & {"cleric", "lifestyle_seasoned_pastor"}:
+                        charge = det_pick(f"ecc_cl:{char_id}", ["crozier", "chalice", "cross"])
+                    elif vetted_traits & {"pilgrim"}:
+                        charge = "escallop"
+                    elif vetted_traits & {"faith_warrior", "order_member"}:
+                        charge = "cross_jerusalem"
+                    else:
+                        charge = det_pick(f"ecc_ch:{char_id}", ["cross", "chalice", "bell", "cross_patriarchal"])
                 else:
-                    charge = "cross"
+                    charge = non_christian_ecclesiastical_charge(f"ps:{char_id}", rel_t, is_aniconic)
                 source_signals.append("trait:ecclesiastical")
             elif vetted_traits & TRAIT_IMPERIAL_OFFICE:
                 motif_type = "administrative_monogram"
@@ -764,12 +795,15 @@ def main() -> None:
                 source_signals.append("trait:intrigue_secretum")
             else:
                 motif_type = "monogram_cruciform"
-                charge = det_pick(f"def:{char_id}", ["star_six_pointed", "sun_radiant", "oak_branch", "cross"])
+                def_pool = ["star_six_pointed", "sun_radiant", "oak_branch"]
+                if rel_t == "christianity_religion" or not rel_t:
+                    def_pool.append("cross")
+                charge = det_pick(f"def:{char_id}", def_pool)
                 source_signals.append("topographic_monogram_default")
 
-        # Step 4: Strict faith aniconism guardrail
+        # Step 4: Strict faith aniconism & confessional guardrail
+        charge = sanitize_aniconic_charge(charge, rel_t, is_aniconic, f"ps:{char_id}")
         if is_aniconic:
-            charge = sanitize_aniconic_charge(charge, rel_t, True)
             if rel_t == "islam_religion":
                 motif_type = "aniconic_khatam_calligraphy"
             source_signals.append("guardrail:aniconism")
@@ -1027,7 +1061,9 @@ def main() -> None:
         if tier in ("duchy", "kingdom", "empire", "archdiocese") and cap_c and cap_c in adopted_title_symbols:
             cap_sym = adopted_title_symbols[cap_c]
             cap_y = cap_sym["adoption_year"]
-            if cap_y <= now_y:
+            cap_charge = (cap_sym.get("winning_motif") or {}).get("charge")
+            # Do not inherit empty chop (charge=='none') into a non-Sinosphere title
+            if cap_y <= now_y and (trec["is_procedure1_sinosphere"] or (cap_charge and cap_charge != "none")):
                 up_art = {
                     "artifact_id": f"upward_{cap_c}",
                     "artifact_type": "upward_reuse_capital",
@@ -1047,7 +1083,9 @@ def main() -> None:
         if tier == "barony" and flags.get("is_capital_barony") and parent_c and parent_c in adopted_title_symbols:
             p_sym = adopted_title_symbols[parent_c]
             p_y = p_sym["adoption_year"]
-            if p_y <= now_y:
+            p_charge = (p_sym.get("winning_motif") or {}).get("charge")
+            # Do not inherit empty chop (charge=='none') into a non-Sinosphere barony
+            if p_y <= now_y and (trec["is_procedure1_sinosphere"] or (p_charge and p_charge != "none")):
                 dn_art = {
                     "artifact_id": f"caput_{parent_c}",
                     "artifact_type": "downward_caput_comitatus",
@@ -1151,9 +1189,11 @@ def main() -> None:
                     win_label = f"petitioner_proposal ({geo_ch})"
                     trans_chan = "chancellery_inquest_proposal"
 
-        # Enforce aniconism on final winning motif
+        # Enforce aniconism & confessional appropriateness on final winning motif
+        if win_motif.get("charge") == "none" and not trec["is_procedure1_sinosphere"] and res_path != "wave0_anchor":
+            win_motif["charge"] = pick_geographic_charge(trec, is_aniconic, rel_t)
         if win_motif.get("charge"):
-            win_motif["charge"] = sanitize_aniconic_charge(win_motif["charge"], rel_t, is_aniconic)
+            win_motif["charge"] = sanitize_aniconic_charge(win_motif["charge"], rel_t, is_aniconic, tkey)
 
         # Guarantee strict causal monotonicity: source_year <= inquest_year <= adoption_year
         if src_year > inquest_y:

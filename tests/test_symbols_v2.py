@@ -482,6 +482,20 @@ def test_invariant_6_procedure1_procedure2_and_aniconism(
     assert not bad_p1_media, f"Procedure 1 Sinosphere wrong chop rank: {bad_p1_media[:10]}"
     assert not aniconic_animate, f"Animate charges on aniconic titles: {aniconic_animate[:10]}"
 
+    # Non-Christian titles must not receive Christian-specific crosses/croziers/keys (outside Wave 0)
+    christian_only = {"cross", "cross_patriarchal", "cross_jerusalem", "cross_byzantine", "keys_st_peter", "crozier"}
+    non_christian_crosses = []
+    for tk, rec in v2_titles.items():
+        if rec["provenance"]["resolution_path"] == "wave0_anchor":
+            continue
+        s0 = stage0_titles[tk]
+        hier = s0["hierarchy"]
+        ci = prov_counties.get(tk) or prov_counties.get(hier.get("county") or "") or prov_counties.get(hier.get("capital_county") or "") or {}
+        rel_t = ci.get("religion_type_1194") or s0.get("religion_type")
+        if rel_t and rel_t != "christianity_religion" and rec["blazon"]["charge"] in christian_only:
+            non_christian_crosses.append((tk, rel_t, rec["blazon"]["charge"]))
+    assert not non_christian_crosses, f"Christian confessional charges on non-Christian titles: {non_christian_crosses[:10]}"
+
     # Personal seals aniconism check (full faith check when raw character extract is present, sphere check always)
     bad_seal_anim = []
     for cid, s in personal_seals["seals"].items():
@@ -546,6 +560,23 @@ def test_invariant_8_zero_5tier_and_sibling_collisions(
                 seen[k] = bk
 
     assert not collisions, f"Spatial/sibling collisions found ({len(collisions)}): {collisions[:10]}"
+
+    # Global within-tier uniqueness across all 7 upper tiers (4,801 titles) + unique Sinosphere chops
+    for upper_tier in ("hegemony", "head_of_faith", "empire", "kingdom", "archdiocese", "duchy", "county"):
+        seen_t: dict[tuple[Any, ...], str] = {}
+        for tk, rec in v2_titles.items():
+            if rec["tier"] == upper_tier:
+                k = collision_key(rec)
+                assert k not in seen_t, f"Global within-tier collision in {upper_tier}: {seen_t[k]} vs {tk} ({k})"
+                seen_t[k] = tk
+
+    seen_sino_b: dict[tuple[Any, ...], str] = {}
+    for tk, rec in v2_titles.items():
+        if rec["tier"] == "barony" and rec["medium"].startswith("sinosphere_"):
+            k = collision_key(rec)
+            assert k not in seen_sino_b, f"Global Sinosphere barony chop collision: {seen_sino_b[k]} vs {tk} ({k})"
+            seen_sino_b[k] = tk
+            assert rec["sphere_payload"]["hanzi"] != "鎮朱記", f"{tk}: fell back to generic 鎮朱記"
 
 
 def test_invariant_8_rule_of_tincture_compliance(v2_titles: dict[str, Any]) -> None:
