@@ -770,6 +770,204 @@ body {
   color: var(--text-muted);
 }
 
+/* v2.1 Office Signifiers & Cohort Badges */
+.symbol-signifiers-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.28rem;
+  margin-top: 0.1rem;
+}
+
+.symbol-signifier-pill {
+  font-size: 0.59rem;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  color: #dcd4c0;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  border-radius: 3px;
+  padding: 1px 5px;
+  white-space: nowrap;
+}
+
+.symbol-signifier-pill.symbol-mat-gold_bulla {
+  color: #fae094;
+  background: rgba(212, 175, 55, 0.18);
+  border-color: rgba(245, 215, 127, 0.55);
+}
+
+.symbol-signifier-pill.symbol-mat-lead_bulla {
+  color: #d6dae0;
+  background: rgba(122, 128, 136, 0.22);
+  border-color: rgba(170, 176, 184, 0.45);
+}
+
+.symbol-signifier-pill.symbol-mat-red_wax_bulla {
+  color: #f4a5a8;
+  background: rgba(158, 27, 27, 0.24);
+  border-color: rgba(210, 72, 72, 0.48);
+}
+
+.symbol-signifier-pill.symbol-origin-pill {
+  color: #9ed2f6;
+  background: rgba(30, 77, 140, 0.24);
+  border-color: rgba(88, 150, 224, 0.45);
+}
+
+/* v2.1 Chancellery Roll of Appointments (Amts-Matrikel) */
+.chancellery-roll-group {
+  margin-top: 0.65rem;
+  border-top: 1px solid rgba(212, 175, 55, 0.22);
+  padding-top: 0.65rem;
+}
+
+.chancellery-roll-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  margin-bottom: 0.45rem;
+}
+
+.chancellery-roll-header label {
+  margin-bottom: 0;
+}
+
+.chancellery-cohort-tag {
+  font-size: 0.62rem;
+  font-family: var(--font-mono);
+  color: var(--gold-bright);
+  background: rgba(212, 175, 55, 0.14);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 3px;
+  padding: 1px 6px;
+  white-space: nowrap;
+}
+
+.chancellery-roll-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.28rem;
+  margin-bottom: 0.45rem;
+}
+
+.amts-filter-btn {
+  font-size: 0.62rem;
+  font-family: var(--font-sans);
+  color: var(--text-dim);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+  border-radius: 3px;
+  padding: 2px 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.amts-filter-btn:hover {
+  border-color: rgba(212, 175, 55, 0.5);
+  color: var(--text-main);
+}
+
+.amts-filter-btn.active {
+  background: rgba(212, 175, 55, 0.2);
+  border-color: var(--gold-bright);
+  color: var(--gold-bright);
+  font-weight: 600;
+}
+
+.chancellery-roll-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 0.42rem;
+  max-height: 290px;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
+.amts-matrikel-card {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.45rem;
+  background: rgba(13, 11, 9, 0.72);
+  border: 1px solid rgba(212, 175, 55, 0.24);
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: left;
+  color: var(--text-main);
+  transition: all 0.15s ease;
+}
+
+.amts-matrikel-card:hover {
+  background: rgba(212, 175, 55, 0.12);
+  border-color: var(--gold-bright);
+  transform: translateY(-1px);
+}
+
+.amts-thumb {
+  width: 38px;
+  height: 44px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.amts-thumb .tarr-symbol-svg {
+  width: 100%;
+  height: 100%;
+  max-width: 38px;
+  max-height: 44px;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.5));
+}
+
+.amts-card-meta {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+}
+
+.amts-card-title {
+  font-size: 0.7rem;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: var(--text-main);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.amts-card-sub {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.amts-sign-pill {
+  font-size: 0.56rem;
+  color: var(--gold-dim);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.amts-collar-swatches {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.amts-swatch {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.75);
+  display: inline-block;
+}
+
 /* Insignia Gallery in Linguistics Guide Modal */
 .insignia-gallery-grid {
   display: grid;

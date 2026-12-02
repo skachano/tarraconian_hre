@@ -1,8 +1,8 @@
-# Tarraconian Title Symbol Generation Pipeline (v2 Architecture Plan)
+# Tarraconian Title Symbol Generation Pipeline (v2 & v2.1 Architecture Plan)
 
-* **Status:** **Implemented & Verified** (Phases 1–5 complete; enforced by `tests/test_symbols_v2.py` and packaged into `docs/data/title_symbols_v2_upper.json` + `docs/data/symbols_baronies/*.json` via `scripts/build_webapp.py`)
+* **Status:** **v2.0 Implemented & Verified** (Phases 1–5 + Global Uniqueness/Confessional Audit complete; `140 passed` in `pytest`) — **v2.1 Appointment Recognizability & Candidate Legibility Upgrades Planned (Phases 6–9)**
 
-* **Project:** Tarraconian Chancellery (*Signa Imperii* v2)
+* **Project:** Tarraconian Chancellery (*Signa Imperii* v2 / v2.1)
 
 * **Scope:** All **6 Hegemonies (`h_*`)**, **47 Empires (`e_*`)**, **213 Kingdoms (`k_*`)**, **970 Duchies (`d_*`)**, **3,476 Counties (`c_*`)**, **11,297 Baronies (`b_*`; 10,239 occupied + 1,058 provisional unoccupied reserves)**, **78 Metropolitan Archdioceses (`d_et_*`)**, and **active Heads of Faith** (`k_papal_state`, `k_orthodox`, etc.) across the 867–1194 AD campaign horizon
 
@@ -27,6 +27,12 @@ The v2 symbol architecture applies the same historical rigor to visual insignia 
 6. **CK3-Grounded Reuse & Adaptation Only:** Higher-tier reuse follows verifiable CK3 save transitions—direct upward reuse when a *Magistrator* is elevated to a newly created *Gubernat* (distinguished purely by medium/shield silhouette), metropolitan anchors, ecclesiastical elevation, capital barony inheritance, territorial cadency, *Notitia* command cohorts, and pre-conquest institutional confirmation. Factional allegiance augmentations (e.g., *capo dell'Impero*) and arbitrary "co-equal seat" marshaling are excluded.
 
 7. **Full Determinism:** Every stage uses explicit, repeatable tie-breakers (same-day history order, equal-score Inquest resolution, *tamga* sibling ordering, and seeded hashing) so repeated pipeline runs produce byte-identical artifacts.
+
+8. **Candidate Legibility & Imperial Appointment Recognizability (v2.1):** Because Tarraconian officials (*Amtsbewerber*) actively petition and compete for `appointment_succession` offices across the entire Empire, every Roman administrative symbol must communicate **four layers of visual meaning at a glance**:
+   * **Standardized Imperial Rank Silhouette:** Annexed non-Sinosphere provinces inside `is_in_roman_empire_1194` recodify their outer physical medium onto canonical Imperial Chancellery frames (*Vexillum* → *Gonfanon* → *Notitia Scutum* → *Magistrat Bulla* → *Herren-Wâpen* badge) while preserving confirmed local motifs (*tamga*, *chakra*/lotus, aniconic geometric star, Greek monogram) inside the Roman frame.
+   * **Provincial Family Resemblance (*Notitia* Cohort Grammar):** Subordinate offices carry structural rim patterns, *umbo* bosses, or protected inner cohort collars linking each *Magistrat* (`c_*`) to its *Gubernat* (`d_*`) and *Regenat* (`k_*`).
+   * **Jurisdictional & Prestige Signifiers:** Seal material (gold *chrysobull* vs. red chancellery wax vs. frontier lead), external signifiers (mural crowns for metropolises, crossed lances for *Limes* marches, fouled anchors for naval prefectures), and holding-class badge silhouettes (castle, church, city, reserve) immediately distinguish the character of the appointment.
+   * **Compositional Richness:** Two-motif composite emblems (geography + civic/institutional motif), multi-charge layouts, homeland charter traditions (*Senyera* `pales`, Metz `per_pale`, Lothringian `bend`), and a broad domain-specific charge lexicon prevent stock-charge monotony.
 
 ## 2. Additional Data to Extract from `melted_save.ck3`
 
@@ -62,7 +68,7 @@ To drive the chronological simulation with full fidelity to the actual modded sa
   * `d_*`/`k_*`/`e_*`: read explicit audit status from `tarraconian_procedure2_title_audit.md` where present, else inherit from `capital_county`'s `continuity_status` (with `Track_*_Sino` routed through Procedure 1 verification).
   * Unoccupied `b_*` reserves (1,058 titles): inherit parent county's `continuity_status` and tag `is_provisional_reserve: true`.
 
-* Tags every title with its **Civilizational Sphere** (Western/Tarraconian, Byzantine, Sinosphere, Islamic, Indic, Steppe/Rus', Japanese, African/Other), **Procedure 1/2 Continuity Tier**, **Holding Type**, and **Institutional Flags** (`has_cathedral`, `has_ecclesiastical_domicile`, `has_mint_profile`, `is_commune`, `is_holy_site`, `is_capital_barony`, `is_frontier_limes`, `is_provisional_reserve`).
+* Tags every title with its **Origin Civilizational Sphere** (`origin_sphere`: Western/Tarraconian, Byzantine, Sinosphere, Islamic, Indic, Steppe/Rus', Japanese, African/Other) alongside its **Active Chancellery Status** (`is_in_roman_empire_1194`), **Procedure 1/2 Continuity Tier**, **Holding Type**, **Imperial Cradle Region** (`tarraconian_catalonia_aragon`, `septimania`, `upper_lower_lothringia`, or `none`), and **Institutional & Office-Character Flags** (`has_cathedral`, `has_ecclesiastical_domicile`, `has_mint_profile`, `is_commune`, `is_holy_site`, `is_capital_barony`, `is_frontier_limes`, `is_metropolis` [`development_1194 >= 35`], `is_imperial_pfalz_or_capital`, `is_naval_prefecture`, `is_university_or_juridical_seat`, `is_mining_seat`, `is_provisional_reserve`).
 
 * Output: `data/symbol_stage0_index.json`.
 
@@ -174,9 +180,11 @@ Even for titles that lacked a Wave 0 seal in 867, `PRE_TARRACONIAN_SEAL_GRANT` c
 
 * **Byzantine / Eastern Roman Sphere (867–1194):** Newly erected Themes, *katepanates*, recaptured cities, and new bishoprics immediately receive a `byzantine_theme_seal` or `episcopal_molybdobulla` (cruciform monogram, cross, Theotokos, or local/founder patron saint + Greek jurisdictional inscription), marked `class_1_institutional`.
 
-* **Lothringian / Early Tarraconian & Western European Seal Traditions (Exact `culture_era_data` Gated):**
+* **Lothringian / Early Tarraconian & Western European Seal & Cradle Charter Traditions (Exact `culture_era_data` Gated):**
 
   * *Early Medieval / Pre-Restoration Phase:* Newly erected bishoprics, imperial abbeys, and early Tarraconian *Veguerîes* / princely seats generate `cathedral_seal`, `abbey_seal`, or `magistrat_bulla` artifacts (derived from the founding ruler/bishop's colorless personal seal, patron saint, or local geography).
+
+  * *Imperial Cradle Charter Traditions (989–1059 — v2.1):* Because post-867 vanilla CoAs were rightly purged in Stage 1, Stage 2 models the organic emergence of constitutional homeland patterns tied to verifiable 989–1059 consolidation in Tarraconian Catalonia/Aragon, Septimania, and Upper/Lower Lothringia—depositing Class I territorial charter traditions (`pales` *Senyera* institutional pales and maritime `pales_undy` across the Tarraconian littoral, Metz civic `per_pale Argent and Sable`, and Lothringian `bend` administrative cohorts) strictly from territorial/civic acts without leaking personal house tinctures.
 
   * *High Medieval / Developed Urban Phase (`culture_era_high_medieval` joined and era-gated $\hat{D}(c, t) \ge 15$ with urban/guild buildings):* Newly chartered cities, counties, and urban communes generate durable `commune_seal` or `magistrat_bulla` artifacts even outside or prior to imperial annexation.
 
@@ -190,11 +198,11 @@ When Tarraconia later annexes a province that acquired a Class I pre-Tarraconian
 
 When triggered at exact date $t$ for `title_key`, the Inquest evaluates the live state of `local_visual_artifacts[title_key]`:
 
-1. **Evidence Audit & Purge**: Inspects all artifacts on the ground at date $t$, explicitly logs and rejects any `invalidated_deposed` Class II dynastic badges, and ranks surviving active evidence by institutional authority (confirmation threshold: **`score >= 55`**; deterministic tie-breaker: `(score DESC, created_year ASC, artifact_id ASC)`):
+1. **Evidence Audit & Purge**: Inspects all artifacts on the ground at date $t$, explicitly logs and rejects any `invalidated_deposed` Class II dynastic badges (and `invalidated_confessional_rupture` opposing-faith dies), and ranks surviving active evidence by institutional authority (confirmation threshold: **`score >= 55`**; deterministic tie-breaker: `(score DESC, created_year ASC, artifact_id ASC)`):
 
    * *Tier 1 (Score 100):* Wave 0 pre-867 attested anchor.
 
-   * *Tier 2 (Score 85–90):* Immobilized `mint_die`, corporate `cathedral_seal`, `abbey_seal`, or `commune_seal`.
+   * *Tier 2 (Score 85–90):* Immobilized `mint_die`, corporate `cathedral_seal`, `abbey_seal`, `commune_seal`, or 989–1059 homeland `cradle_charter`.
 
    * *Tier 3 (Score 80):* Durable bureaucratic office seal (`byzantine_theme_seal`, `episcopal_molybdobulla`, or Procedure 1 `office_chop`).
 
@@ -204,53 +212,65 @@ When triggered at exact date $t$ for `title_key`, the Inquest evaluates the live
 
 2. **Archdioceses (`d_et_*`) & Heads of Faith:** Resolve via ecclesiastical precedence—checking (1) Wave 0 apostolic patronage (`c_roma`/`k_papal_state`, Antioch, Alexandria, Jerusalem, `k_orthodox`), (2) `ecclesiastical_domicile` cathedral/reliquary buildings and `saint_holding_imagery.json` at the metropolitan seat county (`c_*`), and (3) the metropolitan seat's episcopal/cathedral seal—rendered strictly as a `vesica_seal` (or `byzantine_molybdobulla` for Eastern Orthodox sees).
 
-3. **Petitioner Proposal (If No Artifact Scores $\ge 55$)**: `petitioner_id` proposes a motif drawn from:
+3. **Petitioner Proposal, Expanded Lexicon & Composite Two-Motif Emblems (If No Artifact Scores $\ge 55$)**: `petitioner_id` proposes a motif drawn from:
 
    * **Canting Toponym (Procedures 1 & 2):** Transparent native Tarraconian or Procedure 2 Tier 1/2 calque morphemes (strictly skipped for Tier 3 Semantic Rupture titles).
 
+   * **Expanded Domain-Specific Charge Lexicon (v2.1):** Dilutes stock-charge concentration (`castrum`, `cross`, `column_roman`, `bell`, `roman_gate`) with ~20 high-contrast civic, juridical, infrastructure, and regional fauna glyphs:
+     * *Civic, Legal & Ecclesiastical:* `scales_justice` (*Waage*), `keys_crossed` vs. `key_single`, `codex_open` (university/juridical seats), `mitre_episcopal`, `agnus_dei`.
+     * *Infrastructure & Economy:* `aqueduct_roman`, `bridge_towered`, `galley_oared` (Mediterranean, distinct from northern `ship`/cog), `pick_and_hammer` (mining), `salt_pan`, `olive_branch`, `pomegranate`, `amphora`.
+     * *Regional Fauna:* `boar_passant`, `bull_passant`, `ram_statant`, `swan_naiant`, `raven_close`, `lions_affronted`.
+
+   * **Two-Motif Composite Emblems (`charge` + `secondary_charge` — v2.1):** Combines a local topographic/infrastructure base or ordinary motif (`waves`, `mount_trimount`, `bridge_towered`, `aqueduct_roman`) with a distinctive institutional, patron-saint, or civic chief/central charge (`galley_oared`, `roman_gate`, `keys_crossed`, `star_six_pointed`, `cross_patriarchal`, `scales_justice`) so candidates can read both the setting and the seat's civic identity simultaneously.
+
    * **Ecclesiastical Shrine / Geography / Economy:** `saint_holding_imagery.json`, `barony_geography.json`, `county_geography.json`, and `province_institutions_867_1194.json`, weighted deterministically by the petitioner's `archetype` and seeded by `sha256(title_key)`.
 
-4. **Inquest Dossier Logging**: Writes the winning motif, `adoption_year = t`, any later `recodification_events`, and a structured `inquest_dossier` (`artifacts_examined`, `artifacts_rejected`, `winning_evidence`, `petitioner_id`, `trigger_type`). Exterior 1194+ titles bypass the Tarraconian Inquest and resolve from their latest Stage 2 non-Tarraconian state (marked provisional).
+4. **Inquest Dossier Logging**: Writes the winning motif (and optional `secondary_charge`), `adoption_year = t`, any later `recodification_events`, and a structured `inquest_dossier` (`artifacts_examined`, `artifacts_rejected`, `winning_evidence`, `petitioner_id`, `trigger_type`). Exterior 1194+ titles bypass the Tarraconian Inquest and resolve from their latest Stage 2 non-Tarraconian state (marked provisional).
 
 * Outputs: `data/character_personal_seals.json`, `data/local_visual_artifacts_log.json`, and `data/symbol_stage2_simulated.json`.
 
 ### Stage 3: Institutional Tincture, Era Grammar, Blazoning & Rank-Medium Assignment (`scripts/symbol_stage3_tinctures_and_media.py`)
 
-Assigns **tinctures** (never from house colors), **field divisions**, **physical media**, **circumferential legends**, **Tarraconian & English blazons**, and **sphere-specific SVG payloads**:
+Assigns **tinctures** (never from house colors), **field divisions**, **physical media**, **provincial cohort grammar**, **office prestige & holding signifiers**, **circumferential legends**, **Tarraconian & English blazons**, and **sphere-specific SVG payloads**:
 
 1. **Territorial & Institutional Tincture Sources (Western / Imperial Colored Media — Priority Order):**
 
-   * Attested Wave 0 or confirmed pre-conquest color (e.g., Venetian azure/gold, Byzantine porphyry/gold).
+   * Attested Wave 0, 989–1059 homeland cradle charter, or confirmed pre-conquest color (e.g., Venetian azure/gold, Catalan/Tarraconian *Or*/*Gules*, Metz *Argent*/*Sable*, Byzantine porphyry/gold).
 
    * Explicit canting color morpheme from a transparent v2 name (`Wîtz-` → *argent*, `Rôt-` → *gules*, `Golt-` → *or*, `Swartz-` → *sable*, `Grûn-` → *vert*, `Blâ-` → *azure*).
 
    * Ecclesiastical liturgical palette for church holdings and archdioceses (*argent/azure*, *gules/or*, *purpure/or*).
 
-   * *Notitia* Command-Cohort inheritance: counties organized under an administrative *Gubernat* inherit a harmonized regional field/tincture family while keeping their own distinct charges.
+   * **True *Notitia Dignitatum* Provincial Hierarchy & Cohort Grammar (v2.1):** Rather than fragile field-only copying that gets overwritten during global disambiguation, administrative provinces encode **structural family resemblance**:
+     * *Gubernat* (`notitia_scutum`): Inherits a *Notitia*-authentic **rim pattern** (`palatine_radiant`, `crenellated_limes`, `wavy_maritime`, `pearl_ecclesiastical`, `double_imperial_fillet`) and **central boss (*umbo*) tincture** keyed to its parent *Regenat* (`k_*`) or *Imperi* (`e_*`).
+     * *Magistrat* (`magistrat_bulla`): Carries a protected **inner cohort collar / chief fillet** (`cohort_grammar.collar_tinctures`) derived from its parent *Gubernat* (`d_*`), preserved across Stage 4 disambiguation while keeping the central field and charge(s) 100% unique to the county.
 
    * Geographic/biome palette fallback (maritime *azure/argent*, alpine *argent/vert*, steppe/desert *or/gules*, forest *vert/or*).
 
-   * Strict **Rule of Tincture** contrast enforcement (metal on color or color on metal) on all colored Western/Imperial shields and banners.
+   * Strict **Rule of Tincture** contrast enforcement (metal on color or color on metal, including `secondary_tincture != charge_tincture` and `secondary_charge_tincture` contrast) on all colored Western/Imperial shields and banners.
 
-2. **Non-Western & Monochrome Media Palettes (Exempt from Heraldic Rule of Tincture):**
+2. **Imperial Chancellery Media Recodification vs. Exterior Non-Western Palettes:**
 
-   * **Procedure 1 Sinosphere Chops:** Cinnabar vermilion ink (`vermilion`) on ivory parchment (`argent`) for *Bǎo*, *Yìn*, and *Zhūjì* impressions (never treated as heraldic gules-on-argent blazons).
-   * **Byzantine Sphere:** Antique lead (`lead`/`lead_dark`) for thematic and episcopal *molybdobulla*; imperial porphyry (`purpure`) and gold (`or`) for imperial *chrysobulls* and post-1103 Eastern Reunion banners.
-   * **Islamic Sphere:** Aniconic calligraphic/geometric medallions in burnished gold/brass (`or`), emerald (`vert`), lapis (`azure`), or alabaster (`argent`) with geometric kufic/thuluth frames—strictly zero animate charges under `tenet_aniconism`.
-   * **Steppe / Early Rus':** Raw felt/horsehair standard palettes (`gules`/`or`, `azure`/`or`, `sable`/`argent`, ochre/crimson) bearing monochrome *tamga*/*znak* glyphs, or antique lead for Christianized Rus' hanging seals (*vislye pechati*).
-   * **Indic & Japanese Spheres:** Copperplate/gold/vermilion *lāñchana* royal seals for Indic realms; monochrome sumi-ink (`sable`) or gold (`or`) circular *kamon* medallions for Heian Japan.
+   * **Annexed Non-Sinosphere Roman Imperial Offices (`is_in_roman_empire_1194 == true` — v2.1):** All **2,512 annexed Indic, Islamic, Steppe/Rus', and Byzantine Secular offices** inside the Administrative Roman Empire recodify their **outer physical medium** onto canonical Roman rank silhouettes (*Gonfanon*, *Notitia Scutum*, *Magistrat Bulla*, *Civic Badge*) so any Tarraconian candidate immediately recognizes the rank of the appointment—while preserving the confirmed local motif (*tamga*/*znak* glyph, Indic *chakra*/lotus/conch, aniconic geometric star/knot, or Greek cruciform monogram; strictly preserving `tenet_aniconism` and non-Christian confessional guards) **inside** the Roman frame alongside a `provincial_sub_rim` (`lotus_fillet`, `kufic_fillet`, `steppe_fillet`, `byzantine_pearl_rim`) recording its civilizational heritage.
+   * **Procedure 1 Sinosphere Chops (Both Imperial & Exterior):** Cinnabar vermilion ink (`vermilion`) on ivory parchment (`argent`) for *Bǎo*, *Yìn*, and *Zhūjì* impressions—codified directly as an official Imperial Chancellery script protocol after the 1154 Hegemony.
+   * **Eastern Orthodox Ecclesiastical Sees & Exterior Non-Roman Spheres (`is_in_roman_empire_1194 == false`):** Retain native civilizational silhouettes and monochrome/traditional palettes: antique lead (`lead`/`lead_dark`) *molybdobulla* for Eastern sees and unannexed Byzantine themes; burnished brass/emerald/lapis aniconic *khātam* medallions for exterior Islamic realms; felt/horsehair *tamga* standards for exterior Steppe realms; copperplate/gold *lāñchana* seals for exterior Indic realms; and sumi-ink/gold circular *kamon* for Heian Japan.
 
-3. **Era Visual Grammar (867–1194):**
+3. **Era Visual Grammar, Ordinaries & Multi-Charge Layouts (867–1194):**
 
    * *Carolingian & Lothringian Cradle (867–988):* Solid or simple bipartite fields (`solid`, `per_pale`, `per_fess`), crosses, monograms, saintly attributes, and raw beasts (**pre-heraldic**; `bordure`, `chief`, `bend`, `fess`, `chevron`, `quarterly`, and `chequy` are **prohibited**).
 
-   * *Tarraconian Ethnogenesis & Pre-Restoration (989–1052):* Remains pre-/proto-heraldic. Hybridizing Lothringian-Franconian and Mediterranean Hispano-Roman/Catalan administration institutionalizes county-level civic/notarial *bullae* (*Veguerîe / Magistrat*), introduces Roman architectural and Mediterranean maritime motifs (gates, arches, columns, galleys, anchors), and shifts seal legends and canting to Tarraconian.
+   * *Tarraconian Ethnogenesis & Pre-Restoration (989–1052):* Proto-heraldic transition. Institutionalizes county-level civic/notarial *bullae* (*Veguerîe / Magistrat*), unlocks homeland `pales` and maritime `pales_undy` charter patterns in the Tarraconian cradle, introduces Roman architectural and Mediterranean maritime motifs (gates, aqueducts, columns, oared galleys, anchors), and shifts seal legends and canting to Tarraconian.
 
-   * *Imperial Restoration & High Medieval Hegemony (1053–1194):* Revives late-Roman *Notitia* rimmed command shields upon the 1053 Restoration; unlocks full heraldic ordinaries (`fess`, `bend`, `chevron`, `bordure`, `chief`, `quarterly`) once a culture reaches `culture_era_high_medieval` / `innovation_heraldry`; integrates Byzantine porphyry/gold after the 1103 Eastern Reunion; and codifies the Sinosphere seal-script hierarchy after the 1154 Hegemony.
+   * *Imperial Restoration & High Medieval Hegemony (1053–1194):* Revives late-Roman *Notitia* rimmed command shields upon the 1053 Restoration; unlocks the **full High Medieval ordinary & partition repertoire** (`fess`, `bend`, `per_bend`, `chevron`, `bordure`, `chief`, `quarterly`, `barry`, `chequy`, `saltire`, `per_saltire`, `cross`) once a culture reaches `culture_era_high_medieval` / `innovation_heraldry`; activates diverse **multi-charge & composite layouts** (`flanked`, `two_and_one`, `above_below`, `in_chief` over an ordinary, `in_base` + chief charge) to break single-centered-charge monotony; integrates Byzantine porphyry/gold after the 1103 Eastern Reunion; and codifies the Sinosphere seal-script hierarchy after the 1154 Hegemony.
 
-4. **Rank-Differentiated Physical Media:**
+4. **Rank-Differentiated Physical Media & Office-Character Signifiers (v2.1):**
 
-   * **Western / Imperial Sphere:** Hegemony/Empire → Imperial *Vexillum*; Kingdom → Three-Tailed *Gonfanon* (*Amtsvanen*); Duchy → *Notitia* Command Shield (*Gubernats-Heerschilt*); County → Circular Chancellery *Bulla* / Municipal Seal; Archdiocese/Patriarchate (`d_et_*`, `k_papal_state`, `k_orthodox`) → Pointed *Vesica Piscis* (or Byzantine lead *molybdobulla* for Eastern sees); Barony → Civic Holding Badge (*Herren-Wâpen*).
+   * **Western / Imperial Rank Frames:** Hegemony/Empire → Imperial *Vexillum*; Kingdom → Three-Tailed *Gonfanon* (*Amtsvanen*); Duchy → *Notitia* Command Shield (*Gubernats-Heerschilt*); County → Circular Chancellery *Bulla* / Municipal Seal; Archdiocese/Patriarchate (`d_et_*`, `k_papal_state`, `k_orthodox`) → Pointed *Vesica Piscis* (or Byzantine lead *molybdobulla* for Eastern sees); Barony → Civic Holding Badge (*Herren-Wâpen*).
+
+   * **Office Prestige, Special Jurisdiction & Holding-Class Signifiers (`office_signifiers` — v2.1):**
+     * *Seal Wax / Bullion Grade (Counties & Capitals):* Gold *chrysobull* (`gold_bulla`) for Imperial Capitals, Apostolic Capitals, and Metropolises (`development_1194 >= 35`); vermilion chancellery wax (`red_wax_bulla`) for regular *Magistrate*; antique lead (`lead_bulla`) for military frontier/maritime prefectures.
+     * *External & Rim Signifiers:* Turreted **mural crown** (`mural_crown`) atop metropolises and free chartered communes; **crossed lances/spurs** (`limes_lances`) behind *Mark-Gubernate* and frontier march shields (`is_frontier_limes`); **fouled anchor / crossed oars** (`naval_anchors`) behind coastal naval prefectures (`is_naval_prefecture`); explicit Tarraconian office rank titles in `legend` (`MAGISTRAT`, `MARK-GVBERNAT`, `SEE-MAGISTRAT`, `ERTZ-STÛL`, `KEISER-PFALTZ`).
+     * *Barony Holding-Class Badge Silhouettes:* Differentiate `civic_badge` silhouettes across the 11,297 baronies by holding type—**crenellated shield** (`castle_crenellated`) for castles, **pointed arch / ogival targe** (`church_pointed`) for church baronies, **stepped civic escutcheon** (`city_stepped`) for cities, and **unsealed parchment cartouche** (`reserve_parchment`) for the 1,058 unoccupied provisional reserves.
 
    * **Procedure 1 Sinosphere (Tang–Song–Liao–Jin Rank Hierarchy):**
 
@@ -262,27 +282,27 @@ Assigns **tinctures** (never from house colors), **field divisions**, **physical
 
      * Barony / Frontier Garrison / Unoccupied Reserve: **Tall rectangular *Zhūjì* (`朱記`)**, thinner border, looser seal script.
 
-5. **Canonical Text & Layout Generation:** Deterministically emits `blazon_tarr`, `blazon_en`, `legend` (Latin/Greek/Tarraconian circumferential seal text or Sinosphere Hanzi characters), `medium_label`, `adoption_year_display`, `blazon.charge_layout` (`center`, `in_chief`, `in_base`, `above_below`, `two_and_one`, `flanked`), and `sphere_payload` so the browser renderer requires zero runtime heuristics.
+5. **Canonical Text & Layout Generation:** Deterministically emits `blazon_tarr`, `blazon_en`, `legend` (Latin/Greek/Tarraconian circumferential seal text or Sinosphere Hanzi characters), `medium_label`, `adoption_year_display`, `cohort_grammar`, `office_signifiers`, `blazon.charge_layout` (`center`, `in_chief`, `in_base`, `above_below`, `two_and_one`, `flanked`, `composite_chief_base`), and `sphere_payload` so the browser renderer requires zero runtime heuristics.
 
-### Stage 4: Spatial & Hierarchical Disambiguation + Provenance Export (`scripts/symbol_stage4_disambiguation.py`)
+### Stage 4: Global Within-Tier Uniqueness, Spatial Disambiguation & Provenance Export (`scripts/symbol_stage4_disambiguation.py`)
 
-* **Full 5-Tier Adjacency Coverage:** Uses **all five adjacency graphs** in `data/ck3_adjacencies.json` (`empires`, `kingdoms`, `duchies`, `counties`, `baronies`) plus sibling baronies inside the same county from `data/ck3_title_tree.json` (excluding intentional medium-differentiated upward/downward pairs).
+* **100% Global Within-Tier Uniqueness + 5-Tier Adjacency Coverage:** Enforces **100% global uniqueness within each of the 7 upper tiers** (`hegemony`, `head_of_faith`, `empire`, `kingdom`, `archdiocese`, `duchy`, `county`) and across all `sinosphere_zhuji` baronies, plus zero collisions across **all five adjacency graphs** in `data/ck3_adjacencies.json` (`empires`, `kingdoms`, `duchies`, `counties`, `baronies`) and sibling baronies inside the same county from `data/ck3_title_tree.json` (excluding intentional medium-differentiated upward/downward pairs).
 
 * **Sphere-Specific Collision Keys:**
-  * *Western / Imperial colored media:* `(field, pattern, secondary_tincture, charge, charge_tincture, charge_count, charge_layout)`.
-  * *Procedure 1 Sinosphere chops:* `(seal_rank, hanzi_text)` (distinct Hanzi legends naturally disambiguate neighboring vermilion chops; collisions only fire if two adjacent same-rank chops share identical Hanzi, resolved by appending administrative rank suffix `之印`/`朱記` or regional prefix).
-  * *Steppe/Rus', Byzantine, Islamic, Indic, Japanese:* sphere-specific motif + glyph/monogram/legend tuple (e.g., `(tamga_base, branch_strokes, field)`).
+  * *Western / Imperial colored media:* `(field, pattern, secondary_tincture, charge, charge_tincture, secondary_charge, secondary_charge_tincture, charge_count, charge_layout)` (plus `holding_silhouette` at barony tier).
+  * *Procedure 1 Sinosphere chops:* `(seal_rank, hanzi_text)` (every chop carries a globally unique county/barony-prefixed Hanzi legend; zero generic `鎮朱記` fallbacks).
+  * *Exterior Steppe/Rus', Byzantine, Islamic, Indic, Japanese:* sphere-specific motif + glyph/monogram/legend tuple (e.g., `(tamga_base, branch_strokes, field)`).
 
-* **Era-Grammar-Safe Iterative Graph Coloring:** Wave 0 immutable anchors are pinned first. Collisions are resolved iteratively (verifying each mutation introduces zero new neighbor collisions) using **era-legal territorial cadency**:
-  1. Tincture inversion / counterchanging (all eras);
-  2. Era-legal field division (`per_pale`, `per_fess` for pre-heraldic 867–1052 titles; `bordure`, `chief`, `bend`, `fess`, `chevron` **only** once the title's culture/adoption date has unlocked `culture_era_high_medieval` / `innovation_heraldry`);
-  3. Adjusting charge count (1 → 2 or 3 with valid `charge_layout`) or swapping to a deterministic secondary local geographic/economic charge (guaranteed finite convergence).
+* **Cohort-Preserving, Era-Grammar-Safe Iterative Disambiguation:** Wave 0 immutable anchors are pinned first, and **provincial `cohort_grammar` attributes** (*Gubernat* `rim_pattern`/`umbo_tincture` and *Magistrat* inner `cohort_mark` collars) are **locked against overwrite** so global disambiguation never destroys provincial family resemblance. Collisions are resolved iteratively using **era-legal territorial cadency**:
+  1. Tincture inversion / counterchanging on the central field/charge (all eras);
+  2. Era-legal field division (`per_pale`, `per_fess`, and cradle `pales`/`pales_undy` for pre-heraldic titles; `bordure`, `chief`, `bend`, `per_bend`, `fess`, `chevron`, `barry`, `chequy`, `saltire`, `per_saltire`, `quarterly` **only** once the title's culture/adoption date has unlocked `culture_era_high_medieval` / `innovation_heraldry`);
+  3. Adding a deterministic local `secondary_charge` (two-motif composite emblem), adjusting `charge_count` (1 → 2 or 3 with valid `charge_layout`), or swapping to a secondary domain-specific local charge (guaranteed finite convergence).
 
 * **Canonical Export & Web Bundle Split:**
-  * Stage 4 writes the canonical master artifact `data/title_symbols_v2.json` (plus a transitional backward-compatible `data/title_symbol_adoption.json` until v1 consumers are retired).
-  * `scripts/build_webapp.py` remains the sole writer to `docs/data/`, packaging a **performance-split web bundle** so GitHub Pages startup stays fast (avoiding a 25–40 MB upfront JSON fetch alongside the 32 MB GeoJSON layers):
-    * `docs/data/title_symbols_v2_upper.json`: compact upfront bundle for all `h_*`, `e_*`, `k_*`, `d_*`, `c_*`, `d_et_*`, and Heads of Faith (~2–4 MB).
-    * `docs/data/symbols_baronies/<empire_key>.json`: lazy-loaded per-empire barony symbol shards fetched on demand when zooming to barony tier or opening a barony drawer.
+  * Stage 4 writes the canonical master artifact `data/title_symbols_v2.json`.
+  * `scripts/build_webapp.py` remains the sole writer to `docs/data/`, packaging a **performance-split web bundle** so GitHub Pages startup stays fast (avoiding a 40 MB upfront JSON fetch alongside the 32 MB GeoJSON layers):
+    * `docs/data/title_symbols_v2_upper.json`: compact upfront bundle for all `h_*`, `e_*`, `k_*`, `d_*`, `c_*`, `d_et_*`, and Heads of Faith (`4,801` titles).
+    * `docs/data/symbols_baronies/<empire_key>.json` + `_index.json`: `47` lazy-loaded per-empire barony symbol shards fetched on demand when zooming to barony tier or opening a barony drawer.
 
 ## 4. Target Data Schemas
 
@@ -312,13 +332,14 @@ Assigns **tinctures** (never from house colors), **field divisions**, **physical
 }
 ```
 
-### `data/title_symbols_v2.json` (Stage 4 Master Output)
+### `data/title_symbols_v2.json` (Stage 4 Master Output — with v2.1 Cohort & Office-Signifier Extensions)
 
 ```json
 {
   "d_upper_lorraine": {
     "tier": "duchy",
     "sphere": "tarraconian_administrative",
+    "origin_sphere": "western_tarraconian",
     "medium": "notitia_scutum",
     "medium_label": "Gubernats-Heerschilt (Notitia Shield)",
     "adoption_year": 872,
@@ -329,6 +350,19 @@ Assigns **tinctures** (never from house colors), **field divisions**, **physical
       {"year": 1059, "trigger": "imperial_restoration_recodification", "petitioner_id": 83947316, "medium_after": "notitia_scutum"}
     ],
     "is_provisional_reserve": false,
+    "cohort_grammar": {
+      "parent_regenat": "k_lotharingia",
+      "rim_pattern": "palatine_radiant",
+      "umbo_tincture": "or",
+      "collar_tinctures": null,
+      "provincial_sub_rim": null
+    },
+    "office_signifiers": {
+      "seal_material": null,
+      "external_ornaments": [],
+      "rank_prefix": "GVBERNAT",
+      "holding_silhouette": null
+    },
     "inquest_dossier": {
       "inquest_year": 1059,
       "trigger_type": "imperial_restoration_recodification",
@@ -355,6 +389,8 @@ Assigns **tinctures** (never from house colors), **field divisions**, **physical
       "secondary_tincture": "sable",
       "charge": "none",
       "charge_tincture": null,
+      "secondary_charge": null,
+      "secondary_charge_tincture": null,
       "charge_count": 0,
       "charge_layout": "center"
     },
@@ -365,56 +401,91 @@ Assigns **tinctures** (never from house colors), **field divisions**, **physical
     "rationale": {
       "adoption": "Originated in 872 AD when Count Adalhard of Metz (ID 11646) erected the Duchy of Upper Lorraine from Metz; entered administrative appointment in 1009 AD and was recodified in 1059 AD under Gubernator Amalrich 'the Lucky' (ID 83947316) onto the Notitia command shield.",
       "imagery": "Retains the immobilized civic bipartition of Metz without dynastic house tinctures.",
-      "colours": "Argent and Sable from the immobilized Metz civic seal.",
+      "colours": "Argent and Sable from the immobilized Metz civic seal, framed by the Palatine radiant Notitia rim of Lothringia.",
       "splits": "Simple pre-heraldic per pale division preserved through recodification."
     }
   }
 }
 ```
 
-*(Non-Western titles populate `sphere_payload` with media-specific parameters, e.g., `{"seal_rank": "yin_county", "hanzi": "金州之印", "border_style": "single", "fold_density": "medium"}` for Sinosphere chops, `{"tamga_base": "trident_rurik", "branch_strokes": ["left_barb"]}` for Steppe/Rus', `{"monogram_letters": "ΘΕΟΤΟΚΕ"}` for Byzantine lead seals, or `{"calligraphy_style": "kufic_medallion", "geometric_order": 8}` for Islamic seals.)*
+*(Procedure 1 Sinosphere and exterior non-Western titles populate `sphere_payload` with media-specific parameters, e.g., `{"seal_rank": "yin_county", "hanzi": "金州之印", "border_style": "single", "fold_density": "medium"}` for Sinosphere chops, `{"tamga_base": "trident_rurik", "branch_strokes": ["left_barb"]}` for Steppe/Rus', `{"monogram_letters": "ΘΕΟΤΟΚΕ"}` for Byzantine lead seals, or `{"calligraphy_style": "kufic_medallion", "geometric_order": 8}` for exterior Islamic seals. Annexed non-Sinosphere Roman Imperial offices render on canonical Roman rank `medium` frames while retaining `origin_sphere`, `cohort_grammar.provincial_sub_rim`, and any `sphere_payload` inner glyph parameters.)*
 
-## 5. Renderer & Web Atlas Upgrades (`web/js/symbol_generator.js`, `web/js/app.js`, `scripts/build_webapp.py`)
+## 5. Renderer & Web Atlas Upgrades (`web/js/symbol_generator.js`, `web/js/app.js`, `web/css/styles.css`, `scripts/build_webapp.py`)
 
-To render v2 symbols faithfully in the web atlas without bloating startup payload, refactor `symbol_generator.js` from an 891 KB heuristic generator (which currently embeds ~380 KB of inline `CANONICAL_HERALDRY`) into a **thin deterministic renderer** consuming the v2 bundles:
+To render v2 and v2.1 symbols faithfully in the web atlas without bloating startup payload, `symbol_generator.js` operates as a **thin deterministic renderer** consuming the sharded v2 bundles:
 
 1. **Lazy Sharded Loading (`web/js/app.js` & `scripts/build_webapp.py`):**
-   * Update `scripts/build_webapp.py` to generate and copy `docs/data/title_symbols_v2_upper.json` and `docs/data/symbols_baronies/<empire_key>.json` (replacing `canonical_title_heraldry.json` once tests migrate, while retaining transitional `title_symbol_adoption.json` until retired).
-   * Update `web/js/app.js` to fetch `title_symbols_v2_upper.json` at startup and lazy-fetch the relevant empire's barony shard on demand when inspecting a barony, keeping initial page load well within the 20s E2E budget.
-   * Align unoccupied barony UI policy: either render `provisional_reserve` symbols with a distinct "Provisional Territorial Reserve" badge (removing the blanket `!isUnoccupiedBarony` suppression in `app.js`) or explicitly hide non-Sinosphere reserves while testing their JSON records independently.
-   * Support inspecting `h_*` Hegemonies, `d_et_*` Metropolitan Archdioceses (`vesica_seal`), and Heads of Faith cleanly from the Insignia Gallery and drawer links.
+   * `scripts/build_webapp.py` packages `docs/data/title_symbols_v2_upper.json` (`4,801` upper/ecclesiastical titles) and `47` per-empire shards in `docs/data/symbols_baronies/<empire_key>.json` + `_index.json`.
+   * `web/js/app.js` fetches `title_symbols_v2_upper.json` at startup and lazy-fetches the relevant empire's barony shard on demand when inspecting a barony, keeping initial page load well within the 20s E2E budget.
+   * Renders `provisional_reserve` baronies with an unsealed parchment cartouche and explicit "Provisional Territorial Reserve" dossier context, and supports inspecting `h_*` Hegemonies, `d_et_*` Metropolitan Archdioceses (`vesica_seal`), and Heads of Faith cleanly from the Insignia Gallery and drawer links.
 
-2. **Sinosphere Rank-Differentiated Chops:** Replace the single square chop renderer with a rank-aware builder reading `sphere_payload`—supporting monumental square *Bǎo* (`寶`) with double border, scaled square *Yìn* (`印`) with fold-density levels, and **tall rectangular *Zhūjì* (`朱記`)** for baronies and frontier garrisons.
+2. **Sinosphere Rank-Differentiated Chops:** Rank-aware builder reading `sphere_payload`—supporting monumental square *Bǎo* (`寶`) with double border, scaled square *Yìn* (`印`) with fold-density levels, and **tall rectangular *Zhūjì* (`朱記`)** for baronies and frontier garrisons.
 
-3. **Non-Tarraconian & Pre-Heraldic Vector Builders:** Add dedicated SVG builders for Steppe/Rus' *tamgas*/*znaki* (base glyph + branch stroke primitives), Byzantine cruciform monograms & lead *molybdobulla*, Islamic geometric/calligraphic medallions, Indic *lāñchana* seals, and Heian Japanese *kamon*.
+3. **Non-Tarraconian & Annexed-Motif Vector Builders:** Dedicated SVG builders for Steppe/Rus' *tamgas*/*znaki* (base glyph + branch stroke primitives), Byzantine cruciform monograms & lead *molybdobulla*, Islamic geometric/calligraphic emblems, Indic *lāñchana* motifs, and Heian Japanese *kamon*—renderable both on exterior native silhouettes and **inside canonical Roman rank frames** (with `provincial_sub_rim`) for annexed Imperial provinces (v2.1).
 
-4. **Inquest Dossier Sidebar Card:** Render the simulated `inquest_dossier` (and any `recodification_events`) in the atlas inspector—showing the exact year of the *Inquisitio*, which physical artifacts were found on the ground, which deposed dynastic badges were rejected, and what won confirmation—while preserving accessible `<details>` structure for the rationale drawer.
+4. **Expanded Vector Charge Lexicon & Composite Layout Renderer (v2.1):**
+   * Adds ~20 high-contrast SVG vector primitives (`scales_justice`, `keys_crossed`, `key_single`, `codex_open`, `mitre_episcopal`, `agnus_dei`, `aqueduct_roman`, `bridge_towered`, `galley_oared`, `pick_and_hammer`, `salt_pan`, `olive_branch`, `pomegranate`, `amphora`, `boar_passant`, `bull_passant`, `ram_statant`, `swan_naiant`, `raven_close`, `lions_affronted`).
+   * Renders **two-motif composite emblems** (`[charge, secondary_charge]` in `composite_chief_base`, `in_chief` over ordinary, and flanked layouts) plus all High Medieval ordinaries (`pales`, `pales_undy`, `barry`, `chequy`, `saltire`, `per_bend`, `per_saltire`).
+
+5. ***Notitia* Cohort Frames, Office-Character Signifiers & Holding Silhouettes (v2.1):**
+   * Renders *Notitia*-authentic `rim_pattern` ornaments (`palatine_radiant`, `crenellated_limes`, `wavy_maritime`, `pearl_ecclesiastical`, `double_imperial_fillet`) and `umbo_tincture` bosses on *Gubernat* command shields, plus protected `collar_tinctures` inner cohort rings on *Magistrat* bullae.
+   * Renders seal material grades (`gold_bulla`, `red_wax_bulla`, `lead_bulla`), external office ornaments (`mural_crown`, `limes_lances`, `naval_anchors`), and holding-class silhouettes (`castle_crenellated`, `church_pointed`, `city_stepped`, `reserve_parchment`) on barony badges.
+
+6. **Inquest Dossier Card & Candidate-Facing "Chancellery Roll of Appointments" (*Amts-Matrikel*) Panel:**
+   * Renders the collapsible `inquest_dossier` (and `recodification_events`) in the sidebar inspector, showing the exact year of the *Inquisitio*, examined vs. rejected artifacts, and winning institutional evidence.
+   * **Provincial Roll / Armorial Cohort Grid (v2.1):** When inspecting any Hegemony, Empire, *Regenat* (`k_*`), or *Gubernat* (`d_*`), renders a side-by-side **Chancellery Roll of Subordinate Offices** displaying every immediate child office's SVG symbol, Tarraconian title name, office signifiers, and blazon (filterable by appointment status or holding class) so candidates can visually compare an entire provincial cohort in one view.
 
 ## 6. Verification, Integrity Suite & CI Migration (`tests/test_symbols_v2.py`)
 
-Before deploying `title_symbols_v2.json` via `scripts/build_webapp.py`, automated tests enforce **nine hard invariants**:
+Before deploying `title_symbols_v2.json` via `scripts/build_webapp.py`, automated tests enforce **twelve hard invariants** (9 baseline v2.0 invariants + 3 audit/v2.1 candidate-legibility invariants):
 
-* **100% Title Coverage:** Every **Hegemony (6)**, **Empire (47)**, **Kingdom (213)**, **Duchy (970)**, **County (3,476)**, **Barony (11,297)**, **Metropolitan Archdiocese (`d_et_*`, 78)**, and **active Head of Faith** resolves to a valid symbol record with zero missing renderer fields (`blazon_tarr`, `blazon_en`, `legend`, `medium`, `medium_label`, `inquest_dossier`).
+* **100% Title Coverage:** Every **Hegemony (6)**, **Empire (47)**, **Kingdom (213)**, **Duchy (970)**, **County (3,476)**, **Barony (11,297)**, **Metropolitan Archdiocese (`d_et_*`, 78)**, and **active Head of Faith (11)** resolves to a valid symbol record with zero missing renderer fields (`blazon_tarr`, `blazon_en`, `legend`, `medium`, `medium_label`, `inquest_dossier`).
 
 * **Zero House-Tincture Leakage:** No administrative title record cites a house tincture source; every personal seal in `character_personal_seals.json` has `is_colorless: true`.
 
 * **Causal Monotonicity & No Retroactive 1194 Leakage:** For every artifact confirmation, upward reuse, downward inheritance, or personal-seal transmission, `source_year <= inquest_year <= adoption_year` (and `birth_year <= seal_adopted_year <= death_year` for character seals); no High Medieval building/commune artifact is deposited prior to the local culture's exact `culture_era_data` `join` year.
 
-* **Inquest Purge Integrity:** Zero artifacts flagged `invalidated_deposed` are ever selected as `winning_evidence`, and every `immobilized: true` mint or corporate seal satisfies the uninterrupted 40-year duration threshold.
+* **Inquest Purge Integrity:** Zero artifacts flagged `invalidated_deposed` or `invalidated_confessional_rupture` are ever selected as `winning_evidence`, and every `immobilized: true` mint or corporate seal satisfies the uninterrupted 40-year duration threshold.
 
 * **Strict Pre-867 Purity:** Zero post-867 vanilla CK3 CoAs appear in `pre867_vetted_symbols.json`.
 
-* **Procedure 1 & 2 Compliance:** Zero Tier 3 Semantic Rupture titles use canting derivation; 100% of Procedure 1 Sinosphere titles use rank-appropriate *Bǎo*/*Yìn*/*Zhūjì* media; 100% of `tenet_aniconism` titles contain zero animate charges.
+* **Procedure 1, Procedure 2 & Confessional Compliance:** Zero Tier 3 Semantic Rupture titles use canting derivation; 100% of Procedure 1 Sinosphere titles use rank-appropriate *Bǎo*/*Yìn*/*Zhūjì* media with zero generic `鎮朱記` fallbacks; 100% of `tenet_aniconism` titles contain zero animate charges; zero non-Christian faith titles carry Christian cross motifs; zero non-Sinosphere colored shields lack both a division pattern and a charge (unless attested Wave 0/cradle division).
 
-* **Era-Grammar Compliance:** Zero pre-heraldic (867–1052 or pre-`culture_era_high_medieval`) titles—even after Stage 4 disambiguation—use late ordinaries (`bordure`, `chief`, `bend`, `fess`, `chevron`, `quarterly`, `chequy`).
+* **Era-Grammar Compliance:** Zero pre-heraldic (867–1052 or pre-`culture_era_high_medieval`) titles—even after Stage 4 disambiguation—use late High Medieval ordinaries (`bordure`, `chief`, `bend`, `per_bend`, `fess`, `chevron`, `barry`, `chequy`, `saltire`, `per_saltire`, `quarterly`).
 
-* **Zero Collisions & Strict Contrast:** Zero identical sphere-appropriate collision keys across **all 5 adjacency tiers** in `data/ck3_adjacencies.json` (`empires`, `kingdoms`, `duchies`, `counties`, `baronies`) or sibling baronies inside a county (outside intentional medium-differentiated upward/downward pairs), and 100% Rule of Tincture compliance on colored Western/Imperial shields and banners.
+* **100% Global Upper-Tier Uniqueness, Zero Spatial Collisions & Strict Contrast:** **100% global uniqueness within each of the 7 upper tiers** (`hegemony`, `head_of_faith`, `empire`, `kingdom`, `archdiocese`, `duchy`, `county`) and across all `sinosphere_zhuji` baronies; zero identical collision keys across **all 5 adjacency tiers** in `data/ck3_adjacencies.json` or sibling baronies inside a county (outside intentional medium-differentiated upward/downward pairs); and 100% Rule of Tincture compliance (including `secondary_tincture != charge_tincture` and `secondary_charge_tincture` contrast) on colored Western/Imperial shields and banners.
+
+* **Imperial Chancellery Rank-Frame Standardization (v2.1):** 100% of secular offices with `is_in_roman_empire_1194 == true` outside Procedure 1 Sinosphere render on canonical Roman administrative rank media (`imperial_vexillum`, `gonfanon`, `notitia_scutum`, `magistrat_bulla`, `civic_badge`) rather than pre-conquest foreign silhouettes (`indic_lanchana`, `islamic_medallion`, `steppe_tamga`, `byzantine_molybdobulla`).
+
+* **Provincial Cohort Preservation & Holding-Silhouette Alignment (v2.1):** 100% of administrative *Magistrate* (`c_*`) inside a Roman *Gubernat* (`d_*`) retain their parent *Gubernat*'s `cohort_grammar.collar_tinctures` intact after Stage 4 disambiguation, and 100% of `civic_badge` baronies match their exact `holding_type` silhouette (`castle_crenellated`, `church_pointed`, `city_stepped`, `reserve_parchment`).
+
+* **Compositional Diversity & Stock-Charge Ceiling (v2.1):** No single stock charge exceeds `6%` of non-Sinosphere Roman Imperial offices, solid single-centered-charge compositions drop substantially via composite emblems and era-legal ordinaries, and homeland cradle charters (`pales`, `pales_undy`, Metz `per_pale`, Lothringian `bend`) are present on their historical core titles.
 
 * **Byte-Identical Determinism:** Re-running Stages 0–4 on identical inputs yields byte-identical JSON outputs.
 
-### Coordinated CI & Legacy Test Migration
+### Coordinated CI & Test Suite Coverage
 
-Because `.github/workflows/deploy-pages.yml` runs `pytest` before GitHub Pages deployment, migrating `symbol_generator.js` and `build_webapp.py` to v2 requires coordinated updates to the existing test suites in the same PR:
+Because `.github/workflows/deploy-pages.yml` runs `pytest` before GitHub Pages deployment, all pipeline and renderer updates keep three test suites synchronized:
 
-1. **`tests/test_data_integrity.py`:** Retire v1 assertions tightly coupled to the inline `const CANONICAL_HERALDRY = {` table in `symbol_generator.js` and `data/canonical_title_heraldry.json` (~lines 684–1370), replacing them with checks against `docs/data/title_symbols_v2_upper.json`, `docs/data/symbols_baronies/*.json`, and the thin v2 `symbol_generator.js` bundle.
-2. **`tests/test_webapp_e2e.cjs`:** Add Playwright assertions verifying (a) initial load remains well under the 20s startup timeout with `title_symbols_v2_upper.json`, (b) on-demand barony shard loading renders barony symbols cleanly, (c) the v2 Inquest Dossier card renders examined/rejected artifacts, and (d) Sinosphere *Bǎo*/*Yìn*/*Zhūjì* and non-Western SVG builders render with zero console/page errors.
+1. **`tests/test_symbols_v2.py`:** Enforces all hard invariants across Stages 0–4 outputs and skips gitignored intermediate save extracts gracefully in CI.
+2. **`tests/test_data_integrity.py`:** Verifies `docs/data/title_symbols_v2_upper.json`, `docs/data/symbols_baronies/*.json`, `web/js/symbol_generator.js` syntax/brace balance, and synchronized `web/` ↔ `docs/` assets.
+3. **`tests/test_webapp_e2e.cjs`:** Verifies `<20s` startup load, on-demand barony shard loading, the Inquest Dossier card, the v2.1 **Chancellery Roll of Appointments** grid, and zero console/page errors across all SVG media builders.
+
+## 7. Implementation Roadmap (v2.0 Baseline & v2.1 Candidate Legibility Complete)
+
+### Completed (v2.0 Baseline & Audit)
+* **Phases 1–5 + Audit Fixes (Complete):** Save extraction (`scripts/extract_symbol_save_context.py`), Stages 0–4 deterministic simulation pipeline, 9-invariant + global-uniqueness/confessional test suite (`140 passed`), sharded `docs/data/` Web Atlas packaging, thin deterministic `web/js/symbol_generator.js`, and full v1 legacy cleanup.
+
+### Completed (v2.1 Appointment Recognizability & Candidate Legibility)
+* **Phase 6 — Stage 0 & Stage 2 Enrichment (Complete):**
+  * Added `origin_sphere`, `cradle_region`, aggregated `biome_economic_tags`, and office-prestige/jurisdiction flags (`is_metropolis`, `is_imperial_pfalz_or_capital`, `is_naval_prefecture`, `is_university_or_juridical_seat`, `is_mining_seat`, `has_quarry`) in `scripts/symbol_stage0_ingest.py`.
+  * Implemented 989–1059 Tarraconian/Lothringian `cradle_charter` deposition, the 20 new civic/juridical/infrastructure/fauna charges, and two-motif `[charge, secondary_charge]` composite proposals in `scripts/symbol_stage2_simulate_history.py`.
+* **Phase 7 — Stage 3 & Stage 4 Chancellery Recodification, *Notitia* Cohort Grammar & Signifiers (Complete):**
+  * Recodified annexed non-Sinosphere Roman Imperial offices onto canonical Roman rank frames with preserved inner local motifs + `provincial_sub_rim` in `scripts/symbol_stage3_tinctures_and_media.py`.
+  * Generated *Notitia* `cohort_grammar` (*Gubernat* `rim_pattern`/`umbo_tincture` + *Magistrat* `collar_tinctures`), `office_signifiers` (gold/red-wax/lead seal grades, mural crowns, *Limes* lances, naval anchors, codex scrolls, Tarraconian rank legends, barony holding silhouettes), and underused High Medieval ordinaries/multi-charge layouts in `scripts/symbol_stage3_tinctures_and_media.py` and `scripts/symbol_blazon_utils.py`.
+  * Enforced 100% global upper-tier uniqueness, holding-aware barony disambiguation, and post-disambiguation *Gubernat* `collar_tinctures` synchronization in `scripts/symbol_stage4_disambiguation.py`.
+* **Phase 8 — SVG Vector Primitives & "Chancellery Roll of Appointments" Web Atlas View (Complete):**
+  * Added all 20 new vector charge glyphs, composite `[charge, secondary_charge]` dual-tincture layouts, `in_chief`/`in_base` layout support across all Roman media, *Notitia* rim/boss/collar ornaments, office prestige/jurisdiction signifiers, annexed heritage overlays/sub-rims, and castle/church/city/reserve barony silhouettes to `web/js/symbol_generator.js`.
+  * Built the side-by-side **Chancellery Roll of Appointments (*Amts-Matrikel*)** cohort comparison grid with signifier filters and lazy barony shard loading in `web/js/app.js`, `web/index.html`, and `web/css/styles.css`, and rebuilt `docs/` via `scripts/build_webapp.py`.
+* **Phase 9 — v2.1 Verification & Regression Audit (Complete):**
+  * Expanded `tests/test_symbols_v2.py`, `tests/test_data_integrity.py`, and `tests/test_webapp_e2e.cjs` to enforce all 12 hard invariants (including Roman rank-frame standardization, post-Stage-4 cohort collar alignment, holding silhouette alignment, and the `<= 6%` stock-charge ceiling — `144 passed`).

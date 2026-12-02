@@ -1116,7 +1116,8 @@ class TestSymbolGenerator:
         js_content = (DOCS_DIR / "js" / "symbol_generator.js").read_text(encoding="utf-8")
         defined_charges = set(re.findall(r"^\s*([a-zA-Z0-9_]+)\s*:\s*\([^)]*\)\s*=>", js_content, re.MULTILINE))
         used_charges = {r["blazon"]["charge"] for r in v2_upper.values() if r["blazon"].get("charge")}
-        missing_charges = used_charges - defined_charges
+        used_sec_charges = {r["blazon"]["secondary_charge"] for r in v2_upper.values() if r["blazon"].get("secondary_charge")}
+        missing_charges = (used_charges | used_sec_charges) - defined_charges
         assert not missing_charges, f"Charges in v2 upper bundle missing from CHARGES: {missing_charges}"
         for ordinary_charge in ["cross", "fess", "pale", "bend", "chevron", "bordure"]:
             assert ordinary_charge in defined_charges, f"Ordinary charge {ordinary_charge} missing from CHARGES"
@@ -1242,6 +1243,54 @@ def test_title_symbol_v2_web_integration():
     css = (REPO_DIR / "web" / "css" / "styles.css").read_text(encoding="utf-8")
     assert ".symbol-adoption-badge" in css
     assert ".symbol-inquest-details" in css
+    assert ".symbol-signifiers-row" in css
+    assert ".amts-matrikel-card" in css
+
+
+def test_v2_1_candidate_legibility_and_amts_matrikel_integration():
+    """Verifies v2.1 20 new charges, Notitia/Bulla/Holding SVG renderers, and Chancellery Roll UI sync."""
+    new_v21_charges = [
+        "scales_justice", "keys_crossed", "key_single", "codex_open",
+        "mitre_episcopal", "agnus_dei", "aqueduct_roman", "bridge_towered",
+        "galley_oared", "pick_and_hammer", "salt_pan", "olive_branch",
+        "pomegranate", "amphora", "boar_passant", "bull_passant",
+        "ram_statant", "swan_naiant", "raven_close", "lions_affronted",
+    ]
+    for base_dir in (REPO_DIR / "web", DOCS_DIR):
+        js_sym = (base_dir / "js" / "symbol_generator.js").read_text(encoding="utf-8")
+        for chg in new_v21_charges:
+            assert f"{chg}:" in js_sym, f"Missing vector/blazon entry for '{chg}' in {base_dir / 'js' / 'symbol_generator.js'}"
+        for helper in (
+            "renderNotitiaRimPattern",
+            "renderProvincialSubRim",
+            "renderExternalOrnaments",
+            "renderHeritageOverlay",
+            "renderSignifierPillsHtml",
+            "castle_crenellated",
+            "church_pointed",
+            "city_stepped",
+            "reserve_parchment",
+            "gold_bulla",
+            "lead_bulla",
+            "red_wax_bulla",
+        ):
+            assert helper in js_sym, f"Missing v2.1 helper/token '{helper}' in {base_dir / 'js' / 'symbol_generator.js'}"
+
+        html = (base_dir / "index.html").read_text(encoding="utf-8")
+        assert 'id="drawer-chancellery-roll"' in html, f"Missing Chancellery Roll DOM container in {base_dir / 'index.html'}"
+
+        js_app = (base_dir / "js" / "app.js").read_text(encoding="utf-8")
+        assert "function renderChancelleryRoll" in js_app
+        assert "amts-matrikel-card" in js_app
+
+    upper = json.loads((DOCS_DIR / "data" / "title_symbols_v2_upper.json").read_text(encoding="utf-8"))["titles"]
+    assert upper["c_barcelona"]["blazon"].get("secondary_charge") == "roman_gate"
+    assert upper["d_barcelona"]["cohort_grammar"]["rim_pattern"] == "palatine_radiant"
+    assert upper["c_metz"]["cohort_grammar"]["collar_tinctures"] == ["or", "sable"]
+    assert upper["c_roma"]["office_signifiers"]["seal_material"] in ("gold_bulla", "red_wax_bulla", "lead_bulla")
+
+    germany_shard = json.loads((DOCS_DIR / "data" / "symbols_baronies" / "e_germany.json").read_text(encoding="utf-8"))["titles"]
+    assert germany_shard["b_roma"]["office_signifiers"]["holding_silhouette"] in ("castle_crenellated", "church_pointed", "city_stepped")
 
 
 class TestSaintHoldingImagery:

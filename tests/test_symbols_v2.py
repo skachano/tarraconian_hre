@@ -1,8 +1,8 @@
 """
 tests/test_symbols_v2.py
 ------------------------
-Comprehensive verification suite enforcing all nine hard invariants for the
-Tarraconian Title Symbol Generation Pipeline (v2):
+Comprehensive verification suite enforcing all twelve hard invariants for the
+Tarraconian Title Symbol Generation Pipeline (v2 + v2.1):
 
   1. 100% Title Coverage & Schema Completeness (16,098 canonical titles)
   2. Zero House-Tincture Leakage & Colorless Personal Seals
@@ -13,6 +13,9 @@ Tarraconian Title Symbol Generation Pipeline (v2):
   7. Era-Grammar Compliance (Pre-Heraldic vs High Medieval Ordinaries)
   8. Zero 5-Tier Spatial/Sibling Collisions & 100% Rule of Tincture Contrast
   9. End-to-End Byte-Identical Determinism across Stages 0-4
+ 10. Imperial Chancellery Rank-Frame Standardization (v2.1)
+ 11. Provincial Cohort Preservation & Holding-Silhouette Alignment (v2.1)
+ 12. Compositional Diversity, Composite Contrast & Stock-Charge Ceiling (<= 6%) (v2.1)
 """
 
 from __future__ import annotations
@@ -39,6 +42,7 @@ from symbol_blazon_utils import (  # noqa: E402
     ORDINARY_BLAZONS,
     PRE_HERALDIC_PATTERNS,
     TINCTURES,
+    contrasting_tincture,
     is_rule_of_tincture_valid,
 )
 from symbol_stage4_disambiguation import (  # noqa: E402
@@ -66,6 +70,7 @@ VALID_CHARGE_LAYOUTS = {
     "above_below",
     "two_and_one",
     "flanked",
+    "composite_chief_base",
 }
 
 VALID_MEDIA = {
@@ -216,8 +221,12 @@ def test_invariant_1_required_renderer_fields_and_valid_enums(v2_titles: dict[st
             invalid_enums.append((tk, "pattern", b["pattern"]))
         if b["charge"] not in CHARGE_BLAZONS:
             invalid_enums.append((tk, "charge", b["charge"]))
+        if b.get("secondary_charge") is not None and b["secondary_charge"] not in CHARGE_BLAZONS:
+            invalid_enums.append((tk, "secondary_charge", b["secondary_charge"]))
         if b["charge_tincture"] is not None and b["charge_tincture"] not in TINCTURES:
             invalid_enums.append((tk, "charge_tincture", b["charge_tincture"]))
+        if b.get("secondary_charge_tincture") is not None and b["secondary_charge_tincture"] not in TINCTURES:
+            invalid_enums.append((tk, "secondary_charge_tincture", b["secondary_charge_tincture"]))
         if b["secondary_tincture"] is not None and b["secondary_tincture"] not in TINCTURES:
             invalid_enums.append((tk, "secondary_tincture", b["secondary_tincture"]))
         if b["charge_layout"] not in VALID_CHARGE_LAYOUTS:
@@ -639,3 +648,182 @@ def test_invariant_9_byte_identical_determinism_stages_0_to_4() -> None:
 
     after = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in tracked_outputs}
     assert after == before, f"Non-deterministic stage output(s): { {k: (before[k][:12], after[k][:12]) for k in before if before[k] != after[k]} }"
+
+
+# =============================================================================
+# Invariant 10: Imperial Chancellery Rank-Frame Standardization (v2.1)
+# =============================================================================
+ROMAN_SECULAR_RANK_MEDIA = {
+    "hegemony": "vexillum",
+    "empire": "vexillum",
+    "kingdom": "gonfanon",
+    "duchy": "notitia_scutum",
+    "county": "bulla_seal",
+    "barony": "civic_badge",
+}
+FOREIGN_NON_ROMAN_MEDIA = {
+    "indic_lanchana",
+    "islamic_medallion",
+    "steppe_tamga",
+    "byzantine_molybdobulla",
+    "japanese_kamon",
+}
+
+
+def test_invariant_10_imperial_rank_frame_standardization(
+    stage0_titles: dict[str, Any],
+    v2_titles: dict[str, Any],
+) -> None:
+    bad_frames = []
+    missing_origin = []
+
+    for tk, s0 in stage0_titles.items():
+        if not s0.get("is_in_roman_empire_1194"):
+            continue
+        tier = s0["tier"]
+        if tier in ("archdiocese", "head_of_faith"):
+            continue
+        rec = v2_titles[tk]
+        med = rec["medium"]
+        if med.startswith("sinosphere_"):
+            continue
+        expected_med = ROMAN_SECULAR_RANK_MEDIA[tier]
+        if med != expected_med or med in FOREIGN_NON_ROMAN_MEDIA:
+            bad_frames.append((tk, tier, med, expected_med))
+        # Annexed foreign spheres retain origin_sphere metadata when applicable
+        if rec.get("origin_sphere") and rec["origin_sphere"] not in (
+            "tarraconian_administrative", "western_european", "african_other", "sinosphere",
+            "byzantine", "islamic", "steppe_rus", "indic", "japanese",
+        ):
+            missing_origin.append((tk, rec.get("origin_sphere")))
+
+    assert not bad_frames, f"Roman secular offices off canonical rank medium: {bad_frames[:10]}"
+    assert not missing_origin, f"Invalid origin_sphere values: {missing_origin[:10]}"
+
+
+# =============================================================================
+# Invariant 11: Provincial Cohort Preservation & Holding-Silhouette Alignment
+# =============================================================================
+HOLDING_TO_SILHOUETTE = {
+    "castle": "castle_crenellated",
+    "church": "church_pointed",
+    "city": "city_stepped",
+    "unoccupied": "reserve_parchment",
+}
+VALID_NOTITIA_RIMS = {
+    "palatine_radiant",
+    "crenellated_limes",
+    "wavy_maritime",
+    "pearl_ecclesiastical",
+    "double_imperial_fillet",
+    "dentil_notitia",
+}
+
+
+def test_invariant_11_cohort_preservation_and_holding_silhouettes(
+    stage0_titles: dict[str, Any],
+    v2_titles: dict[str, Any],
+) -> None:
+    bad_duchy_cohorts = []
+    bad_county_collars = []
+    bad_holding_silhouettes = []
+    gubernat_collars: dict[str, tuple[str, ...]] = {}
+
+    for tk, s0 in stage0_titles.items():
+        rec = v2_titles[tk]
+        tier = rec["tier"]
+        is_roman = bool(s0.get("is_in_roman_empire_1194"))
+        med = rec["medium"]
+        cg = rec.get("cohort_grammar") or {}
+        sig = rec.get("office_signifiers") or {}
+
+        if tier == "duchy" and is_roman and not med.startswith("sinosphere_") and rec["sphere"] not in NON_WESTERN_EXEMPT_SPHERES:
+            if cg.get("rim_pattern") not in VALID_NOTITIA_RIMS or cg.get("umbo_tincture") not in TINCTURES:
+                bad_duchy_cohorts.append((tk, cg.get("rim_pattern"), cg.get("umbo_tincture")))
+
+        if tier == "county" and is_roman and not med.startswith("sinosphere_") and rec["sphere"] not in NON_WESTERN_EXEMPT_SPHERES:
+            collar = cg.get("collar_tinctures")
+            parent_d = cg.get("parent_gubernat")
+            if not isinstance(collar, list) or len(collar) != 2 or any(t not in TINCTURES for t in collar):
+                bad_county_collars.append((tk, collar, "invalid_shape"))
+            else:
+                if parent_d and parent_d in v2_titles:
+                    d_blz = v2_titles[parent_d]["blazon"]
+                    d_field = d_blz["field"]
+                    d_acc = d_blz.get("charge_tincture") or d_blz.get("secondary_tincture") or contrasting_tincture(d_field)
+                    expected_collar = [d_field, d_acc]
+                    if collar != expected_collar:
+                        bad_county_collars.append((tk, collar, f"expected_{expected_collar}_from_{parent_d}"))
+                if parent_d:
+                    prev = gubernat_collars.setdefault(parent_d, tuple(collar))
+                    if tuple(collar) != prev:
+                        bad_county_collars.append((tk, tuple(collar), f"cohort_mismatch_with_{prev}"))
+
+        if tier == "barony" and med == "civic_badge":
+            ht = s0.get("holding_type") or "unoccupied"
+            expected_sil = HOLDING_TO_SILHOUETTE.get(ht, "reserve_parchment")
+            if sig.get("holding_silhouette") != expected_sil:
+                bad_holding_silhouettes.append((tk, ht, sig.get("holding_silhouette"), expected_sil))
+
+    assert not bad_duchy_cohorts, f"Roman duchies missing Notitia rim/umbo cohort grammar: {bad_duchy_cohorts[:10]}"
+    assert not bad_county_collars, f"Roman counties lost or altered Gubernat collar_tinctures: {bad_county_collars[:10]}"
+    assert not bad_holding_silhouettes, f"Civic badge baronies mismatched holding silhouettes: {bad_holding_silhouettes[:10]}"
+
+
+# =============================================================================
+# Invariant 12: Compositional Diversity, Composites & Stock-Charge Ceiling
+# =============================================================================
+def test_invariant_12_compositional_diversity_stock_ceiling_and_composites(
+    stage0_titles: dict[str, Any],
+    v2_titles: dict[str, Any],
+) -> None:
+    roman_sec = [
+        rec for tk, rec in v2_titles.items()
+        if stage0_titles[tk].get("is_in_roman_empire_1194")
+        and rec["tier"] not in ("archdiocese", "head_of_faith")
+        and not rec["medium"].startswith("sinosphere_")
+    ]
+    assert len(roman_sec) > 10000
+
+    charge_counts = Counter(
+        rec["blazon"]["charge"] for rec in roman_sec if rec["blazon"].get("charge") not in (None, "none")
+    )
+    top_charge, top_count = charge_counts.most_common(1)[0]
+    top_share = top_count / len(roman_sec)
+    assert top_share <= 0.06, f"Stock charge '{top_charge}' exceeds 6% ceiling ({top_share:.2%}, {top_count}/{len(roman_sec)})"
+
+    bad_composites = []
+    composite_count = 0
+    for tk, rec in v2_titles.items():
+        b = rec["blazon"]
+        sec_chg = b.get("secondary_charge")
+        if not sec_chg or sec_chg == "none":
+            continue
+        composite_count += 1
+        sec_tinc = b.get("secondary_charge_tincture")
+        if sec_chg == b["charge"] or sec_chg not in CHARGE_BLAZONS or sec_tinc not in TINCTURES:
+            bad_composites.append((tk, b["charge"], sec_chg, sec_tinc))
+            continue
+        if rec["sphere"] not in NON_WESTERN_EXEMPT_SPHERES and not rec["medium"].startswith("sinosphere_"):
+            if not is_rule_of_tincture_valid(b["field"], sec_tinc):
+                bad_composites.append((tk, "RoT_field", b["field"], sec_tinc))
+            elif b["pattern"] != "solid" and b.get("secondary_tincture") == sec_tinc:
+                bad_composites.append((tk, "matches_secondary_tincture", b.get("secondary_tincture"), sec_tinc))
+
+    assert composite_count >= 1500, f"Expected substantial composite emblem adoption, found {composite_count}"
+    assert not bad_composites, f"Invalid composite charge or contrast: {bad_composites[:10]}"
+
+    # High Medieval ordinaries actively used in the atlas
+    used_patterns = Counter(rec["blazon"]["pattern"] for rec in v2_titles.values())
+    for pat in ("pales", "pales_undy", "barry", "chequy", "saltire", "per_bend", "per_saltire"):
+        assert used_patterns[pat] > 0, f"Ordinary '{pat}' has 0 uses in v2_titles"
+
+    # Historical cradle charter anchors intact
+    assert v2_titles["c_metz"]["blazon"]["pattern"] == "per_pale"
+    assert v2_titles["c_metz"]["blazon"]["field"] == "argent"
+    assert v2_titles["c_metz"]["blazon"]["secondary_tincture"] == "sable"
+    assert v2_titles["d_upper_lorraine"]["blazon"]["charge"] == "alerion"
+    assert v2_titles["c_barcelona"]["blazon"]["field"] == "or"
+    assert v2_titles["c_barcelona"]["blazon"]["secondary_tincture"] == "gules"
+    assert v2_titles["c_tarragona"]["blazon"]["field"] == "or"
+    assert v2_titles["c_tarragona"]["blazon"]["secondary_tincture"] == "gules"

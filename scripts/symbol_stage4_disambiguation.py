@@ -30,23 +30,20 @@ from pathlib import Path
 from typing import Any
 
 from symbol_blazon_utils import (
+    ANIMATE_CHARGES,
+    CHRISTIAN_CONFESSIONAL_CHARGES as CHRISTIAN_ONLY_CHARGES,
     PRE_HERALDIC_PATTERNS,
     TINCTURES,
     contrasting_tincture,
     format_blazons,
     is_rule_of_tincture_valid,
+    pick_secondary_charge_tincture,
 )
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data"
 
 NON_WESTERN_EXEMPT_SPHERES = {"sinosphere", "byzantine", "islamic", "steppe_rus", "indic", "japanese"}
-
-ANIMATE_CHARGES = {
-    "eagle_double", "alerion", "lion_rampant", "dragon", "stag_attired",
-    "bear_rampant", "horse_courant", "wolf_statant", "fish_twin",
-    "falcon_perched", "escallop", "stag_attire",
-}
 
 WESTERN_COLOR_PAIRS: list[tuple[str, str]] = [
     ("gules", "or"), ("or", "gules"),
@@ -73,12 +70,20 @@ ISLAMIC_ANICONIC_CHARGES = [
     "star_six_pointed", "crescent_moon", "sun_radiant", "wheel_spoked",
     "castrum", "roman_gate", "column_roman", "waves", "mount_triple",
     "oak_branch", "rose_seeded", "sword_crossed", "spear", "anchor",
-    "bridge", "bell", "flanged_mace", "war_hammer", "battleaxe",
+    "bridge", "bridge_towered", "aqueduct_roman", "scales_justice",
+    "codex_open", "keys_crossed", "key_single", "olive_branch",
+    "pomegranate", "amphora", "pick_and_hammer", "salt_pan",
+    "bell", "flanged_mace", "war_hammer", "battleaxe",
     "wheatsheaf_garb", "grape_cluster", "fleur_de_lis", "crown",
-    "ship", "shield_escutcheon",
+    "ship", "galley_oared", "shield_escutcheon",
 ]
 
 WESTERN_FALLBACK_CHARGES = [
+    "scales_justice", "codex_open", "keys_crossed", "key_single",
+    "mitre_episcopal", "agnus_dei", "aqueduct_roman", "bridge_towered",
+    "galley_oared", "pick_and_hammer", "salt_pan", "olive_branch",
+    "pomegranate", "amphora", "boar_passant", "bull_passant",
+    "ram_statant", "swan_naiant", "raven_close", "lions_affronted",
     "castrum", "roman_gate", "mount_triple", "bridge", "waves", "bell",
     "cross", "cross_patriarchal", "sword_crossed", "battleaxe", "spear",
     "bow_and_arrow", "rose_seeded", "fleur_de_lis", "wheatsheaf_garb",
@@ -103,11 +108,14 @@ SINO_DISAMBIG_PREFIXES = ["東", "西", "南", "北", "上", "下", "中", "左"
 BYZ_LEAD_CHARGES = [
     "cross_patriarchal", "cross_byzantine", "cross", "spear", "sword_crossed",
     "castrum", "column_roman", "star_six_pointed", "sun_radiant", "anchor",
-    "crozier", "bell", "wheel_spoked", "mount_triple",
+    "crozier", "mitre_episcopal", "agnus_dei", "codex_open", "olive_branch",
+    "bell", "wheel_spoked", "mount_triple", "galley_oared", "aqueduct_roman",
 ]
 
 INDIC_CHARGES = [
     "wheel_spoked", "sun_radiant", "star_six_pointed", "lion_rampant",
+    "lions_affronted", "bull_passant", "swan_naiant", "pomegranate",
+    "olive_branch", "scales_justice", "codex_open", "pick_and_hammer",
     "bow_and_arrow", "sword_crossed", "spear", "castrum", "mount_triple",
     "waves", "rose_seeded", "tree_chestnut", "bell", "column_roman",
     "bridge", "anchor", "falcon_perched", "stag_attired", "horse_courant",
@@ -120,7 +128,12 @@ JAPANESE_CHARGES = [
     "falcon_perched", "dragon", "fleur_de_lis",
 ]
 
-HIGH_MEDIEVAL_PATTERNS = ["solid", "per_pale", "per_fess", "chief", "bordure", "fess", "bend", "chevron", "quarterly"]
+HIGH_MEDIEVAL_PATTERNS = [
+    "solid", "per_pale", "per_fess", "per_bend", "per_bend_sinister",
+    "quarterly", "per_saltire", "fess", "pale", "bend", "bend_sinister",
+    "chevron", "cross", "saltire", "chief", "bordure", "barry", "chequy",
+    "pales", "pales_undy",
+]
 PRE_HERALDIC_PATTERN_LIST = ["solid", "per_pale", "per_fess"]
 
 
@@ -132,14 +145,12 @@ def det_hash_int(seed: str) -> int:
     return int(hashlib.sha256(seed.encode("utf-8")).hexdigest()[:8], 16)
 
 
-CHRISTIAN_ONLY_CHARGES = {"cross", "cross_patriarchal", "cross_jerusalem", "cross_byzantine", "keys_st_peter", "crozier"}
-
-
 def collision_key(rec: dict[str, Any]) -> tuple[Any, ...]:
     """Sphere-appropriate collision key per §3 Stage 4 specification."""
     med = rec["medium"]
     b = rec["blazon"]
     sp = rec.get("sphere_payload") or {}
+    osig = rec.get("office_signifiers") or {}
 
     if med.startswith("sinosphere_"):
         return ("sinosphere", med, sp.get("hanzi") or rec["legend"])
@@ -187,8 +198,11 @@ def collision_key(rec: dict[str, Any]) -> tuple[Any, ...]:
         b["secondary_tincture"],
         b["charge"],
         b["charge_tincture"],
+        b.get("secondary_charge"),
+        b.get("secondary_charge_tincture"),
         b["charge_count"],
         b["charge_layout"],
+        osig.get("holding_silhouette"),
     )
 
 
@@ -197,7 +211,7 @@ def protection_priority(rec: dict[str, Any]) -> int:
     rp = rec["provenance"]["resolution_path"]
     if rp == "wave0_anchor":
         return 6
-    if rp in ("enshrined_holy_relic", "imperial_seal_of_investiture", "historical_unique_standard_or_regalia", "campaign_legend_chronicle"):
+    if rp in ("cradle_charter", "enshrined_holy_relic", "imperial_seal_of_investiture", "historical_unique_standard_or_regalia", "campaign_legend_chronicle"):
         return 5
     if rp in ("mint_die", "cathedral_seal", "commune_seal", "office_chop"):
         return 4
@@ -382,17 +396,27 @@ def mutate_to_resolve(
     orig_sec = b["secondary_tincture"]
     orig_chg = b["charge"]
     orig_ct = b["charge_tincture"]
+    orig_schg = b.get("secondary_charge")
+    orig_sct = b.get("secondary_charge_tincture")
     orig_cnt = b["charge_count"]
     orig_lay = b["charge_layout"]
+
+    def _sync_sec_tincture(nf: str, nsec: str | None) -> None:
+        if b.get("secondary_charge"):
+            b["secondary_charge_tincture"] = pick_secondary_charge_tincture(nf, b.get("charge_tincture"), nsec, seed_off)
+        else:
+            b["secondary_charge_tincture"] = None
 
     # Step 6a: Tincture inversion (swap field <-> charge_tincture)
     if orig_chg != "none" and orig_ct and orig_pat == "solid":
         if is_rule_of_tincture_valid(orig_ct, orig_f):
             b["field"], b["charge_tincture"] = orig_ct, orig_f
+            _sync_sec_tincture(orig_ct, None)
             if collision_key(rec) not in forbidden_keys:
                 rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
                 return f"Tinctures counterchanged ({orig_ct}/{orig_f}) to prevent collision"
             b["field"], b["charge_tincture"] = orig_f, orig_ct
+            b["secondary_charge_tincture"] = orig_sct
 
     # Step 6b: Alternate Rule-of-Tincture-compliant (field, charge_tincture) pair keeping charge & pattern
     for pi in range(len(WESTERN_COLOR_PAIRS)):
@@ -400,10 +424,11 @@ def mutate_to_resolve(
         nsec = contrasting_tincture(nf, orig_sec) if orig_pat != "solid" else None
         nct_use = contrasting_tincture(nf, nct, avoid=nsec) if orig_chg != "none" else None
         b["field"], b["secondary_tincture"], b["charge_tincture"] = nf, nsec, nct_use
+        _sync_sec_tincture(nf, nsec)
         if collision_key(rec) not in forbidden_keys:
             rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
             return f"Field/charge tinctures cadenced ({nf}/{nct_use or nsec})"
-    b["field"], b["secondary_tincture"], b["charge_tincture"] = orig_f, orig_sec, orig_ct
+    b["field"], b["secondary_tincture"], b["charge_tincture"], b["secondary_charge_tincture"] = orig_f, orig_sec, orig_ct, orig_sct
 
     # Step 6c: Era-legal field division (pre_heraldic -> ONLY per_pale/per_fess!)
     sec_candidates = ["or", "argent", "gules", "azure", "sable", "vert", "purpure"]
@@ -417,13 +442,14 @@ def mutate_to_resolve(
             nsec = sc if pat != "solid" else None
             nct_use = contrasting_tincture(orig_f, orig_ct, avoid=nsec) if orig_chg != "none" else None
             b["pattern"], b["secondary_tincture"], b["charge_tincture"] = pat, nsec, nct_use
+            _sync_sec_tincture(orig_f, nsec)
             if collision_key(rec) not in forbidden_keys:
                 rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
                 return f"Era-legal territorial cadency ({pat.replace('_', ' ')}) applied"
-    b["pattern"], b["secondary_tincture"], b["charge_tincture"] = orig_pat, orig_sec, orig_ct
+    b["pattern"], b["secondary_tincture"], b["charge_tincture"], b["secondary_charge_tincture"] = orig_pat, orig_sec, orig_ct, orig_sct
 
-    # Step 6d: Charge count & layout cadency (1 -> 2 flanked / 3 two_and_one)
-    if orig_chg != "none" and orig_chg not in ("waves", "bridge", "mount_triple", "keys_st_peter", "fish_twin", "sword_crossed"):
+    # Step 6d: Charge count & layout cadency (only when single-motif)
+    if orig_chg != "none" and not orig_schg and orig_chg not in ("waves", "bridge", "mount_triple", "keys_st_peter", "fish_twin", "sword_crossed"):
         for cnt, lay in ((2, "flanked"), (3, "two_and_one"), (2, "above_below")):
             b["charge_count"], b["charge_layout"] = cnt, lay
             if collision_key(rec) not in forbidden_keys:
@@ -431,8 +457,24 @@ def mutate_to_resolve(
                 return f"Charge count cadenced to {cnt} ({lay.replace('_', ' ')})"
     b["charge_count"], b["charge_layout"] = orig_cnt, orig_lay
 
-    # Step 6e: Combined era-legal division + color pair + count + deterministic secondary local charge
+    # Step 6d2: Add complementary composite secondary_charge preserving primary charge
     chg_pool = [c for c in WESTERN_FALLBACK_CHARGES if _charge_ok(c)]
+    if orig_chg != "none" and not orig_schg:
+        for ci in range(len(chg_pool)):
+            cand_sec = chg_pool[(seed_off + ci) % len(chg_pool)]
+            if cand_sec == orig_chg:
+                continue
+            b["secondary_charge"] = cand_sec
+            b["secondary_charge_tincture"] = pick_secondary_charge_tincture(orig_f, b.get("charge_tincture"), orig_sec, seed_off + ci)
+            b["charge_count"] = 1
+            b["charge_layout"] = "composite_chief_base"
+            if collision_key(rec) not in forbidden_keys:
+                rec["blazon_tarr"], rec["blazon_en"] = format_blazons(b, rec["sphere"], med, sp)
+                return f"Composite secondary charge ({cand_sec}) added"
+        b["secondary_charge"], b["secondary_charge_tincture"] = orig_schg, orig_sct
+        b["charge_count"], b["charge_layout"] = orig_cnt, orig_lay
+
+    # Step 6e: Combined era-legal division + color pair + count + deterministic secondary local charge
     for cnt, lay in ((1, "center"), (2, "flanked"), (3, "two_and_one"), (1, "in_chief")):
         for pat in legal_patterns:
             for ci in range(len(chg_pool)):
@@ -447,6 +489,8 @@ def mutate_to_resolve(
                         b["secondary_tincture"] = None
                         b["charge"] = nchg
                         b["charge_tincture"] = contrasting_tincture(nf, nct)
+                        b["secondary_charge"] = None
+                        b["secondary_charge_tincture"] = None
                         b["charge_count"] = cnt
                         b["charge_layout"] = lay
                         if collision_key(rec) not in forbidden_keys:
@@ -463,6 +507,8 @@ def mutate_to_resolve(
                             b["secondary_tincture"] = sc
                             b["charge"] = nchg
                             b["charge_tincture"] = nct_use
+                            b["secondary_charge"] = None
+                            b["secondary_charge_tincture"] = None
                             b["charge_count"] = cnt
                             b["charge_layout"] = lay
                             if collision_key(rec) not in forbidden_keys:
@@ -655,6 +701,33 @@ def main() -> None:
 
     log(f"  Global within-tier & Sinosphere uniqueness pass: {global_tier_resolved} titles cadenced")
 
+    # Pass 3: Re-sync child county & barony cohort_grammar.collar_tinctures to their
+    # parent Gubernat's final post-disambiguation [field, accent] blazon tinctures.
+    collar_resynced = 0
+    for tk, rec in stage3.items():
+        if rec["tier"] not in ("county", "barony"):
+            continue
+        if rec["medium"].startswith("sinosphere_") or rec["sphere"] in NON_WESTERN_EXEMPT_SPHERES:
+            continue
+        cg = rec.get("cohort_grammar")
+        if not cg or not cg.get("collar_tinctures"):
+            continue
+        dk = cg.get("parent_gubernat")
+        if not dk or dk not in stage3:
+            continue
+        d_rec = stage3[dk]
+        d_field = d_rec["blazon"]["field"]
+        d_acc = (
+            d_rec["blazon"].get("charge_tincture")
+            or d_rec["blazon"].get("secondary_tincture")
+            or contrasting_tincture(d_field)
+        )
+        new_collar = [d_field, d_acc]
+        if cg["collar_tinctures"] != new_collar:
+            cg["collar_tinctures"] = new_collar
+            collar_resynced += 1
+    log(f"  Post-disambiguation Gubernat collar sync: {collar_resynced} child offices aligned")
+
     final_collisions = find_colliding_edges()
     assert len(final_collisions) == 0, f"Unresolved collisions remain: {len(final_collisions)} sample={final_collisions[:5]}"
 
@@ -678,9 +751,11 @@ def main() -> None:
         if rec["sphere"] not in NON_WESTERN_EXEMPT_SPHERES and not rec["medium"].startswith("sinosphere_"):
             if b["charge"] != "none" and not is_rule_of_tincture_valid(b["field"], b["charge_tincture"]):
                 rot_violations += 1
+            if b.get("secondary_charge") and not is_rule_of_tincture_valid(b["field"], b.get("secondary_charge_tincture")):
+                rot_violations += 1
             if b["pattern"] != "solid" and not is_rule_of_tincture_valid(b["field"], b["secondary_tincture"]):
                 rot_violations += 1
-        if title_aniconic[tk] and b["charge"] in ANIMATE_CHARGES:
+        if title_aniconic[tk] and (b["charge"] in ANIMATE_CHARGES or b.get("secondary_charge") in ANIMATE_CHARGES):
             anic_violations += 1
 
     assert rot_violations == 0, f"Post-disambiguation Rule of Tincture violations: {rot_violations}"

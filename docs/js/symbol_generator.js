@@ -837,6 +837,239 @@
         <path d="M 56 46 C 59 36, 60 28, 54 22 C 58 30, 60 38, 60 44 Z" />
         <path d="M 65 24 C 68 18, 76 16, 80 14 C 77 19, 72 26, 68 30 Z" />
       </g>
+    `,
+
+    // 14. Judicial Scales of Justice (scales_justice)
+    scales_justice: (color = PALETTE.or, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.4" stroke-linejoin="round">
+        <rect x="48" y="16" width="4" height="62" rx="1" />
+        <path d="M 34 80 L 66 80 L 70 86 L 30 86 Z" />
+        <circle cx="50" cy="14" r="4" />
+        <path d="M 18 28 L 82 28 L 80 32 L 20 32 Z" />
+        <line x1="22" y1="32" x2="14" y2="56" stroke="${accent}" stroke-width="1.4" />
+        <line x1="22" y1="32" x2="30" y2="56" stroke="${accent}" stroke-width="1.4" />
+        <path d="M 12 56 C 12 66, 32 66, 32 56 Z" />
+        <line x1="78" y1="32" x2="70" y2="56" stroke="${accent}" stroke-width="1.4" />
+        <line x1="78" y1="32" x2="86" y2="56" stroke="${accent}" stroke-width="1.4" />
+        <path d="M 68 56 C 68 66, 88 66, 88 56 Z" />
+      </g>
+    `,
+
+    // 15. Crossed Civic Keys in Saltire (keys_crossed)
+    keys_crossed: (color = PALETTE.or, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.4" stroke-linejoin="round">
+        <g transform="rotate(40 50 50)">
+          <circle cx="50" cy="78" r="9" fill="none" stroke="${color}" stroke-width="4" />
+          <circle cx="50" cy="78" r="9" fill="none" stroke="${accent}" stroke-width="1.2" />
+          <rect x="48" y="16" width="4" height="54" />
+          <rect x="52" y="18" width="9" height="4" />
+          <rect x="52" y="26" width="7" height="4" />
+        </g>
+        <g transform="rotate(-40 50 50)">
+          <circle cx="50" cy="78" r="9" fill="none" stroke="${color}" stroke-width="4" />
+          <circle cx="50" cy="78" r="9" fill="none" stroke="${accent}" stroke-width="1.2" />
+          <rect x="48" y="16" width="4" height="54" />
+          <rect x="39" y="18" width="9" height="4" />
+          <rect x="41" y="26" width="7" height="4" />
+        </g>
+      </g>
+    `,
+
+    // 16. Single Gate Key Erect (key_single)
+    key_single: (color = PALETTE.or, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.4" stroke-linejoin="round">
+        <circle cx="50" cy="76" r="11" />
+        <circle cx="50" cy="76" r="5" fill="${accent}" />
+        <rect x="47" y="16" width="6" height="50" rx="1" />
+        <rect x="53" y="18" width="14" height="5" />
+        <rect x="53" y="28" width="10" height="5" />
+        <rect x="44" y="42" width="12" height="4" />
+      </g>
+    `,
+
+    // 17. Open Law Codex / Scriptorium Book (codex_open)
+    codex_open: (color = PALETTE.argent, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.4" stroke-linejoin="round">
+        <rect x="14" y="28" width="72" height="50" rx="2" fill="${accent}" />
+        <path d="M 18 26 C 30 22, 42 24, 50 32 L 50 74 C 42 68, 30 66, 18 70 Z" fill="${color}" />
+        <path d="M 82 26 C 70 22, 58 24, 50 32 L 50 74 C 58 68, 70 66, 82 70 Z" fill="${color}" />
+        <line x1="24" y1="36" x2="43" y2="39" stroke="${accent}" stroke-width="1.5" />
+        <line x1="24" y1="45" x2="43" y2="48" stroke="${accent}" stroke-width="1.5" />
+        <line x1="24" y1="54" x2="43" y2="57" stroke="${accent}" stroke-width="1.5" />
+        <line x1="76" y1="36" x2="57" y2="39" stroke="${accent}" stroke-width="1.5" />
+        <line x1="76" y1="45" x2="57" y2="48" stroke="${accent}" stroke-width="1.5" />
+        <line x1="76" y1="54" x2="57" y2="57" stroke="${accent}" stroke-width="1.5" />
+      </g>
+    `,
+
+    // 18. Episcopal Mitre (mitre_episcopal)
+    mitre_episcopal: (color = PALETTE.argent, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.4" stroke-linejoin="round">
+        <path d="M 32 70 L 24 88 L 36 86 L 44 70 Z" />
+        <path d="M 68 70 L 76 88 L 64 86 L 56 70 Z" />
+        <path d="M 28 70 L 26 46 C 32 28, 42 18, 50 12 C 58 18, 68 28, 74 46 L 72 70 Z" />
+        <rect x="26" y="64" width="48" height="8" rx="1" />
+        <line x1="50" y1="20" x2="50" y2="64" stroke="${accent}" stroke-width="3" />
+        <line x1="34" y1="42" x2="66" y2="42" stroke="${accent}" stroke-width="3" />
+      </g>
+    `,
+
+    // 19. Paschal Lamb / Agnus Dei (agnus_dei)
+    agnus_dei: (color = PALETTE.argent, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.4" stroke-linejoin="round">
+        <circle cx="34" cy="36" r="10" fill="none" stroke="${color}" stroke-width="2" />
+        <line x1="52" y1="16" x2="52" y2="62" stroke="${accent}" stroke-width="2" />
+        <polygon points="52,16 78,22 72,30 52,32" fill="${color}" />
+        <path d="M 36 44 C 34 40, 38 34, 46 36 C 54 38, 68 40, 72 48 C 75 56, 70 66, 62 66 L 62 82 L 56 82 L 56 66 L 44 66 L 44 82 L 38 82 L 38 64 C 32 62, 28 54, 26 48 L 20 46 C 18 42, 24 34, 34 36 Z" />
+      </g>
+    `,
+
+    // 20. Roman Aqueduct (aqueduct_roman)
+    aqueduct_roman: (color = PALETTE.argent, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.4" stroke-linejoin="round">
+        <rect x="12" y="24" width="76" height="8" rx="1" />
+        <path d="M 16 32 L 16 54 L 22 54 L 22 42 C 22 36, 32 36, 32 42 L 32 54 L 38 54 L 38 42 C 38 36, 48 36, 48 42 L 48 54 L 54 54 L 54 42 C 54 36, 64 36, 64 42 L 64 54 L 70 54 L 70 42 C 70 36, 80 36, 80 42 L 80 54 L 84 54 L 84 32 Z" />
+        <rect x="14" y="52" width="72" height="5" />
+        <path d="M 16 57 L 16 84 L 24 84 L 24 68 C 24 60, 42 60, 42 68 L 42 84 L 58 84 L 58 68 C 58 60, 76 60, 76 68 L 76 84 L 84 84 L 84 57 Z" />
+      </g>
+    `,
+
+    // 21. Towered Bridge (bridge_towered)
+    bridge_towered: (color = PALETTE.argent, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.4" stroke-linejoin="round">
+        <rect x="42" y="16" width="16" height="38" />
+        <polygon points="42,16 42,11 46,11 46,14 50,14 50,11 54,11 54,14 58,14 58,16" />
+        <rect x="47" y="28" width="6" height="12" fill="${accent}" />
+        <path d="M 14 52 L 86 52 L 86 84 L 74 84 L 74 68 C 74 60, 58 60, 58 68 L 58 84 L 42 84 L 42 68 C 42 60, 26 60, 26 68 L 26 84 L 14 84 Z" />
+      </g>
+    `,
+
+    // 22. Oared Mediterranean Galley (galley_oared)
+    galley_oared: (color = PALETTE.or, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.4" stroke-linejoin="round">
+        <line x1="50" y1="16" x2="50" y2="62" stroke="${accent}" stroke-width="2.5" />
+        <path d="M 28 24 C 46 22, 64 26, 72 44 C 54 46, 36 44, 24 46 Z" />
+        <path d="M 14 56 L 86 56 L 78 68 L 22 68 L 10 60 Z" />
+        <line x1="28" y1="66" x2="22" y2="82" stroke="${accent}" stroke-width="1.8" />
+        <line x1="38" y1="66" x2="34" y2="82" stroke="${accent}" stroke-width="1.8" />
+        <line x1="50" y1="66" x2="48" y2="82" stroke="${accent}" stroke-width="1.8" />
+        <line x1="62" y1="66" x2="60" y2="82" stroke="${accent}" stroke-width="1.8" />
+        <line x1="72" y1="66" x2="72" y2="82" stroke="${accent}" stroke-width="1.8" />
+      </g>
+    `,
+
+    // 23. Miner Pick and Hammer (pick_and_hammer)
+    pick_and_hammer: (color = PALETTE.argent, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.4" stroke-linejoin="round">
+        <g transform="rotate(42 50 52)">
+          <rect x="48" y="22" width="4" height="60" rx="1" />
+          <path d="M 26 28 C 38 18, 62 18, 74 28 L 70 33 C 58 26, 42 26, 30 33 Z" />
+        </g>
+        <g transform="rotate(-42 50 52)">
+          <rect x="48" y="22" width="4" height="60" rx="1" />
+          <rect x="36" y="20" width="28" height="12" rx="1" />
+        </g>
+      </g>
+    `,
+
+    // 24. Salt Pan with Crystals (salt_pan)
+    salt_pan: (color = PALETTE.argent, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.4" stroke-linejoin="round">
+        <polygon points="50,20 62,36 50,52 38,36" />
+        <polygon points="28,32 37,44 28,56 19,44" />
+        <polygon points="72,32 81,44 72,56 63,44" />
+        <path d="M 16 62 L 84 62 L 76 80 L 24 80 Z" />
+        <line x1="12" y1="62" x2="88" y2="62" stroke="${accent}" stroke-width="2" />
+      </g>
+    `,
+
+    // 25. Olive Branch (olive_branch)
+    olive_branch: (color = PALETTE.vert, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.3" stroke-linejoin="round">
+        <path d="M 22 84 C 36 66, 52 46, 76 18" fill="none" stroke="${accent}" stroke-width="2.5" stroke-linecap="round" />
+        <ellipse cx="42" cy="54" rx="10" ry="4" transform="rotate(-55 42 54)" />
+        <ellipse cx="56" cy="40" rx="10" ry="4" transform="rotate(-55 56 40)" />
+        <ellipse cx="68" cy="24" rx="9" ry="3.5" transform="rotate(-40 68 24)" />
+        <ellipse cx="54" cy="58" rx="10" ry="4" transform="rotate(15 54 58)" />
+        <ellipse cx="66" cy="42" rx="10" ry="4" transform="rotate(15 66 42)" />
+        <circle cx="38" cy="68" r="4" />
+        <circle cx="60" cy="50" r="4" />
+      </g>
+    `,
+
+    // 26. Pomegranate Slipped (pomegranate)
+    pomegranate: (color = PALETTE.or, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.4" stroke-linejoin="round">
+        <polygon points="40,26 44,14 50,22 56,14 60,26" />
+        <path d="M 50 78 L 50 88" stroke="${accent}" stroke-width="2.4" />
+        <path d="M 50 26 C 72 26, 80 42, 76 58 C 72 72, 60 78, 50 78 C 40 78, 28 72, 24 58 C 20 42, 28 26, 50 26 Z" />
+        <path d="M 40 46 C 45 42, 55 42, 60 46 C 62 56, 56 66, 50 68 C 44 66, 38 56, 40 46 Z" fill="${accent}" opacity="0.25" />
+        <circle cx="46" cy="52" r="2.2" fill="${accent}" />
+        <circle cx="54" cy="52" r="2.2" fill="${accent}" />
+        <circle cx="50" cy="60" r="2.2" fill="${accent}" />
+      </g>
+    `,
+
+    // 27. Roman Amphora (amphora)
+    amphora: (color = PALETTE.or, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.4" stroke-linejoin="round">
+        <path d="M 42 22 C 26 22, 22 38, 34 44" fill="none" stroke="${color}" stroke-width="4" />
+        <path d="M 58 22 C 74 22, 78 38, 66 44" fill="none" stroke="${color}" stroke-width="4" />
+        <rect x="40" y="16" width="20" height="5" rx="1" />
+        <path d="M 43 21 L 43 32 C 30 38, 28 58, 42 74 L 46 86 L 54 86 L 58 74 C 72 58, 70 38, 57 32 L 57 21 Z" />
+        <line x1="35" y1="48" x2="65" y2="48" stroke="${accent}" stroke-width="1.5" />
+      </g>
+    `,
+
+    // 28. Boar Passant (boar_passant)
+    boar_passant: (color = PALETTE.sable, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.3" stroke-linejoin="round">
+        <path d="M 16 54 L 28 46 L 30 38 C 38 30, 58 30, 74 36 C 80 38, 84 44, 84 52 L 80 64 L 74 64 L 74 78 L 68 78 L 68 62 L 42 62 L 42 78 L 36 78 L 36 62 L 26 58 Z" />
+        <path d="M 18 52 L 24 48 L 22 44 Z" fill="${PALETTE.argent}" />
+        <circle cx="30" cy="44" r="1.5" fill="${PALETTE.argent}" />
+      </g>
+    `,
+
+    // 29. Bull Passant (bull_passant)
+    bull_passant: (color = PALETTE.gules, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.3" stroke-linejoin="round">
+        <path d="M 22 30 C 16 24, 18 18, 26 22 C 28 24, 28 28, 30 32" fill="none" stroke="${PALETTE.argent}" stroke-width="2.5" />
+        <path d="M 20 34 L 26 30 L 38 34 L 74 36 C 80 38, 84 44, 82 54 L 76 58 L 76 78 L 70 78 L 70 60 L 42 60 L 42 78 L 36 78 L 36 60 L 24 54 L 18 46 Z" />
+      </g>
+    `,
+
+    // 30. Ram Statant (ram_statant)
+    ram_statant: (color = PALETTE.argent, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.3" stroke-linejoin="round">
+        <path d="M 30 28 C 22 18, 38 14, 42 26 C 44 32, 36 36, 32 32" fill="none" stroke="${PALETTE.or}" stroke-width="3" />
+        <path d="M 18 44 L 26 32 L 40 36 L 74 38 C 80 42, 80 54, 72 60 L 72 78 L 66 78 L 66 60 L 42 60 L 42 78 L 36 78 L 36 58 L 22 54 Z" />
+      </g>
+    `,
+
+    // 31. Swan Naiant (swan_naiant)
+    swan_naiant: (color = PALETTE.argent, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.3" stroke-linejoin="round">
+        <path d="M 20 30 L 28 28 C 32 18, 40 20, 38 30 C 36 40, 32 48, 38 54 C 48 44, 68 44, 78 54 L 70 68 L 28 68 C 22 62, 26 48, 30 36 Z" />
+        <path d="M 14 74 Q 26 68, 38 74 T 62 74 T 86 74" fill="none" stroke="${PALETTE.azure}" stroke-width="2.5" />
+      </g>
+    `,
+
+    // 32. Raven Close (raven_close)
+    raven_close: (color = PALETTE.sable, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.3" stroke-linejoin="round">
+        <path d="M 18 32 L 30 28 C 36 22, 46 24, 48 32 L 74 66 L 62 66 L 54 58 L 52 74 L 58 80 L 42 80 L 46 62 C 34 58, 28 46, 30 36 Z" />
+        <circle cx="37" cy="30" r="1.6" fill="${PALETTE.argent}" />
+      </g>
+    `,
+
+    // 33. Two Lions Combatant / Affronted (lions_affronted)
+    lions_affronted: (color = PALETTE.or, scale = 1, cx = 110, cy = 110, accent = PALETTE.sable) => `
+      <g transform="translate(${cx}, ${cy}) scale(${scale}) translate(-50, -50)" fill="${color}" stroke="${accent}" stroke-width="1.3" stroke-linejoin="round">
+        <path d="M 22 78 L 24 58 L 16 42 L 26 24 L 38 26 L 44 38 L 36 44 L 44 50 L 36 58 L 38 78 Z" />
+        <path d="M 78 78 L 76 58 L 84 42 L 74 24 L 62 26 L 56 38 L 64 44 L 56 50 L 64 58 L 62 78 Z" />
+        <circle cx="32" cy="31" r="2" fill="${accent}" />
+        <circle cx="68" cy="31" r="2" fill="${accent}" />
+      </g>
     `
 
   };
@@ -914,7 +1147,27 @@
     war_hammer: { tarrNoun: 'Strîthamer van Châtenois', tarrPlural: 'Strîthameren', enNoun: 'chivalric war hammer', enPlural: 'war hammers', enArticle: 'a' },
     flanged_mace: { tarrNoun: 'Flügelflegel-Masse', tarrPlural: 'Flügelflegel-Massen', enNoun: 'flanged war mace', enPlural: 'flanged war maces', enArticle: 'a' },
     chalice: { tarrNoun: 'deckelter Kelch', tarrPlural: 'deckelte Kelche', enNoun: 'covered chalice', enPlural: 'covered chalices', enArticle: 'a' },
-    stag_attire: { tarrNoun: 'Hirzstange', tarrPlural: 'Hirzstangen', enNoun: "stag's attire", enPlural: "stags' attires", enArticle: 'a' }
+    stag_attire: { tarrNoun: 'Hirzstange', tarrPlural: 'Hirzstangen', enNoun: "stag's attire", enPlural: "stags' attires", enArticle: 'a' },
+    scales_justice: { tarrNoun: 'Richt-Wâge', tarrPlural: 'Richt-Wâgen', enNoun: 'pair of scales', enPlural: 'pairs of scales', enArticle: 'a' },
+    keys_crossed: { tarrNoun: 'gekrützte Slüttele', tarrPlural: 'gekrützte Slüttele', enNoun: 'two keys in saltire', enPlural: 'keys in saltire', enArticle: '' },
+    key_single: { tarrNoun: 'Slüttel', tarrPlural: 'Slüttele', enNoun: 'key', enPlural: 'keys', enArticle: 'a' },
+    codex_open: { tarrNoun: 'offenes Recht-Buoch', tarrPlural: 'offene Recht-Büecher', enNoun: 'open codex', enPlural: 'open codices', enArticle: 'an' },
+    mitre_episcopal: { tarrNoun: 'Bischofs-Mîtzel', tarrPlural: 'Bischofs-Mîtzeln', enNoun: "bishop's mitre", enPlural: "bishop's mitres", enArticle: 'a' },
+    agnus_dei: { tarrNoun: 'Gotz-Lam mit Fâne', tarrPlural: 'Gotz-Lämber', enNoun: 'Paschal Lamb', enPlural: 'Paschal Lambs', enArticle: 'a' },
+    aqueduct_roman: { tarrNoun: 'rômische Wasserleite', tarrPlural: 'rômische Wasserleiten', enNoun: 'Roman aqueduct', enPlural: 'Roman aqueducts', enArticle: 'a' },
+    bridge_towered: { tarrNoun: 'betürmte Brücke', tarrPlural: 'betürmte Brücken', enNoun: 'towered bridge', enPlural: 'towered bridges', enArticle: 'a' },
+    galley_oared: { tarrNoun: 'rômische Rûder-Galeide', tarrPlural: 'Rûder-Galeiden', enNoun: 'oared galley', enPlural: 'oared galleys', enArticle: 'an' },
+    pick_and_hammer: { tarrNoun: 'Berch-Hammer und Spitzhake', tarrPlural: 'Berch-Hameren', enNoun: "miner's pick and hammer", enPlural: 'picks and hammers', enArticle: 'a' },
+    salt_pan: { tarrNoun: 'Saltz-Pfanne mit Kristallen', tarrPlural: 'Saltz-Pfannen', enNoun: 'salt-pan with crystals', enPlural: 'salt-pans', enArticle: 'a' },
+    olive_branch: { tarrNoun: 'Öl-Twîch', tarrPlural: 'Öl-Twîge', enNoun: 'olive branch', enPlural: 'olive branches', enArticle: 'an' },
+    pomegranate: { tarrNoun: 'Granât-Apfel', tarrPlural: 'Granât-Äpfele', enNoun: 'pomegranate slipped', enPlural: 'pomegranates', enArticle: 'a' },
+    amphora: { tarrNoun: 'Wîn-Amphôre', tarrPlural: 'Wîn-Amphôren', enNoun: 'Roman amphora', enPlural: 'Roman amphorae', enArticle: 'a' },
+    boar_passant: { tarrNoun: 'schreitender Eber', tarrPlural: 'schreitende Ebere', enNoun: 'boar passant', enPlural: 'boars passant', enArticle: 'a' },
+    bull_passant: { tarrNoun: 'schreitender Stîr', tarrPlural: 'schreitende Stîre', enNoun: 'bull passant', enPlural: 'bulls passant', enArticle: 'a' },
+    ram_statant: { tarrNoun: 'stehender Widder', tarrPlural: 'stehende Widdere', enNoun: 'ram statant', enPlural: 'rams statant', enArticle: 'a' },
+    swan_naiant: { tarrNoun: 'swimmender Swân', tarrPlural: 'swimmende Swâne', enNoun: 'swan naiant', enPlural: 'swans naiant', enArticle: 'a' },
+    raven_close: { tarrNoun: 'stehender Rabe', tarrPlural: 'stehende Raben', enNoun: 'raven close', enPlural: 'ravens close', enArticle: 'a' },
+    lions_affronted: { tarrNoun: 'zwên gegenstehende Lôwen', tarrPlural: 'Lôwenpaare', enNoun: 'two lions combatant', enPlural: 'lions combatant', enArticle: '' }
   };
 
   const ORDINARY_BLAZONS = {
@@ -1042,9 +1295,14 @@
     const charge = b.charge || 'none';
     const chargeColorKey = b.charge_tincture || 'or';
     const chargeColor = PALETTE[chargeColorKey] || PALETTE.or;
+    const secondaryCharge = b.secondary_charge || null;
+    const secondaryChargeColorKey = b.secondary_charge_tincture || chargeColorKey;
+    const secondaryChargeColor = PALETTE[secondaryChargeColorKey] || chargeColor;
     const chargeCount = b.charge_count != null ? b.charge_count : (charge === 'none' ? 0 : 1);
     const chargeLayout = b.charge_layout || 'center';
-    const charges = (charge && charge !== 'none' && chargeCount > 0) ? [charge] : [];
+    const charges = (charge && charge !== 'none' && chargeCount > 0)
+      ? ((secondaryCharge && secondaryCharge !== 'none' && secondaryCharge !== charge) ? [charge, secondaryCharge] : [charge])
+      : [];
 
     const sp = rec.sphere_payload || null;
     const hanzi = (sp && sp.hanzi) ? sp.hanzi : '';
@@ -1057,6 +1315,7 @@
       titleKey,
       tier: rec.tier || tier,
       sphere: rec.sphere || 'tarraconian_administrative',
+      originSphere: rec.origin_sphere || null,
       eraGrammar: rec.era_grammar || 'pre_heraldic',
       medium: rec.medium || 'bulla_seal',
       mediumLabel: rec.medium_label || 'Amtszeichen',
@@ -1067,6 +1326,9 @@
       chargeKey: charge,
       chargeColorKey,
       chargeColor,
+      secondaryCharge,
+      secondaryChargeColorKey,
+      secondaryChargeColor,
       chargeCount,
       chargeLayout,
       hanzi,
@@ -1081,6 +1343,8 @@
       adoptionYearDisplay: rec.adoption_year_display || `${rec.adoption_year || 1194} AD`,
       era: rec.era || '',
       spherePayload: sp,
+      cohortGrammar: rec.cohort_grammar || null,
+      officeSignifiers: rec.office_signifiers || null,
       inquestDossier: rec.inquest_dossier || null,
       recodificationEvents: rec.recodification_events || [],
       provenance: rec.provenance || null,
@@ -1097,6 +1361,7 @@
       titleKey,
       tier,
       sphere: 'tarraconian_administrative',
+      originSphere: null,
       eraGrammar: 'pre_heraldic',
       medium: tier === 'barony' ? 'civic_badge' : 'bulla_seal',
       mediumLabel: tier === 'barony' ? 'Civic Holding Badge (Loading…)' : 'Chancellery Seal',
@@ -1107,6 +1372,9 @@
       chargeKey: 'castrum',
       chargeColorKey: 'or',
       chargeColor: PALETTE.or,
+      secondaryCharge: null,
+      secondaryChargeColorKey: 'or',
+      secondaryChargeColor: PALETTE.or,
       chargeCount: 1,
       chargeLayout: 'center',
       hanzi: '',
@@ -1121,6 +1389,8 @@
       adoptionYearDisplay: 'Loading…',
       era: '',
       spherePayload: null,
+      cohortGrammar: null,
+      officeSignifiers: null,
       inquestDossier: null,
       recodificationEvents: [],
       provenance: null,
@@ -1149,14 +1419,14 @@
       const isUndy = ord === 'pales_undy';
       return `
         <g ${clipAttr}>
-          <rect x="0" y="0" width="${width}" height="${height}" fill="${PALETTE.or}" />
+          <rect x="0" y="0" width="${width}" height="${height}" fill="${fColor}" />
           ${[0, 1, 2, 3].map(i => {
             const x = (width / 8) * (2 * i + 1);
             const w = width / 8;
             if (isUndy) {
-              return `<path d="M ${x} 0 Q ${x - 8} ${height * 0.25} ${x} ${height * 0.5} Q ${x + 8} ${height * 0.75} ${x} ${height} L ${x + w} ${height} Q ${x + w + 8} ${height * 0.75} ${x + w} ${height * 0.5} Q ${x + w - 8} ${height * 0.25} ${x + w} 0 Z" fill="${PALETTE.gules}" />`;
+              return `<path d="M ${x} 0 Q ${x - 8} ${height * 0.25} ${x} ${height * 0.5} Q ${x + 8} ${height * 0.75} ${x} ${height} L ${x + w} ${height} Q ${x + w + 8} ${height * 0.75} ${x + w} ${height * 0.5} Q ${x + w - 8} ${height * 0.25} ${x + w} 0 Z" fill="${fColor2}" />`;
             }
-            return `<rect x="${x}" y="0" width="${w}" height="${height}" fill="${PALETTE.gules}" />`;
+            return `<rect x="${x}" y="0" width="${w}" height="${height}" fill="${fColor2}" />`;
           }).join('')}
         </g>
       `;
@@ -1326,21 +1596,24 @@
   function renderMultiCharges(def, cx, cy, baseScale) {
     if (!def.charges || def.charges.length === 0) return '';
     const color = def.chargeColor || PALETTE.or;
+    const secColor = def.secondaryChargeColor || color;
     const count = def.chargeCount || def.charges.length || 1;
     const layout = def.chargeLayout || 'default';
     const isCounterchanged = def.ordinary === 'per_fess';
     const colorTop = isCounterchanged ? (PALETTE[def.ordinaryColor] || PALETTE.argent) : color;
-    const colorBottom = isCounterchanged ? (PALETTE[def.field] || PALETTE.gules) : color;
+    const colorBottom = isCounterchanged ? (PALETTE[def.field] || PALETTE.gules) : secColor;
 
-    // Handle composite charges (e.g. Székesfehérvár or Lviv)
+    // Handle composite charges (primary in upper field, secondary in lower field)
     if (def.charges.length > 1 && def.charges[0] !== def.charges[1]) {
-      const sc1 = baseScale * 0.60;
-      const sc2 = baseScale * 0.48;
+      const sc1 = baseScale * 0.56;
+      const sc2 = baseScale * 0.46;
       const c1 = def.charges[0];
       const c2 = def.charges[1];
+      const dy1 = Math.round(baseScale * 26);
+      const dy2 = Math.round(baseScale * 30);
       return `
-        ${CHARGES[c1] ? CHARGES[c1](color, sc1, cx, cy + 14) : ''}
-        ${CHARGES[c2] ? CHARGES[c2](color, sc2, cx, cy - 28) : ''}
+        ${CHARGES[c1] ? CHARGES[c1](colorTop, sc1, cx, cy - dy1) : ''}
+        ${CHARGES[c2] ? CHARGES[c2](colorBottom, sc2, cx, cy + dy2) : ''}
       `;
     }
 
@@ -1370,27 +1643,235 @@
       const sc = baseScale * 0.62;
       return `
         ${builder(colorTop, sc, cx, cy - dy)}
-        ${builder(colorBottom, sc, cx, cy + dy)}
+        ${builder(isCounterchanged ? (PALETTE[def.field] || PALETTE.gules) : color, sc, cx, cy + dy)}
       `;
     } else if (count >= 3) {
       const dx = Math.round(baseScale * 38);
       const dy = Math.round(baseScale * 25);
       const sc = baseScale * 0.50;
+      const cLow = isCounterchanged ? (PALETTE[def.field] || PALETTE.gules) : color;
       if (layout === 'one_and_two') {
         return `
           ${builder(colorTop, sc, cx, cy - Math.round(dy * 1.15))}
-          ${builder(colorBottom, sc, cx - dx, cy + dy)}
-          ${builder(colorBottom, sc, cx + dx, cy + dy)}
+          ${builder(cLow, sc, cx - dx, cy + dy)}
+          ${builder(cLow, sc, cx + dx, cy + dy)}
         `;
       }
       return `
         ${builder(colorTop, sc, cx - dx, cy - dy)}
         ${builder(colorTop, sc, cx + dx, cy - dy)}
-        ${builder(colorBottom, sc, cx, cy + Math.round(dy * 1.15))}
+        ${builder(cLow, sc, cx, cy + Math.round(dy * 1.15))}
       `;
     }
 
     return builder(color, baseScale, cx, cy);
+  }
+
+  // =========================================================================
+  // v2.1 Cohort Grammar, Annexed Sub-Rims & Office Signifier Helpers
+  // =========================================================================
+  function renderProvincialSubRim(def, shapeType, g) {
+    const cg = def.cohortGrammar || {};
+    const subRim = cg.provincial_sub_rim;
+    if (!subRim) return '';
+    const accent = def.chargeColor || PALETTE.or;
+
+    if (subRim === 'byzantine_pearl_rim') {
+      if (shapeType === 'circle') {
+        return `<circle cx="${g.cx}" cy="${g.cy}" r="${g.r - 5}" fill="none" stroke="${PALETTE.argent}" stroke-width="2" stroke-dasharray="2 5" opacity="0.85" />`;
+      }
+      if (shapeType === 'ellipse') {
+        return `<ellipse cx="${g.cx}" cy="${g.cy}" rx="${g.rx - 7}" ry="${g.ry - 7}" fill="none" stroke="${PALETTE.argent}" stroke-width="2.2" stroke-dasharray="2 6" opacity="0.85" />`;
+      }
+      return `<rect x="${g.x + 9}" y="${g.y + 9}" width="${g.w - 18}" height="${g.h - 18}" fill="none" stroke="${PALETTE.argent}" stroke-width="2" stroke-dasharray="2 6" opacity="0.85" />`;
+    }
+
+    if (subRim === 'steppe_fillet') {
+      if (shapeType === 'circle') {
+        return `<circle cx="${g.cx}" cy="${g.cy}" r="${g.r - 5}" fill="none" stroke="${accent}" stroke-width="2.2" stroke-dasharray="7 3 2 3" opacity="0.88" />`;
+      }
+      if (shapeType === 'ellipse') {
+        return `<ellipse cx="${g.cx}" cy="${g.cy}" rx="${g.rx - 7}" ry="${g.ry - 7}" fill="none" stroke="${accent}" stroke-width="2.2" stroke-dasharray="8 3 2 3" opacity="0.88" />`;
+      }
+      return `<rect x="${g.x + 9}" y="${g.y + 9}" width="${g.w - 18}" height="${g.h - 18}" fill="none" stroke="${accent}" stroke-width="2.2" stroke-dasharray="8 3 2 3" opacity="0.88" />`;
+    }
+
+    if (subRim === 'kufic_fillet') {
+      if (shapeType === 'circle') {
+        return `
+          <circle cx="${g.cx}" cy="${g.cy}" r="${g.r - 4}" fill="none" stroke="${accent}" stroke-width="1.6" stroke-dasharray="5 2" opacity="0.85" />
+          <circle cx="${g.cx}" cy="${g.cy}" r="${g.r - 8}" fill="none" stroke="${PALETTE.argent}" stroke-width="1" opacity="0.7" />
+        `;
+      }
+      if (shapeType === 'ellipse') {
+        return `
+          <ellipse cx="${g.cx}" cy="${g.cy}" rx="${g.rx - 6}" ry="${g.ry - 6}" fill="none" stroke="${accent}" stroke-width="1.8" stroke-dasharray="5 2" opacity="0.85" />
+          <ellipse cx="${g.cx}" cy="${g.cy}" rx="${g.rx - 10}" ry="${g.ry - 10}" fill="none" stroke="${PALETTE.argent}" stroke-width="1" opacity="0.7" />
+        `;
+      }
+      return `<rect x="${g.x + 9}" y="${g.y + 9}" width="${g.w - 18}" height="${g.h - 18}" fill="none" stroke="${accent}" stroke-width="2" stroke-dasharray="6 2" opacity="0.85" />`;
+    }
+
+    if (subRim === 'lotus_fillet') {
+      if (shapeType === 'circle') {
+        const dots = Array.from({ length: 12 }).map((_, i) => {
+          const rad = (i * 30 * Math.PI) / 180;
+          const dx = g.cx + (g.r - 5) * Math.cos(rad);
+          const dy = g.cy + (g.r - 5) * Math.sin(rad);
+          return `<circle cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="2" fill="${PALETTE.or_bright}" stroke="${PALETTE.sable}" stroke-width="0.6" />`;
+        }).join('');
+        return dots;
+      }
+      if (shapeType === 'ellipse') {
+        const dots = Array.from({ length: 12 }).map((_, i) => {
+          const rad = (i * 30 * Math.PI) / 180;
+          const dx = g.cx + (g.rx - 7) * Math.cos(rad);
+          const dy = g.cy + (g.ry - 7) * Math.sin(rad);
+          return `<circle cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="2.2" fill="${PALETTE.or_bright}" stroke="${PALETTE.sable}" stroke-width="0.6" />`;
+        }).join('');
+        return dots;
+      }
+      return `<rect x="${g.x + 9}" y="${g.y + 9}" width="${g.w - 18}" height="${g.h - 18}" fill="none" stroke="${PALETTE.or_bright}" stroke-width="2" stroke-dasharray="4 4" opacity="0.85" />`;
+    }
+
+    return '';
+  }
+
+  function renderNotitiaRimPattern(rimPattern, cx, cy, rx, ry) {
+    const mode = rimPattern || 'dentil_notitia';
+    if (mode === 'palatine_radiant') {
+      const rays = Array.from({ length: 24 }).map((_, i) => {
+        const rad = (i * 15 * Math.PI) / 180;
+        const x1 = cx + (rx - 14) * Math.cos(rad);
+        const y1 = cy + (ry - 14) * Math.sin(rad);
+        const x2 = cx + (rx - 4) * Math.cos(rad);
+        const y2 = cy + (ry - 4) * Math.sin(rad);
+        return `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${PALETTE.or_bright}" stroke-width="2.2" opacity="0.82" />`;
+      }).join('');
+      return `
+        <ellipse cx="${cx}" cy="${cy}" rx="${rx - 14}" ry="${ry - 14}" fill="none" stroke="${PALETTE.or}" stroke-width="1.8" opacity="0.8" />
+        ${rays}
+      `;
+    }
+    if (mode === 'crenellated_limes') {
+      return `
+        <ellipse cx="${cx}" cy="${cy}" rx="${rx - 10}" ry="${ry - 10}" fill="none" stroke="${PALETTE.argent}" stroke-width="5" stroke-dasharray="8 8" opacity="0.72" />
+        <ellipse cx="${cx}" cy="${cy}" rx="${rx - 14}" ry="${ry - 14}" fill="none" stroke="${PALETTE.sable}" stroke-width="1.2" opacity="0.65" />
+      `;
+    }
+    if (mode === 'wavy_maritime') {
+      return `
+        <ellipse cx="${cx}" cy="${cy}" rx="${rx - 10}" ry="${ry - 10}" fill="none" stroke="${PALETTE.argent}" stroke-width="3" stroke-dasharray="6 4 2 4" opacity="0.85" />
+        <ellipse cx="${cx}" cy="${cy}" rx="${rx - 16}" ry="${ry - 16}" fill="none" stroke="${PALETTE.or}" stroke-width="1.6" stroke-dasharray="6 4 2 4" opacity="0.8" />
+      `;
+    }
+    if (mode === 'pearl_ecclesiastical') {
+      const pearls = Array.from({ length: 20 }).map((_, i) => {
+        const rad = (i * 18 * Math.PI) / 180;
+        const px = cx + (rx - 10) * Math.cos(rad);
+        const py = cy + (ry - 10) * Math.sin(rad);
+        return `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="2.6" fill="${PALETTE.argent}" stroke="${PALETTE.sable}" stroke-width="0.7" opacity="0.88" />`;
+      }).join('');
+      return `<ellipse cx="${cx}" cy="${cy}" rx="${rx - 14}" ry="${ry - 14}" fill="none" stroke="${PALETTE.or}" stroke-width="1.5" opacity="0.7" />${pearls}`;
+    }
+    if (mode === 'double_imperial_fillet') {
+      return `
+        <ellipse cx="${cx}" cy="${cy}" rx="${rx - 9}" ry="${ry - 9}" fill="none" stroke="${PALETTE.or}" stroke-width="2.5" opacity="0.88" />
+        <ellipse cx="${cx}" cy="${cy}" rx="${rx - 15}" ry="${ry - 15}" fill="none" stroke="${PALETTE.or_bright}" stroke-width="1.5" opacity="0.82" />
+      `;
+    }
+    // Default classic Notitia ring
+    return `<ellipse cx="${cx}" cy="${cy}" rx="${rx - 12}" ry="${ry - 12}" fill="none" stroke="${PALETTE.or}" stroke-width="3" stroke-dasharray="10 6" opacity="0.8" />`;
+  }
+
+  function renderExternalOrnaments(def, cx, topY, bottomY, halfW) {
+    const sig = def.officeSignifiers || {};
+    const orns = sig.external_ornaments || [];
+    if (!orns.length) return '';
+    const out = [];
+
+    if (orns.includes('limes_lances')) {
+      const lx1 = cx - halfW + 10, lx2 = cx + halfW - 10;
+      const yTop = topY - 4, yBot = bottomY - 12;
+      out.push(`
+        <g opacity="0.9">
+          <line x1="${lx1}" y1="${yBot}" x2="${lx2}" y2="${yTop}" stroke="${PALETTE.wood}" stroke-width="3.5" />
+          <polygon points="${lx2},${yTop} ${lx2 - 7},${yTop + 2} ${lx2 - 2},${yTop + 8}" fill="${PALETTE.argent}" stroke="${PALETTE.sable}" stroke-width="1" />
+          <line x1="${lx2}" y1="${yBot}" x2="${lx1}" y2="${yTop}" stroke="${PALETTE.wood}" stroke-width="3.5" />
+          <polygon points="${lx1},${yTop} ${lx1 + 7},${yTop + 2} ${lx1 + 2},${yTop + 8}" fill="${PALETTE.argent}" stroke="${PALETTE.sable}" stroke-width="1" />
+        </g>
+      `);
+    }
+
+    if (orns.includes('mural_crown')) {
+      out.push(`
+        <g transform="translate(${cx}, ${topY})">
+          <path d="M -22 10 L -18 -2 L -10 -2 L -10 3 L -4 3 L -4 -6 L 4 -6 L 4 3 L 10 3 L 10 -2 L 18 -2 L 22 10 Z" fill="${PALETTE.or}" stroke="${PALETTE.sable}" stroke-width="1.4" />
+          <rect x="-23" y="8" width="46" height="5" rx="1.5" fill="${PALETTE.brass}" stroke="${PALETTE.sable}" stroke-width="1.2" />
+        </g>
+      `);
+    }
+
+    if (orns.includes('imperial_laurel')) {
+      const sy = Math.round((topY + bottomY) * 0.52);
+      const rx = halfW - 4;
+      out.push(`
+        <g fill="none" stroke="${PALETTE.or}" stroke-width="2.2" opacity="0.88">
+          <path d="M ${cx - 18} ${bottomY - 6} Q ${cx - rx} ${bottomY - 18} ${cx - rx + 4} ${sy}" />
+          <path d="M ${cx + 18} ${bottomY - 6} Q ${cx + rx} ${bottomY - 18} ${cx + rx - 4} ${sy}" />
+        </g>
+        <g fill="${PALETTE.or_bright}" stroke="${PALETTE.sable}" stroke-width="0.7" opacity="0.9">
+          <ellipse cx="${cx - rx + 4}" cy="${sy + 14}" rx="4" ry="2.2" transform="rotate(-35 ${cx - rx + 4} ${sy + 14})" />
+          <ellipse cx="${cx - rx + 10}" cy="${sy + 32}" rx="4" ry="2.2" transform="rotate(-48 ${cx - rx + 10} ${sy + 32})" />
+          <ellipse cx="${cx + rx - 4}" cy="${sy + 14}" rx="4" ry="2.2" transform="rotate(35 ${cx + rx - 4} ${sy + 14})" />
+          <ellipse cx="${cx + rx - 10}" cy="${sy + 32}" rx="4" ry="2.2" transform="rotate(48 ${cx + rx - 10} ${sy + 32})" />
+        </g>
+      `);
+    }
+
+    if (orns.includes('naval_anchors')) {
+      const ay = bottomY - 12;
+      out.push(`
+        <g stroke="${PALETTE.or}" stroke-width="2.2" fill="none" opacity="0.88">
+          <path d="M ${cx - 32} ${ay - 12} L ${cx - 22} ${ay + 4} M ${cx - 30} ${ay + 2} Q ${cx - 22} ${ay + 10} ${cx - 14} ${ay + 2}" />
+          <path d="M ${cx + 32} ${ay - 12} L ${cx + 22} ${ay + 4} M ${cx + 14} ${ay + 2} Q ${cx + 22} ${ay + 10} ${cx + 30} ${ay + 2}" />
+        </g>
+      `);
+    }
+
+    if (orns.includes('codex_scroll')) {
+      out.push(`
+        <g transform="translate(${cx}, ${bottomY - 2})">
+          <rect x="-26" y="-6" width="52" height="10" rx="4" fill="${PALETTE.argent}" stroke="${PALETTE.sable}" stroke-width="1.2" />
+          <line x1="-18" y1="-1" x2="18" y2="-1" stroke="${PALETTE.gules}" stroke-width="1.4" />
+        </g>
+      `);
+    }
+
+    return out.join('');
+  }
+
+  function renderHeritageOverlay(def, cx, cy, yPos, color) {
+    if (!def.originSphere || def.originSphere === def.sphere) return '';
+    const sp = def.spherePayload || {};
+    if (def.originSphere === 'steppe_rus' && sp.tamga_base && TAMGA_BASE_PATHS[sp.tamga_base]) {
+      const basePath = TAMGA_BASE_PATHS[sp.tamga_base];
+      const branchPath = TAMGA_BRANCH_PATHS[sp.branch_stroke] || '';
+      return `
+        <g transform="translate(${cx}, ${yPos}) scale(0.18) translate(-110,-112)" fill="none" stroke="${color}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+          <path d="${basePath}" />
+          ${branchPath ? `<path d="${branchPath}" />` : ''}
+        </g>
+      `;
+    }
+    if (def.originSphere === 'byzantine' && sp.monogram_letters) {
+      return `
+        <text x="${cx}" y="${yPos}" text-anchor="middle" dominant-baseline="central" fill="${color}" stroke="${PALETTE.sable}" stroke-width="0.6" font-family="'Cinzel', serif" font-size="10" font-weight="800" letter-spacing="1.5" opacity="0.9">
+          ${escapeHtml(String(sp.monogram_letters).slice(0, 4))}
+        </text>
+      `;
+    }
+    return '';
   }
 
   // --- A. Imperial Vexillum (Empire Tier) ---
@@ -1402,18 +1883,25 @@
     const hanziText = def.hanziChar || (def.hanzi ? (def.hanzi.length <= 2 ? def.hanzi : def.hanzi.substring(0, 2)) : '');
     const hanziColor = (def.field === 'or' || def.field === 'argent') ? PALETTE.sable : (def.chargeColor || PALETTE.or);
     const hanziStroke = hanziColor === PALETTE.sable ? 'none' : PALETTE.sable;
+    const cg = def.cohortGrammar || {};
+    const umboKey = cg.umbo_tincture;
+    const sig = def.officeSignifiers || {};
+    const hasOrns = Boolean(sig.external_ornaments && sig.external_ornaments.length > 0);
+    const viewBox = hasOrns ? '0 -12 220 286' : `0 0 ${W} ${H}`;
 
     return `
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" class="tarr-symbol-svg" aria-label="${def.blazonEn}">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="${viewBox}" class="tarr-symbol-svg" aria-label="${escapeHtml(def.blazonEn)}">
         <defs>
           <clipPath id="${uid}_clip">
             <rect x="${bannerX}" y="${bannerY}" width="${bannerW}" height="${bannerH}" rx="2" />
           </clipPath>
         </defs>
 
+        ${renderExternalOrnaments(def, 110, 4, 248, 86)}
+
         <!-- Hanging Cords & Tassels -->
         <path d="M 40 40 Q 110 5 180 40" fill="none" stroke="${PALETTE.brass}" stroke-width="3" stroke-linecap="round" />
-        <circle cx="110" cy="18" r="6" fill="${PALETTE.or}" stroke="${PALETTE.sable}" stroke-width="1.5" />
+        <circle cx="110" cy="18" r="6" fill="${(umboKey && PALETTE[umboKey]) || PALETTE.or}" stroke="${PALETTE.sable}" stroke-width="1.5" />
         <line x1="30" y1="42" x2="25" y2="90" stroke="${PALETTE.brass}" stroke-width="2" />
         <circle cx="25" cy="93" r="4" fill="${PALETTE.or}" />
         <line x1="190" y1="42" x2="195" y2="90" stroke="${PALETTE.brass}" stroke-width="2" />
@@ -1432,6 +1920,7 @@
             ${renderField(def, W, H)}
             <!-- Inner Gold Border -->
             <rect x="${bannerX + 5}" y="${bannerY + 5}" width="${bannerW - 10}" height="${bannerH - 10}" fill="none" stroke="${PALETTE.or}" stroke-width="2.5" />
+            ${renderProvincialSubRim(def, 'rect', { x: bannerX, y: bannerY, w: bannerW, h: bannerH })}
             <!-- Charges / Hanzi -->
             ${hanziText ? `
               <!-- Classical Sinitic Hanzi Logograph on Imperial Vexillum -->
@@ -1440,8 +1929,9 @@
               </text>
               ${def.charges.map(c => CHARGES[c] ? CHARGES[c](def.chargeColor, 0.55, 110, 166) : '').join('')}
             ` : `
-              <!-- Standard Charges -->
-              ${def.chargeCount > 1 ? renderMultiCharges(def, 110, 135, 0.82) : def.charges.map(c => CHARGES[c] ? CHARGES[c](def.chargeColor, 0.82, 110, 135) : '').join('')}
+              <!-- Standard / Composite Charges -->
+              ${def.charges.length > 1 ? renderMultiCharges(def, 110, 135, 0.82) : (def.chargeCount > 1 ? renderMultiCharges(def, 110, 135, 0.82) : def.charges.map(c => CHARGES[c] ? CHARGES[c](def.chargeColor, 0.82, 110, 135) : '').join(''))}
+              ${renderHeritageOverlay(def, 110, 135, 206, def.chargeColor || PALETTE.or)}
             `}
           </g>
 
@@ -1471,14 +1961,19 @@
     const hanziText = def.hanziChar || (def.hanzi ? (def.hanzi.length <= 2 ? def.hanzi : def.hanzi.substring(0, 2)) : '');
     const hanziColor = (def.field === 'or' || def.field === 'argent') ? PALETTE.sable : (def.chargeColor || PALETTE.or);
     const hanziStroke = hanziColor === PALETTE.sable ? 'none' : PALETTE.sable;
+    const sig = def.officeSignifiers || {};
+    const hasOrns = Boolean(sig.external_ornaments && sig.external_ornaments.length > 0);
+    const viewBox = hasOrns ? '0 -12 220 286' : `0 0 ${W} ${H}`;
 
     return `
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" class="tarr-symbol-svg" aria-label="${def.blazonEn}">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="${viewBox}" class="tarr-symbol-svg" aria-label="${escapeHtml(def.blazonEn)}">
         <defs>
           <clipPath id="${uid}_clip">
             <path d="${gonfanonPath}" />
           </clipPath>
         </defs>
+
+        ${renderExternalOrnaments(def, 110, 6, 250, 86)}
 
         <!-- Lance Spearhead & Crossbar -->
         <line x1="15" y1="40" x2="205" y2="40" stroke="${PALETTE.wood}" stroke-width="8" stroke-linecap="round" />
@@ -1496,6 +1991,7 @@
             ${renderField(def, W, H)}
             <!-- Decorative Border Piping -->
             <path d="M 40 50 L 180 50 L 180 160 L 152 160 L 135 228 L 118 160 L 82 228 L 65 160 L 40 160 Z" fill="none" stroke="${PALETTE.or}" stroke-width="2.5" opacity="0.9" />
+            ${renderProvincialSubRim(def, 'rect', { x: 35, y: 45, w: 150, h: 120 })}
             <!-- Charges / Hanzi placed in the upper square -->
             ${hanziText ? `
               <!-- Sinitic Hanzi Logograph on Kingdom Gonfanon -->
@@ -1504,8 +2000,9 @@
               </text>
               ${def.charges.map(c => CHARGES[c] ? CHARGES[c](def.chargeColor, 0.46, 110, 134) : '').join('')}
             ` : `
-              <!-- Standard Charges -->
-              ${def.chargeCount > 1 ? renderMultiCharges(def, 110, 105, 0.72) : def.charges.map(c => CHARGES[c] ? CHARGES[c](def.chargeColor, 0.72, 110, 105) : '').join('')}
+              <!-- Standard / Composite Charges -->
+              ${(def.chargeCount > 1 || def.charges.length > 1 || def.chargeLayout === 'in_chief' || def.chargeLayout === 'in_base') ? renderMultiCharges(def, 110, 105, 0.72) : def.charges.map(c => CHARGES[c] ? CHARGES[c](def.chargeColor, 0.72, 110, 105) : '').join('')}
+              ${renderHeritageOverlay(def, 110, 105, 162, def.chargeColor || PALETTE.or)}
             `}
           </g>
         </g>
@@ -1517,6 +2014,7 @@
   function renderScutumCharges(def, cx, cy) {
     if (!def.charges || def.charges.length === 0) return '';
     const color = def.chargeColor || PALETTE.or;
+    const secColor = def.secondaryChargeColor || color;
     const count = def.chargeCount || def.charges.length || 1;
 
     // Handle composite charges (primary in upper field, secondary in lower field)
@@ -1524,6 +2022,12 @@
       const c1 = def.charges[0];
       const c2 = def.charges[1];
       const sc = 0.46;
+      if (secColor !== color) {
+        return `
+          ${CHARGES[c1] ? CHARGES[c1](color, sc, cx, 68) : ''}
+          ${CHARGES[c2] ? CHARGES[c2](secColor, sc, cx, 182) : ''}
+        `;
+      }
       return `
         ${CHARGES[c1] ? CHARGES[c1](color, sc, cx, 68) : ''}
         ${CHARGES[c2] ? CHARGES[c2](color, sc, cx, 182) : ''}
@@ -1535,6 +2039,9 @@
     if (!builder) return '';
 
     if (count === 1) {
+      if (def.chargeLayout === 'in_base') {
+        return builder(color, 0.54, cx, 182);
+      }
       // Prominently placed in upper field above central umbo
       return builder(color, 0.54, cx, 68);
     } else if (count === 2) {
@@ -1566,9 +2073,14 @@
     const hanziText = def.hanziChar || (def.hanzi ? (def.hanzi.length <= 2 ? def.hanzi : def.hanzi.substring(0, 2)) : '');
     const hanziColor = (def.field === 'or' || def.field === 'argent') ? PALETTE.sable : (def.chargeColor || PALETTE.or);
     const hanziStroke = hanziColor === PALETTE.sable ? 'none' : PALETTE.sable;
+    const cg = def.cohortGrammar || {};
+    const umboColor = (cg.umbo_tincture && PALETTE[cg.umbo_tincture]) || PALETTE.or;
+    const sig = def.officeSignifiers || {};
+    const hasOrns = Boolean(sig.external_ornaments && sig.external_ornaments.length > 0);
+    const viewBox = hasOrns ? '0 -12 220 268' : `0 0 ${W} ${H}`;
 
     return `
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" class="tarr-symbol-svg" aria-label="${def.blazonEn}">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="${viewBox}" class="tarr-symbol-svg" aria-label="${escapeHtml(def.blazonEn)}">
         <defs>
           <clipPath id="${uid}_clip">
             <ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" />
@@ -1579,6 +2091,8 @@
             <stop offset="100%" stop-color="${PALETTE.sable}" />
           </radialGradient>
         </defs>
+
+        ${renderExternalOrnaments(def, cx, 2, cy + ry + 10, rx + 10)}
 
         <!-- Drop Shadow -->
         <ellipse cx="${cx}" cy="${cy + 5}" rx="${rx + 6}" ry="${ry + 6}" fill="rgba(0,0,0,0.3)" />
@@ -1591,8 +2105,10 @@
           <!-- Shield Face Clipped Ordinaries & Charges / Hanzi -->
           <g clip-path="url(#${uid}_clip)">
             ${renderField(def, W, H)}
-            <!-- Radiating / Concentric Notitia Ring -->
-            <ellipse cx="${cx}" cy="${cy}" rx="${rx - 12}" ry="${ry - 12}" fill="none" stroke="${PALETTE.or}" stroke-width="3" stroke-dasharray="10 6" opacity="0.8" />
+            <!-- Regenat Cohort Notitia Rim Pattern -->
+            ${renderNotitiaRimPattern(cg.rim_pattern, cx, cy, rx, ry)}
+            <!-- Annexed Provincial Heritage Sub-Rim -->
+            ${renderProvincialSubRim(def, 'ellipse', { cx, cy, rx, ry })}
             <!-- Charges / Hanzi around Boss -->
             ${hanziText ? `
               <!-- Sinitic Hanzi Logograph on Notitia Scutum above Boss -->
@@ -1603,13 +2119,15 @@
             ` : `
               <!-- Standard Charges positioned to avoid shield boss -->
               ${renderScutumCharges(def, cx, cy)}
+              ${def.charges.length <= 1 ? renderHeritageOverlay(def, cx, cy, cy + 54, def.chargeColor || PALETTE.or) : ''}
             `}
           </g>
           <!-- Inner Rim Stitching -->
           <ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="none" stroke="${PALETTE.sable}" stroke-width="2" />
-          <!-- Central Metal Umbo (Shield Boss) -->
+          <!-- Central Metal Umbo (Shield Boss with Regenat Umbo Tincture) -->
           <circle cx="${cx}" cy="${cy}" r="22" fill="url(#${uid}_umbo)" stroke="${PALETTE.sable}" stroke-width="2" />
-          <circle cx="${cx}" cy="${cy}" r="14" fill="${PALETTE.or}" stroke="${PALETTE.sable}" stroke-width="1.2" />
+          <circle cx="${cx}" cy="${cy}" r="13" fill="${umboColor}" stroke="${PALETTE.sable}" stroke-width="1.3" />
+          <circle cx="${cx}" cy="${cy}" r="4" fill="${PALETTE.argent}" opacity="0.85" />
           <!-- Rim Studs / Rivets -->
           ${[0, 45, 90, 135, 180, 225, 270, 315].map(deg => {
             const rad = (deg * Math.PI) / 180;
@@ -1625,48 +2143,95 @@
   // --- D. Circular Chancellery Bulla / Municipal Seal (County Tier) ---
   function renderBullaSeal(def) {
     const W = 240, H = 240;
-    const cx = 120, cy = 120, rOuter = 104, rText = 88, rInner = 72;
+    const cx = 120, cy = 120, rOuter = 104, rText = 89, rInner = 70;
     const legendText = def.legend || '+ S. MAGISTRATVS • IMPERII •';
     const uid = getUniqueId('bulla');
     const fColor = PALETTE[def.field] || PALETTE.gules;
     const hanziText = def.hanziChar || (def.hanzi ? (def.hanzi.length <= 2 ? def.hanzi : def.hanzi.substring(0, 2)) : '');
 
+    const sig = def.officeSignifiers || {};
+    const mat = sig.seal_material || 'red_wax_bulla';
+    const cg = def.cohortGrammar || {};
+    const collar = (cg.collar_tinctures && cg.collar_tinctures.length >= 2) ? cg.collar_tinctures : null;
+    const hasOrns = Boolean(sig.external_ornaments && sig.external_ornaments.length > 0);
+    const viewBox = hasOrns ? '0 -12 240 258' : `0 0 ${W} ${H}`;
+
+    let rimFill = PALETTE.gules_dark;
+    let rimInnerStroke = PALETTE.or;
+    let textFill = PALETTE.or_bright;
+    if (mat === 'gold_bulla') {
+      rimFill = `url(#${uid}_gold_mat)`;
+      rimInnerStroke = '#5c430c';
+      textFill = '#241803';
+    } else if (mat === 'lead_bulla') {
+      rimFill = `url(#${uid}_lead_mat)`;
+      rimInnerStroke = '#c8ccd2';
+      textFill = '#edf0f4';
+    }
+
+    // Gubernat Livery Collar Ring around inner disc
+    let collarRingHtml = '';
+    if (collar) {
+      const c1 = PALETTE[collar[0]] || PALETTE.gules;
+      const c2 = PALETTE[collar[1]] || PALETTE.or;
+      const rCol = rInner + 3.5;
+      const segLen = (2 * Math.PI * rCol) / 16;
+      collarRingHtml = `
+        <circle cx="${cx}" cy="${cy}" r="${rCol}" fill="none" stroke="${c1}" stroke-width="4.2" stroke-dasharray="${segLen.toFixed(2)} ${segLen.toFixed(2)}" />
+        <circle cx="${cx}" cy="${cy}" r="${rCol}" fill="none" stroke="${c2}" stroke-width="4.2" stroke-dasharray="${segLen.toFixed(2)} ${segLen.toFixed(2)}" stroke-dashoffset="${segLen.toFixed(2)}" />
+        <circle cx="${cx}" cy="${cy}" r="${rInner + 5.8}" fill="none" stroke="${PALETTE.sable}" stroke-width="0.9" opacity="0.85" />
+      `;
+    }
+
     return `
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" class="tarr-symbol-svg" aria-label="${def.blazonEn}">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="${viewBox}" class="tarr-symbol-svg" aria-label="${escapeHtml(def.blazonEn)}">
         <defs>
           <clipPath id="${uid}_inner_clip">
             <circle cx="${cx}" cy="${cy}" r="${rInner}" />
           </clipPath>
+          <radialGradient id="${uid}_gold_mat" cx="35%" cy="32%" r="70%">
+            <stop offset="0%" stop-color="#fbe7a2" />
+            <stop offset="50%" stop-color="#d4af37" />
+            <stop offset="100%" stop-color="#8b6914" />
+          </radialGradient>
+          <radialGradient id="${uid}_lead_mat" cx="35%" cy="32%" r="70%">
+            <stop offset="0%" stop-color="#7c828a" />
+            <stop offset="55%" stop-color="#4e535a" />
+            <stop offset="100%" stop-color="#2c2f34" />
+          </radialGradient>
           <!-- Circular text path along circumference -->
           <path id="${uid}_text_path" d="M ${cx - rText} ${cy} A ${rText} ${rText} 0 1 1 ${cx + rText} ${cy} A ${rText} ${rText} 0 1 1 ${cx - rText} ${cy}" fill="none" />
         </defs>
+
+        ${renderExternalOrnaments(def, cx, 4, cy + rOuter + 6, rOuter)}
 
         <!-- Drop Shadow -->
         <circle cx="${cx}" cy="${cy + 4}" r="${rOuter}" fill="rgba(0,0,0,0.25)" />
 
         <g>
-          <!-- Outer Wax / Lead Base Flange -->
-          <circle cx="${cx}" cy="${cy}" r="${rOuter}" fill="${PALETTE.gules_dark}" stroke="${PALETTE.sable}" stroke-width="2.5" />
+          <!-- Outer Seal Material Flange (Gold / Lead / Red Wax) -->
+          <circle cx="${cx}" cy="${cy}" r="${rOuter}" fill="${rimFill}" stroke="${PALETTE.sable}" stroke-width="2.5" />
           <!-- Beaded Ring Outer -->
-          <circle cx="${cx}" cy="${cy}" r="${rOuter - 4}" fill="none" stroke="${PALETTE.or}" stroke-width="1.8" stroke-dasharray="3 3" />
-          
+          <circle cx="${cx}" cy="${cy}" r="${rOuter - 4}" fill="none" stroke="${rimInnerStroke}" stroke-width="1.8" stroke-dasharray="3 3" />
+
           <!-- Epigraphic Ring Track -->
-          <circle cx="${cx}" cy="${cy}" r="${rText + 6}" fill="none" stroke="${PALETTE.or}" stroke-width="1" />
-          <circle cx="${cx}" cy="${cy}" r="${rInner + 4}" fill="none" stroke="${PALETTE.or}" stroke-width="1.2" />
+          <circle cx="${cx}" cy="${cy}" r="${rText + 7}" fill="none" stroke="${rimInnerStroke}" stroke-width="1" />
+          ${collarRingHtml || `<circle cx="${cx}" cy="${cy}" r="${rInner + 4}" fill="none" stroke="${rimInnerStroke}" stroke-width="1.2" />`}
 
           <!-- Circular Inscription Text -->
-          <text fill="${PALETTE.or_bright}" font-family="'Cinzel', 'Trajan Pro', serif" font-size="10" font-weight="700" letter-spacing="1.5">
+          <text fill="${textFill}" font-family="'Cinzel', 'Trajan Pro', serif" font-size="9.6" font-weight="700" letter-spacing="1.4">
             <textPath href="#${uid}_text_path" startOffset="50%" text-anchor="middle">
-              ${legendText}
+              ${escapeHtml(legendText)}
             </textPath>
           </text>
 
           <!-- Inner Shield / Field Area -->
-          <circle cx="${cx}" cy="${cy}" r="${rInner}" fill="${fColor}" />
+          <circle cx="${cx}" cy="${cy}" r="${rInner}" fill="${fColor}" stroke="${PALETTE.sable}" stroke-width="1.4" />
           <g clip-path="url(#${uid}_inner_clip)">
             ${renderField(def, W, H)}
             <!-- Inner Beaded Ring -->
             <circle cx="${cx}" cy="${cy}" r="${rInner - 2}" fill="none" stroke="${PALETTE.or}" stroke-width="1.5" />
+            ${renderProvincialSubRim(def, 'circle', { cx, cy, r: rInner })}
             <!-- Central Civic / Canting Charge / Hanzi -->
             ${hanziText ? `
               <!-- Sinitic Hanzi Logograph on Bulla Seal -->
@@ -1675,8 +2240,9 @@
               </text>
               ${def.charges.map(c => CHARGES[c] ? CHARGES[c](def.chargeColor, 0.42, cx, cy + 24) : '').join('')}
             ` : `
-              <!-- Standard Charges -->
-              ${(def.chargeCount > 1 || (def.chargeLayout && def.chargeLayout !== 'default')) ? renderMultiCharges(def, cx, cy, 0.62) : def.charges.map(c => CHARGES[c] ? CHARGES[c](def.chargeColor, 0.62, cx, cy) : '').join('')}
+              <!-- Standard / Composite Charges -->
+              ${(def.chargeCount > 1 || def.charges.length > 1 || (def.chargeLayout && def.chargeLayout !== 'default')) ? renderMultiCharges(def, cx, cy, 0.62) : def.charges.map(c => CHARGES[c] ? CHARGES[c](def.chargeColor, 0.62, cx, cy) : '').join('')}
+              ${def.charges.length <= 1 ? renderHeritageOverlay(def, cx, cy, cy + 44, def.chargeColor || PALETTE.or) : ''}
             `}
           </g>
         </g>
@@ -1949,7 +2515,7 @@
         ${petals}
         <circle cx="${cx}" cy="${cy}" r="76" fill="${fColor}" stroke="${cColor}" stroke-width="3.5" />
         <circle cx="${cx}" cy="${cy}" r="66" fill="none" stroke="${cColor}" stroke-width="1.4" stroke-dasharray="3 3" />
-        ${def.chargeCount > 1 ? renderMultiCharges(def, cx, cy, 0.62) : (chg && CHARGES[chg] ? CHARGES[chg](cColor, 0.65, cx, cy, PALETTE.sable) : '')}
+        ${def.chargeCount > 1 || def.charges.length > 1 ? renderMultiCharges(def, cx, cy, 0.62) : (chg && CHARGES[chg] ? CHARGES[chg](cColor, 0.65, cx, cy, PALETTE.sable) : '')}
       </svg>
     `;
   }
@@ -1999,7 +2565,7 @@
           <g clip-path="url(#${uid}_clip)">
             <path d="${vesicaPath}" fill="none" stroke="${PALETTE.or}" stroke-width="4" stroke-dasharray="8 4" opacity="0.85" />
             <path d="M 65 75 Q 110 40 155 75 Q 110 65 65 75 Z" fill="${PALETTE.or}" stroke="${PALETTE.sable}" stroke-width="1.2" />
-            ${def.chargeCount > 1 ? renderMultiCharges(def, 110, 142, 0.70) : def.charges.map(c => CHARGES[c] ? CHARGES[c](def.chargeColor || PALETTE.or, 0.70, 110, 142) : '').join('')}
+            ${def.chargeCount > 1 || def.charges.length > 1 ? renderMultiCharges(def, 110, 142, 0.70) : def.charges.map(c => CHARGES[c] ? CHARGES[c](def.chargeColor || PALETTE.or, 0.70, 110, 142) : '').join('')}
           </g>
           <path d="${vesicaPath}" fill="none" stroke="${PALETTE.sable}" stroke-width="2.4" />
           <path d="${vesicaPath}" fill="none" stroke="${PALETTE.or}" stroke-width="1.4" />
@@ -2011,7 +2577,26 @@
   // --- G. Civic Holding Badge (Barony Tier) ---
   function renderCivicBadge(def) {
     const W = 180, H = 200;
-    const badgePath = 'M 30 25 L 150 25 L 150 110 C 150 155, 90 180, 90 180 C 90 180, 30 155, 30 110 Z';
+    const sig = def.officeSignifiers || {};
+    const sil = sig.holding_silhouette || 'default';
+    let badgePath = 'M 30 25 L 150 25 L 150 110 C 150 155, 90 180, 90 180 C 90 180, 30 155, 30 110 Z';
+    let chargeCy = 98;
+    let isReserve = false;
+
+    if (sil === 'castle_crenellated') {
+      badgePath = 'M 30 32 L 30 16 L 54 16 L 54 26 L 78 26 L 78 16 L 102 16 L 102 26 L 126 26 L 126 16 L 150 16 L 150 110 C 150 155, 90 180, 90 180 C 90 180, 30 155, 30 110 Z';
+      chargeCy = 102;
+    } else if (sil === 'church_pointed') {
+      badgePath = 'M 30 38 L 90 12 L 150 38 L 150 110 C 150 155, 90 180, 90 180 C 90 180, 30 155, 30 110 Z';
+      chargeCy = 104;
+    } else if (sil === 'city_stepped') {
+      badgePath = 'M 30 36 L 48 36 L 48 25 L 68 25 L 68 16 L 112 16 L 112 25 L 132 25 L 132 36 L 150 36 L 150 110 C 150 155, 90 180, 90 180 C 90 180, 30 155, 30 110 Z';
+      chargeCy = 102;
+    } else if (sil === 'reserve_parchment') {
+      isReserve = true;
+      badgePath = 'M 34 24 L 146 24 L 146 112 C 146 154, 90 178, 90 178 C 90 178, 34 154, 34 112 Z';
+    }
+
     const uid = getUniqueId('badge');
 
     return `
@@ -2025,10 +2610,10 @@
         <g>
           <g clip-path="url(#${uid}_clip)">
             ${renderField(def, W, H, null)}
-            ${def.chargeCount > 1 ? renderMultiCharges(def, 90, 98, 0.58) : def.charges.map(c => CHARGES[c] ? CHARGES[c](def.chargeColor, 0.58, 90, 98) : '').join('')}
+            ${(def.chargeCount > 1 || def.charges.length > 1 || def.chargeLayout === 'in_chief' || def.chargeLayout === 'in_base') ? renderMultiCharges(def, 90, chargeCy, 0.56) : def.charges.map(c => CHARGES[c] ? CHARGES[c](def.chargeColor, 0.56, 90, chargeCy) : '').join('')}
           </g>
-          <path d="${badgePath}" fill="none" stroke="${PALETTE.sable}" stroke-width="2.2" />
-          <path d="${badgePath}" fill="none" stroke="${PALETTE.or}" stroke-width="1.3" opacity="0.8" />
+          <path d="${badgePath}" fill="none" stroke="${PALETTE.sable}" stroke-width="2.2" ${isReserve ? 'stroke-dasharray="6 3"' : ''} />
+          <path d="${badgePath}" fill="none" stroke="${PALETTE.or}" stroke-width="1.3" opacity="0.85" ${isReserve ? 'stroke-dasharray="6 3"' : ''} />
         </g>
       </svg>
     `;
@@ -2096,8 +2681,11 @@
       legend: def.legend,
       source: def.source,
       sphere: def.sphere,
+      originSphere: def.originSphere,
       eraGrammar: def.eraGrammar,
       isProvisionalReserve: def.isProvisionalReserve,
+      cohortGrammar: def.cohortGrammar,
+      officeSignifiers: def.officeSignifiers,
       inquestDossier: def.inquestDossier,
       recodificationEvents: def.recodificationEvents,
       provenance: def.provenance,
@@ -2174,6 +2762,34 @@
     `;
   }
 
+  function renderSignifierPillsHtml(res) {
+    const sig = res.officeSignifiers || {};
+    const cg = res.cohortGrammar || {};
+    const pills = [];
+    if (sig.seal_material) {
+      const matLabel = res.medium === 'bulla_seal'
+        ? formatArtifactLabel(sig.seal_material)
+        : formatArtifactLabel(sig.seal_material).replace(/\bBulla\b/, 'Seal Grade');
+      pills.push(`<span class="symbol-signifier-pill symbol-mat-${escapeHtml(sig.seal_material)}">${escapeHtml(matLabel)}</span>`);
+    }
+    if (sig.holding_silhouette) {
+      pills.push(`<span class="symbol-signifier-pill">${escapeHtml(formatArtifactLabel(sig.holding_silhouette))}</span>`);
+    }
+    if (sig.external_ornaments && sig.external_ornaments.length > 0) {
+      sig.external_ornaments.forEach(o => {
+        pills.push(`<span class="symbol-signifier-pill">${escapeHtml(formatArtifactLabel(o))}</span>`);
+      });
+    }
+    if (cg.provincial_sub_rim) {
+      pills.push(`<span class="symbol-signifier-pill symbol-subrim-pill">${escapeHtml(formatArtifactLabel(cg.provincial_sub_rim))}</span>`);
+    }
+    if (res.originSphere && res.originSphere !== res.sphere) {
+      pills.push(`<span class="symbol-signifier-pill symbol-origin-pill">${escapeHtml(formatArtifactLabel(res.originSphere))} Heritage</span>`);
+    }
+    if (pills.length === 0) return '';
+    return `<div class="symbol-signifiers-row">${pills.join('')}</div>`;
+  }
+
   function renderSymbolToElement(containerElem, titleKey, props = {}, tier = 'county') {
     if (!containerElem) return;
     const res = generateSymbol(titleKey, props, tier);
@@ -2194,6 +2810,7 @@
               ? '<span class="symbol-provisional-badge">Provisional Territorial Reserve</span>'
               : `<span class="symbol-source-badge">${escapeHtml(res.source)}</span>`}
           </div>
+          ${renderSignifierPillsHtml(res)}
           <div class="symbol-blazon-text">
             <em>&ldquo;${escapeHtml(res.blazonTarr)}&rdquo;</em>
           </div>

@@ -13,6 +13,23 @@ from typing import Any
 METALS = {"or", "argent"}
 COLORS = {"gules", "sable", "azure", "vert", "purpure"}
 
+# Animate charges forbidden under tenet_aniconism / iconoclasm / Islamic medallions
+ANIMATE_CHARGES = {
+    "eagle_double", "alerion", "lion_rampant", "dragon", "stag_attired",
+    "bear_rampant", "horse_courant", "wolf_statant", "fish_twin",
+    "falcon_perched", "escallop", "stag_attire",
+    # v2.1 regional & liturgical fauna
+    "agnus_dei", "boar_passant", "bull_passant", "ram_statant",
+    "swan_naiant", "raven_close", "lions_affronted",
+}
+
+# Explicitly Christian confessional charges barred from non-Christian titles (outside Wave 0)
+CHRISTIAN_CONFESSIONAL_CHARGES = {
+    "cross", "cross_patriarchal", "cross_jerusalem", "cross_byzantine",
+    "keys_st_peter", "crozier", "chalice", "pilgrim_scrip", "escallop",
+    "mitre_episcopal", "agnus_dei",
+}
+
 # Patterns strictly legal in pre-heraldic (867-1052 / pre-High Medieval) eras
 PRE_HERALDIC_PATTERNS = {"solid", "per_pale", "per_fess"}
 
@@ -122,6 +139,29 @@ CHARGE_BLAZONS: dict[str, dict[str, str]] = {
     "flanged_mace": {"tarrNoun": "Flügelflegel-Masse", "tarrPlural": "Flügelflegel-Massen", "enNoun": "flanged war mace", "enPlural": "flanged war maces", "enArticle": "a"},
     "chalice": {"tarrNoun": "deckelter Kelch", "tarrPlural": "deckelte Kelche", "enNoun": "covered chalice", "enPlural": "covered chalices", "enArticle": "a"},
     "stag_attire": {"tarrNoun": "Hirzstange", "tarrPlural": "Hirzstangen", "enNoun": "stag's attire", "enPlural": "stags' attires", "enArticle": "a"},
+    # v2.1 Civic, Judicial & Ecclesiastical Charges
+    "scales_justice": {"tarrNoun": "Richt-Wâge", "tarrPlural": "Richt-Wâgen", "enNoun": "pair of scales", "enPlural": "pairs of scales", "enArticle": "a"},
+    "keys_crossed": {"tarrNoun": "gekrützte Slüttele", "tarrPlural": "gekrützte Slüttele", "enNoun": "two keys in saltire", "enPlural": "keys in saltire", "enArticle": ""},
+    "key_single": {"tarrNoun": "Slüttel", "tarrPlural": "Slüttele", "enNoun": "key", "enPlural": "keys", "enArticle": "a"},
+    "codex_open": {"tarrNoun": "offenes Recht-Buoch", "tarrPlural": "offene Recht-Büecher", "enNoun": "open codex", "enPlural": "open codices", "enArticle": "an"},
+    "mitre_episcopal": {"tarrNoun": "Bischofs-Mîtzel", "tarrPlural": "Bischofs-Mîtzeln", "enNoun": "bishop's mitre", "enPlural": "bishop's mitres", "enArticle": "a"},
+    "agnus_dei": {"tarrNoun": "Gotz-Lam mit Fâne", "tarrPlural": "Gotz-Lämber", "enNoun": "Paschal Lamb", "enPlural": "Paschal Lambs", "enArticle": "a"},
+    # v2.1 Infrastructure, Maritime & Economic Charges
+    "aqueduct_roman": {"tarrNoun": "rômische Wasserleite", "tarrPlural": "rômische Wasserleiten", "enNoun": "Roman aqueduct", "enPlural": "Roman aqueducts", "enArticle": "a"},
+    "bridge_towered": {"tarrNoun": "betürmte Brücke", "tarrPlural": "betürmte Brücken", "enNoun": "towered bridge", "enPlural": "towered bridges", "enArticle": "a"},
+    "galley_oared": {"tarrNoun": "rômische Rûder-Galeide", "tarrPlural": "Rûder-Galeiden", "enNoun": "oared galley", "enPlural": "oared galleys", "enArticle": "an"},
+    "pick_and_hammer": {"tarrNoun": "Berch-Hammer und Spitzhake", "tarrPlural": "Berch-Hameren", "enNoun": "miner's pick and hammer in saltire", "enPlural": "picks and hammers", "enArticle": "a"},
+    "salt_pan": {"tarrNoun": "Saltz-Pfanne mit Kristallen", "tarrPlural": "Saltz-Pfannen", "enNoun": "salt-pan with crystals", "enPlural": "salt-pans", "enArticle": "a"},
+    "olive_branch": {"tarrNoun": "Öl-Twîch", "tarrPlural": "Öl-Twîge", "enNoun": "olive branch", "enPlural": "olive branches", "enArticle": "an"},
+    "pomegranate": {"tarrNoun": "Granât-Apfel", "tarrPlural": "Granât-Äpfele", "enNoun": "pomegranate slipped", "enPlural": "pomegranates", "enArticle": "a"},
+    "amphora": {"tarrNoun": "Wîn-Amphôre", "tarrPlural": "Wîn-Amphôren", "enNoun": "Roman amphora", "enPlural": "Roman amphorae", "enArticle": "a"},
+    # v2.1 Regional Fauna Charges
+    "boar_passant": {"tarrNoun": "schreitender Eber", "tarrPlural": "schreitende Ebere", "enNoun": "boar passant", "enPlural": "boars passant", "enArticle": "a"},
+    "bull_passant": {"tarrNoun": "schreitender Stîr", "tarrPlural": "schreitende Stîre", "enNoun": "bull passant", "enPlural": "bulls passant", "enArticle": "a"},
+    "ram_statant": {"tarrNoun": "stehender Widder", "tarrPlural": "stehende Widdere", "enNoun": "ram statant", "enPlural": "rams statant", "enArticle": "a"},
+    "swan_naiant": {"tarrNoun": "swimmender Swân", "tarrPlural": "swimmende Swâne", "enNoun": "swan naiant", "enPlural": "swans naiant", "enArticle": "a"},
+    "raven_close": {"tarrNoun": "stehender Rabe", "tarrPlural": "stehende Raben", "enNoun": "raven close", "enPlural": "ravens close", "enArticle": "a"},
+    "lions_affronted": {"tarrNoun": "zwên gegenstehende Lôwen", "tarrPlural": "Lôwenpaare", "enNoun": "two lions combatant", "enPlural": "lions combatant", "enArticle": ""},
 }
 
 COUNT_TARR = {1: "", 2: "zwên ", 3: "drî "}
@@ -139,6 +179,20 @@ def contrasting_tincture(base: str, preferred: str | None = None, avoid: str | N
         if c != avoid:
             return c
     return pool[0]
+
+
+def pick_secondary_charge_tincture(
+    field: str,
+    charge_tincture: str | None,
+    secondary_tincture: str | None,
+    seed_val: int = 0,
+) -> str:
+    """Pick a Rule-of-Tincture-valid tincture for a composite secondary charge, distinct from secondary & primary charge where possible."""
+    pool = ["azure", "gules", "sable", "vert", "purpure"] if field in METALS else ["or", "argent"]
+    candidates = [c for c in pool if c not in (secondary_tincture, charge_tincture)]
+    if candidates:
+        return candidates[seed_val % len(candidates)]
+    return contrasting_tincture(field, charge_tincture, avoid=secondary_tincture)
 
 
 def is_rule_of_tincture_valid(field: str, other: str | None) -> bool:
@@ -247,6 +301,8 @@ def format_blazons(
     sec = blazon.get("secondary_tincture")
     chg = blazon.get("charge") or "none"
     chg_t = blazon.get("charge_tincture")
+    sec_chg = blazon.get("secondary_charge")
+    sec_chg_t = blazon.get("secondary_charge_tincture")
     cnt = int(blazon.get("charge_count") or (0 if chg == "none" else 1))
 
     ft = TINCTURES.get(field, TINCTURES["gules"])
@@ -282,6 +338,14 @@ def format_blazons(
         e_noun = cinfo.get("enPlural") or cinfo["enNoun"]
         t_phrase = f"{t_num}{ct['tarrAdj']}e {t_noun}"
         e_phrase = f"{e_num}{e_noun} {ct['en']}"
+
+    # Composite two-motif addition if secondary_charge is set
+    if sec_chg and sec_chg != "none" and sec_chg in CHARGE_BLAZONS and sec_chg_t in TINCTURES:
+        sc_info = CHARGE_BLAZONS[sec_chg]
+        sct = TINCTURES[sec_chg_t]
+        se_noun = f"{sc_info['enArticle']} {sc_info['enNoun']}".strip()
+        t_phrase = f"{t_phrase}, begleitet van ein {sct['tarrAdj']}er {sc_info['tarrNoun']}"
+        e_phrase = f"{e_phrase} accompanied by {se_noun} {sct['en']}"
 
     if pattern == "solid":
         return (f"{base_tarr} {t_phrase}", f"{base_en}, {e_phrase}")

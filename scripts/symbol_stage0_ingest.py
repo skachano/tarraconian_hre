@@ -219,6 +219,71 @@ def continuity_str_to_tier(status: str | None) -> int | None:
     return None
 
 
+CRADLE_CATALONIA_ARAGON_DUCHIES = {"d_barcelona", "d_aragon", "d_mallorca", "d_valencia"}
+CRADLE_SEPTIMANIA_DUCHIES = {"d_languedoc", "d_toulouse", "d_provence"}
+CRADLE_LOTHRINGIA_DUCHIES = {
+    "d_upper_lorraine", "d_lower_lorraine", "d_bar", "d_luxembourg",
+    "d_julich", "d_brabant", "d_alsace",
+}
+IMPERIAL_PFALZ_COUNTIES = {
+    "c_roma", "c_lleida", "c_tarragona", "c_barcelona",
+    "c_metz", "c_aachen", "c_frankfurt", "c_cologne",
+}
+
+
+def resolve_cradle_region(kingdom: str | None, duchy: str | None, title_key: str) -> str:
+    if duchy in CRADLE_CATALONIA_ARAGON_DUCHIES or title_key in ("k_valencia", "k_aragon"):
+        return "tarraconian_catalonia_aragon"
+    if duchy in CRADLE_SEPTIMANIA_DUCHIES:
+        return "septimania"
+    if duchy in CRADLE_LOTHRINGIA_DUCHIES or title_key == "k_lotharingia":
+        return "upper_lower_lothringia"
+    return "none"
+
+
+def derive_biome_economic_tags(
+    b_fams: set[str],
+    pois: set[str],
+    spec_b: str,
+    empire_key: str | None,
+    kingdom_key: str | None,
+    duchy_key: str | None,
+    is_sea_coast: bool,
+) -> list[str]:
+    tags: set[str] = set()
+    if "hunting_grounds" in b_fams:
+        tags.add("hunting_grounds")
+    if b_fams & {"pastures", "hill_farms"}:
+        tags.add("pastures_livestock")
+    if b_fams & {"orchards", "breweries", "farm_estates", "plantations"}:
+        tags.add("orchards_viticulture")
+    if "quarries" in b_fams or "mine" in spec_b:
+        tags.add("mining_quarry")
+    if "logging_camps" in b_fams:
+        tags.add("timber_forestry")
+    if b_fams & {"watermills", "windmills"}:
+        tags.add("watermill_hydraulics")
+    if b_fams & {"cereal_fields", "paddy_fields"}:
+        tags.add("arable_grain")
+    if b_fams & {"scriptorium", "monastic_schools"} or "university" in spec_b or "poi_special_buildings_learning" in pois:
+        tags.add("learning_juridical")
+    if b_fams & {"guild_halls", "workshops", "hospices", "markets"}:
+        tags.add("civic_guild")
+    if "common_tradeport" in b_fams or is_sea_coast:
+        tags.add("maritime_port")
+    if "watchtowers" in b_fams or "outposts" in b_fams or "hill_forts" in b_fams:
+        tags.add("frontier_fortification")
+    if "poi_natural_feature" in pois or b_fams & {"hill_forts", "hill_farms"}:
+        tags.add("highland_topography")
+    if (
+        empire_key in ("e_spain", "e_italy", "e_byzantium", "e_maghreb")
+        or kingdom_key in ("k_valencia", "k_aragon", "k_sicily", "k_italy", "k_aquitaine", "k_burgundy")
+        or duchy_key in (CRADLE_CATALONIA_ARAGON_DUCHIES | CRADLE_SEPTIMANIA_DUCHIES)
+    ):
+        tags.add("mediterranean_zone")
+    return sorted(tags)
+
+
 def main() -> None:
     t0 = time.time()
     log("Stage 0: Loading Phase 1 save context and v2 repository datasets ...")
@@ -416,6 +481,20 @@ def main() -> None:
     tier_counts: Counter[str] = Counter()
     sphere_counts: Counter[str] = Counter()
 
+    # Precompute county-level aggregated building families, POIs, and special buildings from constituent baronies
+    county_b_fams: dict[str, set[str]] = defaultdict(set)
+    county_pois: dict[str, set[str]] = defaultdict(set)
+    county_spec_b: dict[str, str] = {}
+    for ck, cv in c_meta.items():
+        specs: list[str] = []
+        for bk in cv.get("baronies", []):
+            bp = b_phys.get(bk, {})
+            county_b_fams[ck].update(bp.get("building_families") or [])
+            county_pois[ck].update(bp.get("points_of_interest") or [])
+            if bp.get("special_building_type"):
+                specs.append(str(bp["special_building_type"]).lower())
+        county_spec_b[ck] = " ".join(specs)
+
     # -------------------------------------------------------------------------
     # A. 6 Hegemonies (h_*)
     # -------------------------------------------------------------------------
@@ -440,10 +519,13 @@ def main() -> None:
         rel_t = faiths.get(str(fid), {}).get("religion_type") if fid is not None else None
         is_in_rom = (hk == "h_roman_empire")
         sphere = def_sphere if cobj is None else classify_sphere(cobj, rel_t, is_in_rom, is_p1, trec.get("history_government"))
+        origin_sphere = def_sphere if cobj is None else classify_sphere(cobj, rel_t, False, is_p1, None)
         if hk == "h_roman_empire":
             sphere = "tarraconian_administrative"
+            origin_sphere = "tarraconian_administrative"
         elif hk == "h_china":
             sphere = "sinosphere"
+            origin_sphere = "sinosphere"
         index[hk] = {
             "title_key": hk,
             "tier": "hegemony",
@@ -455,7 +537,10 @@ def main() -> None:
             "is_in_roman_empire_1194": is_in_rom,
             "roman_entry_year": 1053 if is_in_rom else None,
             "civilizational_sphere": sphere,
+            "origin_sphere": origin_sphere,
             "historical_sphere_867": def_sphere,
+            "cradle_region": "tarraconian_catalonia_aragon" if hk == "h_roman_empire" else "none",
+            "biome_economic_tags": ["civic_guild", "learning_juridical"] if is_in_rom else [],
             "is_procedure1_sinosphere": is_p1,
             "procedure2_tier": 1,
             "canting_permitted": False,
@@ -470,6 +555,12 @@ def main() -> None:
                 "is_holy_site": False,
                 "is_capital_barony": False,
                 "is_frontier_limes": False,
+                "is_metropolis": is_in_rom,
+                "is_imperial_pfalz_or_capital": is_in_rom,
+                "is_naval_prefecture": False,
+                "is_university_or_juridical_seat": is_in_rom,
+                "is_mining_seat": False,
+                "has_quarry": False,
             },
             "linked_artifact_ids": artifacts_by_title.get(hk, []),
         }
@@ -499,10 +590,13 @@ def main() -> None:
         cobj = cult_data.get(str(c_cid)) if c_cid is not None else None
         rel_t = cap_pi.get("religion_type_1194")
         sphere = classify_sphere(cobj, rel_t, is_in_rom, is_p1, trec.get("history_government"))
+        origin_sphere = classify_sphere(cobj, rel_t, False, is_p1, None)
         if ek == "e_byzantium" and not is_p1:
             sphere = "byzantine" if not is_in_rom else "tarraconian_administrative"
+            origin_sphere = "byzantine"
         elif ek == "e_japan":
             sphere = "japanese"
+            origin_sphere = "japanese"
 
         c867, r867 = get_867_culture_religion(ek)
         if c867 is None and cap_c:
@@ -515,6 +609,13 @@ def main() -> None:
 
         rom_years = [county_roman_year[ck] for ck in e_counties if county_roman_year.get(ck) is not None]
         rom_y = infer_roman_entry_year(ek) or (min(rom_years) if rom_years else None)
+        cap_dev = cap_pi.get("development_1194", 0)
+        cap_fams = county_b_fams.get(cap_c, set()) if cap_c else set()
+        cap_pois = county_pois.get(cap_c, set()) if cap_c else set()
+        cap_spec = county_spec_b.get(cap_c, "") if cap_c else ""
+        cap_k = er.get("capital_kingdom")
+        cap_d = er.get("capital_duchy")
+        cap_sea = bool(cap_c and c_geo.get(cap_c, {}).get("is_sea_coast"))
 
         hanzi = (sino_calques.get(ek) or {}).get("hanzi")
         index[ek] = {
@@ -526,14 +627,17 @@ def main() -> None:
             "hanzi": hanzi,
             "hierarchy": {
                 "empire": ek,
-                "capital_kingdom": er.get("capital_kingdom"),
-                "capital_duchy": er.get("capital_duchy"),
+                "capital_kingdom": cap_k,
+                "capital_duchy": cap_d,
                 "capital_county": cap_c,
             },
             "is_in_roman_empire_1194": is_in_rom,
             "roman_entry_year": rom_y,
             "civilizational_sphere": sphere,
+            "origin_sphere": origin_sphere,
             "historical_sphere_867": sphere_867,
+            "cradle_region": resolve_cradle_region(cap_k, cap_d, ek),
+            "biome_economic_tags": derive_biome_economic_tags(cap_fams, cap_pois, cap_spec, ek, cap_k, cap_d, cap_sea),
             "is_procedure1_sinosphere": is_p1,
             "procedure2_tier": p2_t,
             "canting_permitted": (p2_t in (1, 2) and not is_p1),
@@ -548,6 +652,12 @@ def main() -> None:
                 "is_holy_site": bool(cap_c and cap_c in holy_site_by_county),
                 "is_capital_barony": False,
                 "is_frontier_limes": False,
+                "is_metropolis": cap_dev >= 35,
+                "is_imperial_pfalz_or_capital": bool(is_in_rom and cap_c in IMPERIAL_PFALZ_COUNTIES),
+                "is_naval_prefecture": bool(cap_sea and (cap_pi.get("has_tradeport") or cap_dev >= 20)),
+                "is_university_or_juridical_seat": bool(cap_pi.get("has_university") or ("poi_special_buildings_learning" in cap_pois)),
+                "is_mining_seat": bool(cap_pi.get("has_mine") or ("quarries" in cap_fams)),
+                "has_quarry": "quarries" in cap_fams,
             },
             "linked_artifact_ids": artifacts_by_title.get(ek, []),
         }
@@ -577,8 +687,10 @@ def main() -> None:
         cobj = cult_data.get(str(c_cid)) if c_cid is not None else None
         rel_t = cap_pi.get("religion_type_1194")
         sphere = classify_sphere(cobj, rel_t, is_in_rom, is_p1, trec.get("history_government"))
+        origin_sphere = classify_sphere(cobj, rel_t, False, is_p1, None)
         if ek == "e_japan":
             sphere = "japanese"
+            origin_sphere = "japanese"
 
         c867, r867 = get_867_culture_religion(kk)
         if c867 is None and cap_c:
@@ -591,6 +703,13 @@ def main() -> None:
         rom_y = infer_roman_entry_year(kk) or (min(rom_years) if rom_years else None)
         hanzi = kr.get("k_hanzi") or (sino_calques.get(kk) or {}).get("hanzi")
 
+        cap_dev = cap_pi.get("development_1194", 0)
+        cap_fams = county_b_fams.get(cap_c, set()) if cap_c else set()
+        cap_pois = county_pois.get(cap_c, set()) if cap_c else set()
+        cap_spec = county_spec_b.get(cap_c, "") if cap_c else ""
+        cap_d = kr.get("capital_duchy")
+        cap_sea = bool(cap_c and c_geo.get(cap_c, {}).get("is_sea_coast"))
+
         index[kk] = {
             "title_key": kk,
             "tier": "kingdom",
@@ -601,13 +720,16 @@ def main() -> None:
             "hierarchy": {
                 "empire": ek,
                 "kingdom": kk,
-                "capital_duchy": kr.get("capital_duchy"),
+                "capital_duchy": cap_d,
                 "capital_county": cap_c,
             },
             "is_in_roman_empire_1194": is_in_rom,
             "roman_entry_year": rom_y,
             "civilizational_sphere": sphere,
+            "origin_sphere": origin_sphere,
             "historical_sphere_867": sphere_867,
+            "cradle_region": resolve_cradle_region(kk, cap_d, kk),
+            "biome_economic_tags": derive_biome_economic_tags(cap_fams, cap_pois, cap_spec, ek, kk, cap_d, cap_sea),
             "is_procedure1_sinosphere": is_p1,
             "procedure2_tier": p2_t,
             "canting_permitted": (p2_t in (1, 2) and not is_p1),
@@ -622,6 +744,12 @@ def main() -> None:
                 "is_holy_site": bool(cap_c and cap_c in holy_site_by_county),
                 "is_capital_barony": False,
                 "is_frontier_limes": False,
+                "is_metropolis": cap_dev >= 35,
+                "is_imperial_pfalz_or_capital": bool(is_in_rom and cap_c in IMPERIAL_PFALZ_COUNTIES),
+                "is_naval_prefecture": bool(cap_sea and (cap_pi.get("has_tradeport") or cap_dev >= 20)),
+                "is_university_or_juridical_seat": bool(cap_pi.get("has_university") or ("poi_special_buildings_learning" in cap_pois)),
+                "is_mining_seat": bool(cap_pi.get("has_mine") or ("quarries" in cap_fams)),
+                "has_quarry": "quarries" in cap_fams,
             },
             "linked_artifact_ids": artifacts_by_title.get(kk, []),
         }
@@ -653,8 +781,10 @@ def main() -> None:
         cobj = cult_data.get(str(c_cid)) if c_cid is not None else None
         rel_t = cap_pi.get("religion_type_1194")
         sphere = classify_sphere(cobj, rel_t, is_in_rom, is_p1, trec.get("history_government"))
+        origin_sphere = classify_sphere(cobj, rel_t, False, is_p1, None)
         if ek == "e_japan":
             sphere = "japanese"
+            origin_sphere = "japanese"
 
         c867, r867 = get_867_culture_religion(dk)
         if c867 is None and cap_c:
@@ -666,6 +796,13 @@ def main() -> None:
         rom_years = [county_roman_year[ck] for ck in d_counties if county_roman_year.get(ck) is not None]
         rom_y = infer_roman_entry_year(dk) or (min(rom_years) if rom_years else None)
         hanzi = dr.get("d_hanzi") or (sino_calques.get(dk) or {}).get("hanzi")
+
+        cap_dev = cap_pi.get("development_1194", 0)
+        cap_fams = county_b_fams.get(cap_c, set()) if cap_c else set()
+        cap_pois = county_pois.get(cap_c, set()) if cap_c else set()
+        cap_spec = county_spec_b.get(cap_c, "") if cap_c else ""
+        is_commune_d = bool(cap_pi.get("has_guilds_or_market") and cap_dev >= 15)
+        is_coast_d = bool(dg.get("is_sea_coast"))
 
         index[dk] = {
             "title_key": dk,
@@ -683,7 +820,10 @@ def main() -> None:
             "is_in_roman_empire_1194": is_in_rom,
             "roman_entry_year": rom_y,
             "civilizational_sphere": sphere,
+            "origin_sphere": origin_sphere,
             "historical_sphere_867": sphere_867,
+            "cradle_region": resolve_cradle_region(kk, dk, dk),
+            "biome_economic_tags": derive_biome_economic_tags(cap_fams, cap_pois, cap_spec, ek, kk, dk, is_coast_d),
             "is_procedure1_sinosphere": is_p1,
             "procedure2_tier": p2_t,
             "canting_permitted": (p2_t in (1, 2) and not is_p1),
@@ -693,12 +833,18 @@ def main() -> None:
             "flags": {
                 "has_cathedral": bool(cap_pi.get("has_cathedral")),
                 "has_ecclesiastical_domicile": False,
-                "has_mint_profile": bool(cap_pi.get("development_1194", 0) >= 12 or cap_pi.get("has_tradeport") or cap_pi.get("has_mine")),
-                "is_commune": bool(cap_pi.get("has_guilds_or_market") and cap_pi.get("development_1194", 0) >= 15),
+                "has_mint_profile": bool(cap_dev >= 12 or cap_pi.get("has_tradeport") or cap_pi.get("has_mine")),
+                "is_commune": is_commune_d,
                 "is_holy_site": bool(cap_c and cap_c in holy_site_by_county),
                 "is_capital_barony": False,
                 "is_frontier_limes": bool(dr.get("is_imperial_frontier_duchy")),
-                "is_sea_coast": bool(dg.get("is_sea_coast")),
+                "is_sea_coast": is_coast_d,
+                "is_metropolis": cap_dev >= 35,
+                "is_imperial_pfalz_or_capital": bool(is_in_rom and (cap_c in IMPERIAL_PFALZ_COUNTIES or "legendary_palace" in cap_spec)),
+                "is_naval_prefecture": bool(is_coast_d and (cap_pi.get("has_tradeport") or "common_tradeport" in cap_fams or cap_dev >= 20)),
+                "is_university_or_juridical_seat": bool(cap_pi.get("has_university") or ("poi_special_buildings_learning" in cap_pois) or (is_in_rom and is_commune_d and cap_dev >= 30)),
+                "is_mining_seat": bool(cap_pi.get("has_mine") or ("quarries" in cap_fams)),
+                "has_quarry": "quarries" in cap_fams,
             },
             "linked_artifact_ids": artifacts_by_title.get(dk, []),
         }
@@ -729,8 +875,10 @@ def main() -> None:
         hid_1194 = trec.get("holder_id")
         h_gov = chars_data.get(str(hid_1194), {}).get("government") if hid_1194 is not None else trec.get("history_government")
         sphere = classify_sphere(cobj, rel_t, is_in_rom, is_p1, h_gov)
+        origin_sphere = classify_sphere(cobj, rel_t, False, is_p1, None)
         if ek == "e_japan":
             sphere = "japanese"
+            origin_sphere = "japanese"
 
         c867, r867 = get_867_culture_religion(ck)
         sphere_867 = classify_sphere(c867 or cobj, r867 or rel_t, False, is_p1)
@@ -740,15 +888,21 @@ def main() -> None:
         hs_list = holy_site_by_county.get(ck, [])
         shrine_b = next((bk for bk in pi.get("barony_keys", []) if bk in saint_img), None)
         cap_ht = pi.get("holding_types", {}).get(cap_b) if cap_b else None
+        dev_1194 = pi.get("development_1194", 0)
+        c_fams = county_b_fams.get(ck, set())
+        c_pois = county_pois.get(ck, set())
+        c_spec = county_spec_b.get(ck, "")
+        is_coast_c = bool(cg.get("is_sea_coast"))
+
         has_mint = bool(
-            pi.get("development_1194", 0) >= 12
+            dev_1194 >= 12
             or pi.get("has_tradeport")
             or pi.get("has_mine")
             or cr.get("is_duchy_capital_county")
         )
         is_commune = bool(
             cap_ht == "city"
-            or (pi.get("has_guilds_or_market") and pi.get("development_1194", 0) >= 15)
+            or (pi.get("has_guilds_or_market") and dev_1194 >= 15)
         )
         hanzi = cr.get("c_hanzi") or (sino_calques.get(ck) or {}).get("hanzi")
 
@@ -769,14 +923,17 @@ def main() -> None:
             "is_in_roman_empire_1194": is_in_rom,
             "roman_entry_year": county_roman_year[ck],
             "civilizational_sphere": sphere,
+            "origin_sphere": origin_sphere,
             "historical_sphere_867": sphere_867,
+            "cradle_region": resolve_cradle_region(kk, dk, ck),
+            "biome_economic_tags": derive_biome_economic_tags(c_fams, c_pois, c_spec, ek, kk, dk, is_coast_c),
             "is_procedure1_sinosphere": is_p1,
             "procedure2_tier": p2_t,
             "canting_permitted": (p2_t in (1, 2) and not is_p1),
             "holding_type": cap_ht,
             "is_occupied": True,
             "is_provisional_reserve": False,
-            "development_1194": pi.get("development_1194", 0),
+            "development_1194": dev_1194,
             "culture_id_1194": c_cid,
             "faith_id_1194": pi.get("faith_id_1194"),
             "religion_type_1194": rel_t,
@@ -794,7 +951,13 @@ def main() -> None:
                 "has_mine": bool(pi.get("has_mine")),
                 "has_tradeport": bool(pi.get("has_tradeport")),
                 "has_university": bool(pi.get("has_university")),
-                "is_sea_coast": bool(cg.get("is_sea_coast")),
+                "is_sea_coast": is_coast_c,
+                "is_metropolis": dev_1194 >= 35,
+                "is_imperial_pfalz_or_capital": bool(is_in_rom and (ck in IMPERIAL_PFALZ_COUNTIES or "legendary_palace" in c_spec or "poi_capitals" in c_pois)),
+                "is_naval_prefecture": bool(is_coast_c and (pi.get("has_tradeport") or "common_tradeport" in c_fams or dev_1194 >= 20)),
+                "is_university_or_juridical_seat": bool(pi.get("has_university") or ("poi_special_buildings_learning" in c_pois) or (is_in_rom and is_commune and dev_1194 >= 30)),
+                "is_mining_seat": bool(pi.get("has_mine") or ("quarries" in c_fams)),
+                "has_quarry": "quarries" in c_fams,
             },
             "linked_artifact_ids": artifacts_by_title.get(ck, []),
         }
@@ -834,11 +997,14 @@ def main() -> None:
             p2_t = parent_c["procedure2_tier"]
 
         sphere = parent_c["civilizational_sphere"]
+        origin_sphere = parent_c["origin_sphere"]
         if is_p1:
             sphere = "japanese" if ek == "e_japan" else "sinosphere"
+            origin_sphere = sphere
         sphere_867 = parent_c["historical_sphere_867"]
 
         sp_b = (bp.get("special_building_type") or "").lower()
+        b_pois = set(bp.get("points_of_interest") or [])
         has_cathedral = bool(
             ht == "church"
             and any(tok in sp_b for tok in ("cathedral", "notre_dame", "hagia_sophia", "st_peter", "temple", "mosque"))
@@ -851,6 +1017,7 @@ def main() -> None:
         has_mint = bool(is_occ and (has_mine or has_tradeport or (is_cap_b and parent_c["flags"]["has_mint_profile"])))
         is_commune = bool(ht == "city" and is_occ)
         s_img = saint_img.get(bk)
+        is_sea_b = bool(bg.get("is_sea_coast"))
 
         coinage_year = parse_year(bc.get("tenure_start")) if bc else None
 
@@ -874,7 +1041,10 @@ def main() -> None:
             "coinage_ruler_id": bc.get("holder_id") if bc else None,
             "coinage_archetype": bc.get("archetype") if bc else None,
             "civilizational_sphere": sphere,
+            "origin_sphere": origin_sphere,
             "historical_sphere_867": sphere_867,
+            "cradle_region": parent_c["cradle_region"],
+            "biome_economic_tags": derive_biome_economic_tags(b_fams, b_pois, sp_b, ek, kk, dk, is_sea_b),
             "is_procedure1_sinosphere": is_p1,
             "procedure2_tier": p2_t,
             "canting_permitted": (p2_t in (1, 2) and not is_p1 and not is_reserve),
@@ -888,7 +1058,7 @@ def main() -> None:
                 "is_commune": is_commune,
                 "is_holy_site": bk in holy_site_by_barony,
                 "is_capital_barony": is_cap_b,
-                "is_frontier_limes": parent_c["flags"]["is_frontier_limes"],
+                "is_frontier_limes": parent_c["flags"]["is_frontier_limes"] or bool(bg.get("is_imperial_frontier_barony")),
                 "has_saint_shrine": bool(s_img),
                 "saint_name": s_img.get("saint_name") if s_img else None,
                 "has_mine": has_mine,
@@ -896,7 +1066,13 @@ def main() -> None:
                 "has_university": has_uni,
                 "has_guilds_or_market": bool(b_fams & {"guild_halls", "common_tradeport", "markets", "hospices"}),
                 "has_holy_order": bool(bp.get("holy_order_lease")),
-                "is_sea_coast": bool(bg.get("is_sea_coast")),
+                "is_sea_coast": is_sea_b,
+                "is_metropolis": bool(is_cap_b and parent_c["flags"]["is_metropolis"]),
+                "is_imperial_pfalz_or_capital": bool(parent_c["is_in_roman_empire_1194"] and (("legendary_palace" in sp_b) or ("poi_capitals" in b_pois) or (is_cap_b and parent_c["flags"]["is_imperial_pfalz_or_capital"]))),
+                "is_naval_prefecture": bool(is_sea_b and (has_tradeport or "common_tradeport" in b_fams)),
+                "is_university_or_juridical_seat": bool(has_uni or ("poi_special_buildings_learning" in b_pois) or (parent_c["is_in_roman_empire_1194"] and is_commune and parent_c.get("development_1194", 0) >= 30)),
+                "is_mining_seat": bool(has_mine or ("quarries" in b_fams)),
+                "has_quarry": "quarries" in b_fams,
             },
             "linked_artifact_ids": artifacts_by_title.get(bk, []),
         }
@@ -921,8 +1097,10 @@ def main() -> None:
         sphere = seat_idx["civilizational_sphere"] if seat_idx else "western_european"
         if ak in ("d_et_constantinople", "d_et_antioch", "d_et_alexandria", "d_et_jerusalem", "d_et_thessalonica", "d_et_athens", "d_et_armenia"):
             sphere_867 = "byzantine"
+            origin_sphere = "byzantine"
         else:
             sphere_867 = seat_idx["historical_sphere_867"] if seat_idx else "western_european"
+            origin_sphere = seat_idx["origin_sphere"] if seat_idx else "western_european"
 
         # Mark ecclesiastical_domicile flag on seat county too
         if seat_idx and eccl_dom:
@@ -946,7 +1124,10 @@ def main() -> None:
             "is_in_roman_empire_1194": is_in_rom,
             "roman_entry_year": infer_roman_entry_year(ak) or (seat_idx["roman_entry_year"] if seat_idx else None),
             "civilizational_sphere": sphere,
+            "origin_sphere": origin_sphere,
             "historical_sphere_867": sphere_867,
+            "cradle_region": seat_idx["cradle_region"] if seat_idx else "none",
+            "biome_economic_tags": seat_idx["biome_economic_tags"] if seat_idx else [],
             "is_procedure1_sinosphere": False,
             "procedure2_tier": seat_idx["procedure2_tier"] if seat_idx else 1,
             "canting_permitted": False,
@@ -963,6 +1144,12 @@ def main() -> None:
                 "is_frontier_limes": False,
                 "has_saint_shrine": bool(seat_idx and seat_idx["flags"].get("has_saint_shrine")),
                 "saint_name": seat_idx["flags"].get("saint_name") if seat_idx else None,
+                "is_metropolis": bool(seat_idx and seat_idx["flags"].get("is_metropolis")),
+                "is_imperial_pfalz_or_capital": False,
+                "is_naval_prefecture": False,
+                "is_university_or_juridical_seat": bool(seat_idx and seat_idx["flags"].get("is_university_or_juridical_seat")),
+                "is_mining_seat": False,
+                "has_quarry": False,
             },
             "ecclesiastical_domicile_buildings": eccl_dom.get("buildings", []) if eccl_dom else [],
             "linked_artifact_ids": sorted(
@@ -1025,7 +1212,10 @@ def main() -> None:
             "is_in_roman_empire_1194": is_in_rom,
             "roman_entry_year": infer_roman_entry_year(hk),
             "civilizational_sphere": def_sphere,
+            "origin_sphere": def_sphere,
             "historical_sphere_867": def_sphere,
+            "cradle_region": seat_idx["cradle_region"] if seat_idx else "none",
+            "biome_economic_tags": seat_idx["biome_economic_tags"] if seat_idx else [],
             "is_procedure1_sinosphere": False,
             "procedure2_tier": 1,
             "canting_permitted": False,
@@ -1040,6 +1230,12 @@ def main() -> None:
                 "is_holy_site": bool(seat_idx and seat_idx["flags"]["is_holy_site"]),
                 "is_capital_barony": False,
                 "is_frontier_limes": False,
+                "is_metropolis": bool(seat_idx and seat_idx["flags"].get("is_metropolis")),
+                "is_imperial_pfalz_or_capital": False,
+                "is_naval_prefecture": False,
+                "is_university_or_juridical_seat": False,
+                "is_mining_seat": False,
+                "has_quarry": False,
             },
             "linked_artifact_ids": sorted(
                 set(artifacts_by_title.get(hk, []) + (artifacts_by_title.get(seat_c, []) if seat_c else []))

@@ -427,6 +427,22 @@ async function runE2ETests() {
     await zoomBtn.click();
     console.log('  Drawer zoom button clicked successfully.');
 
+    // Verify v2.1 Chancellery Roll (Amts-Matrikel) & Candidate Signifier Badges on e_germany
+    console.log('  Verifying v2.1 Chancellery Roll (Amts-Matrikel) cohort grid on e_germany...');
+    const rollVisible = await page.locator('#drawer-chancellery-roll').evaluate(el => !el.classList.contains('hidden'));
+    if (!rollVisible) {
+      throw new Error('Expected #drawer-chancellery-roll to be visible for e_germany');
+    }
+    const rollCardCount = await page.locator('#drawer-chancellery-roll-grid .amts-matrikel-card').count();
+    if (rollCardCount < 2) {
+      throw new Error(`Expected >= 2 cohort cards in Chancellery Roll for e_germany, got ${rollCardCount}`);
+    }
+    const signifierPills = await page.locator('#drawer-symbol-card .symbol-signifiers-row .symbol-signifier-pill').count();
+    if (signifierPills < 1) {
+      throw new Error('Expected v2.1 office signifier pill(s) in #drawer-symbol-card for e_germany');
+    }
+    console.log(`  Chancellery Roll verified on e_germany (${rollCardCount} cohort SVG cards, ${signifierPills} signifier pills).`);
+
     // Test sequential selection in Kingdom tier: search for Kingdom of France
     console.log('  Testing sequential title selection in Kingdom tier (searching k_france)...');
     await kingdomBtn.click();

@@ -1155,8 +1155,9 @@ function openInspector(props, tier) {
   renderBaronyCoinageRuler(props, tier, isUnoccupiedBarony);
   renderBaronyPhysicalContext(props, tier, isUnoccupiedBarony);
 
-  // Constituent Titles list in drawer
+  // Constituent Titles list & Chancellery Roll of Appointments (Amts-Matrikel)
   renderConstituentTitles(props, tier, baroniesSection, baroniesLabel, baroniesList);
+  renderChancelleryRoll(currentKey, props, tier);
 
   drawer.classList.add('open');
 }
@@ -1580,6 +1581,199 @@ function attachPillHandlers(listElem) {
       selectTitleByKey(key, targetTier);
     });
   });
+}
+
+function escapeRollHtml(s) {
+  return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function formatRollBadge(str) {
+  if (!str) return '';
+  return String(str).replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+}
+
+const ROLL_TINCTURE_CSS = {
+  or: '#d4af37',
+  argent: '#f4f1ea',
+  gules: '#9e1b1b',
+  sable: '#1c1c1c',
+  azure: '#1e4d8c',
+  vert: '#2d6a4f',
+  purpure: '#5a1846'
+};
+
+function renderChancelleryRoll(parentKey, props, tier) {
+  const rollGroup = document.getElementById('drawer-chancellery-roll');
+  const rollLabel = document.getElementById('drawer-chancellery-roll-label');
+  const rollCohort = document.getElementById('drawer-chancellery-roll-cohort');
+  const rollFilters = document.getElementById('drawer-chancellery-roll-filters');
+  const rollGrid = document.getElementById('drawer-chancellery-roll-grid');
+  if (!rollGroup || !rollGrid || !window.TarraconianSymbols) return;
+
+  let items = [];
+  let childTier = 'county';
+  let cohortLabel = '';
+
+  if (tier === 'empire') {
+    const empData = titleTree ? titleTree[props.empire] : null;
+    const kingdoms = empData ? Object.entries(empData.kingdoms || {}) : [];
+    childTier = 'kingdom';
+    cohortLabel = `Gubernat Cohort (${kingdoms.length})`;
+    items = kingdoms.map(([kKey, kData]) => ({
+      key: kKey,
+      name: kData.tarr || formatKey(kKey),
+      props: { empire: props.empire, kingdom: kKey, k_tarr: kData.tarr, e_tarr: props.e_tarr }
+    }));
+  } else if (tier === 'kingdom') {
+    const empData = titleTree ? titleTree[props.empire] : null;
+    const kData = empData && empData.kingdoms ? empData.kingdoms[props.kingdom] : null;
+    const duchies = kData ? Object.entries(kData.duchies || {}) : [];
+    childTier = 'duchy';
+    cohortLabel = `Regenat Notitia Cohort (${duchies.length})`;
+    items = duchies.map(([dKey, dData]) => ({
+      key: dKey,
+      name: dData.tarr || formatKey(dKey),
+      props: { empire: props.empire, kingdom: props.kingdom, duchy: dKey, d_tarr: dData.tarr, k_tarr: props.k_tarr, e_tarr: props.e_tarr }
+    }));
+  } else if (tier === 'duchy') {
+    const empData = titleTree ? titleTree[props.empire] : null;
+    const kData = empData && empData.kingdoms ? empData.kingdoms[props.kingdom] : null;
+    const dData = kData && kData.duchies ? kData.duchies[props.duchy] : null;
+    const counties = dData ? Object.entries(dData.counties || {}) : [];
+    childTier = 'county';
+    cohortLabel = `Magistrat Seal Cohort (${counties.length})`;
+    items = counties.map(([cKey, cData]) => ({
+      key: cKey,
+      name: cData.tarr || cData.tarr_hist || cData.tarr_direct || formatKey(cKey),
+      props: { empire: props.empire, kingdom: props.kingdom, duchy: props.duchy, county: cKey, c_tarr: cData.tarr, d_tarr: props.d_tarr, k_tarr: props.k_tarr, e_tarr: props.e_tarr }
+    }));
+  } else if (tier === 'county' && props.baronies && props.baronies.length > 0) {
+    childTier = 'barony';
+    cohortLabel = `Baronial Insignia (${props.baronies.length})`;
+    items = props.baronies.map(bKey => {
+      const bp = baronyPropsMap.get(bKey) || { empire: props.empire, kingdom: props.kingdom, duchy: props.duchy, county: props.county, barony: bKey };
+      const bName = bp.holding_type === 'unoccupied' ? `${formatKey(bKey)} [Reserve]` : (bp.b_tarr || bp.name || formatKey(bKey));
+      return { key: bKey, name: bName, props: bp };
+    });
+  }
+
+  if (items.length === 0) {
+    rollGroup.classList.add('hidden');
+    rollGrid.innerHTML = '';
+    if (rollFilters) rollFilters.innerHTML = '';
+    return;
+  }
+
+  // Lazy-load barony symbol shard when viewing a county cohort
+  if (childTier === 'barony') {
+    const unloaded = items.filter(it => !window.TarraconianSymbols.hasSymbol(it.key));
+    if (unloaded.length > 0) {
+      ensureBaronySymbolShardLoaded(unloaded[0].key, props && props.empire).then(loaded => {
+        if (loaded && selectedTitleKey === parentKey) {
+          renderChancelleryRoll(parentKey, props, tier);
+        }
+      });
+    }
+  }
+
+  rollGroup.classList.remove('hidden');
+  if (rollLabel) rollLabel.textContent = 'Chancellery Roll of Appointments (Amts-Matrikel)';
+  if (rollCohort) rollCohort.textContent = cohortLabel;
+
+  // Enrich items with symbol records and signifier tags for cohort comparison & filtering
+  const enriched = items.map(it => {
+    const sym = window.TarraconianSymbols.generateSymbol(it.key, it.props, childTier);
+    const rec = window.TarraconianSymbols.getSymbolRecord ? window.TarraconianSymbols.getSymbolRecord(it.key) : null;
+    const sig = (rec && rec.office_signifiers) || sym.officeSignifiers || {};
+    const cg = (rec && rec.cohort_grammar) || sym.cohortGrammar || {};
+    const originSphere = (rec && rec.origin_sphere) || sym.originSphere || null;
+    let filterBucket = 'standard';
+    if (sig.seal_material) filterBucket = sig.seal_material;
+    else if (sig.holding_silhouette) filterBucket = sig.holding_silhouette;
+    else if (cg.rim_pattern) filterBucket = cg.rim_pattern;
+    return { ...it, sym, rec, sig, cg, originSphere, filterBucket };
+  });
+
+  // Render optional filter bar when multiple distinct signifiers exist in this cohort
+  const buckets = [];
+  const seenBuckets = new Set();
+  enriched.forEach(e => {
+    if (e.filterBucket && e.filterBucket !== 'standard' && !seenBuckets.has(e.filterBucket)) {
+      seenBuckets.add(e.filterBucket);
+      buckets.push(e.filterBucket);
+    }
+  });
+
+  let activeFilter = 'all';
+  const renderCards = () => {
+    const filtered = activeFilter === 'all' ? enriched : enriched.filter(e => e.filterBucket === activeFilter);
+    rollGrid.innerHTML = filtered.map(e => {
+      const sig = e.sig || {};
+      const cg = e.cg || {};
+      const collar = (cg.collar_tinctures && cg.collar_tinctures.length >= 2) ? cg.collar_tinctures : null;
+      const swatchHtml = collar ? `
+        <span class="amts-collar-swatches" title="Gubernat Livery Collar: ${escapeRollHtml(collar.join(' / '))}">
+          <span class="amts-swatch" style="background:${ROLL_TINCTURE_CSS[collar[0]] || '#9e1b1b'}"></span>
+          <span class="amts-swatch" style="background:${ROLL_TINCTURE_CSS[collar[1]] || '#d4af37'}"></span>
+        </span>` : (cg.umbo_tincture ? `
+        <span class="amts-collar-swatches" title="Regenat Shield Boss: ${escapeRollHtml(cg.umbo_tincture)}">
+          <span class="amts-swatch" style="background:${ROLL_TINCTURE_CSS[cg.umbo_tincture] || '#d4af37'}"></span>
+        </span>` : '');
+
+      const signTag = sig.seal_material
+        ? (e.sym.medium === 'bulla_seal'
+            ? formatRollBadge(sig.seal_material)
+            : formatRollBadge(sig.seal_material).replace(/\bBulla\b/, 'Seal Grade'))
+        : (sig.holding_silhouette
+            ? formatRollBadge(sig.holding_silhouette)
+            : (cg.rim_pattern ? formatRollBadge(cg.rim_pattern) : formatRollBadge(e.sym.medium)));
+
+      return `
+        <button type="button" class="amts-matrikel-card" data-key="${escapeRollHtml(e.key)}" data-tier="${escapeRollHtml(childTier)}" title="${escapeRollHtml(e.sym.blazonEn)}">
+          <div class="amts-thumb">${e.sym.svgHtml}</div>
+          <div class="amts-card-meta">
+            <div class="amts-card-title">${escapeRollHtml(e.name)}</div>
+            <div class="amts-card-sub">
+              <span class="amts-sign-pill">${escapeRollHtml(signTag)}</span>
+              ${swatchHtml}
+            </div>
+          </div>
+        </button>
+      `;
+    }).join('');
+
+    rollGrid.querySelectorAll('.amts-matrikel-card[data-key]').forEach(card => {
+      card.addEventListener('click', () => {
+        const k = card.getAttribute('data-key');
+        const t = card.getAttribute('data-tier') || childTier;
+        selectTitleByKey(k, t);
+      });
+    });
+  };
+
+  if (rollFilters && buckets.length > 1) {
+    rollFilters.classList.remove('hidden');
+    rollFilters.innerHTML = [
+      `<button type="button" class="amts-filter-btn active" data-filter="all">All (${enriched.length})</button>`,
+      ...buckets.map(b => {
+        const cnt = enriched.filter(e => e.filterBucket === b).length;
+        return `<button type="button" class="amts-filter-btn" data-filter="${escapeRollHtml(b)}">${escapeRollHtml(formatRollBadge(b))} (${cnt})</button>`;
+      })
+    ].join('');
+    rollFilters.querySelectorAll('.amts-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        rollFilters.querySelectorAll('.amts-filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeFilter = btn.getAttribute('data-filter') || 'all';
+        renderCards();
+      });
+    });
+  } else if (rollFilters) {
+    rollFilters.classList.add('hidden');
+    rollFilters.innerHTML = '';
+  }
+
+  renderCards();
 }
 
 async function selectTitleByKey(titleKey, tier) {

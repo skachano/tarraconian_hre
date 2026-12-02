@@ -33,6 +33,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
 
+from symbol_blazon_utils import ANIMATE_CHARGES, CHRISTIAN_CONFESSIONAL_CHARGES
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data"
 
@@ -93,18 +95,6 @@ TRAIT_EXCLUDED = {
     "kinslayer_2", "kinslayer_3",
 }
 
-# Animate charges forbidden under aniconism / iconoclasm
-ANIMATE_CHARGES = {
-    "eagle_double", "alerion", "lion_rampant", "dragon", "stag_attired",
-    "bear_rampant", "horse_courant", "wolf_statant", "fish_twin",
-    "falcon_perched", "escallop", "stag_attire",
-}
-
-CHRISTIAN_CONFESSIONAL_CHARGES = {
-    "cross", "cross_patriarchal", "cross_jerusalem", "cross_byzantine",
-    "keys_st_peter", "crozier", "chalice", "pilgrim_scrip", "escallop",
-}
-
 # Baptismal name -> Christian patron saint & attribute charge
 NAME_SAINT_MAP = {
     "peter": ("Saint Peter", "keys_st_peter"),
@@ -115,13 +105,13 @@ NAME_SAINT_MAP = {
     "stephen": ("Saint Stephen", "cross"),
     "stephan": ("Saint Stephen", "cross"),
     "etienne": ("Saint Stephen", "cross"),
-    "george": ("Saint George", "cross"),
-    "georgios": ("Saint George", "cross"),
+    "george": ("Saint George", "lions_affronted"),
+    "georgios": ("Saint George", "lions_affronted"),
     "jordi": ("Saint George", "cross"),
-    "michael": ("Archangel Michael", "sword_crossed"),
+    "michael": ("Archangel Michael", "scales_justice"),
     "martin": ("Saint Martin of Tours", "sword_crossed"),
-    "john": ("Saint John the Baptist", "cross"),
-    "johann": ("Saint John the Baptist", "cross"),
+    "john": ("Saint John the Baptist", "agnus_dei"),
+    "johann": ("Saint John the Baptist", "agnus_dei"),
     "ioannes": ("Saint John", "alerion"),
     "mark": ("Saint Mark", "lion_rampant"),
     "andrew": ("Saint Andrew", "cross"),
@@ -133,13 +123,13 @@ NAME_SAINT_MAP = {
     "nikolaos": ("Saint Nicholas", "anchor"),
     "demetrios": ("Saint Demetrius", "spear"),
     "demetrius": ("Saint Demetrius", "spear"),
-    "lambert": ("Saint Lambert", "crozier"),
+    "lambert": ("Saint Lambert", "mitre_episcopal"),
     "arnulf": ("Saint Arnulf of Metz", "crozier"),
     "arnold": ("Saint Arnulf of Metz", "crozier"),
     "humbert": ("Saint Hubert", "stag_attired"),
     "hubert": ("Saint Hubert", "stag_attired"),
     "maurice": ("Saint Maurice", "holy_lance"),
-    "lawrence": ("Saint Lawrence", "cross"),
+    "lawrence": ("Saint Lawrence", "codex_open"),
     "catherine": ("Saint Catherine", "catherine_wheel"),
     "helena": ("Saint Helena", "cross_patriarchal"),
     "constantine": ("Saint Constantine", "cross_patriarchal"),
@@ -156,66 +146,90 @@ NICKNAME_CHARGE_MAP = [
     ("eagle", "alerion"),
     ("hawk", "falcon_perched"),
     ("falcon", "falcon_perched"),
+    ("swan", "swan_naiant"),
+    ("raven", "raven_close"),
+    ("bull", "bull_passant"),
+    ("ox", "bull_passant"),
     ("dragon", "dragon"),
     ("stag", "stag_attired"),
-    ("boar", "stag_attire"),
+    ("boar", "boar_passant"),
+    ("ram", "ram_statant"),
     ("horse", "horse_courant"),
     ("hammer", "war_hammer"),
     ("axe", "battleaxe"),
     ("sword", "sword_crossed"),
     ("lance", "spear"),
-    ("builder", "castrum"),
+    ("builder", "aqueduct_roman"),
     ("architect", "castrum"),
-    ("holy", "cross"),
+    ("law", "codex_open"),
+    ("scholar", "codex_open"),
+    ("holy", "agnus_dei"),
     ("pious", "cross"),
-    ("saint", "cross_patriarchal"),
+    ("saint", "mitre_episcopal"),
     ("confessor", "cross"),
     ("pilgrim", "escallop"),
     ("crusader", "cross_jerusalem"),
     ("conqueror", "sword_crossed"),
-    ("great", "alerion"),
+    ("great", "lions_affronted"),
     ("magnanimous", "sun_radiant"),
-    ("wise", "star_six_pointed"),
-    ("just", "sword_crossed"),
-    ("iron", "castrum"),
+    ("wise", "codex_open"),
+    ("just", "scales_justice"),
+    ("iron", "pick_and_hammer"),
+    ("peace", "olive_branch"),
     ("rose", "rose_seeded"),
     ("flower", "fleur_de_lis"),
 ]
 
-# Transparent Tarraconian / Germanic / Romance canting toponym morphemes -> charge
+# Transparent Tarraconian / Germanic / Romance canting toponym morphemes -> charge choices
 # (STRICTLY skipped for Tier 3 Semantic Rupture and Procedure 1 Sinosphere titles!)
-CANTING_MORPHEME_RULES: list[tuple[str, str]] = [
-    (r"(?:kîrch|kirch|münster|munster|dom|klôster|kloster|abtei|zant[\-\s]|sanct|sankt|saint)", "cross_patriarchal"),
-    (r"(?:burch|burg|kastel|castel|veste|turm|tûrn|warte|schantz|gorot|grad)", "castrum"),
-    (r"(?:tor|porte|port|pforte|gasse)", "roman_gate"),
-    (r"(?:brücke|bruck|brück|pont)", "bridge"),
-    (r"(?:berch|berg|fels|stein|höhe|alp|horn|kamm|spitz)", "mount_triple"),
-    (r"(?:vort|furt|bach|fluss|flûs|see|sê|wâser|wasser|brunn|quelle|münde|münd|strand|hafen|havn|meer|mêr|wôg)", "waves"),
-    (r"(?:walt|wald|holz|holtz|forst|hâg|hain|eich|linden|buch|tann|esche|birke)", "oak_branch"),
-    (r"(?:kesten|kastan)", "tree_chestnut"),
-    (r"(?:wîn|wein|reb)", "grape_cluster"),
-    (r"(?:rôse|rosen)", "rose_seeded"),
-    (r"(?:lîlje|lilie)", "fleur_de_lis"),
-    (r"(?:korn|weitz|feld|velt|acker|au|wîse|garb)", "wheatsheaf_garb"),
-    (r"(?:adler|aar|arn|aler)", "alerion"),
-    (r"(?:löw|lew|leu)", "lion_rampant"),
-    (r"(?:bär|ber(?:en|n))", "bear_rampant"),
-    (r"(?:wolf|wulf)", "wolf_statant"),
-    (r"(?:hirsch|hirtz|reh)", "stag_attired"),
-    (r"(?:ross|pferd|hengst)", "horse_courant"),
-    (r"(?:fisch|visch|lachs|hecht)", "fish_twin"),
-    (r"(?:falk|valk|habicht)", "falcon_perched"),
-    (r"(?:drach|lindwurm)", "dragon"),
-    (r"(?:krôn|kron|künig|könig|keiser)", "crown"),
-    (r"(?:glock|klock|swen|zven)", "bell"),
-    (r"(?:rad|mühl|mül|wagen)", "wheel_spoked"),
-    (r"(?:schiff|anker|kiel)", "anchor"),
-    (r"(?:sûl|säul|stûl|stul)", "column_roman"),
-    (r"(?:stern|stêrn|lûn|mônd|mond)", "star_six_pointed"),
-    (r"(?:sonn|sunn)", "sun_radiant"),
-    (r"(?:krütz|kreuz)", "cross"),
-    (r"(?:schwert|swert|waffen|wîg)", "sword_crossed"),
-    (r"(?:hammer|schmid|îsen|eisen|erz|saltz|salz)", "war_hammer"),
+CANTING_MORPHEME_RULES: list[tuple[str, list[str]]] = [
+    (r"(?:saltz|salz|hall(?:stat|e)?)", ["salt_pan"]),
+    (r"(?:öl|oel|oliv)", ["olive_branch"]),
+    (r"(?:granat|apfel|pomm)", ["pomegranate"]),
+    (r"(?:bûch|buoch|schrift|recht|gericht|wâge|waage)", ["codex_open", "scales_justice"]),
+    (r"(?:slüttel|schlüssel|clavis)", ["keys_crossed", "key_single"]),
+    (r"(?:wasserleite|aquä|rör|aqueduct)", ["aqueduct_roman"]),
+    (r"(?:eber|swîn|schwein|wild)", ["boar_passant"]),
+    (r"(?:ochs|stîr|stier|rind|kuh)", ["bull_passant"]),
+    (r"(?:widder|schâf|schaf|lamm)", ["ram_statant", "agnus_dei"]),
+    (r"(?:swan|schwan)", ["swan_naiant"]),
+    (r"(?:rab(?:e|en)|kroh|kräh)", ["raven_close"]),
+    (r"(?:spitz|hake|bergwerk|îsen|eisen|erz|silber|kupfer)", ["pick_and_hammer", "war_hammer"]),
+    (r"(?:kîrch|kirch|münster|munster|dom|klôster|kloster|abtei|zant[\-\s]|sanct|sankt|saint)",
+     ["cross_patriarchal", "mitre_episcopal", "agnus_dei", "chalice", "crozier", "bell", "codex_open"]),
+    (r"(?:burch|burg|kastel|castel|veste|turm|tûrn|warte|schantz|gorot|grad)",
+     ["castrum", "roman_gate", "bridge_towered", "key_single", "shield_escutcheon"]),
+    (r"(?:tor|porte|port|pforte|gasse)", ["roman_gate", "keys_crossed", "key_single"]),
+    (r"(?:brücke|bruck|brück|pont)", ["bridge_towered", "bridge", "aqueduct_roman"]),
+    (r"(?:berch|berg|fels|stein|höhe|alp|horn|kamm|spitz)", ["mount_triple", "pick_and_hammer", "ram_statant"]),
+    (r"(?:vort|furt|bach|fluss|flûs|see|sê|wâser|wasser|brunn|quelle|münde|münd|strand|hafen|havn|meer|mêr|wôg)",
+     ["waves", "aqueduct_roman", "galley_oared", "swan_naiant", "bridge_towered"]),
+    (r"(?:walt|wald|holz|holtz|forst|hâg|hain|eich|linden|buch|tann|esche|birke)",
+     ["oak_branch", "boar_passant", "olive_branch"]),
+    (r"(?:kesten|kastan)", ["tree_chestnut"]),
+    (r"(?:wîn|wein|reb)", ["grape_cluster", "amphora"]),
+    (r"(?:rôse|rosen)", ["rose_seeded", "pomegranate"]),
+    (r"(?:lîlje|lilie)", ["fleur_de_lis"]),
+    (r"(?:korn|weitz|feld|velt|acker|au|wîse|garb)", ["wheatsheaf_garb", "bull_passant"]),
+    (r"(?:adler|aar|arn|aler)", ["alerion"]),
+    (r"(?:löw|lew|leu)", ["lion_rampant", "lions_affronted"]),
+    (r"(?:bär|ber(?:en|n))", ["bear_rampant"]),
+    (r"(?:wolf|wulf)", ["wolf_statant"]),
+    (r"(?:hirsch|hirtz|reh)", ["stag_attired"]),
+    (r"(?:ross|pferd|hengst)", ["horse_courant"]),
+    (r"(?:fisch|visch|lachs|hecht)", ["fish_twin"]),
+    (r"(?:falk|valk|habicht)", ["falcon_perched"]),
+    (r"(?:drach|lindwurm)", ["dragon"]),
+    (r"(?:krôn|kron|künig|könig|keiser)", ["crown", "crown_imperial"]),
+    (r"(?:glock|klock|swen|zven)", ["bell"]),
+    (r"(?:rad|mühl|mül|wagen)", ["wheel_spoked"]),
+    (r"(?:schiff|anker|kiel|gal)", ["galley_oared", "anchor", "ship"]),
+    (r"(?:sûl|säul|stûl|stul)", ["column_roman", "scales_justice"]),
+    (r"(?:stern|stêrn|lûn|mônd|mond)", ["star_six_pointed"]),
+    (r"(?:sonn|sunn)", ["sun_radiant"]),
+    (r"(?:krütz|kreuz)", ["cross", "cross_patriarchal"]),
+    (r"(?:schwert|swert|waffen|wîg)", ["sword_crossed"]),
+    (r"(?:hammer|schmid)", ["war_hammer", "pick_and_hammer"]),
 ]
 
 # Steppe / Rus' base tamga glyphs (deterministic per dynasty_id)
@@ -263,14 +277,14 @@ BEAST_TO_CHARGE = {
     "hart": "stag_attired",
     "deer": "stag_attired",
     "elk": "stag_attire",
-    "boar": "stag_attire",
+    "boar": "boar_passant",
     "bear": "bear_rampant",
     "wolf": "wolf_statant",
     "lion": "lion_rampant",
-    "tiger": "lion_rampant",
+    "tiger": "lions_affronted",
     "leopard": "lion_rampant",
-    "aurochs": "bear_rampant",
-    "bison": "bear_rampant",
+    "aurochs": "bull_passant",
+    "bison": "bull_passant",
     "falcon": "falcon_perched",
     "eagle": "alerion",
 }
@@ -328,27 +342,33 @@ def sino_seal_rank(tier: str) -> str:
 def non_christian_ecclesiastical_charge(tk: str, religion_type: str | None, is_aniconic: bool = False) -> str:
     """Return an authentic non-Christian sacred/institutional charge for a non-Christian faith."""
     if religion_type == "islam_religion":
-        return det_pick(f"sac_isl:{tk}", ["crescent_moon", "star_six_pointed", "column_roman"])
+        return det_pick(f"sac_isl:{tk}", ["crescent_moon", "star_six_pointed", "column_roman", "codex_open", "scales_justice", "olive_branch"])
     if religion_type == "judaism_religion":
-        return det_pick(f"sac_jud:{tk}", ["star_six_pointed", "column_roman", "chalice", "mount_triple"])
+        return det_pick(f"sac_jud:{tk}", ["star_six_pointed", "column_roman", "chalice", "mount_triple", "codex_open", "olive_branch", "scales_justice"])
     if religion_type in ("buddhism_religion", "hinduism_religion", "jainism_religion", "bon_religion"):
-        pool = ["wheel_spoked", "sun_radiant", "rose_seeded", "mount_triple"]
+        pool = ["wheel_spoked", "sun_radiant", "rose_seeded", "mount_triple", "pomegranate", "codex_open"]
         if not is_aniconic:
-            pool.append("lion_rampant")
+            pool.extend(["lion_rampant", "bull_passant", "swan_naiant"])
         return det_pick(f"sac_dh:{tk}", pool)
     if religion_type in ("zoroastrianism_religion", "dualism_religion", "yazidism_religion"):
-        return det_pick(f"sac_zor:{tk}", ["sun_radiant", "star_six_pointed", "mount_triple"])
+        return det_pick(f"sac_zor:{tk}", ["sun_radiant", "star_six_pointed", "mount_triple", "pomegranate"])
     # Confucian, Taoist, Shinto, Siberian, Tengri, Pagan
-    return det_pick(f"sac_oth:{tk}", ["sun_radiant", "star_six_pointed", "oak_branch", "mount_triple", "chalice"])
+    return det_pick(f"sac_oth:{tk}", ["sun_radiant", "star_six_pointed", "oak_branch", "mount_triple", "chalice", "codex_open"])
 
 
 def christian_ecclesiastical_charge(tk: str, tier: str, is_aniconic: bool = False) -> str:
-    """Diversify Christian cathedral/church charges so baronies & churches do not clone plain crosses."""
+    """Diversify Christian cathedral/church charges so baronies & churches do not clone crosses."""
     if tier in ("archdiocese", "head_of_faith"):
-        return det_pick(f"chr_hi:{tk}", ["cross_patriarchal", "crozier", "chalice", "cross"])
-    pool = ["cross", "crozier", "chalice", "bell", "cross_patriarchal", "fleur_de_lis"]
+        hi_pool = ["cross_patriarchal", "mitre_episcopal", "crozier", "chalice", "codex_open", "keys_crossed", "cross"]
+        if not is_aniconic:
+            hi_pool.append("agnus_dei")
+        return det_pick(f"chr_hi:{tk}", hi_pool)
+    pool = [
+        "cross", "crozier", "chalice", "bell", "cross_patriarchal",
+        "mitre_episcopal", "codex_open", "fleur_de_lis", "olive_branch",
+    ]
     if not is_aniconic:
-        pool.append("escallop")
+        pool.extend(["agnus_dei", "escallop"])
     return det_pick(f"chr_lo:{tk}", pool)
 
 
@@ -358,20 +378,27 @@ def sanitize_aniconic_charge(charge: str, religion_type: str | None, is_aniconic
         if religion_type == "christianity_religion":
             charge = "cross"
         elif religion_type == "islam_religion":
-            charge = "crescent_moon"
+            charge = det_pick(f"an_isl:{tk or charge}", ["crescent_moon", "star_six_pointed", "olive_branch", "codex_open"])
         else:
-            charge = "star_six_pointed"
+            charge = det_pick(f"an_gen:{tk or charge}", ["star_six_pointed", "sun_radiant", "olive_branch"])
     # 2. Strip Christian confessional charges from non-Christian titles/characters
     if religion_type and religion_type != "christianity_religion" and charge in CHRISTIAN_CONFESSIONAL_CHARGES:
         return non_christian_ecclesiastical_charge(tk or religion_type, religion_type, is_aniconic)
     return charge
 
 
-def detect_canting_charge(name_tarr: str, name_direct: str) -> str | None:
+def detect_canting_charge(
+    name_tarr: str,
+    name_direct: str,
+    tk: str = "",
+    is_aniconic: bool = False,
+    religion_type: str | None = None,
+) -> str | None:
     text = f"{name_tarr} {name_direct}".lower()
-    for pat, charge in CANTING_MORPHEME_RULES:
+    for pat, choices in CANTING_MORPHEME_RULES:
         if re.search(pat, text):
-            return charge
+            raw = det_pick(f"cant:{tk}:{pat[:12]}", choices)
+            return sanitize_aniconic_charge(raw, religion_type, is_aniconic, tk)
     return None
 
 
@@ -379,6 +406,8 @@ def pick_geographic_charge(trec: dict[str, Any], is_aniconic: bool, religion_typ
     flags = trec.get("flags", {})
     ht = trec.get("holding_type")
     tk = trec["title_key"]
+    tags = set(trec.get("biome_economic_tags") or [])
+    is_med = "mediterranean_zone" in tags or trec.get("cradle_region") in ("tarraconian_catalonia_aragon", "septimania")
 
     if flags.get("has_saint_shrine") and not is_aniconic:
         if not religion_type or religion_type == "christianity_religion":
@@ -388,30 +417,263 @@ def pick_geographic_charge(trec: dict[str, Any], is_aniconic: bool, religion_typ
         if not religion_type or religion_type == "christianity_religion":
             return christian_ecclesiastical_charge(tk, trec["tier"], is_aniconic)
         return non_christian_ecclesiastical_charge(tk, religion_type, is_aniconic)
-    if flags.get("has_mine"):
-        return "war_hammer"
-    if flags.get("has_tradeport") or flags.get("is_sea_coast"):
-        pool = ["anchor", "ship", "waves"]
-        return det_pick(tk, pool)
-    if flags.get("has_university"):
-        return "star_six_pointed"
+    if flags.get("has_mine") or flags.get("has_quarry") or "mining_quarry" in tags:
+        return det_pick(f"mine:{tk}", ["pick_and_hammer", "salt_pan", "war_hammer"])
+    if flags.get("has_university") or flags.get("is_university_or_juridical_seat") or "learning_juridical" in tags:
+        return sanitize_aniconic_charge(
+            det_pick(f"uni:{tk}", ["codex_open", "scales_justice", "star_six_pointed", "sun_radiant", "aqueduct_roman"]),
+            religion_type, is_aniconic, tk,
+        )
+    if flags.get("has_tradeport") or flags.get("is_sea_coast") or flags.get("is_naval_prefecture"):
+        if is_med:
+            pool = ["galley_oared", "anchor", "waves", "amphora", "olive_branch"]
+        else:
+            pool = ["ship", "anchor", "waves", "salt_pan"]
+        if not is_aniconic:
+            pool.extend(["swan_naiant", "fish_twin"])
+        return sanitize_aniconic_charge(det_pick(f"sea:{tk}", pool), religion_type, is_aniconic, tk)
     if flags.get("has_holy_order"):
-        return "cross_jerusalem" if religion_type == "christianity_religion" else "sword_crossed"
-    if flags.get("is_frontier_limes"):
-        pool = ["castrum", "roman_gate", "spear", "sword_crossed"]
-        return det_pick(tk, pool)
-    if ht == "city":
-        pool = ["roman_gate", "wheel_spoked", "column_roman", "bridge", "bell"]
-        return det_pick(tk, pool)
+        return "cross_jerusalem" if (not religion_type or religion_type == "christianity_religion") else "sword_crossed"
+    if flags.get("is_frontier_limes") or "frontier_fortification" in tags:
+        pool = ["key_single", "keys_crossed", "bridge_towered", "spear", "sword_crossed", "flanged_mace", "shield_escutcheon", "castrum"]
+        if not is_aniconic:
+            pool.append("lions_affronted")
+        return sanitize_aniconic_charge(det_pick(f"lim:{tk}", pool), religion_type, is_aniconic, tk)
+    if "watermill_hydraulics" in tags:
+        return det_pick(f"hyd:{tk}", ["aqueduct_roman", "bridge_towered", "wheel_spoked", "waves"])
+    if "orchards_viticulture" in tags:
+        if is_med:
+            return det_pick(f"orc_m:{tk}", ["olive_branch", "pomegranate", "amphora", "grape_cluster"])
+        return det_pick(f"orc_t:{tk}", ["grape_cluster", "pomegranate", "oak_branch", "tree_chestnut"])
+    if "hunting_grounds" in tags and not is_aniconic:
+        return det_pick(f"hnt:{tk}", ["boar_passant", "stag_attired", "falcon_perched", "wolf_statant"])
+    if "pastures_livestock" in tags and not is_aniconic:
+        return det_pick(f"pas:{tk}", ["bull_passant", "ram_statant", "horse_courant", "wheatsheaf_garb"])
+    if "timber_forestry" in tags:
+        tpool = ["oak_branch", "tree_chestnut"]
+        if not is_aniconic:
+            tpool.extend(["bear_rampant", "raven_close", "boar_passant"])
+        return det_pick(f"tim:{tk}", tpool)
+    if flags.get("is_metropolis") or ht == "city" or "civic_guild" in tags:
+        pool = [
+            "scales_justice", "keys_crossed", "key_single", "aqueduct_roman",
+            "bridge_towered", "codex_open", "salt_pan", "amphora",
+            "roman_gate", "wheel_spoked", "bell", "column_roman",
+        ]
+        return det_pick(f"city:{tk}", pool)
     if ht == "castle":
-        pool = ["castrum", "mount_triple", "spear", "sword_crossed", "oak_branch"]
-        return det_pick(tk, pool)
+        pool = [
+            "key_single", "shield_escutcheon", "bridge_towered", "spear",
+            "sword_crossed", "mount_triple", "olive_branch", "castrum",
+        ]
+        if not is_aniconic:
+            pool.extend(["boar_passant", "lions_affronted", "raven_close", "bull_passant"])
+        return sanitize_aniconic_charge(det_pick(f"cas:{tk}", pool), religion_type, is_aniconic, tk)
 
-    # Biome / general fallback
-    pool = ["castrum", "mount_triple", "oak_branch", "wheatsheaf_garb", "star_six_pointed", "sun_radiant", "rose_seeded", "waves", "column_roman"]
+    # Biome / general fallback spread across diverse glyphs (keeping c_*/b_* rich)
+    pool = [
+        "mount_triple", "oak_branch", "wheatsheaf_garb", "star_six_pointed",
+        "sun_radiant", "rose_seeded", "waves", "column_roman",
+        "aqueduct_roman", "scales_justice", "key_single", "olive_branch",
+        "pomegranate", "amphora", "pick_and_hammer", "castrum",
+    ]
     if not is_aniconic:
-        pool.extend(["stag_attired", "falcon_perched", "lion_rampant", "wolf_statant", "alerion"])
+        pool.extend([
+            "stag_attired", "falcon_perched", "lion_rampant", "wolf_statant",
+            "alerion", "boar_passant", "bull_passant", "ram_statant",
+            "swan_naiant", "raven_close",
+        ])
     return sanitize_aniconic_charge(det_pick(tk, pool), religion_type, is_aniconic, tk)
+
+
+def pick_composite_secondary_charge(
+    trec: dict[str, Any],
+    primary_charge: str,
+    is_aniconic: bool,
+    religion_type: str | None,
+    seal_charge: str | None = None,
+) -> str | None:
+    """
+    Deterministically select a complementary secondary_charge to build a
+    two-motif composite emblem when a title carries clear dual context
+    (geography + civic/institutional seat). Strictly != primary_charge.
+    """
+    if not primary_charge or primary_charge == "none" or trec.get("is_procedure1_sinosphere"):
+        return None
+    flags = trec.get("flags", {})
+    tags = set(trec.get("biome_economic_tags") or [])
+    tk = trec["title_key"]
+    tier = trec["tier"]
+
+    # Composite candidates ordered by natural geographic + institutional complementarity
+    cands: list[str] = []
+    if flags.get("is_sea_coast") or flags.get("has_tradeport") or flags.get("is_naval_prefecture"):
+        cands.extend(["waves", "anchor", "star_six_pointed", "keys_crossed"])
+    if "highland_topography" in tags or primary_charge in ("castrum", "pick_and_hammer", "ram_statant"):
+        cands.extend(["mount_triple", "star_six_pointed", "sun_radiant"])
+    if flags.get("is_frontier_limes") or "frontier_fortification" in tags:
+        cands.extend(["spear", "key_single", "star_six_pointed", "shield_escutcheon"])
+    if flags.get("is_metropolis") or flags.get("is_commune"):
+        cands.extend(["scales_justice", "keys_crossed", "codex_open", "roman_gate", "olive_branch"])
+    if flags.get("has_cathedral") or trec.get("holding_type") == "church":
+        if not religion_type or religion_type == "christianity_religion":
+            cands.extend(["cross", "olive_branch", "star_six_pointed", "codex_open"])
+        else:
+            cands.extend(["star_six_pointed", "olive_branch", "crescent_moon"])
+    if flags.get("has_university") or flags.get("is_university_or_juridical_seat"):
+        cands.extend(["codex_open", "star_six_pointed", "scales_justice", "sun_radiant"])
+    if seal_charge and seal_charge not in ("none", primary_charge):
+        cands.append(seal_charge)
+
+    # Filter distinct & confessional/aniconic safe
+    filtered: list[str] = []
+    for cand in cands:
+        safe = sanitize_aniconic_charge(cand, religion_type, is_aniconic, f"sec:{tk}")
+        if safe and safe != "none" and safe != primary_charge and safe not in filtered:
+            filtered.append(safe)
+    if not filtered:
+        return None
+
+    # Emit composites selectively so single-charge and multi-charge forms remain balanced:
+    # ~55% of non-Sinosphere duchies/kingdoms/counties with dual signals, ~22% of baronies
+    h = int(hashlib.sha256(f"comp:{tk}".encode("utf-8")).hexdigest()[:8], 16) % 100
+    thresh = 55 if tier in ("empire", "kingdom", "duchy", "county") else 22
+    if h >= thresh:
+        return None
+    return filtered[h % len(filtered)]
+
+
+# Class I 989-1059 Imperial Cradle Charter definitions (strictly territorial/constitutional, zero house tinctures)
+CRADLE_CHARTER_DEFS: dict[str, dict[str, Any]] = {
+    # Metz & Lothringian Imperial Heritage
+    "c_metz": {
+        "year": 867,
+        "label": "Metz Civic Bipartition Charter",
+        "charge": "none",
+        "attested_colors": {"field": "argent", "pattern": "per_pale", "secondary_tincture": "sable"},
+    },
+    "d_upper_lorraine": {
+        "year": 1059,
+        "label": "Ober-Lôtringen Gubernat Charter",
+        "charge": "alerion",
+        "secondary_charge": "sword_crossed",
+        "attested_colors": {"field": "or", "secondary_tincture": "gules", "charge_tincture": "argent", "pattern_high_medieval": "bend"},
+    },
+    "k_lotharingia": {
+        "year": 1069,
+        "label": "Lôtringen Imperial Regenat Charter",
+        "charge": "alerion",
+        "attested_colors": {"field": "or", "secondary_tincture": "gules", "charge_tincture": "argent", "pattern_high_medieval": "bend"},
+    },
+    "c_nancy": {
+        "year": 1069,
+        "label": "Nancey Lothringian Alerion Charter",
+        "charge": "alerion",
+        "attested_colors": {"field": "or", "secondary_tincture": "gules", "charge_tincture": "argent", "pattern_high_medieval": "bend"},
+    },
+    "d_bar": {
+        "year": 1069,
+        "label": "Barrois Lothringian March Charter",
+        "charge": "fish_twin",
+        "attested_colors": {"field": "azure", "secondary_tincture": "or", "charge_tincture": "or"},
+    },
+    # Tarraconian Catalonia & Aragon (Senyera Gold & Gules / Maritime Pales Undy)
+    "c_tarragona": {
+        "year": 1059,
+        "label": "Tarracôna Imperial Metropolis Charter",
+        "charge": "aqueduct_roman",
+        "secondary_charge": "waves",
+        "attested_colors": {"field": "or", "secondary_tincture": "gules", "charge_tincture": "gules", "pattern_high_medieval": "pales_undy"},
+    },
+    "c_barcelona": {
+        "year": 1059,
+        "label": "Barschilune Maritime Prefecture Charter",
+        "charge": "galley_oared",
+        "secondary_charge": "roman_gate",
+        "attested_colors": {"field": "or", "secondary_tincture": "gules", "charge_tincture": "sable", "pattern_high_medieval": "pales_undy"},
+    },
+    "d_barcelona": {
+        "year": 1059,
+        "label": "Barschilune Core Gubernat Charter",
+        "charge": "crown_imperial",
+        "attested_colors": {"field": "or", "secondary_tincture": "gules", "charge_tincture": "gules", "pattern_high_medieval": "pales"},
+    },
+    "c_girona": {
+        "year": 1059,
+        "label": "Gîrôna Onyar Bridge Charter",
+        "charge": "bridge_towered",
+        "secondary_charge": "cross",
+        "attested_colors": {"field": "or", "secondary_tincture": "gules", "charge_tincture": "sable", "pattern_high_medieval": "pales"},
+    },
+    "c_lleida": {
+        "year": 1059,
+        "label": "Lleida Imperial Studium Charter",
+        "charge": "olive_branch",
+        "secondary_charge": "codex_open",
+        "attested_colors": {"field": "or", "secondary_tincture": "gules", "charge_tincture": "vert", "pattern_high_medieval": "pales"},
+    },
+    "c_urgell": {
+        "year": 1059,
+        "label": "Urgel Pyrenean Episcopal Charter",
+        "charge": "mitre_episcopal",
+        "secondary_charge": "mount_triple",
+        "attested_colors": {"field": "gules", "secondary_tincture": "or", "charge_tincture": "or"},
+    },
+    "d_aragon": {
+        "year": 1022,
+        "label": "Aragôn Pyrenean Cross Charter",
+        "charge": "cross_patriarchal",
+        "attested_colors": {"field": "azure", "charge_tincture": "argent"},
+    },
+    "c_zaragoza": {
+        "year": 1059,
+        "label": "Caesaraugusta Imperial Gate Charter",
+        "charge": "roman_gate",
+        "secondary_charge": "lions_affronted",
+        "attested_colors": {"field": "gules", "secondary_tincture": "or", "charge_tincture": "or", "pattern_high_medieval": "pales"},
+    },
+    "d_valencia": {
+        "year": 1059,
+        "label": "Valenzîa Huerta Charter",
+        "charge": "pomegranate",
+        "secondary_charge": "galley_oared",
+        "attested_colors": {"field": "or", "secondary_tincture": "gules", "charge_tincture": "vert", "pattern_high_medieval": "pales_undy"},
+    },
+    "c_valencia": {
+        "year": 1059,
+        "label": "Valenzîa City Sea-Gate Charter",
+        "charge": "galley_oared",
+        "secondary_charge": "pomegranate",
+        "attested_colors": {"field": "or", "secondary_tincture": "gules", "charge_tincture": "sable", "pattern_high_medieval": "pales_undy"},
+    },
+    "k_valencia": {
+        "year": 1059,
+        "label": "Valenzîa Royal Governorate Charter",
+        "charge": "keys_crossed",
+        "attested_colors": {"field": "or", "secondary_tincture": "gules", "charge_tincture": "sable", "pattern_high_medieval": "pales"},
+    },
+    "d_mallorca": {
+        "year": 1080,
+        "label": "Mallorca Maritime Armada Charter",
+        "charge": "galley_oared",
+        "attested_colors": {"field": "or", "secondary_tincture": "gules", "charge_tincture": "sable", "pattern_high_medieval": "pales_undy"},
+    },
+    # Septimania
+    "d_languedoc": {
+        "year": 1059,
+        "label": "Septimânjen Consular Cross Charter",
+        "charge": "cross_patriarchal",
+        "secondary_charge": "olive_branch",
+        "attested_colors": {"field": "gules", "charge_tincture": "or"},
+    },
+    "c_montpellier": {
+        "year": 1059,
+        "label": "Montpelliêr Juridical Seat Charter",
+        "charge": "codex_open",
+        "secondary_charge": "scales_justice",
+        "attested_colors": {"field": "gules", "charge_tincture": "or"},
+    },
+}
 
 
 def infer_relic_charge(art: dict[str, Any], is_aniconic: bool, religion_type: str | None) -> str:
@@ -723,7 +985,7 @@ def main() -> None:
         vetted_traits = traits - TRAIT_EXCLUDED
         if is_populist:
             motif_type = "civic_communal_seal"
-            charge = det_pick(f"pop:{char_id}", ["wheatsheaf_garb", "oak_branch", "cross"])
+            charge = det_pick(f"pop:{char_id}", ["wheatsheaf_garb", "oak_branch", "cross", "scales_justice"])
             source_signals.append("populist_leader_civic")
         elif charge == "none":
             if vetted_traits & {"augustus", "born_in_the_purple"}:
@@ -732,11 +994,11 @@ def main() -> None:
                 source_signals.append("imperial_dignity_trait")
             elif "architect" in vetted_traits:
                 motif_type = "architectural_seal"
-                charge = det_pick(f"arch:{char_id}", ["castrum", "roman_gate", "column_roman"])
+                charge = det_pick(f"arch:{char_id}", ["aqueduct_roman", "bridge_towered", "castrum", "roman_gate", "column_roman"])
                 source_signals.append("trait:architect")
             elif vetted_traits & {"lifestyle_hunter"} and not is_aniconic:
                 motif_type = "venatic_signet"
-                charge = det_pick(f"hunt:{char_id}", ["stag_attired", "stag_attire", "falcon_perched"])
+                charge = det_pick(f"hunt:{char_id}", ["stag_attired", "boar_passant", "stag_attire", "falcon_perched"])
                 source_signals.append("trait:lifestyle_hunter")
             elif vetted_traits & {"viking", "varangian"}:
                 motif_type = "maritime_martial_seal"
@@ -754,48 +1016,59 @@ def main() -> None:
                 motif_type = "devotional_seal"
                 if rel_t == "christianity_religion" or not rel_t:
                     if vetted_traits & {"cleric", "lifestyle_seasoned_pastor"}:
-                        charge = det_pick(f"ecc_cl:{char_id}", ["crozier", "chalice", "cross"])
+                        cl_pool = ["mitre_episcopal", "crozier", "chalice", "codex_open", "cross"]
+                        if not is_aniconic:
+                            cl_pool.append("agnus_dei")
+                        charge = det_pick(f"ecc_cl:{char_id}", cl_pool)
                     elif vetted_traits & {"pilgrim"}:
                         charge = "escallop"
                     elif vetted_traits & {"faith_warrior", "order_member"}:
                         charge = "cross_jerusalem"
                     else:
-                        charge = det_pick(f"ecc_ch:{char_id}", ["cross", "chalice", "bell", "cross_patriarchal"])
+                        charge = det_pick(f"ecc_ch:{char_id}", ["cross", "chalice", "olive_branch", "bell", "mitre_episcopal", "cross_patriarchal"])
                 else:
                     charge = non_christian_ecclesiastical_charge(f"ps:{char_id}", rel_t, is_aniconic)
                 source_signals.append("trait:ecclesiastical")
             elif vetted_traits & TRAIT_IMPERIAL_OFFICE:
                 motif_type = "administrative_monogram"
-                charge = det_pick(f"adm:{char_id}", ["column_roman", "wheel_spoked", "wheatsheaf_garb", "sword_crossed"])
+                if "just" in vetted_traits:
+                    charge = "scales_justice"
+                elif vetted_traits & {"administrator", "governor", "overseer"}:
+                    charge = det_pick(f"adm_gov:{char_id}", ["scales_justice", "keys_crossed", "codex_open", "column_roman"])
+                else:
+                    charge = det_pick(f"adm:{char_id}", ["column_roman", "wheel_spoked", "wheatsheaf_garb", "aqueduct_roman", "key_single", "sword_crossed"])
                 source_signals.append("trait:imperial_administrative")
             elif vetted_traits & TRAIT_DIPLOMATIC:
                 motif_type = "courtly_signet"
-                charge = det_pick(f"dip:{char_id}", ["fleur_de_lis", "rose_seeded", "oak_branch", "sun_radiant", "star_six_pointed"])
+                dp_pool = ["fleur_de_lis", "rose_seeded", "olive_branch", "oak_branch", "sun_radiant", "star_six_pointed"]
+                if not is_aniconic:
+                    dp_pool.append("swan_naiant")
+                charge = det_pick(f"dip:{char_id}", dp_pool)
                 source_signals.append("trait:diplomatic_courtly")
             elif vetted_traits & TRAIT_LEARNING_BOTANICAL:
                 motif_type = "scholarly_botanical_seal"
                 if vetted_traits & {"lifestyle_gardener", "lifestyle_herbalist", "lifestyle_poet"}:
-                    charge = det_pick(f"bot:{char_id}", ["rose_seeded", "oak_branch", "grape_cluster", "fleur_de_lis"])
+                    charge = det_pick(f"bot:{char_id}", ["olive_branch", "pomegranate", "rose_seeded", "amphora", "grape_cluster", "fleur_de_lis"])
                 else:
-                    charge = det_pick(f"sch:{char_id}", ["star_six_pointed", "sun_radiant"])
+                    charge = det_pick(f"sch:{char_id}", ["codex_open", "star_six_pointed", "sun_radiant", "olive_branch"])
                 source_signals.append("trait:learning_botanical")
             elif vetted_traits & TRAIT_MARTIAL_HUNT:
                 motif_type = "martial_equestrian_seal"
-                m_pool = ["sword_crossed", "spear", "battleaxe", "castrum"]
+                m_pool = ["sword_crossed", "spear", "battleaxe", "flanged_mace", "shield_escutcheon", "castrum"]
                 if not is_aniconic:
-                    m_pool.extend(["lion_rampant", "alerion", "dragon"])
+                    m_pool.extend(["lion_rampant", "lions_affronted", "alerion", "dragon", "boar_passant"])
                 charge = det_pick(f"mar:{char_id}", m_pool)
                 source_signals.append("trait:martial")
             elif vetted_traits & TRAIT_INTRIGUE_SECRETUM:
                 motif_type = "secretum_intaglio"
-                s_pool = ["crescent_moon", "star_six_pointed"] if rel_t == "islam_religion" else ["star_six_pointed", "column_roman"]
+                s_pool = ["crescent_moon", "star_six_pointed", "key_single"] if rel_t == "islam_religion" else ["key_single", "star_six_pointed", "column_roman"]
                 if not is_aniconic:
-                    s_pool.extend(["wolf_statant", "falcon_perched"])
+                    s_pool.extend(["wolf_statant", "falcon_perched", "raven_close"])
                 charge = det_pick(f"sec:{char_id}", s_pool)
                 source_signals.append("trait:intrigue_secretum")
             else:
                 motif_type = "monogram_cruciform"
-                def_pool = ["star_six_pointed", "sun_radiant", "oak_branch"]
+                def_pool = ["star_six_pointed", "sun_radiant", "oak_branch", "olive_branch", "key_single"]
                 if rel_t == "christianity_religion" or not rel_t:
                     def_pool.append("cross")
                 charge = det_pick(f"def:{char_id}", def_pool)
@@ -850,6 +1123,16 @@ def main() -> None:
     for tkey, wrec in sorted(wave0.items()):
         ay = wrec["attestation_year"]
         events.append((ay, 1, 1, 0, tkey, 0, "SEED_WAVE_0", wrec))
+
+    # 1b. Seed 989-1059 / Early Cradle Charters (Class I Imperial Constitution & Civic Traditions)
+    for tkey, cdef in sorted(CRADLE_CHARTER_DEFS.items()):
+        if tkey not in stage0:
+            continue
+        trec = stage0[tkey]
+        rom_y = trec.get("roman_entry_year")
+        cy = min(cdef["year"], rom_y) if rom_y is not None else cdef["year"]
+        cy = max(867, cy)
+        events.append((cy, 1, 1, 1, tkey, 0, "CRADLE_CHARTER_DEPOSIT", cdef))
 
     # 2. Seed vetted CK3 save artifacts at exact created/enshrined dates
     for tkey, trec in sorted(stage0.items()):
@@ -983,7 +1266,7 @@ def main() -> None:
         for art in local_visual_artifacts.get(tkey, []):
             if art["status"] != "active" or art["immobilized"]:
                 continue
-            if art["artifact_type"] in ("mint_die", "cathedral_seal", "abbey_seal", "commune_seal"):
+            if art["artifact_type"] in ("mint_die", "cathedral_seal", "abbey_seal", "commune_seal", "cradle_charter"):
                 if now_y - art["created_year"] >= 40:
                     art["immobilized"] = True
 
@@ -1041,6 +1324,8 @@ def main() -> None:
             score = 0
             if atype == "wave0_anchor":
                 score = 100
+            elif atype == "cradle_charter":
+                score = 92
             elif atype in ("mint_die", "cathedral_seal", "abbey_seal", "commune_seal") and a["immobilized"]:
                 score = 90
             elif atype in ("cathedral_seal", "abbey_seal", "commune_seal", "enshrined_holy_relic", "campaign_legend_chronicle"):
@@ -1170,30 +1455,45 @@ def main() -> None:
                 trans_chan = "imperial_chancellery_chop"
             else:
                 # 1. Canting Toponym ONLY if canting_permitted (Procedure 2 Tier 1/2, NEVER Tier 3 Semantic Rupture!)
-                cant_ch = detect_canting_charge(trec["name_tarr"], trec["name_tarr_direct"]) if trec["canting_permitted"] else None
+                cant_ch = detect_canting_charge(trec["name_tarr"], trec["name_tarr_direct"], tkey, is_aniconic, rel_t) if trec["canting_permitted"] else None
+                pet_seal = active_personal_seals.get(petitioner_id) if petitioner_id is not None else None
+                pet_sec = (pet_seal.get("motif") or {}).get("secondary_charge") if pet_seal else None
                 if cant_ch:
-                    cant_ch = sanitize_aniconic_charge(cant_ch, rel_t, is_aniconic)
+                    cant_ch = sanitize_aniconic_charge(cant_ch, rel_t, is_aniconic, tkey)
                     win_motif = {"charge": cant_ch}
+                    sec_ch = pick_composite_secondary_charge(trec, cant_ch, is_aniconic, rel_t, pet_sec)
+                    if sec_ch:
+                        win_motif["secondary_charge"] = sec_ch
                     canting_used = True
                     res_path = "petitioner_canting_toponym"
-                    win_label = f"canting_toponym ({cant_ch})"
+                    win_label = f"canting_toponym ({cant_ch}{'+' + sec_ch if sec_ch else ''})"
                     trans_chan = "chancellery_canting_proposal"
                 else:
                     # 2. Shrine / Geography / Economy weighted by petitioner seal/archetype
                     geo_ch = pick_geographic_charge(trec, is_aniconic, rel_t)
                     p_saint = flags.get("saint_name")
                     win_motif = {"charge": geo_ch}
+                    sec_ch = pick_composite_secondary_charge(trec, geo_ch, is_aniconic, rel_t, pet_sec)
+                    if sec_ch:
+                        win_motif["secondary_charge"] = sec_ch
                     if p_saint:
                         win_motif["patron_saint"] = p_saint
                     res_path = "petitioner_geographic_institutional"
-                    win_label = f"petitioner_proposal ({geo_ch})"
+                    win_label = f"petitioner_proposal ({geo_ch}{'+' + sec_ch if sec_ch else ''})"
                     trans_chan = "chancellery_inquest_proposal"
 
         # Enforce aniconism & confessional appropriateness on final winning motif
-        if win_motif.get("charge") == "none" and not trec["is_procedure1_sinosphere"] and res_path != "wave0_anchor":
+        allow_plain_attested = isinstance(win_motif.get("attested_colors"), dict) and bool(win_motif["attested_colors"].get("pattern"))
+        if win_motif.get("charge") == "none" and not trec["is_procedure1_sinosphere"] and res_path != "wave0_anchor" and not allow_plain_attested:
             win_motif["charge"] = pick_geographic_charge(trec, is_aniconic, rel_t)
-        if win_motif.get("charge"):
+        if win_motif.get("charge") and win_motif["charge"] != "none":
             win_motif["charge"] = sanitize_aniconic_charge(win_motif["charge"], rel_t, is_aniconic, tkey)
+        if win_motif.get("secondary_charge"):
+            safe_sec = sanitize_aniconic_charge(win_motif["secondary_charge"], rel_t, is_aniconic, f"sec:{tkey}")
+            if not safe_sec or safe_sec == "none" or safe_sec == win_motif.get("charge"):
+                win_motif.pop("secondary_charge", None)
+            else:
+                win_motif["secondary_charge"] = safe_sec
 
         # Guarantee strict causal monotonicity: source_year <= inquest_year <= adoption_year
         if src_year > inquest_y:
@@ -1253,6 +1553,27 @@ def main() -> None:
                 "immobilized": True,
                 "status": "active",
                 "motif": {**payload["motif"], "attested_colors": payload.get("attested_colors")},
+            })
+
+        elif kind == "CRADLE_CHARTER_DEPOSIT":
+            c_motif: dict[str, Any] = {
+                "charge": payload["charge"],
+                "artifact_name": payload["label"],
+                "attested_colors": payload.get("attested_colors"),
+            }
+            if payload.get("secondary_charge"):
+                c_motif["secondary_charge"] = payload["secondary_charge"]
+            local_visual_artifacts[tkey].append({
+                "artifact_id": f"cradle_{tkey}_{y}",
+                "artifact_type": "cradle_charter",
+                "durability_class": "class_1_institutional",
+                "owner_class": "territorial",
+                "source_title": tkey,
+                "source_char_id": None,
+                "created_year": y,
+                "immobilized": False,
+                "status": "active",
+                "motif": c_motif,
             })
 
         elif kind == "SAVE_ARTIFACT_DEPOSIT":
@@ -1455,6 +1776,11 @@ def main() -> None:
                     })
                 elif flags.get("is_commune") and "commune_seal" not in existing_types and in_high_med and est_dev >= 15.0 and y >= founding_y:
                     # Strictly gated by BOTH High Medieval era join year AND interpolated development >= 15!
+                    comm_motif = dict(p_motif)
+                    t_rel_c, t_anic_c = get_title_religion_and_aniconism(trec)
+                    c_sec = pick_composite_secondary_charge(trec, comm_motif["charge"], t_anic_c, t_rel_c)
+                    if c_sec:
+                        comm_motif["secondary_charge"] = c_sec
                     local_visual_artifacts[tkey].append({
                         "artifact_id": f"comm_{tkey}_{y}_{hid}",
                         "artifact_type": "commune_seal",
@@ -1465,9 +1791,14 @@ def main() -> None:
                         "created_year": y,
                         "immobilized": False,
                         "status": "active",
-                        "motif": p_motif,
+                        "motif": comm_motif,
                     })
                 elif ev_type in ("created", "coinage_foundation") and "charter_counterseal" not in existing_types and y >= founding_y:
+                    chrt_motif = dict(p_motif)
+                    t_rel_h, t_anic_h = get_title_religion_and_aniconism(trec)
+                    h_sec = pick_composite_secondary_charge(trec, chrt_motif["charge"], t_anic_h, t_rel_h)
+                    if h_sec:
+                        chrt_motif["secondary_charge"] = h_sec
                     local_visual_artifacts[tkey].append({
                         "artifact_id": f"chrt_{tkey}_{y}_{hid}",
                         "artifact_type": "charter_counterseal",
@@ -1478,7 +1809,7 @@ def main() -> None:
                         "created_year": y,
                         "immobilized": False,
                         "status": "active",
-                        "motif": p_motif,
+                        "motif": chrt_motif,
                     })
                     if "charter_counterseal" not in pseal["transmission_channels"]:
                         pseal["transmission_channels"].append("charter_counterseal")
@@ -1530,8 +1861,12 @@ def main() -> None:
                     }
                     win_ev = f"provisional_sinosphere_zhuji ({tkey})"
                 else:
-                    motif = {"charge": pick_geographic_charge(trec, is_anic, rel_t)}
-                    win_ev = f"provisional_reserve_geography ({motif['charge']})"
+                    geo_pr = pick_geographic_charge(trec, is_anic, rel_t)
+                    motif = {"charge": geo_pr}
+                    sec_pr = pick_composite_secondary_charge(trec, geo_pr, is_anic, rel_t)
+                    if sec_pr:
+                        motif["secondary_charge"] = sec_pr
+                    win_ev = f"provisional_reserve_geography ({geo_pr}{'+' + sec_pr if sec_pr else ''})"
                 adopt_y = (p_sym["adoption_year"] if p_sym else 1194)
                 adopted_title_symbols[tkey] = {
                     "title_key": tkey,
