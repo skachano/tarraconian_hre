@@ -829,6 +829,54 @@ async function runE2ETests() {
     }
     console.log('  Non-Sinosphere reset verified: #drawer-sinosphere-group is hidden.');
 
+    // 5.7 V2 Title Symbol Bundle, Inquest Dossier, Lazy Barony Shards & Non-Western SVG Builders
+    console.log('  Testing v2 title_symbols_v2_upper.json, Inquest Dossier card, lazy barony shards, and non-Western SVG builders...');
+    const v2Check = await page.evaluate(async () => {
+      const sg = window.TarraconianSymbols;
+      if (!sg || !sg.hasSymbol('h_roman_empire') || !sg.hasSymbol('d_et_tarragona') || !sg.hasSymbol('c_tarragona')) {
+        return { ok: false, reason: 'Missing upper v2 symbol records after startup' };
+      }
+
+      // Check Inquest Dossier card rendered in drawer for c_middlesex
+      const dossier = document.querySelector('#drawer-symbol-card .symbol-inquest-details');
+      if (!dossier || !dossier.textContent.includes('Inquisitio Sigillorum')) {
+        return { ok: false, reason: 'Inquest Dossier card missing in #drawer-symbol-card' };
+      }
+
+      // Test lazy barony shard loading on demand (auto-resolving empire shard)
+      const loadedBarony = await ensureBaronySymbolShardLoaded('b_changan');
+      if (!loadedBarony || !sg.hasSymbol('b_changan')) {
+        return { ok: false, reason: 'Lazy barony shard failed to load b_changan' };
+      }
+      const zhujiSym = sg.generateSymbol('b_changan', {}, 'barony');
+      if (zhujiSym.medium !== 'sinosphere_zhuji' || !zhujiSym.svgHtml.includes('tarr-svg-zhuji')) {
+        return { ok: false, reason: `Expected rectangular sinosphere_zhuji SVG for b_changan, got ${zhujiSym.medium}` };
+      }
+
+      // Verify all key v2 Sinosphere & non-Western SVG builders render valid <svg>
+      const samples = [
+        ['e_zhongyuan', 'sinosphere_bao'],
+        ['c_jinzhou', 'sinosphere_yin_county'],
+        ['b_changan', 'sinosphere_zhuji'],
+        ['c_adrianopolis', 'byzantine_molybdobulla'],
+        ['c_baghdad', 'islamic_medallion'],
+        ['c_EM_khaldun', 'steppe_tamga'],
+        ['c_BOR_brunei', 'indic_lanchana'],
+        ['d_et_tarragona', 'vesica_seal']
+      ];
+      for (const [k, expMed] of samples) {
+        const res = sg.generateSymbol(k);
+        if (res.medium !== expMed || !res.svgHtml.includes('<svg') || !res.svgHtml.includes('</svg>')) {
+          return { ok: false, reason: `SVG build failed for ${k}: medium=${res.medium} expected=${expMed}` };
+        }
+      }
+      return { ok: true, count: samples.length };
+    });
+    if (!v2Check.ok) {
+      throw new Error(`V2 Symbol E2E verification failed: ${v2Check.reason}`);
+    }
+    console.log(`  V2 symbols verified: upper bundle loaded, Inquest Dossier rendered, lazy barony shard loaded, ${v2Check.count} SVG builders OK.`);
+
     // 6. Test Mouse Movement & Zero Residual Highlighting
     console.log('[7/8] Testing mouse hover sweep across territories (verifying zero residual highlights)...');
     // Close drawer to test clean canvas sweep

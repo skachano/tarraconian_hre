@@ -45,6 +45,7 @@ Tarraconian is linguistically structured like an alternate-history "reverse Midd
 | **Imperial De Jure Gazetteer** | [hre_de_jure_and_archdioceses_1059.md](hre_de_jure_and_archdioceses_1059.md) | The master ledger of all 47 empires, 213 kingdoms, 970 duchies, and 3,476 counties worldwide as of `1194.7.28`, tracking imperial control percentages and archdioceses. |
 | **Tarraconian Titles Gazetteer** | [tarraconian_titles_1059.md](tarraconian_titles_1059.md) | Exhaustive register of upper-tier Tarraconian names, adjectives, and IPA transcriptions across landed titles (`e_*`, `k_*`, `d_*`, `c_*`) and archdioceses. |
 | **Barony v2 Pipeline Spec** | [barony_tarraconian_naming_pipeline.md](barony_tarraconian_naming_pipeline.md) | Architecture and stage-by-stage specification for all **11,297 barony holdings** (`Stage 0` occupancy → `Stage 6` bottom-up disambiguation & web/localisation export). |
+| **Title Symbol Pipeline Spec (v2)** | [title_symbol_generation_v2_plan.md](title_symbol_generation_v2_plan.md) | Chronological 867–1194 `Inquisitio Sigillorum` simulation, personal seal trait matrix, CK3 artifact vetting, and rank-differentiated media across all **16,098 canonical titles**. |
 | **Linguistics & Sound-Shift Guide** | [tarraconian_linguistics_guide.md](tarraconian_linguistics_guide.md) | Complete reference for Tarraconian phonology, IPA values, vowel quantity laws, consonant shifts, daughter dialects, and orthographic constraints. |
 | **Descriptive Title Calques Guide** | [tarraconian_descriptive_title_calques.md](tarraconian_descriptive_title_calques.md) | Master Morpheme Translation Matrix (forts, churches, waters, oronyms, colors, Sinosphere, Steppe, Boreal, Africa, India) backing `data/multilingual_morpheme_calque_lexicon.json`. |
 | **Personal Name Register** | [tarraconian_onomasticon_and_name_register.md](tarraconian_onomasticon_and_name_register.md) | Master onomastic concordance and `name_list_franconian` register backing `data/global_onomasticon_adaptation.json`. |
@@ -56,7 +57,7 @@ Tarraconian is linguistically structured like an alternate-history "reverse Midd
 | **Audit Discrepancy Register** | [audit_discrepancy_register.md](audit_discrepancy_register.md) | Upper-tier discrepancy log (`1171` baseline) resolving flagged anachronistic counties to pre-867 seats or ancient hydronyms. |
 | **Dynastic Realignment Register** | [dynastic_realignment_register.md](dynastic_realignment_register.md) | Enforces the Toponym-First Principle, realigning cadet branches and dynamic hybrid cultures to resolved historical seats. |
 | **Mod In-Game Files** | `tarraconian_chancellery/` | The active CK3 mod: scripted effects (`common/scripted_effects/`) and localization files (`localization/english/`). |
-| **Web Atlas & Pipeline** | `web/`, `docs/`, `scripts/` | Vector GeoJSON atlas (`docs/` for GitHub Pages), heraldic `Signa Imperii` generator, saint shrine data, and v2 barony pipeline scripts (`pipeline_stage0..6`). |
+| **Web Atlas & Pipelines** | `web/`, `docs/`, `scripts/` | Vector GeoJSON atlas (`docs/` for GitHub Pages), thin deterministic `Signa Imperii` v2 SVG renderer (`title_symbols_v2_upper.json` + lazy `symbols_baronies/` shards), v2 naming pipelines (`pipeline_stage0..6`, `run_*_naming_pipeline.py`), and v2 symbol pipeline (`extract_symbol_save_context.py`, `symbol_stage0..4`). |
 
 ---
 
@@ -214,14 +215,16 @@ An interactive, high-resolution vector cartographic atlas of the Tarraconian wor
 
 ### Features
 * Vector rendering of all **3,476 counties** and **11,297 barony holdings** directly extracted from CK3 map data.
-* Live **v2 Barony Pipeline** integration across all `10,239` occupied holdings (holding-type views, 3-stratum toponymic profiles, coinage-era rulers, physical/event context, saint shrine callouts, and `Signa Imperii` heraldry).
+* Live **v2 Naming Pipeline** integration across all empires, kingdoms, duchies, counties, and `10,239` occupied baronies (holding-type views, 3-stratum toponymic profiles, coinage-era rulers, physical/event context, and saint shrine callouts).
+* Live **v2 Title Symbol Pipeline (`Signa Imperii`)** covering all **16,098 canonical titles** via performance-split bundles (`title_symbols_v2_upper.json` upfront + 47 lazy-loaded `symbols_baronies/<empire>.json` shards), collapsible **Inquisitio Sigillorum** inquest dossiers, rank-differentiated Sinosphere chops (*Bǎo* `寶` / *Yìn* `印` / rectangular *Zhūjì* `朱記`), and dedicated Byzantine, Islamic aniconic, Steppe/Rus' *tamga*, Indic *lāñchana*, and Heian *kamon* SVG builders.
 * Instant autocomplete search across Tarraconian Chancellery toponyms, canonical names, Hanzi glyphs, saint shrines, and title keys.
-* Full hierarchical breadcrumb lineage (Empire $\rightarrow$ Kingdom $\rightarrow$ Duchy $\rightarrow$ County $\rightarrow$ Baronies).
+* Full hierarchical breadcrumb lineage (Empire $\rightarrow$ Kingdom $\rightarrow$ Duchy $\rightarrow$ County $\rightarrow$ Baronies) plus non-polygon inspection of Hegemonies (`h_*`), Metropolitan Archdioceses (`d_et_*`), and Heads of Faith.
 * De Jure rank filtering and slide-out Inspector Drawer with historical resolution notes and Sinosphere Hanzi calque analysis.
-* Dedicated **Imperial Linguistics & Toponymic Guide** modal with phonotactics, the v2 Historical Audit taxonomy, and an interactive 641-character upper-tier Hanzi lexicon.
+* Dedicated **Imperial Linguistics & Toponymic Guide** modal with phonotactics, the v2 Historical Audit taxonomy, an interactive 641-character upper-tier Hanzi lexicon, and the v2 Insignia Armorial Gallery.
 
-### Building the Barony Pipeline (v2) & Web App
+### Building the v2 Pipelines & Web App
 ```bash
+# 1. Barony & Supra-Barony Naming Pipelines (v2)
 python3 scripts/pipeline_stage0_occupancy.py
 python3 scripts/pipeline_stage1_routing.py
 python3 scripts/pipeline_stage2_variant_selection.py
@@ -229,13 +232,28 @@ python3 scripts/pipeline_stage3_synthesis.py
 python3 scripts/pipeline_stage4_calque_mediation.py
 python3 scripts/pipeline_stage5_sound_laws.py
 python3 scripts/pipeline_stage6_disambiguation.py --apply-to-geojson
+python3 scripts/run_county_naming_pipeline.py && python3 scripts/sync_counties_v2.py
+python3 scripts/run_duchy_naming_pipeline.py && python3 scripts/sync_duchies_v2.py
+python3 scripts/run_kingdom_naming_pipeline.py && python3 scripts/sync_kingdoms_v2.py
+python3 scripts/run_empire_naming_pipeline.py && python3 scripts/sync_empires_v2.py
+
+# 2. Title Symbol Generation Pipeline (v2)
+python3 scripts/extract_symbol_save_context.py
+python3 scripts/symbol_stage0_ingest.py
+python3 scripts/symbol_stage1_pre867.py
+python3 scripts/symbol_stage2_simulate_history.py
+python3 scripts/symbol_stage3_tinctures_and_media.py
+python3 scripts/symbol_stage4_disambiguation.py
+
+# 3. Package Web Atlas (docs/ for GitHub Pages) & Verify
 python3 scripts/build_webapp.py
+pytest -v tests/test_data_integrity.py tests/test_symbols_v2.py
 ```
 
 ### Automated GitHub Pages Deployment
 Continuous deployment is managed through GitHub Actions (`.github/workflows/deploy-pages.yml`):
 * **Automatic Triggers:** Every push to `main` and on-demand manual runs via `workflow_dispatch`.
-* **CI Validation:** Validates schema and data integrity with `pytest` prior to deployment.
+* **CI Validation:** Validates schema, data integrity, and v2 symbol hard invariants with `pytest -v tests/test_data_integrity.py tests/test_symbols_v2.py` prior to deployment.
 * **Packaging:** Automatically generates production bundles into `docs/` with `.nojekyll` and `404.html` routing fallback.
 * **Hosting:** Deployed via official `actions/deploy-pages`.
 

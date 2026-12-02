@@ -680,6 +680,96 @@ body {
   display: inline;
 }
 
+/* V2 Inquest Dossier & Provisional Reserve Styles */
+.symbol-provisional-badge {
+  font-size: 0.62rem;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  color: #f4d38b;
+  background: rgba(184, 151, 46, 0.16);
+  border: 1px dashed rgba(212, 175, 55, 0.55);
+  border-radius: 3px;
+  padding: 2px 6px;
+  white-space: nowrap;
+}
+
+.symbol-inquest-details {
+  margin-top: 0.5rem;
+  border-top: 1px dashed rgba(212, 175, 55, 0.25);
+  padding-top: 0.45rem;
+}
+
+.symbol-inquest-details[open] .rationale-arrow {
+  transform: rotate(180deg);
+}
+
+.inquest-section-head {
+  font-size: 0.66rem;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--gold-dim);
+  margin-top: 0.35rem;
+}
+
+.inquest-artifact-list {
+  list-style: none;
+  margin: 0.15rem 0 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  font-size: 0.7rem;
+  line-height: 1.35;
+  color: var(--text-main);
+}
+
+.inquest-badge-examined {
+  display: inline-block;
+  font-size: 0.58rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 1px 4px;
+  border-radius: 3px;
+  margin-right: 4px;
+  background: rgba(45, 106, 79, 0.35);
+  border: 1px solid rgba(82, 183, 136, 0.5);
+  color: #95d5b2;
+}
+
+.inquest-badge-rejected {
+  display: inline-block;
+  font-size: 0.58rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 1px 4px;
+  border-radius: 3px;
+  margin-right: 4px;
+  background: rgba(158, 27, 27, 0.32);
+  border: 1px solid rgba(229, 107, 111, 0.45);
+  color: #f4a5a8;
+}
+
+.inquest-badge-immob {
+  display: inline-block;
+  font-size: 0.56rem;
+  font-weight: 700;
+  padding: 0 4px;
+  border-radius: 3px;
+  margin-left: 4px;
+  background: rgba(212, 175, 55, 0.18);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  color: var(--gold-bright);
+}
+
+.inquest-empty,
+.inquest-more {
+  font-size: 0.68rem;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
 /* Insignia Gallery in Linguistics Guide Modal */
 .insignia-gallery-grid {
   display: grid;

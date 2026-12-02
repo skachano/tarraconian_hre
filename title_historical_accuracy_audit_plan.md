@@ -1,5 +1,6 @@
 # Comprehensive Master Audit Plan: Historical Accuracy & In-Game Progression of Landed Titles
 
+* **Status:** **Implemented** (Barony & supra-barony v2 naming pipelines complete across empires, kingdoms, duchies, counties, and 11,297 baronies)
 * **Project:** Tarraconian Chancellery Mod & Imperial Documentation
 * **Campaign Divergence Start:** 1 January 867 AD (Fixed Alternate-History Horizon)
 * **Active Campaign Save:** Parameterized (`<active_save_game>.ck3` — e.g. `chatenois_867_01_01.ck3` or `/var/tmp/ck3_audit/melted_save.ck3`)

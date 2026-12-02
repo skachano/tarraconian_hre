@@ -11,6 +11,14 @@ tmp/
 *.tmp
 scratch/
 
+# Heavy local Symbol Pipeline v2 raw save extracts & redundant intermediates
+# (Regenerated locally via scripts/extract_symbol_save_context.py and symbol_stage2/3)
+data/save_characters_867_1194.json
+data/title_sovereign_histories.json
+data/save_dynasties_and_houses.json
+data/symbol_stage2_simulated.json
+data/symbol_stage3_blazoned.json
+
 # Web app dependencies & build outputs
 node_modules/
 dist/

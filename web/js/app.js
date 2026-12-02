@@ -45,6 +45,11 @@ const baronyCountyIndex = new Map();
 let sinosphereCalques = null;
 let sinosphereKanjiList = null;
 
+// V2 Lazy Barony Symbol Shards (per-empire on-demand loading)
+const baronySymbolShardPromises = new Map();
+let baronyShardIndex = null;
+let baronyShardIndexPromise = null;
+
 // Search index: array of { key, name, tarr, tier, origin, empire, kingdom, duchy, feature, hanzi }
 let searchIndex = [];
 
@@ -174,17 +179,18 @@ async function loadData() {
       console.warn('Could not load sinosphere_hanzi_calques.json:', e);
     }
 
-    // Load Title Symbol Adoption metadata & estimated years
+    // Load V2 Canonical Title Symbols (Upper & Ecclesiastical upfront bundle; baronies lazy-sharded)
     try {
-      const adoptRes = await fetch('data/title_symbol_adoption.json');
-      if (adoptRes.ok) {
-        const adoptData = await adoptRes.json();
-        if (window.TarraconianSymbols && window.TarraconianSymbols.loadAdoptionData) {
-          window.TarraconianSymbols.loadAdoptionData(adoptData);
+      loadingText.textContent = 'Loading v2 title symbol registry (4,801 upper titles)...';
+      const v2Res = await fetch('data/title_symbols_v2_upper.json');
+      if (v2Res.ok) {
+        const v2Upper = await v2Res.json();
+        if (window.TarraconianSymbols && window.TarraconianSymbols.loadSymbolsV2) {
+          window.TarraconianSymbols.loadSymbolsV2(v2Upper);
         }
       }
     } catch (e) {
-      console.warn('Could not load title_symbol_adoption.json:', e);
+      console.warn('Could not load title_symbols_v2_upper.json:', e);
     }
 
     // Load Saint Holding Imagery metadata & attributes
@@ -222,6 +228,54 @@ async function loadData() {
     console.error('Error loading map data:', err);
     loadingText.innerHTML = `<span style="color:#ff6b6b">Failed to load map data.</span><br><small>${err.message}</small>`;
   }
+}
+
+async function ensureBaronyShardIndexLoaded() {
+  if (baronyShardIndex) return baronyShardIndex;
+  if (!baronyShardIndexPromise) {
+    baronyShardIndexPromise = fetch('data/symbols_baronies/_index.json')
+      .then(res => (res.ok ? res.json() : null))
+      .then(data => {
+        if (data) baronyShardIndex = data;
+        return baronyShardIndex;
+      })
+      .catch(err => {
+        console.warn('Could not load symbols_baronies/_index.json:', err);
+        return null;
+      });
+  }
+  return baronyShardIndexPromise;
+}
+
+async function ensureBaronySymbolShardLoaded(baronyKey, empireHint) {
+  if (!baronyKey || !window.TarraconianSymbols) return false;
+  if (window.TarraconianSymbols.hasSymbol(baronyKey)) return true;
+
+  let shardName = empireHint || (baronyCountyIndex.get(baronyKey) && baronyCountyIndex.get(baronyKey).empire);
+  if (!shardName) {
+    const idx = await ensureBaronyShardIndexLoaded();
+    shardName = (idx && idx[baronyKey]) || '_unassigned';
+  }
+  if (window.TarraconianSymbols.isShardLoaded(shardName)) {
+    return window.TarraconianSymbols.hasSymbol(baronyKey);
+  }
+  if (!baronySymbolShardPromises.has(shardName)) {
+    const p = fetch(`data/symbols_baronies/${encodeURIComponent(shardName)}.json`)
+      .then(res => (res.ok ? res.json() : null))
+      .then(data => {
+        if (data && window.TarraconianSymbols.mergeSymbolsShard) {
+          window.TarraconianSymbols.mergeSymbolsShard(shardName, data);
+        }
+        return window.TarraconianSymbols.hasSymbol(baronyKey);
+      })
+      .catch(err => {
+        console.warn(`Could not load barony symbol shard ${shardName}:`, err);
+        return false;
+      });
+    baronySymbolShardPromises.set(shardName, p);
+  }
+  await baronySymbolShardPromises.get(shardName);
+  return window.TarraconianSymbols.hasSymbol(baronyKey);
 }
 
 async function ensureToponymicProfilesLoaded() {
@@ -1031,15 +1085,25 @@ function openInspector(props, tier) {
   bcDuchy.onclick = () => selectTitleByKey(props.duchy, 'duchy');
   bcCounty.onclick = () => selectTitleByKey(props.county, 'county');
 
-  // Render Procedural Title Symbol (Signa Imperii)
+  // Render Canonical V2 Title Symbol (Signa Imperii) — lazy-loading barony shards on demand
   const symbolCard = document.getElementById('drawer-symbol-card');
-  if (symbolCard && window.TarraconianSymbols && !isUnoccupiedBarony) {
-    window.TarraconianSymbols.renderSymbolToElement(
-      symbolCard,
-      currentKey,
-      props,
-      tier
-    );
+  if (symbolCard && window.TarraconianSymbols) {
+    if (tier === 'barony' && !window.TarraconianSymbols.hasSymbol(currentKey)) {
+      window.TarraconianSymbols.renderSymbolToElement(symbolCard, currentKey, props, tier);
+      const requestedKey = currentKey;
+      ensureBaronySymbolShardLoaded(currentKey, props && props.empire).then(loaded => {
+        if (loaded && selectedTitleKey === requestedKey) {
+          window.TarraconianSymbols.renderSymbolToElement(symbolCard, requestedKey, props, tier);
+        }
+      });
+    } else {
+      window.TarraconianSymbols.renderSymbolToElement(
+        symbolCard,
+        currentKey,
+        props,
+        tier
+      );
+    }
   } else if (symbolCard) {
     symbolCard.classList.add('hidden');
     symbolCard.innerHTML = '';
@@ -1567,6 +1631,22 @@ async function selectTitleByKey(titleKey, tier) {
       const group = L.featureGroup(selectedLayers);
       map.fitBounds(group.getBounds(), { padding: [60, 60] });
     }
+  } else if (window.TarraconianSymbols && window.TarraconianSymbols.hasSymbol(titleKey)) {
+    // Support inspecting non-polygon canonical titles (Hegemonies h_*, Archdioceses d_et_*, Heads of Faith)
+    const rec = window.TarraconianSymbols.getSymbolRecord(titleKey);
+    const effTier = (rec && rec.tier) || tier;
+    selectedTitleKey = titleKey;
+    selectedTitleTier = effTier;
+    const synthProps = {
+      [effTier]: titleKey,
+      county: titleKey,
+      duchy: titleKey,
+      kingdom: titleKey,
+      empire: titleKey,
+      tarr: formatKey(titleKey),
+      name: formatKey(titleKey)
+    };
+    openInspector(synthProps, effTier);
   }
 }
 
@@ -2092,21 +2172,23 @@ function renderInsigniaGallery() {
   if (!window.TarraconianSymbols) return;
 
   const showcaseTitles = [
-    { key: 'h_roman_empire', tier: 'empire', label: 'Dat Rômische Keiserrîch', subtitle: 'Restored Hegemony' },
+    { key: 'h_roman_empire', tier: 'hegemony', label: 'Dat Rômische Keiserrîch', subtitle: 'Restored Hegemony' },
+    { key: 'e_byzantium', tier: 'empire', label: 'Dat Grîkische Imperi', subtitle: 'Eastern Reunion Anchor' },
     { key: 'k_france', tier: 'kingdom', label: 'Vrancrîch', subtitle: 'Regenat van Vrancrîch' },
     { key: 'k_east_francia', tier: 'kingdom', label: 'Dütschlant', subtitle: 'Regenat van Dütschlant' },
     { key: 'd_upper_lorraine', tier: 'duchy', label: 'Ober-Lôthringen', subtitle: 'Gubernat (Dynastic Cradle)' },
     { key: 'd_barcelona', tier: 'duchy', label: 'Barcelona', subtitle: 'Gubernat van Barcelona' },
+    { key: 'd_et_tarragona', tier: 'archdiocese', label: 'Erzbistûm Tarragôn', subtitle: 'Metropolitan Archdiocese' },
     { key: 'c_tarragona', tier: 'county', label: 'Tarragôn', subtitle: 'Magistrat (Cultural Homeland)' },
     { key: 'c_roma', tier: 'county', label: 'Rôm (Roma)', subtitle: 'Imperial & Apostolic Capital' },
     { key: 'c_metz', tier: 'county', label: 'Metz', subtitle: 'Imperial Chancellery City' },
-    { key: 'c_lviv', tier: 'county', label: 'Swenigorot (Lemberg)', subtitle: 'Resolved 10th-c. Gord' },
     { key: 'c_szekesfehervar', tier: 'county', label: 'Stûlwîtzenburch', subtitle: 'Coronation Seat of Hungary' },
-    { key: 'c_nancy', tier: 'county', label: 'Lûnstat (Nancy)', subtitle: 'Resolved Antiquity Seat' },
-    { key: 'c_byzantion', tier: 'county', label: 'Konstantinôpel (Bîsantz)', subtitle: 'Eastern Imperial Capital' },
+    { key: 'c_adrianopolis', tier: 'county', label: 'Adrianôpel', subtitle: 'Byzantine Lead Molybdobulla' },
+    { key: 'c_baghdad', tier: 'county', label: 'Bagdat', subtitle: 'Islamic Aniconic Khatam' },
+    { key: 'c_EM_khaldun', tier: 'county', label: 'Khaldun', subtitle: 'Steppe Dynastic Tamga' },
     { key: 'c_jinzhou', tier: 'county', label: 'Goltberch (金州)', subtitle: 'Procedure 1 Sinitic Prefect' },
     { key: 'c_dongguan', tier: 'county', label: 'Ôsttor (東莞)', subtitle: 'Procedure 1 Maritime Gate' },
-    { key: 'k_papal_state', tier: 'kingdom', label: 'Patrimonium Petri', subtitle: 'Papal Caesaropapist See' }
+    { key: 'k_papal_state', tier: 'head_of_faith', label: 'Patrimonium Petri', subtitle: 'Papal Apostolic See' }
   ];
 
   container.innerHTML = showcaseTitles.map(s => {

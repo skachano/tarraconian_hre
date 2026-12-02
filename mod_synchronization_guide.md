@@ -5,7 +5,8 @@
 * **Primary Scripts:** [scripts/build_mod.py](scripts/build_mod.py) (or [scripts/build_mod.ps1](scripts/build_mod.ps1)), [scripts/build_webapp.py](scripts/build_webapp.py)
 * **Source Registers:** [tarraconian_titles_1059.md](tarraconian_titles_1059.md), [data/tarraconian_barony_names_v2_l_english.yml](data/tarraconian_barony_names_v2_l_english.yml)
 * **Companion References:**
-  * [barony_tarraconian_naming_pipeline.md](barony_tarraconian_naming_pipeline.md) (v2 7-Stage Barony Naming & Localisation Export)
+  * [barony_tarraconian_naming_pipeline.md](barony_tarraconian_naming_pipeline.md) (v2 7-Stage Barony Naming & Localisation Export; supra-barony v2 pipelines feed `tarraconian_titles_1059.md` and `scripts/build_mod.py`)
+  * [title_symbol_generation_v2_plan.md](title_symbol_generation_v2_plan.md) (v2 Title Symbol Pipeline — targets the Web Atlas `docs/data/title_symbols_v2_upper.json` + `docs/data/symbols_baronies/*.json` via `scripts/build_webapp.py`; in-game CK3 `common/coat_of_arms/` export is out of scope for v2)
   * [hre_de_jure_and_archdioceses_1059.md](hre_de_jure_and_archdioceses_1059.md) (De Jure Hierarchy & Provincial Register)
   * [tarraconian_linguistics_guide.md](tarraconian_linguistics_guide.md) (Phonology, Orthography & Sound Laws)
 

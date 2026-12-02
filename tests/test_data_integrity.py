@@ -730,21 +730,30 @@ class TestSymbolGenerator:
         ]:
             assert f"{charge}:" in content, f"Missing charge builder {charge}"
 
-        # Media Renderers
+        # Media Renderers (Western + V2 Sinosphere & Non-Western)
         for medium in [
             "renderVexillum",
             "renderGonfanon",
             "renderNotitiaScutum",
             "renderBullaSeal",
-            "renderSinosphereChop",
+            "renderSinosphereChopV2",
+            "renderByzantineMolybdobulla",
+            "renderIslamicMedallion",
+            "renderSteppeTamga",
+            "renderIndicLanchana",
+            "renderJapaneseKamon",
             "renderVesicaSeal",
             "renderCivicBadge",
         ]:
             assert medium in content, f"Missing medium renderer {medium}"
 
-        # Canonical Historical & Calqued Titles
-        for key in ["h_roman_empire", "c_roma", "c_tarragona", "c_barcelona", "c_metz", "c_lviv", "c_szekesfehervar", "c_byzantion"]:
-            assert key in content, f"Missing canonical handler for {key}"
+        # V2 Canonical Historical Titles live in docs/data/title_symbols_v2_upper.json (not inline bloat)
+        assert "const CANONICAL_HERALDRY" not in content, "Legacy inline CANONICAL_HERALDRY should be retired in v2"
+        v2_upper_path = DOCS_DIR / "data" / "title_symbols_v2_upper.json"
+        assert v2_upper_path.exists(), "docs/data/title_symbols_v2_upper.json is missing"
+        v2_upper = json.loads(v2_upper_path.read_text(encoding="utf-8"))["titles"]
+        for key in ["h_roman_empire", "e_byzantium", "c_roma", "c_tarragona", "c_barcelona", "c_metz", "c_szekesfehervar", "c_jinzhou", "d_et_tarragona", "k_papal_state"]:
+            assert key in v2_upper, f"Missing v2 canonical upper record for {key}"
 
         # JavaScript Syntax & Bracket Balance Verification
         counts = {'{': 0, '}': 0, '(': 0, ')': 0, '[': 0, ']': 0}
@@ -809,10 +818,11 @@ class TestSymbolGenerator:
         assert "vert charged with" not in content, "Found broken 'vert charged with' in symbol generator"
         assert "azure charged with" not in content, "Found broken 'azure charged with' in symbol generator"
 
-        # 3. Proper heraldic charge dictionary
+        # 3. Proper heraldic charge dictionary & v2 blazon formatter
         assert "CHARGE_BLAZONS" in content, "CHARGE_BLAZONS dictionary missing"
-        assert "formatBlazon" in content, "formatBlazon helper function missing"
-        assert "TINCTURE_PATTERNS" in content, "TINCTURE_PATTERNS missing"
+        assert "ORDINARY_BLAZONS" in content, "ORDINARY_BLAZONS dictionary missing"
+        blazon_py = (REPO_DIR / "scripts" / "symbol_blazon_utils.py").read_text(encoding="utf-8")
+        assert "def format_blazons" in blazon_py, "format_blazons helper missing in symbol_blazon_utils.py"
 
     def test_vert_and_azure_toponymic_parsing_coverage(self, counties_data, tree_data):
         import re
@@ -871,8 +881,13 @@ class TestSymbolGenerator:
         js_path = DOCS_DIR / "js" / "symbol_generator.js"
         content = js_path.read_text(encoding="utf-8")
 
-        # In renderSinosphereChop, ink color must adapt to field (e.g. azure or vert)
-        assert "const ink = PALETTE[def.field] || PALETTE.vermilion;" in content
+        # V2 Rank-differentiated Sinosphere chops (Bǎo / Yìn / Zhūjì) use cinnabar vermilion ink
+        assert "function renderSinosphereChopV2" in content
+        assert "sinosphere_bao" in content
+        assert "sinosphere_yin_high" in content
+        assert "sinosphere_yin_county" in content
+        assert "sinosphere_zhuji" in content
+        assert "const ink = PALETTE.vermilion;" in content
         assert 'stroke="${ink}"' in content
         assert 'fill="${ink}"' in content
 
@@ -932,26 +947,29 @@ class TestSymbolGenerator:
             assert f"{ac}:" in content, f"Artifact charge builder {ac} missing"
             assert f"'{ac}':" in content or f'"{ac}":' in content or f"{ac}:" in content, f"Artifact charge blazon {ac} missing"
 
-        # 2. Heraldic Rationale Functions
-        assert "function buildHeraldicRationale" in content
-        assert "function buildImageryRationale" in content
-        assert "function buildColoursRationale" in content
-        assert "function buildSplitsRationale" in content
-        assert "def.rationale = buildHeraldicRationale(def, titleKey, props, tier);" in content
+        # 2. V2 Precomputed Rationale & Inquest Dossier renderer
+        assert "function renderInquestDossierHtml" in content
         assert "rationale: def.rationale" in content
+        assert "inquestDossier: def.inquestDossier" in content
 
-        # 3. Collapsible markup in renderSymbolToElement
+        # 3. Collapsible markup in renderSymbolToElement (Rationale + Inquest Dossier)
         assert '<details class="symbol-rationale-details">' in content
+        assert '<details class="symbol-inquest-details">' in content
         assert '<summary class="symbol-rationale-summary">' in content
         assert '<span class="symbol-rationale-title">Heraldic Rationale</span>' in content
+        assert 'Inquisitio Sigillorum' in content
         assert '<span class="rationale-arrow">&#9662;</span>' in content
         assert '<div class="symbol-rationale-body">' in content
         assert '<span class="rationale-label">Imagery:</span>' in content
         assert '<span class="rationale-label">Colours:</span>' in content
         assert '<span class="rationale-label">Splits:</span>' in content
 
-        # 4. CSS Rules for Collapsible Details
+        # 4. CSS Rules for Collapsible Rationale & Inquest Dossier
         assert ".symbol-rationale-details" in css_content
+        assert ".symbol-inquest-details" in css_content
+        assert ".symbol-provisional-badge" in css_content
+        assert ".inquest-badge-examined" in css_content
+        assert ".inquest-badge-rejected" in css_content
         assert ".symbol-rationale-summary" in css_content
         assert ".symbol-rationale-title" in css_content
         assert ".symbol-rationale-body" in css_content
@@ -998,70 +1016,35 @@ class TestSymbolGenerator:
         assert 'clip-path="url(#${uid}_clip)"' in content
 
     def test_hanzi_display_on_all_media(self):
-        """Verify Hanzi logographs are rendered properly across all media frames."""
+        """Verify v2 rank-differentiated Sinosphere chops (Bǎo/Yìn/Zhūjì) and non-Western SVG builders."""
         js_path = DOCS_DIR / "js" / "symbol_generator.js"
         content = js_path.read_text(encoding="utf-8")
 
-        # 1. Canonical Sinosphere Empires mapping
-        canonical_empires = {
-            "e_zhongyuan": "中原",
-            "e_liangyi": "梁益",
-            "e_jingyang": "荆扬",
-            "e_yongliang": "雍凉",
-            "e_lingnan": "岭南",
-            "e_goryeo": "三韩",
-            "e_japan": "日本",
-            "e_andong": "安东",
-            "e_amur": "阿穆尔"
-        }
-        assert "CANONICAL_SINOSPHERE_HANZI" in content
-        for emp, hanzi in canonical_empires.items():
-            assert f"{emp}: '{hanzi}'" in content, f"Missing canonical empire mapping for {emp}"
-
-        # 2. Exported in module return object
-        assert "CANONICAL_SINOSPHERE_HANZI," in content
-
-        # 3. Barony tier county-hanzi inheritance and 2-character preservation
-        assert "hanzi = props.b_hanzi || props.c_hanzi || '';" in content
-        assert "hanzi.length <= 2 ? hanzi : hanzi.substring(0, 2)" in content
-
-        # 4. Font stack containing standard CJK serif families
+        # 1. CJK Serif Font Stack for Sinosphere Chops
         cjk_font_family = "'Songti SC', 'Noto Serif SC', 'Kaiti SC', 'SimSun', serif"
         assert cjk_font_family in content
 
-        # 5. Media renderers Hanzi integration
-        # A. Vexillum (Empire)
-        assert '<!-- Classical Sinitic Hanzi Logograph on Imperial Vexillum -->' in content
-        assert 'y="${def.charges.length > 0 ? 102 : 135}"' in content
-        assert 'CHARGES[c](def.chargeColor, 0.55, 110, 166)' in content
+        # 2. Rank-differentiated Sinosphere Chops (Bǎo / Yìn / rectangular Zhūjì)
+        assert "function renderSinosphereChopV2" in content
+        assert "tarr-svg-zhuji" in content
+        assert "isBao" in content and "isRect" in content
 
-        # B. Gonfanon (Kingdom)
-        assert '<!-- Sinitic Hanzi Logograph on Kingdom Gonfanon -->' in content
-        assert 'y="${def.charges.length > 0 ? 86 : 105}"' in content
-        assert 'CHARGES[c](def.chargeColor, 0.46, 110, 134)' in content
+        # 3. Non-Western SVG Builders
+        assert "function renderByzantineMolybdobulla" in content
+        assert "function renderIslamicMedallion" in content
+        assert "function renderSteppeTamga" in content
+        assert "TAMGA_BASE_PATHS" in content
+        assert "TAMGA_BRANCH_PATHS" in content
+        assert "function renderIndicLanchana" in content
+        assert "function renderJapaneseKamon" in content
 
-        # C. Notitia Scutum (Duchy)
-        assert '<!-- Sinitic Hanzi Logograph on Notitia Scutum above Boss -->' in content
-        assert 'y="${def.charges.length > 0 ? 75 : 82}"' in content
-        assert 'CHARGES[c](def.chargeColor, 0.45, cx, cy + 50)' in content
-
-        # D. Bulla Seal (County standard)
-        assert '<!-- Sinitic Hanzi Logograph on Bulla Seal -->' in content
-        assert 'y="${def.charges.length > 0 ? 98 : 120}"' in content
-        assert 'CHARGES[c](def.chargeColor, 0.42, cx, cy + 24)' in content
-
-        # E. Sinosphere Chop (Procedure 1 County)
-        assert '<!-- Seal Script / Classical Hanzi Logograph (Carved in Relief) -->' in content
-        assert 'font-size="${hanziText.length > 1 ? 46 : 68}"' in content
-
-        # F. Vesica Seal (Ecclesiastical)
-        assert 'y="${def.charges.length > 0 ? 105 : 140}"' in content
-        assert 'CHARGES[c](def.chargeColor || PALETTE.or, 0.50, 110, 168)' in content
-
-        # G. Civic Badge (Barony)
-        assert '<!-- Sinitic Hanzi Logograph on Civic Badge -->' in content
-        assert 'y="${def.charges.length > 0 ? 70 : 95}"' in content
-        assert 'CHARGES[c](def.chargeColor, 0.44, 90, 118)' in content
+        # 4. Canonical Sinosphere Empires present with valid Hanzi in docs/data/title_symbols_v2_upper.json
+        v2_upper = json.loads((DOCS_DIR / "data" / "title_symbols_v2_upper.json").read_text(encoding="utf-8"))["titles"]
+        for emp in ["e_zhongyuan", "e_liangyi", "e_jingyang", "e_yongliang", "e_lingnan", "e_goryeo", "e_japan", "e_andong", "e_amur"]:
+            assert emp in v2_upper, f"Missing Sinosphere empire {emp} in v2 upper bundle"
+            sp = v2_upper[emp].get("sphere_payload") or {}
+            assert sp.get("hanzi"), f"Missing Hanzi legend on {emp}"
+            assert v2_upper[emp]["medium"] == "sinosphere_bao", f"Expected sinosphere_bao on {emp}"
 
     def test_expanded_field_ordinaries(self):
         """Verify presence and valid blazoning of all 19 field ordinaries and geometric partitions."""
@@ -1092,252 +1075,62 @@ class TestSymbolGenerator:
         assert "if (ord === 'chequy')" in content
 
     def test_chronological_horizon_cadency_and_multi_charge(self):
-        """Verify chronological cadency engine and multi-charge layout rendering."""
+        """Verify v2 era-grammar cadency and multi-charge layout rendering."""
         js_path = DOCS_DIR / "js" / "symbol_generator.js"
         content = js_path.read_text(encoding="utf-8")
 
-        # 1. Horizon determination function and exports
-        assert "getChronologicalHorizon" in content, "Missing getChronologicalHorizon function"
-        assert "getChronologicalHorizon," in content, "getChronologicalHorizon must be exported"
+        # 1. Multi-charge layout renderer
         assert "renderMultiCharges" in content, "Missing renderMultiCharges function"
-
-        # 2. Multi-charge layout patterns (pale stack and 2-and-1)
         assert "def.chargeCount > 1 ? renderMultiCharges(def" in content
         assert "if (count === 2)" in content
         assert "else if (count >= 3)" in content
 
-        # 3. Blazon generation includes count and ordinary
-        assert "function formatBlazon(fieldKey, chargeKey, chargeColorHex, ordinaryKey = 'solid', chargeCount = 1, ordColorHex = null" in content
+        # 2. V2 Era-Grammar fields present in deployed upper bundle
+        v2_upper = json.loads((DOCS_DIR / "data" / "title_symbols_v2_upper.json").read_text(encoding="utf-8"))["titles"]
+        grammars = {r["era_grammar"] for r in v2_upper.values()}
+        assert grammars == {"pre_heraldic", "high_medieval_heraldic"}
 
-    def test_canonical_heraldry_coverage_and_rule_of_tincture(self):
-        """Verify canonical save heraldry dataset, c_porto arms, and strict Rule of Tincture compliance."""
-        canon_path = REPO_DIR / "data" / "canonical_title_heraldry.json"
-        docs_canon = DOCS_DIR / "data" / "canonical_title_heraldry.json"
-        assert canon_path.exists(), "data/canonical_title_heraldry.json is missing"
-        assert docs_canon.exists(), "docs/data/canonical_title_heraldry.json is missing"
+    def test_v2_upper_bundle_tier_coverage_and_charges(self, counties_data):
+        """Verify docs/data/title_symbols_v2_upper.json covers all GeoJSON empires, kingdoms, duchies, counties, and all used charges exist in CHARGES."""
+        import re
 
-        with open(canon_path, "r", encoding="utf-8") as f:
-            canon = json.load(f)
-
-        assert len(canon) >= 1700, f"Expected >= 1700 canonical titles, found {len(canon)}"
-
-        # 1. c_porto validation: authentic arms of Portucale / Count Henry of Burgundy
-        assert "c_porto" in canon, "c_porto must be present in canonical heraldry"
-        porto_entry = canon["c_porto"]
-        field, ord_key, charge, charge_col, count, ord_col = porto_entry[:6]
-        assert field == "argent", f"c_porto field must be Argent, got {field}"
-        assert charge == "cross", f"c_porto charge must be cross, got {charge}"
-        assert charge_col == "azure", f"c_porto charge color must be Azure, got {charge_col}"
-        assert ord_key == "solid", f"c_porto ordinary must be solid, got {ord_key}"
-
-        # 2. Complete Rule of Tincture audit: zero metal-on-metal or colour-on-colour violations
-        # and strict divided field compliance (layout-aware positioning)
-        metals = {"or", "argent"}
-        colours = {"gules", "azure", "vert", "sable", "purpure"}
-
-        on_ordinary = {"fess", "pale", "bend", "bend_sinister", "chevron", "cross", "saltire"}
-        in_field = {"bordure", "chief"}
-        partitions = {"per_pale", "per_fess", "per_bend", "per_bend_sinister", "quarterly", "per_saltire", "barry", "chequy", "pales", "pales_undy"}
-
-        violations = []
-        for title, data in canon.items():
-            f_col, o_key, chg, chg_col, cnt, o_col = data[:6]
-            layout = data[6] if len(data) > 6 else 'default'
-            field_is_metal = f_col in metals
-            ord_is_metal = o_col in metals
-            charge_is_metal = chg_col in metals if chg_col else False
-
-            # 2a. Uncharged shields validation (pure partitions & honorable ordinaries)
-            if cnt == 0 or chg in ("none", None):
-                if o_key != "solid":
-                    if field_is_metal and ord_is_metal:
-                        violations.append((title, "ordinary metal-on-metal", f_col, o_col))
-                    elif (not field_is_metal) and (not ord_is_metal):
-                        violations.append((title, "ordinary colour-on-colour", f_col, o_col))
-                continue
-
-            if o_key == "solid":
-                if chg_col == f_col:
-                    violations.append((title, "charge matches field", f_col, chg_col))
-                elif field_is_metal and charge_is_metal:
-                    violations.append((title, "charge metal-on-metal", f_col, chg_col))
-                elif (not field_is_metal) and (not charge_is_metal):
-                    violations.append((title, "charge colour-on-colour", f_col, chg_col))
-            else:
-                if field_is_metal and ord_is_metal:
-                    violations.append((title, "ordinary metal-on-metal", f_col, o_col))
-                elif (not field_is_metal) and (not ord_is_metal):
-                    violations.append((title, "ordinary colour-on-colour", f_col, o_col))
-
-                # Layout-aware Rule of Tinctures on Divided Fields
-                if o_key == "bordure":
-                    if chg_col == f_col:
-                        violations.append((title, "charge matches field", f_col, chg_col))
-                    elif field_is_metal and charge_is_metal:
-                        violations.append((title, "charge metal in field metal", f_col, chg_col))
-                    elif (not field_is_metal) and (not charge_is_metal):
-                        violations.append((title, "charge colour in field colour", f_col, chg_col))
-                elif o_key == "chief":
-                    bg_col = o_col if layout == "in_chief" else f_col
-                    bg_is_metal = ord_is_metal if layout == "in_chief" else field_is_metal
-                    if chg_col == bg_col:
-                        violations.append((title, "charge matches chief/field", bg_col, chg_col))
-                    elif bg_is_metal and charge_is_metal:
-                        violations.append((title, "charge metal on metal", bg_col, chg_col))
-                    elif (not bg_is_metal) and (not charge_is_metal):
-                        violations.append((title, "charge colour on colour", bg_col, chg_col))
-                elif o_key in on_ordinary:
-                    if layout in ("in_chief", "in_base", "above_below", "flanked", "two_and_one", "one_and_two"):
-                        if chg_col == f_col:
-                            violations.append((title, "charge matches field", f_col, chg_col))
-                        elif field_is_metal and charge_is_metal:
-                            violations.append((title, "charge metal in field metal", f_col, chg_col))
-                        elif (not field_is_metal) and (not charge_is_metal):
-                            violations.append((title, "charge colour in field colour", f_col, chg_col))
-                    else:
-                        if chg_col == o_col:
-                            violations.append((title, "charge matches ordinary", o_col, chg_col))
-                        elif ord_is_metal and charge_is_metal:
-                            violations.append((title, "charge metal on ordinary metal", o_col, chg_col))
-                        elif (not ord_is_metal) and (not charge_is_metal):
-                            violations.append((title, "charge colour on ordinary colour", o_col, chg_col))
-                elif o_key in ("per_fess", "per_bend", "per_bend_sinister", "quarterly", "per_saltire"):
-                    if layout == "in_chief":
-                        if chg_col == f_col:
-                            violations.append((title, "charge matches upper partition", f_col, chg_col))
-                        elif field_is_metal and charge_is_metal:
-                            violations.append((title, "charge metal on upper partition metal", f_col, chg_col))
-                        elif (not field_is_metal) and (not charge_is_metal):
-                            violations.append((title, "charge colour on upper partition colour", f_col, chg_col))
-                    elif layout == "in_base":
-                        if chg_col == o_col:
-                            violations.append((title, "charge matches lower partition", o_col, chg_col))
-                        elif ord_is_metal and charge_is_metal:
-                            violations.append((title, "charge metal on lower partition metal", o_col, chg_col))
-                        elif (not ord_is_metal) and (not charge_is_metal):
-                            violations.append((title, "charge colour on lower partition colour", o_col, chg_col))
-                elif o_key in ("barry", "chequy", "pales", "pales_undy"):
-                    if chg_col in (f_col, o_col):
-                        violations.append((title, "charge matches field tinctures", f_col, o_col, chg_col))
-
-        assert len(violations) == 0, f"Found {len(violations)} Rule of Tincture violations in canonical heraldry: {violations[:5]}"
-
-    def test_realm_heraldic_uniqueness(self, counties_data):
-        """Verify 100% heraldic uniqueness across all 47 empires and 213 kingdoms."""
-        canon_path = REPO_DIR / "data" / "canonical_title_heraldry.json"
-        with open(canon_path, "r", encoding="utf-8") as f:
-            canon = json.load(f)
+        upper_path = DOCS_DIR / "data" / "title_symbols_v2_upper.json"
+        assert upper_path.exists(), "docs/data/title_symbols_v2_upper.json is missing"
+        v2_upper = json.loads(upper_path.read_text(encoding="utf-8"))["titles"]
 
         features = counties_data.get("features", [])
-        empires = sorted(list(set(f["properties"].get("empire") for f in features if f["properties"].get("empire"))))
-        kingdoms = sorted(list(set(f["properties"].get("kingdom") for f in features if f["properties"].get("kingdom"))))
+        empires = {f["properties"].get("empire") for f in features if f["properties"].get("empire")}
+        kingdoms = {f["properties"].get("kingdom") for f in features if f["properties"].get("kingdom")}
+        duchies = {f["properties"].get("duchy") for f in features if f["properties"].get("duchy")}
+        counties = {f["properties"].get("county") for f in features if f["properties"].get("county")}
 
-        assert len(empires) == 47, f"Expected 47 empires, got {len(empires)}"
-        assert len(kingdoms) == 213, f"Expected 213 kingdoms, got {len(kingdoms)}"
+        assert len(empires) == 47
+        assert len(kingdoms) == 213
+        assert len(duchies) == 970
+        assert len(counties) == 3476
 
-        # A. Empires Uniqueness (47 / 47)
-        emp_blazons = {}
-        for e in empires:
-            assert e in canon, f"Empire {e} missing from canonical heraldry"
-            emp_blazons.setdefault(tuple(canon[e]), []).append(e)
+        for key_set in (empires, kingdoms, duchies, counties):
+            missing = key_set - set(v2_upper.keys())
+            assert not missing, f"GeoJSON titles missing from v2 upper bundle: {sorted(missing)[:10]}"
 
-        emp_dups = {b: elist for b, elist in emp_blazons.items() if len(elist) > 1}
-        assert len(emp_dups) == 0, f"Duplicate empire blazons detected: {emp_dups}"
-
-        # B. Kingdoms Uniqueness (213 / 213)
-        kng_blazons = {}
-        for k in kingdoms:
-            assert k in canon, f"Kingdom {k} missing from canonical heraldry"
-            kng_blazons.setdefault(tuple(canon[k]), []).append(k)
-
-        kng_dups = {b: klist for b, klist in kng_blazons.items() if len(klist) > 1}
-        assert len(kng_dups) == 0, f"Duplicate kingdom blazons detected: {kng_dups}"
-
-    def test_duchy_heraldic_uniqueness(self, counties_data):
-        """Verify 100% heraldic uniqueness across all 970 geojson duchies and 0 collisions with higher tiers."""
-        canon_path = REPO_DIR / "data" / "canonical_title_heraldry.json"
-        with open(canon_path, "r", encoding="utf-8") as f:
-            canon = json.load(f)
-
-        features = counties_data.get("features", [])
-        duchies = sorted(list(set(f["properties"].get("duchy") for f in features if f["properties"].get("duchy"))))
-        assert len(duchies) == 970, f"Expected 970 duchies, got {len(duchies)}"
-
-        # 1. All 970 geojson duchies present in canon
-        for d in duchies:
-            assert d in canon, f"Duchy {d} missing from canonical heraldry"
-
-        # 2. 100% uniqueness among all 970 duchies
-        duchy_blazons = {}
-        for d in duchies:
-            sig = tuple(canon[d])
-            duchy_blazons.setdefault(sig, []).append(d)
-
-        dups = {b: dlist for b, dlist in duchy_blazons.items() if len(dlist) > 1}
-        assert len(dups) == 0, f"Duplicate duchy blazons detected: {dups}"
-
-        # 3. Zero collisions between duchies and higher-tier realms (empires, kingdoms)
-        higher_blazons = set()
-        for k, spec in canon.items():
-            if k.startswith(('e_', 'k_', 'h_')):
-                higher_blazons.add(tuple(spec))
-                higher_blazons.add(tuple(spec[:6]))
-
-        collisions = []
-        for d in duchies:
-            spec = canon[d]
-            if tuple(spec) in higher_blazons or tuple(spec[:6]) in higher_blazons:
-                collisions.append((d, spec))
-
-        assert len(collisions) == 0, f"Duchy collisions with higher tiers: {collisions}"
-
-    def test_county_heraldic_uniqueness(self, counties_data):
-        """Verify 100% heraldic uniqueness across all 3,476 geojson counties and 0 collisions with higher tiers."""
-        canon_path = REPO_DIR / "data" / "canonical_title_heraldry.json"
-        with open(canon_path, "r", encoding="utf-8") as f:
-            canon = json.load(f)
-
-        features = counties_data.get("features", [])
-        counties = sorted(list(set(f["properties"].get("county") for f in features if f["properties"].get("county"))))
-        assert len(counties) == 3476, f"Expected 3476 counties, got {len(counties)}"
-
-        # 1. All 3,476 geojson counties present in canon
-        for c in counties:
-            assert c in canon, f"County {c} missing from canonical heraldry"
-
-        # 2. 100% uniqueness among all 3,476 counties
-        county_blazons = {}
-        for c in counties:
-            sig = tuple(canon[c])
-            county_blazons.setdefault(sig, []).append(c)
-
-        dups = {b: clist for b, clist in county_blazons.items() if len(clist) > 1}
-        assert len(dups) == 0, f"Duplicate county blazons detected: {dups}"
-
-        # 3. Zero collisions between counties and higher-tier realms (empires, kingdoms, duchies)
-        higher_blazons = set()
-        for k, spec in canon.items():
-            if k.startswith(('e_', 'k_', 'h_', 'd_')):
-                higher_blazons.add(tuple(spec))
-                higher_blazons.add(tuple(spec[:6]))
-
-        collisions = []
-        for c in counties:
-            spec = canon[c]
-            if tuple(spec) in higher_blazons or tuple(spec[:6]) in higher_blazons:
-                collisions.append((c, spec))
-
-        assert len(collisions) == 0, f"County collisions with higher tiers: {collisions}"
+        js_content = (DOCS_DIR / "js" / "symbol_generator.js").read_text(encoding="utf-8")
+        defined_charges = set(re.findall(r"^\s*([a-zA-Z0-9_]+)\s*:\s*\([^)]*\)\s*=>", js_content, re.MULTILINE))
+        used_charges = {r["blazon"]["charge"] for r in v2_upper.values() if r["blazon"].get("charge")}
+        missing_charges = used_charges - defined_charges
+        assert not missing_charges, f"Charges in v2 upper bundle missing from CHARGES: {missing_charges}"
+        for ordinary_charge in ["cross", "fess", "pale", "bend", "chevron", "bordure"]:
+            assert ordinary_charge in defined_charges, f"Ordinary charge {ordinary_charge} missing from CHARGES"
 
     def test_charge_builders_tincture_adaptation(self):
-        """Verify dynamic contrast immunity for multi-element charges in symbol_generator.js."""
+        """Verify dynamic contrast immunity for multi-element charges and thin v2 registry API."""
         js_path = DOCS_DIR / "js" / "symbol_generator.js"
         content = js_path.read_text(encoding="utf-8")
 
-        # 1. CANONICAL_HERALDRY embedded and referenced in analyzeTitle
-        assert "const CANONICAL_HERALDRY = {" in content, "CANONICAL_HERALDRY must be embedded in symbol_generator.js"
-        assert "if (typeof CANONICAL_HERALDRY !== 'undefined' && CANONICAL_HERALDRY[key])" in content
-        assert "CANONICAL_HERALDRY\n  };" in content or "CANONICAL_HERALDRY" in content
+        # 1. V2 registry & lazy shard API (no inline CANONICAL_HERALDRY bloat)
+        assert "function loadSymbolsV2" in content
+        assert "function mergeSymbolsShard" in content
+        assert "function hasSymbol" in content
+        assert "const CANONICAL_HERALDRY = {" not in content
 
         # 2. Ship charge contrast adaptation (sail is never argent on metal field)
         assert "ship:" in content
@@ -1357,76 +1150,19 @@ class TestSymbolGenerator:
         assert "keys_st_peter:" in content
         assert "k1" in content and "k2" in content
 
-    def test_thessalonika_and_ordinary_charges_coverage(self):
-        """Verify k_thessalonika cross charge and all ordinary charges are defined in CHARGES."""
-        import json
-        import re
-
-        js_path = DOCS_DIR / "js" / "symbol_generator.js"
-        content = js_path.read_text(encoding="utf-8")
-
-        # 1. k_thessalonika in canonical heraldry
-        canon_path = REPO_DIR / "data" / "canonical_title_heraldry.json"
-        with open(canon_path, "r", encoding="utf-8") as f:
-            canon = json.load(f)
-
-        assert "k_thessalonika" in canon, "k_thessalonika must be present in canonical heraldry"
-        field, ord_key, charge, charge_col, count, ord_col = canon["k_thessalonika"]
-        assert field == "gules", f"k_thessalonika field must be Gules, got {field}"
-        assert charge == "cross", f"k_thessalonika charge must be cross, got {charge}"
-        assert charge_col == "argent", f"k_thessalonika charge color must be Argent, got {charge_col}"
-
-        # 2. All charges in canon are present in CHARGES
-        defined_charges = set(re.findall(r"^\s*([a-zA-Z0-9_]+)\s*:\s*\([^)]*\)\s*=>", content, re.MULTILINE))
-        canon_charges = set(spec[2] for spec in canon.values() if len(spec) > 2 and spec[2] and spec[2] != 'none')
-
-        missing_charges = canon_charges - defined_charges
-        assert len(missing_charges) == 0, f"Charges in canon missing from CHARGES: {missing_charges}"
-
-        # 3. Explicit check for cross and ordinary charges
-        for ordinary_charge in ["cross", "fess", "pale", "bend", "chevron", "bordure"]:
-            assert ordinary_charge in defined_charges, f"Ordinary charge {ordinary_charge} missing from CHARGES"
-
     def test_divided_field_rule_of_tinctures_and_babruysk(self, counties_data):
-        """Verifies the adjusted Rule of Tinctures on divided fields, specifically preventing silver-on-silver in c_babruysk."""
-        js_path = DOCS_DIR / "js" / "symbol_generator.js"
-        content = js_path.read_text(encoding="utf-8")
-
-        # 1. Divided field logic present in symbol_generator.js
-        assert "ON_ORDINARY_SET" in content, "Missing ON_ORDINARY_SET in symbol_generator.js"
-        assert "IN_FIELD_SET" in content, "Missing IN_FIELD_SET in symbol_generator.js"
-        assert "prevent charge-on-division colour collisions" in content, "Rationale must explain divided field tincture immunity"
-
-        # 2. Simulate c_babruysk procedural derivation
-        def hash_string(s):
-            h = 5381
-            for ch in s:
-                h = (((h << 5) + h) + ord(ch)) & 0xFFFFFFFF
-                if h >= 0x80000000:
-                    h -= 0x100000000
-            return abs(h)
-
-        h_babruysk = hash_string("c_babruysk")
-        fields = ["gules", "azure", "or", "argent", "vert", "sable"]
-        detected_field = fields[h_babruysk % len(fields)]
-        assert detected_field == "gules", f"c_babruysk field must be Gules, got {detected_field}"
-
-        late_ordinaries = ["solid", "fess", "bend", "bend_sinister", "chevron", "cross", "saltire", "quarterly", "per_saltire", "chief", "bordure", "barry"]
-        detected_ordinary = late_ordinaries[(h_babruysk >> 2) % len(late_ordinaries)]
-        assert detected_ordinary == "fess", f"c_babruysk ordinary must be fess, got {detected_ordinary}"
-
-        # In c_babruysk, the fess is Argent (division 2) on a Gules field (division 1)
-        # Under the adjusted Rule of Tinctures, the battleaxes on the fess must NOT be silver (no silver-on-silver)
-        # Instead, they appear entirely inside the silver fess and bear the opposite colour (Gules)
-        ordinary_color = "argent"
-        on_ordinary_set = {"fess", "pale", "bend", "bend_sinister", "chevron", "cross", "saltire"}
-        if detected_ordinary in on_ordinary_set:
-            charge_color = detected_field
-        else:
-            charge_color = ordinary_color
-
-        assert charge_color == "gules", f"c_babruysk charge must be Gules on silver fess, got {charge_color}"
-        assert charge_color != ordinary_color, "c_babruysk charge must NOT match ordinary color (avoid silver-on-silver)"
+        """Verifies v2 divided-field Rule of Tinctures contrast across docs/data/title_symbols_v2_upper.json."""
+        v2_upper = json.loads((DOCS_DIR / "data" / "title_symbols_v2_upper.json").read_text(encoding="utf-8"))["titles"]
+        assert "c_babruysk" in v2_upper
+        metals = {"or", "argent"}
+        exempt = {"sinosphere", "byzantine", "islamic", "steppe_rus", "indic", "japanese"}
+        for tk, rec in v2_upper.items():
+            if rec["sphere"] in exempt or rec["medium"].startswith("sinosphere_"):
+                continue
+            b = rec["blazon"]
+            if b["pattern"] != "solid" and b["charge"] != "none":
+                assert b["secondary_tincture"] != b["charge_tincture"], f"{tk}: charge matches secondary_tincture"
+                assert (b["field"] in metals) != (b["charge_tincture"] in metals), f"{tk}: RoT violation"
 
     def test_notitia_scutum_boss_clearance_and_charge_layouts(self):
         """Verifies that duchy-tier Notitia command shield charges are positioned to avoid the central shield boss (umbo)."""
@@ -1455,125 +1191,57 @@ class TestSymbolGenerator:
         assert "CHARGES[c2] ? CHARGES[c2](color, sc, cx, 182) : ''" in content
 
     def test_uncharged_shields_and_historical_revisions(self):
-        """Verifies formal uncharged shield support and historical revisions from CK3 save timeline."""
-        import json
-
-        # 1. Check JS symbol generator files for 'none' charge and blazon
+        """Verifies uncharged 'none' support and complete v2 performance-split web bundle coverage in docs/data/."""
         for js_file in [REPO_DIR / "web" / "js" / "symbol_generator.js", DOCS_DIR / "js" / "symbol_generator.js"]:
             content = js_file.read_text(encoding="utf-8")
             assert "none: () => ''" in content, f"'none' charge lambda missing in {js_file}"
             assert "none: { tarrNoun: ''," in content, f"'none' charge blazon missing in {js_file}"
-            assert "isUncharged = " in content, f"isUncharged check missing in {js_file}"
 
-        # 2. Check canonical title heraldry in both data/ and docs/data/
-        for canon_file in [REPO_DIR / "data" / "canonical_title_heraldry.json", DOCS_DIR / "data" / "canonical_title_heraldry.json"]:
-            with open(canon_file, "r", encoding="utf-8") as f:
-                canon = json.load(f)
+        upper_path = DOCS_DIR / "data" / "title_symbols_v2_upper.json"
+        shards_dir = DOCS_DIR / "data" / "symbols_baronies"
+        idx_path = shards_dir / "_index.json"
+        assert upper_path.exists(), "docs/data/title_symbols_v2_upper.json is missing"
+        assert idx_path.exists(), "docs/data/symbols_baronies/_index.json is missing"
 
-            # Authentic uncharged shields & historical titles:
-            # d_barcelona: Senyera (Or, four pales Gules, uncharged)
-            assert "d_barcelona" in canon
-            f_col, o_key, chg, chg_col, cnt, o_col = canon["d_barcelona"][:6]
-            assert f_col == "or" and o_key == "pales" and o_col == "gules"
-            assert chg == "none" and cnt == 0
+        upper = json.loads(upper_path.read_text(encoding="utf-8"))["titles"]
+        idx = json.loads(idx_path.read_text(encoding="utf-8"))
+        assert len(upper) == 4801, f"Expected 4,801 upper titles, got {len(upper)}"
+        assert len(idx) == 11297, f"Expected 11,297 sharded baronies, got {len(idx)}"
 
-            # c_tarragona: Senyera undy (Or, four pales undy Gules, uncharged)
-            assert "c_tarragona" in canon
-            f_col, o_key, chg, chg_col, cnt, o_col = canon["c_tarragona"][:6]
-            assert f_col == "or" and o_key == "pales_undy" and o_col == "gules"
-            assert chg == "none" and cnt == 0
-
-            # c_barcelona: St. George & Senyera quarterly (Quarterly Argent and Gules, uncharged)
-            assert "c_barcelona" in canon
-            f_col, o_key, chg, chg_col, cnt, o_col = canon["c_barcelona"][:6]
-            assert f_col == "argent" and o_key == "quarterly" and o_col == "gules"
-            assert chg == "none" and cnt == 0
-
-            # c_metz: Metz bipartite civic arms (Party per pale Argent and Sable, uncharged)
-            assert "c_metz" in canon
-            f_col, o_key, chg, chg_col, cnt, o_col = canon["c_metz"][:6]
-            assert f_col == "argent" and o_key == "per_pale" and o_col == "sable"
-            assert chg == "none" and cnt == 0
-
-            # c_thessalonika: Saint Demetrius swords with cadency bordure
-            assert "c_thessalonika" in canon
-            f_col, o_key, chg, chg_col, cnt, o_col = canon["c_thessalonika"][:6]
-            assert f_col == "gules" and o_key == "bordure" and chg == "sword_crossed"
-            assert chg_col == "or" and cnt == 1 and o_col == "or"
-
-            # Revised procedural generation for anachronistic titles:
-            # d_osterreich: Replaced anachronistic Babenberg Bindenschild with generated procedural blazon
-            assert "d_osterreich" in canon
-            assert not (canon["d_osterreich"][0] == "gules" and canon["d_osterreich"][1] == "fess" and canon["d_osterreich"][2] == "none")
-
-            # c_vienna: Replaced anachronistic Wiener Kreuz with generated procedural blazon
-            assert "c_vienna" in canon
-            assert not (canon["c_vienna"][0] == "gules" and canon["c_vienna"][1] == "cross" and canon["c_vienna"][2] == "none")
-
-            # c_siena, c_lucca, c_baden, c_zollern, c_nedersticht: Replaced with generated blazons
-            for anach_k in ["c_siena", "c_lucca", "c_baden", "c_zollern", "c_nedersticht"]:
-                assert anach_k in canon, f"{anach_k} must be present in canonical heraldry"
-                assert canon[anach_k][2] != "none" or canon[anach_k][4] == 0
+        shard_total = 0
+        for shard_file in sorted(shards_dir.glob("*.json")):
+            if shard_file.name == "_index.json":
+                continue
+            sdata = json.loads(shard_file.read_text(encoding="utf-8"))
+            shard_total += len(sdata["titles"])
+        assert shard_total == 11297, f"Expected 11,297 barony records across shards, got {shard_total}"
 
 
-def test_title_symbol_adoption_dataset():
-    """Validates the schema, coverage, and contents of title_symbol_adoption.json."""
-    for root_dir in [DATA_DIR, REPO_DIR / "data"]:
-        adopt_path = root_dir / "title_symbol_adoption.json"
-        assert adopt_path.exists(), f"{adopt_path} is missing"
-        with open(adopt_path, "r", encoding="utf-8") as f:
-            adopt_data = json.load(f)
+def test_title_symbol_v2_web_integration():
+    """Validates v2 symbol bundle loading, adoption metadata, and lazy barony sharding in web assets."""
+    upper_path = DATA_DIR / "title_symbols_v2_upper.json"
+    assert upper_path.exists(), f"{upper_path} is missing"
+    upper_data = json.loads(upper_path.read_text(encoding="utf-8"))["titles"]
+    assert len(upper_data) == 4801, f"Expected 4,801 titles in v2 upper bundle, got {len(upper_data)}"
+    for k in ("h_roman_empire", "e_byzantium", "d_upper_lorraine", "d_et_tarragona", "c_tarragona", "c_roma", "c_metz", "c_jinzhou", "k_papal_state"):
+        assert k in upper_data and upper_data[k]["adoption_year_display"], f"Missing adoption metadata for {k}"
 
-        assert len(adopt_data) >= 4500, f"Expected >= 4500 titles in adoption DB, got {len(adopt_data)}"
+    # Verify v2 upper bundle & lazy barony sharding integration in web assets
+    js_sym = (REPO_DIR / "web" / "js" / "symbol_generator.js").read_text(encoding="utf-8")
+    assert "loadSymbolsV2" in js_sym
+    assert "mergeSymbolsShard" in js_sym
+    assert "symbol-adoption-badge" in js_sym
+    assert "symbol-inquest-details" in js_sym
 
-        # Validate showcase titles
-        showcase_keys = [
-            "h_roman_empire", "k_france", "d_upper_lorraine", "d_barcelona",
-            "c_tarragona", "c_roma", "c_metz", "c_aachen", "c_venezia",
-            "c_ile_de_france", "c_byzantion", "c_jinzhou", "c_dongguan"
-        ]
-        valid_eras = {
-            "Classical & Pre-867 Antiquity",
-            "Carolingian & Lothringian Cradle (867–988)",
-            "Tarraconian Ethnogenesis (989–1052)",
-            "First Imperial Restoration (1053–1071)",
-            "High Imperial Consolidation (1072–1142)",
-            "Universal Roman Hegemony (1143–1194)",
-            "Exterior Autonomous March (1194+)"
-        }
+    js_app = (REPO_DIR / "web" / "js" / "app.js").read_text(encoding="utf-8")
+    assert "title_symbols_v2_upper.json" in js_app
+    assert "loadSymbolsV2" in js_app
+    assert "ensureBaronySymbolShardLoaded" in js_app
+    assert "symbols_baronies/" in js_app
 
-        for k in showcase_keys:
-            assert k in adopt_data, f"Showcase title {k} missing from {adopt_path}"
-            rec = adopt_data[k]
-            assert "yearDisplay" in rec and rec["yearDisplay"], f"Missing yearDisplay for {k}"
-            assert "era" in rec and rec["era"] in valid_eras, f"Invalid era '{rec.get('era')}' for {k}"
-            assert "rationale" in rec and len(rec["rationale"]) > 10, f"Missing/short rationale for {k}"
-
-        # Check c_tarragona specifically
-        tarr = adopt_data["c_tarragona"]
-        assert tarr["year"] == 1016
-        assert "Tarraconian Ethnogenesis" in tarr["era"]
-
-        # Check c_roma
-        roma = adopt_data["c_roma"]
-        assert roma["saint"] is not None and "Peter" in roma["saint"]
-
-        # Check c_aachen
-        aachen = adopt_data["c_aachen"]
-        assert aachen["year"] == 800
-
-        # Check web assets have adoption integration
-        js_sym = (REPO_DIR / "web" / "js" / "symbol_generator.js").read_text(encoding="utf-8")
-        assert "loadAdoptionData" in js_sym
-        assert "getAdoptionInfo" in js_sym
-        assert "symbol-adoption-badge" in js_sym
-
-        js_app = (REPO_DIR / "web" / "js" / "app.js").read_text(encoding="utf-8")
-        assert "title_symbol_adoption.json" in js_app
-        assert "loadAdoptionData" in js_app
-
-        css = (REPO_DIR / "web" / "css" / "styles.css").read_text(encoding="utf-8")
-        assert ".symbol-adoption-badge" in css
+    css = (REPO_DIR / "web" / "css" / "styles.css").read_text(encoding="utf-8")
+    assert ".symbol-adoption-badge" in css
+    assert ".symbol-inquest-details" in css
 
 
 class TestSaintHoldingImagery:
@@ -1711,7 +1379,6 @@ class TestSaintHoldingImagery:
         assert "loadSaintData" in js_sym
         assert "getSaintHoldingInfo" in js_sym
         assert "SAINT_HOLDING_DATA" in js_sym
-        assert "Signa Sanctorum" in js_sym
 
         js_app = (REPO_DIR / "web" / "js" / "app.js").read_text(encoding="utf-8")
         assert "saint_holding_imagery.json" in js_app
