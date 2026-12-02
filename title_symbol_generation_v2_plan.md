@@ -2,9 +2,11 @@
 
 * **Project:** Tarraconian Chancellery (*Signa Imperii* v2)
 
-* **Scope:** All 47 Empires, 213 Kingdoms, 970 Duchies, 3,476 Counties, 11,297 Baronies, and Archdioceses across the 867–1194 AD campaign horizon
+* **Scope:** All **6 Hegemonies (`h_*`)**, **47 Empires (`e_*`)**, **213 Kingdoms (`k_*`)**, **970 Duchies (`d_*`)**, **3,476 Counties (`c_*`)**, **11,297 Baronies (`b_*`; 10,239 occupied + 1,058 provisional unoccupied reserves)**, **78 Metropolitan Archdioceses (`d_et_*`)**, and **active Heads of Faith** (`k_papal_state`, `k_orthodox`, etc.) across the 867–1194 AD campaign horizon
 
-* **Supersedes:** Legacy `scripts/generate_canonical_heraldry.py`, `scripts/generate_title_symbol_adoption.py`, `scripts/update_pre_867_heraldry.py`, and ad-hoc procedural fallbacks in `web/js/symbol_generator.js`
+* **Target Surface:** Web Atlas (`web/` → `docs/`) and master gazetteers. *(Optional future export of Paradox `common/coat_of_arms/` scripts into `tarraconian_chancellery/` is explicitly out of scope for v2.)*
+
+* **Supersedes:** Legacy `scripts/generate_canonical_heraldry.py`, `scripts/generate_title_symbol_adoption.py`, `scripts/update_pre_867_heraldry.py`, inline `CANONICAL_HERALDRY` tables, and ad-hoc procedural fallbacks in `web/js/symbol_generator.js`
 
 ## 1. Core Doctrines & Design Principles
 
@@ -22,30 +24,42 @@ The v2 symbol architecture applies the same historical rigor to visual insignia 
 
 6. **CK3-Grounded Reuse & Adaptation Only:** Higher-tier reuse follows verifiable CK3 save transitions—direct upward reuse when a *Magistrator* is elevated to a newly created *Gubernat* (distinguished purely by medium/shield silhouette), metropolitan anchors, ecclesiastical elevation, capital barony inheritance, territorial cadency, *Notitia* command cohorts, and pre-conquest institutional confirmation. Factional allegiance augmentations (e.g., *capo dell'Impero*) and arbitrary "co-equal seat" marshaling are excluded.
 
+7. **Full Determinism:** Every stage uses explicit, repeatable tie-breakers (same-day history order, equal-score Inquest resolution, *tamga* sibling ordering, and seeded hashing) so repeated pipeline runs produce byte-identical artifacts.
+
 ## 2. Additional Data to Extract from `melted_save.ck3`
 
-The repository already holds `barony_coinage_rulers.json` (4,120 coinage characters), `barony_geography.json`, `county_geography.json`, `barony_physical_and_event_context.json`, `saint_holding_imagery.json`, `ck3_title_tree.json`, `ck3_adjacencies.json`, `dynastic_realignment_register.md`, and v2 naming resolutions across all five tiers.
+The repository already holds `barony_coinage_rulers.json` (4,120 coinage characters), `barony_geography.json`, `county_geography.json`, `barony_physical_and_event_context.json` (which already extracts per-province `buildings`, `special_building_type`, `great_building_type`, `duchy_capital_building`, `points_of_interest`, `holy_order_lease`, and `saint_shrine`), `saint_holding_imagery.json`, `ck3_title_tree.json`, `ck3_adjacencies.json`, `dynastic_realignment_register.md`, and v2 naming resolutions across all five tiers.
 
-To drive the chronological simulation with full historical fidelity, a new extraction script (`scripts/extract_symbol_save_context.py`) should extract **six additional datasets** from `melted_save.ck3`:
+To drive the chronological simulation with full fidelity to the actual modded save schema (`melted_save.ck3`), a new extraction script (`scripts/extract_symbol_save_context.py`) extracts **six additional datasets** (reusing/extending existing province context rather than duplicating it):
 
-| \# | Target Output File | `melted_save.ck3` Blocks | Exact Fields to Extract | Why v2 Needs It | 
-| ----- | ----- | ----- | ----- | ----- | 
-| 1 | `data/save_characters_867_1194.json` | `living=`, `dead_unpruned=`, `traits_lookup` | `char_id`, `first_name`, `nickname`, `birth`, `death`, `culture`, `faith`, `dynasty_house`, `dynasty`, `traits` (decoded), `is_female`, `father`/`mother` IDs | `barony_coinage_rulers.json` covers only barony-coinage rulers (4,120 chars). The simulation needs **all** 867–1194 emperors, kings, dukes, bishops, popes, patriarchs, and intermediate counts/predecessors who sealed charters, minted coins, or established *tamga*/kin continuity. | 
-| 2 | `data/title_sovereign_histories.json` | `landed_titles={ landed_titles={ ... } }` | For every `h_`/`e_`/`k_`/`d_`/`c_`/`b_`: `key`, `capital`, `de_jure_liege`, `de_facto_liege`, `holder`, full `history={ <date>={ type, holder } }` (created, conquest, granted, inherited, usurped, election), and derived `is_independent` flag per tenure interval | Builds the chronological event queue, determines exact **creation/elevation dates**, detects when a *Magistrator* is elevated to a newly created *Gubernat* (upward reuse), tracks pre-Tarraconian regime spans, and detects multi-generational kin streaks. | 
-| 3 | `data/province_institutions_867_1194.json` | `provinces={ ... }`, `county_manager={ counties={ ... } }` | Per province: `holding_type`, `buildings` list, `special_building_type` (cathedrals, mines, universities, grand temples, wonders); per county: `development`, `culture`, `faith`, `control` | Drives **Mint Immobilization**, **Corporate Cathedral/Abbey**, **Urban Commune**, and **Economic/Resource** artifact deposition without guessing which provinces had mints, ports, mines, or shrines. | 
-| 4 | `data/save_dynasties_and_houses.json` | `dynasties={ dynasties={ ... } dynasty_houses={ ... } }`, `domiciles={ ... }` | `dynasty_id`, `house_id`, `parent_house`, `founder_id`, `founding_date`, `name`, `prestige`, and Administrative `domicile` (Family Estate province) | Anchors Steppe/Rus' *tamga*/*znak* lineage trees, Byzantine/Tarraconian *oikos* kin-patronage tracking, and Administrative Family Estates—reconciled against `dynastic_realignment_register.md`. | 
-| 5 | `data/save_ecclesiastical_context.json` | `religion={ faiths={ ... } }` | Per faith: `religion`, `religious_head` title, `holy_sites` barony keys, `doctrines` (especially aniconism / iconoclasm / clerical traditions) | Identifies active Patriarchates, Archdioceses, Holy Sites, and strict aniconism guardrails (Islamic/Iconoclast seals). | 
-| 6 | `data/save_cultures_metadata.json` | `culture_manager={ cultures={ ... } }` | Per culture ID: `name`, `heritage`, `language`, `ethos`, `traditions`, `parents`, `creation_date`, `culture_era`, and `innovations` (`hereditary_rule`, `chronicle_writing`, `royal_prerogative`, `coinage`, `burghs`, `guilds`, `bailiffs`, `heraldry`) | Maps every base, divergent, and hybrid culture cleanly to its **Civilizational Seal Sphere** and provides CK3-native institutional era triggers. | 
+| \# | Target Output File | Exact `melted_save.ck3` Blocks | Exact Fields & Parsing Rules | Why v2 Needs It |
+| ----- | ----- | ----- | ----- | ----- |
+| 1 | `data/save_characters_867_1194.json` | `living=`, `dead_unprunable=`, `characters={ dead_prunable={ ... } }`, `traits_lookup=` | `char_id`, `first_name` & `nickname_text` (decoded via `scripts/ck3_name_decoder.py`), `birth`, `death` (`dead_data.date`), `culture`, **`rite`** (joined to `faith`/`religion` via dataset #5), `dynasty_house`, `dynasty`, `traits` (decoded), `female` (`is_female`), parent links reconstructed by **inverting `family_data={ child={ ... } }`** using `female=yes` (plus `real_father` where present), and **`dead_data={ government, liege, liege_title, domain }`** | `barony_coinage_rulers.json` covers only barony-coinage rulers (4,120 chars). The simulation needs **all** 867–1194 emperors, kings, dukes, bishops, popes, patriarchs, and intermediate counts/predecessors—including pruned dead holders and dead-ruler government/liege snapshots. |
+| 2 | `data/title_sovereign_histories.json` | `landed_titles={ landed_titles={ ... } }` | For every `h_`/`e_`/`k_`/`d_`/`c_`/`b_`/`d_et_`/titular title (retaining full graph for liege chains while flagging canonical in-scope titles): `title_id`, `key`, `capital`, `de_jure_liege`, `de_facto_liege`, `holder`, `date`, `lessee`, `succession_result_type`, `title_history_names`, and ordered **`history` event list** handling **both** bare `date=char_id`/`date=no` and block `date={ type, holder }` entries while preserving **same-day duplicate keys** (e.g., `1065.6.8` `revoked` followed by `appointment`). Also derive historical `is_independent` intervals. | Builds the chronological event queue, determines exact creation/elevation/recodification dates, detects upward reuse on *Gubernat* creation, tracks pre-Tarraconian regime spans, and detects multi-generational kin streaks. |
+| 3 | `data/province_institutions_867_1194.json` | `county_manager={ counties={ ... } }` joined with existing `data/barony_physical_and_event_context.json` (`provinces=`) | Per province (reused from `barony_physical_and_event_context.json`): `holding_type`, `buildings`, `special_building_type`, `great_building_type`, `duchy_capital_building`, `points_of_interest`, `holy_order_lease`, `saint_shrine`; per county (`county_manager`): `development`, `culture`, **`rite`** (resolved to `faith`), `county_control` | Drives **Mint Immobilization**, **Corporate Cathedral/Abbey**, **Urban Commune**, and **Economic/Resource** deposition—strictly tagged as an **1194.07.28 end-state snapshot** and time/era-gated in Stage 2 (see §2.2) to prevent retroactive anachronism. |
+| 4 | `data/save_dynasties_and_houses.json` | `dynasties={ dynasties={ ... } dynasty_house={ ... } }`, `domiciles={ database={ ... } }` | `dynasty_id`, `house_id`, `parent_house`, `founder_id`, `found_date` (filtering `9999.1.1` historical sentinel), decoded `name`/`localized_name`, `prestige`, Administrative Family Estate `domiciles`, **and `ecclesiastical_domicile`** records (`owner_title`, cathedral/scriptorium/reliquary buildings) | Anchors Steppe/Rus' *tamga*/*znak* lineage trees, Byzantine/Tarraconian *oikos* kin-patronage tracking, Administrative Family Estates (reconciled against `dynastic_realignment_register.md`), and cathedral/archdiocese institutional complexes. |
+| 5 | `data/save_ecclesiastical_context.json` | **Four top-level blocks:** `religion={ religions={ ... } holy_sites={ ... } }`, `faiths={ database={ ... } }`, `rites={ database={ ... } }`, `clerical_region_manager={ database={ ... } }` | `rite_id → faith_id → religion_id` lookup; per faith: `faith_type`, `religion`, `religious_head` (numeric title ID joined via `landed_titles`, filtering `4294967295` sentinel), `holy_sites` (numeric IDs resolved to barony keys via `religion.holy_sites`), `tenet` list (specifically `tenet_aniconism`), `doctrine` list; per clerical region: `d_et_*` archdiocese title key, suffragan county keys, and `rite` | Resolves every character/county `rite` to its faith/religion, identifies all **78 Metropolitan Archdioceses (`d_et_*`)**, Patriarchates, Heads of Faith, Holy Sites, and strict aniconism/iconoclasm guardrails (`tenet_aniconism`, `faith_type="iconoclast"`). |
+| 6 | `data/save_cultures_metadata.json` | `culture_manager={ cultures={ ... } }` | Per culture ID: `name`/`culture_template`, `heritage`, `language`, `ethos`, `traditions`, `parents`, `creation_date`, **`culture_era_data` (exact `join=<year>` and `left=<year>` per era)**, and `culture_innovation` (`hereditary_rule`, `chronicle_writing`, `royal_prerogative`, `coinage`, `burghs`, `guilds`, `bailiffs`, `heraldry`) | Maps every base, divergent, and hybrid culture to its **Civilizational Seal Sphere** and provides **exact per-culture era transition years** (`join`/`left`) directly from the save—no era guesswork needed. |
 
-*Note on Government Type per Tenure:* Because CK3 saves store current `government` on living characters and in `realm_laws` / `title_laws`, `extract_symbol_save_context.py` should also capture each title's current government/succession law and infer historical regime transitions (e.g., pre-1053 Feudal Lothringian/Tarraconian → Restored Administrative Roman Empire; Byzantine Administrative; Celestial/Sinosphere; Clan; Tribal/Nomadic) from realm liege history and in-save transition dates.
+*Notes on Historical Reconstruction from Save Data:*
+* **Government Type & Regime Transitions:** Historical government types are read directly from **`dead_data.government`** on `dead_unprunable` holders, **`history` event types** (`appointment_succession` / `appointment` explicitly mark Administrative governance—e.g., `d_upper_lorraine` enters `appointment_succession` on `1009.7.4`, prior to the 1053 Imperial Restoration), and living holders' current government/laws, falling back to realm liege history only when a tenure holder was pruned.
+* **Historical Independence (`is_independent`):** Because `landed_titles.de_facto_liege` stores only the 1194 state, historical independence for a tenure interval $[t_0, t_1]$ is reconstructed by checking (1) `dead_data.liege == char_id` (self-liege at death), (2) whether any higher-tier de jure or realm liege title was actively held by a different character during $[t_0, t_1]$ without matching `dead_data.liege_title`, and (3) flagging ambiguous mid-life fealty transitions conservatively (treating a ruler who held no superior title at tenure start and whose `liege == char_id` or whose higher liege title was uncreated at $t_0$ as independent).
+* **Sparse Barony Histories:** In `melted_save.ck3`, only **943 of 11,297** `b_*` titles carry a `history={}` block. For the remaining ~10,354 baronies, Stage 2 combines `barony_coinage_rulers.json`, parent-county tenure timelines, and the barony's current `holder`/`lessee`/`date` fields.
+* **Scope Filtering:** `landed_titles` contains 3,839 `c_*` and 1,316 `d_*` entries (including dynamic, titular, wasteland, and archdiocese titles). Extraction retains all titles needed for liege-chain traversal while tagging the canonical output set (`6 h_*`, `47 e_*`, `213 k_*`, `970 d_*`, `3,476 c_*`, `11,297 b_*`, `78 d_et_*`, plus active Heads of Faith).
 
 ## 3. End-to-End 5-Stage Simulation & Generation Pipeline
 
 ### Stage 0: Save Reconciliation & Institutional Index (`scripts/symbol_stage0_ingest.py`)
 
-* Joins the six newly extracted save datasets with existing v2 naming outputs (`barony_resolutions_v2.json`, `county_resolutions_v2.json`, `duchy_resolutions_v2.json`, `kingdom_resolutions_v2.json`, `empire_resolutions_v2.json`), geography (`barony_geography.json`, `county_geography.json`), `saint_holding_imagery.json`, and `sinosphere_hanzi_calques.json`.
+* Joins the six extracted save datasets with existing v2 naming outputs (`barony_resolutions_v2.json`, `county_resolutions_v2.json`, `duchy_resolutions_v2.json`, `kingdom_resolutions_v2.json`, `empire_resolutions_v2.json`), geography (`barony_geography.json`, `county_geography.json`), `saint_holding_imagery.json`, `sinosphere_hanzi_calques.json`, `tarraconian_procedure2_title_audit.md`, and `hre_de_jure_and_archdioceses_1059.md`.
 
-* Tags every title with its **Civilizational Sphere** (Western/Tarraconian, Byzantine, Sinosphere, Islamic, Indic, Steppe/Rus', Japanese, African/Other), **Procedure 1/2 Continuity Tier**, **Holding Type**, and **Institutional Flags** (`has_cathedral`, `has_mint_profile`, `is_commune`, `is_holy_site`, `is_capital_barony`, `is_frontier_limes`).
+* **Complete Tier & Ecclesiastical Ingestion:** Indexes not only the 5 landed tiers from `ck3_title_tree.json`, but also the **6 `h_*` Hegemonies**, **78 `d_et_*` Metropolitan Archdioceses** (linked via `clerical_region_manager` to their metropolitan capital county and `ecclesiastical_domicile`), and active **Heads of Faith** (`k_papal_state`, `k_orthodox`, etc.).
+
+* **Procedure 2 `continuity_status` Propagation:** Because `continuity_status` (`Direct Transparency`, `Transitional Mediation (< 50y)`, `Semantic Rupture (>= 50y)`) is populated on `county_resolutions_v2.json` and occupied `barony_resolutions_v2.json`—but absent from `duchy_resolutions_v2.json`, `kingdom_resolutions_v2.json`, `empire_resolutions_v2.json`, and blank (`""`) on the 1,058 unoccupied baronies—Stage 0 resolves continuity deterministically:
+  * `d_*`/`k_*`/`e_*`: read explicit audit status from `tarraconian_procedure2_title_audit.md` where present, else inherit from `capital_county`'s `continuity_status` (with `Track_*_Sino` routed through Procedure 1 verification).
+  * Unoccupied `b_*` reserves (1,058 titles): inherit parent county's `continuity_status` and tag `is_provisional_reserve: true`.
+
+* Tags every title with its **Civilizational Sphere** (Western/Tarraconian, Byzantine, Sinosphere, Islamic, Indic, Steppe/Rus', Japanese, African/Other), **Procedure 1/2 Continuity Tier**, **Holding Type**, and **Institutional Flags** (`has_cathedral`, `has_ecclesiastical_domicile`, `has_mint_profile`, `is_commune`, `is_holy_site`, `is_capital_barony`, `is_frontier_limes`, `is_provisional_reserve`).
 
 * Output: `data/symbol_stage0_index.json`.
 
@@ -73,7 +87,7 @@ To drive the chronological simulation with full historical fidelity, a new extra
 
 * **Explicitly Purged Legacy Anachronisms (Deferred to Stage 2):** Post-867 foundations and late-medieval/early-modern heraldic attributions—including `c_paris` (c. 1200 *nef*), `c_kent` (16th–17th c. White Horse), `c_kyiv` (late-10th c. Rurikid *znak*), `k_danelaw`/`c_york` (878 Norse personal Raven Banner), `c_ravenna` (double-headed eagle), `c_barcelona`/`c_tarragona` (c. 1150 *Senyera*), `c_metz`/`d_upper_lorraine`, `c_trier`/`c_mainz`, `k_leon`, `c_szekesfehervar`, and `c_lviv`—are excluded from Wave 0 and resolve organically during Stage 2.
 
-* Every Wave 0 entry records `attestation_year`, `source_class`, `artifact_type`, `medium`, `motif`, and `is_immutable_anchor`. All post-867 vanilla CK3 CoAs are **discarded**, and Western `commune_seal` artifacts only emerge organically during Stage 2 once a region reaches High Medieval urban/guild institutions (or post-989 Tarraconian *Veguerîe* chartering) and sufficient county development.
+* Every Wave 0 entry records `attestation_year`, `source_class`, `artifact_type`, `medium`, `motif`, and `is_immutable_anchor`. All post-867 vanilla CK3 CoAs are **discarded**, and Western `commune_seal` artifacts only emerge organically during Stage 2 once a region reaches High Medieval urban/guild institutions (or post-989 Tarraconian *Veguerîe* chartering) and era-gated county development.
 
 ### Stage 2: Chronological Event-Driven Simulation & Local Visual Inquest (`scripts/symbol_stage2_simulate_history.py`)
 
@@ -91,35 +105,42 @@ At any simulated date $t$, the engine maintains four mutable registries:
 
 * **`local_visual_artifacts[title_key]`**: A live list of physical evidence present on the ground in `title_key` at date $t$. Each artifact records `artifact_id`, `artifact_type`, `durability_class` (`class_1_institutional` vs. `class_2_regime`), `motif`, `owner_class` (`territorial`, `ecclesiastical`, `bureaucratic`, `dynastic`), `source_char_id`, `created_year`, `immobilized` (`bool`), and `status` (`active` vs. `invalidated_deposed`).
 
-* **`kin_tenure_log[title_key]`**: Tracks consecutive reigns by the same dynasty/house to detect 2–3 generation kin-patronage drift.
+* **`kin_tenure_log[title_key]`**: Tracks consecutive dynastic reigns by the same dynasty/house to detect 2–3 generation kin-patronage drift. Transient non-dynastic/lowborn tenures (< 2 years, e.g., brief populist revolts) do not create dynastic streaks; genuine dynastic replacement resets the log.
 
-* **`adopted_title_symbols[title_key]`**: Official codified symbols (both non-Tarraconian and Tarraconian) already in force at date $t$.
+* **`adopted_title_symbols[title_key]`**: Official codified symbols (both non-Tarraconian and Tarraconian) already in force at date $t$, plus any subsequent `recodification_events`.
 
-#### 2.2 Time-Sorted Event Queue
+#### 2.2 Time-Sorted Event Queue & Guards
 
-Events from `title_sovereign_histories.json`, `save_characters_867_1194.json`, and `province_institutions_867_1194.json` are merged into a single ascending timeline with clear separation of responsibilities:
+Events from `title_sovereign_histories.json`, `barony_coinage_rulers.json`, `save_characters_867_1194.json`, and `province_institutions_867_1194.json` are merged into a single ascending timeline sorted deterministically by `(date, event_priority, title_key, history_sequence_index)`:
 
 1. **`SEED_WAVE_0 (t < 867)`**: Seeds `local_visual_artifacts` with strictly vetted Wave 0 anchors (`class_1_institutional`, `immobilized: true`).
 
 2. **`TENURE_START (t, char_id, title_key, event_type)`**: Handles **personal seal commissioning** and **ruler-driven artifact deposition**:
 
-   * **Personal Seal Eligibility Gate (Sphere × CK3 Triggers × Rank):**
+   * **Personal Seal Eligibility Gate (Sphere × Exact `culture_era_data` × Rank × Holder Guards):**
 
-     * *Byzantine & Administrative Tarraconia:* Emperors, kings, *Gubernators*, *Magistrators*, bishops/patriarchs, and officeholding house heads (867–1194).
+     * *Holder Sanity Guards:* Requires `age_at_t >= 14` (or an active regency chartering act for a child monarch of King+ tier), `tenure_duration >= 1 year` (prevents 1-month usurpers or same-day revocations from minting seals), and handles lowborn/non-dynastic holders (`dynasty_house=None`, e.g., mayors, bishops) cleanly as office-only sealers without dynasty/house propagation.
 
-     * *Western European Feudal / Ecclesiastical:* Base tier (867+): emperors, kings, archbishops/bishops, imperial abbots. **Vassal Dukes & Counts Palatine** unlock once the realm's culture reaches Early Medieval Era (`innovation_hereditary_rule` / `innovation_chronicle_writing` / `innovation_royal_prerogative`) **or** the vassal duchy has been held hereditarily by the same dynasty for $\ge 2$ generations (`inherited` in `title_sovereign_histories.json`). **Vassal Counts, Viscounts, & Chartering Barons** unlock once the realm reaches High Medieval Era (`innovation_heraldry` / `innovation_bailiffs` / `innovation_guilds`) **or** post-989 Tarraconian *Veguerîe / Magistrat* governance. *(Because `culture_manager` stores 1194 innovations rather than exact unlock years, intermediate dates combine hereditary tenure streaks, feudal/administrative government status, and regional era progression.)*
+     * *Byzantine & Administrative Tarraconia:* Emperors, kings, *Gubernators*, *Magistrators*, bishops/patriarchs, and officeholding house heads (867–1194), detected directly via `dead_data.government == "administrative_government"`, `appointment`/`appointment_succession` history events, or imperial administrative liege.
+
+     * *Western European Feudal / Ecclesiastical:* Base tier (867+): emperors, kings, archbishops/bishops, imperial abbots. **Vassal Dukes & Counts Palatine** unlock once the ruler's culture has reached `culture_era_early_medieval` (using the **exact `join` year** in `culture_manager.culture_era_data`) **or** the vassal duchy has been held hereditarily by the same dynasty for $\ge 2$ generations. **Vassal Counts, Viscounts, & Chartering Barons** unlock once the culture reaches `culture_era_high_medieval` (exact `join` year in `culture_era_data`) **or** post-989 Tarraconian *Veguerîe / Magistrat* governance.
 
      * *Sovereign Independence Override (867–1194):* Any **independent ruler** (`is_independent: true` at tenure date $t$) of Duke or Count tier (including autonomous Italian/Mediterranean duchies, republics, and independent frontier counts) in a seal-bearing or Western/Mediterranean sphere qualifies for a personal seal across the entire 867–1194 span, bypassing the vassal tier-era floor. Independent tribal chiefs in non-seal spheres still follow their local tradition (war-banner or *tamga*).
 
-     * *Steppe / Early Rus':* Khans, begs, clan heads, and Rus' princes (*knyazya*) → personal *tamga*/*znak* (inheriting `dynasty_id`'s base glyph + deterministic branch stroke in birth/tenure order).
+     * *Steppe / Early Rus':* Khans, begs, clan heads, and Rus' princes (*knyazya*) → personal *tamga*/*znak* (inheriting `dynasty_id`'s base glyph + deterministic branch stroke ordered by `(birth_date, char_id)` so twin/missing-date siblings never collide).
 
      * *Islamic / Indic / Sinosphere:* Caliphs/emirs/*qādīs* → aniconic *khātam*/*rank*; Indic kings/*samantas* → dynastic *lāñchana*; Sinosphere regular magistrates use **office seals** (only sovereigns/princes and Heian Japanese *kamon* houses receive personal/house devices).
 
-   * **Personal Seal Motif Priority Stack:** (1) Kin/predecessor continuity (*tamga* branch stroke or Byzantine/Tarraconian family patron saint / antique gem), (2) Christian baptismal name-saint and concrete `nickname` canting, (3) `archetype` & `traits` (`pious_devotional`, `martial_frontier`, `mercantile_civic`, `vain_dynastic`, `topographic_default`), (4) Faith aniconism/iconography guardrails.
+   * **Personal Seal Motif Priority Stack:** (1) Kin/predecessor continuity (*tamga* branch stroke or Byzantine/Tarraconian family patron saint / antique gem), (2) Christian baptismal name-saint and concrete `nickname` canting, (3) `archetype` & `traits` (`pious_devotional`, `martial_frontier`, `mercantile_civic`, `vain_dynastic`, `topographic_default`), (4) Faith aniconism/iconoclasm guardrails (`tenet_aniconism`, `faith_type="iconoclast"`).
 
-   * **Ruler-Driven Artifact Deposition:** Deposits an active `mint_die` (if `has_mint_profile`—driven by `innovation_coinage`, high development, tradeport, or mine—and no immobilized die exists), a `charter_counterseal` (on newly founded holdings lacking a corporate seal), or Class II regime-bound devices (`dynastic_banner`, `lanchana_mudra`, `steppe_tamga`).
+   * **Anti-Retroactive-Leakage Guard (1194 Snapshot Gating):** Because `province_institutions_867_1194.json` captures 1194 buildings and development rather than construction dates, Stage 2 **never** applies raw 1194 development or High Medieval buildings at early dates $t$:
+     * Estimate historical county development at year $t$ via a monotonic regional interpolation curve $\hat{D}(c, t) = D_{\text{base}}(\text{region}, 867) + \left(D_{1194}(c) - D_{\text{base}}\right) \cdot \left(\frac{t - 867}{1194 - 867}\right)^{1.35}$ (clamped to $[1, D_{1194}(c)]$).
+     * Gate tradeport/guild/commune/mine/cathedral triggers by **both** $\hat{D}(c, t)$ thresholds **and** the local culture's exact `culture_era_data` `join` year (and, for barony holdings, require $t \ge Y_{\text{founding}}$ from `barony_coinage_rulers.json`).
+     * Only Wave 0 anchors and historically pre-867 special buildings (e.g., Hagia Sophia, Aachen Palatine Chapel, Cologne Cathedral, Dome of the Rock) are active at $t = 867$.
 
-3. **`PRE_TARRACONIAN_SEAL_GRANT (t, title_key, realm_culture, trigger_type)`**: Handles **Class I institutional/territorial seal creation** (detailed in §2.3) whenever a title without a Wave 0 seal is erected, elevated, chartered, or crosses an urban/institutional threshold under any culture with an active seal tradition.
+   * **Ruler-Driven Artifact Deposition:** Deposits an active `mint_die` (if era-gated `has_mint_profile` holds and no immobilized die exists), a `charter_counterseal` (on newly founded holdings lacking a corporate seal), or Class II regime-bound devices (`dynastic_banner`, `lanchana_mudra`, `steppe_tamga`).
+
+3. **`PRE_TARRACONIAN_SEAL_GRANT (t, title_key, realm_culture, trigger_type)`**: Handles **Class I institutional/territorial seal creation** (detailed in §2.3) whenever a title without a Wave 0 seal is erected, elevated, chartered, or crosses an era-gated urban/institutional threshold under any culture with an active seal tradition.
 
 4. **`IMMOBILIZATION_CHECK (t)`**: Whenever a `mint_die`, `cathedral_seal`, or `commune_seal` persists uninterrupted for $\ge 40$ years, `immobilized` flips to `true`, making it resistant to subsequent regime changes.
 
@@ -127,17 +148,23 @@ Events from `title_sovereign_histories.json`, `save_characters_867_1194.json`, a
 
 6. **`TARRACONIAN_ADOPTION_TRIGGER (t, title_key, petitioner_id, trigger_type)`**: Fires upon Roman annexation, *Gubernat*/*Regenat* creation, holding chartering, or imperial recodification—invoking the **Local Visual Inquest (§2.4)**.
 
+   * **Multi-Trigger & Re-Codification Policy:** The **first** Tarraconian/Roman adoption trigger runs the full *Inquisitio* and fixes the title's canonical **motif** and initial `adoption_year`. Subsequent institutional milestones (e.g., 1053 Imperial Restoration, 1059 chancellery recodification, or reconquest after a brief populist revolt as occurred to `d_upper_lorraine` in 1172–1175) **do not erase** an already-confirmed Class I motif; instead, they append a **`recodification_event`** that upgrades the physical **medium / rim / era grammar** (e.g., Early Feudal banner → *Notitia* command shield) while preserving visual continuity.
+
+* **Barony & Unoccupied Reserve Timeline Handling:**
+  * Occupied baronies lacking a `history={}` block (~92% of `b_*`) project tenure and chartering triggers from `barony_coinage_rulers.json` (`coinage_year`, `coinage_ruler_id`), parent-county Roman entry dates, and current `holder`/`lessee`/`date`.
+  * The **1,058 unoccupied barony reserves** (`is_provisional_reserve: true`) do not generate fake historical holders or forged personal seals; they receive a clearly tagged **`provisional_reserve`** civic/frontier reserve emblem (or Procedure 1 Sinosphere tall rectangular *Zhūjì* `朱記`) derived strictly from local geography, parent county tincture cohort, and frontier status, with `inquest_dossier.trigger_type = "provisional_unoccupied_reserve"`.
+
 #### 2.3 Pre-Tarraconian Institutional Seal Generation (867–1194)
 
 Even for titles that lacked a Wave 0 seal in 867, `PRE_TARRACONIAN_SEAL_GRANT` creates durable Class I seals organically during 867–1194 whenever a seal-bearing culture organizes or charters a title prior to Tarraconian annexation (or outside the Empire in 1194):
 
 * **Byzantine / Eastern Roman Sphere (867–1194):** Newly erected Themes, *katepanates*, recaptured cities, and new bishoprics immediately receive a `byzantine_theme_seal` or `episcopal_molybdobulla` (cruciform monogram, cross, Theotokos, or local/founder patron saint + Greek jurisdictional inscription), marked `class_1_institutional`.
 
-* **Lothringian / Early Tarraconian & Western European Seal Traditions (CK3 Era-Gated):**
+* **Lothringian / Early Tarraconian & Western European Seal Traditions (Exact `culture_era_data` Gated):**
 
   * *Early Medieval / Pre-Restoration Phase:* Newly erected bishoprics, imperial abbeys, and early Tarraconian *Veguerîes* / princely seats generate `cathedral_seal`, `abbey_seal`, or `magistrat_bulla` artifacts (derived from the founding ruler/bishop's colorless personal seal, patron saint, or local geography).
 
-  * *High Medieval / Developed Urban Phase (`innovation_burghs`/`guilds` or `development >= 15–20` with urban buildings):* Newly chartered cities, counties, and urban communes generate durable `commune_seal` or `magistrat_bulla` artifacts even outside or prior to imperial annexation.
+  * *High Medieval / Developed Urban Phase (`culture_era_high_medieval` joined and era-gated $\hat{D}(c, t) \ge 15$ with urban/guild buildings):* Newly chartered cities, counties, and urban communes generate durable `commune_seal` or `magistrat_bulla` artifacts even outside or prior to imperial annexation.
 
 * **Procedure 1 Sinosphere (Tang, Song, Liao, Jin, Goryeo, Đại Việt, Heian Japan, 867–1194):** Newly organized circuits (*Lù*), prefectures (*Zhōu*/*Fǔ*), counties (*Xiàn*), and frontier garrisons receive rank-differentiated bronze vermilion `office_chop` seals (*Bǎo*, scaled *Yìn*, or rectangular *Zhūjì*), marked `class_1_institutional`.
 
@@ -149,7 +176,7 @@ When Tarraconia later annexes a province that acquired a Class I pre-Tarraconian
 
 When triggered at exact date $t$ for `title_key`, the Inquest evaluates the live state of `local_visual_artifacts[title_key]`:
 
-1. **Evidence Audit & Purge**: Inspects all artifacts on the ground at date $t$, explicitly logs and rejects any `invalidated_deposed` Class II dynastic badges, and ranks surviving active evidence by institutional authority (confirmation threshold: **`score >= 55`**):
+1. **Evidence Audit & Purge**: Inspects all artifacts on the ground at date $t$, explicitly logs and rejects any `invalidated_deposed` Class II dynastic badges, and ranks surviving active evidence by institutional authority (confirmation threshold: **`score >= 55`**; deterministic tie-breaker: `(score DESC, created_year ASC, artifact_id ASC)`):
 
    * *Tier 1 (Score 100):* Wave 0 pre-867 attested anchor.
 
@@ -159,23 +186,25 @@ When triggered at exact date $t$ for `title_key`, the Inquest evaluates the live
 
    * *Tier 4 (Score 75):* **Upward Reuse** (when `title_key` is a newly created *Gubernat*/*Regenat* whose founder already holds its capital `c_*` with an adopted symbol, or a dominant metropolis / elevated Archdiocese) or **Downward *Caput Comitatus* Reuse** (capital barony inheriting its county's device).
 
-   * *Tier 5 (Score 55–65):* Multi-generational `kin_patronage_drift` streak ($\ge 2$ consecutive tenures sharing a family patron saint/gem motif), `charter_counterseal`, or `office_regalia` tool.
+   * *Tier 5 (Score 55–65):* Multi-generational `kin_patronage_drift` streak ($\ge 2$ consecutive dynastic tenures sharing a family patron saint/gem motif), `charter_counterseal`, or `office_regalia` tool.
 
-2. **Petitioner Proposal (If No Artifact Scores** $\ge 55$**)**: `petitioner_id` proposes a motif drawn from:
+2. **Archdioceses (`d_et_*`) & Heads of Faith:** Resolve via ecclesiastical precedence—checking (1) Wave 0 apostolic patronage (`c_roma`/`k_papal_state`, Antioch, Alexandria, Jerusalem, `k_orthodox`), (2) `ecclesiastical_domicile` cathedral/reliquary buildings and `saint_holding_imagery.json` at the metropolitan seat county (`c_*`), and (3) the metropolitan seat's episcopal/cathedral seal—rendered strictly as a `vesica_seal` (or `byzantine_molybdobulla` for Eastern Orthodox sees).
+
+3. **Petitioner Proposal (If No Artifact Scores $\ge 55$)**: `petitioner_id` proposes a motif drawn from:
 
    * **Canting Toponym (Procedures 1 & 2):** Transparent native Tarraconian or Procedure 2 Tier 1/2 calque morphemes (strictly skipped for Tier 3 Semantic Rupture titles).
 
-   * **Ecclesiastical Shrine / Geography / Economy:** `saint_holding_imagery.json`, `barony_geography.json`, `county_geography.json`, and `province_institutions_867_1194.json`, weighted by the petitioner's `archetype`.
+   * **Ecclesiastical Shrine / Geography / Economy:** `saint_holding_imagery.json`, `barony_geography.json`, `county_geography.json`, and `province_institutions_867_1194.json`, weighted deterministically by the petitioner's `archetype` and seeded by `sha256(title_key)`.
 
-3. **Inquest Dossier Logging**: Writes the winning motif, `adoption_year = t`, and a structured `inquest_dossier` (`artifacts_examined`, `artifacts_rejected`, `winning_evidence`, `petitioner_id`, `trigger_type`). Exterior 1194+ titles bypass the Tarraconian Inquest and resolve from their latest Stage 2 non-Tarraconian state (marked provisional).
+4. **Inquest Dossier Logging**: Writes the winning motif, `adoption_year = t`, any later `recodification_events`, and a structured `inquest_dossier` (`artifacts_examined`, `artifacts_rejected`, `winning_evidence`, `petitioner_id`, `trigger_type`). Exterior 1194+ titles bypass the Tarraconian Inquest and resolve from their latest Stage 2 non-Tarraconian state (marked provisional).
 
 * Outputs: `data/character_personal_seals.json`, `data/local_visual_artifacts_log.json`, and `data/symbol_stage2_simulated.json`.
 
-### Stage 3: Institutional Tincture, Era Grammar, & Rank-Medium Assignment (`scripts/symbol_stage3_tinctures_and_media.py`)
+### Stage 3: Institutional Tincture, Era Grammar, Blazoning & Rank-Medium Assignment (`scripts/symbol_stage3_tinctures_and_media.py`)
 
-Assigns **tinctures** (never from house colors), **field divisions**, and **physical media**:
+Assigns **tinctures** (never from house colors), **field divisions**, **physical media**, **circumferential legends**, **Tarraconian & English blazons**, and **sphere-specific SVG payloads**:
 
-1. **Territorial & Institutional Tincture Sources (Priority Order):**
+1. **Territorial & Institutional Tincture Sources (Western / Imperial Colored Media — Priority Order):**
 
    * Attested Wave 0 or confirmed pre-conquest color (e.g., Venetian azure/gold, Byzantine porphyry/gold).
 
@@ -187,23 +216,31 @@ Assigns **tinctures** (never from house colors), **field divisions**, and **phys
 
    * Geographic/biome palette fallback (maritime *azure/argent*, alpine *argent/vert*, steppe/desert *or/gules*, forest *vert/or*).
 
-   * Strict **Rule of Tincture** contrast enforcement (metal on color or color on metal).
+   * Strict **Rule of Tincture** contrast enforcement (metal on color or color on metal) on all colored Western/Imperial shields and banners.
 
-2. **Era Visual Grammar (867–1194):**
+2. **Non-Western & Monochrome Media Palettes (Exempt from Heraldic Rule of Tincture):**
 
-   * *Carolingian & Lothringian Cradle (867–988):* Solid or simple bipartite fields, crosses, monograms, saintly attributes, and raw beasts (pre-heraldic; no complex quarterings or late-medieval ordinaries).
+   * **Procedure 1 Sinosphere Chops:** Cinnabar vermilion ink (`vermilion`) on ivory parchment (`argent`) for *Bǎo*, *Yìn*, and *Zhūjì* impressions (never treated as heraldic gules-on-argent blazons).
+   * **Byzantine Sphere:** Antique lead (`lead`/`lead_dark`) for thematic and episcopal *molybdobulla*; imperial porphyry (`purpure`) and gold (`or`) for imperial *chrysobulls* and post-1103 Eastern Reunion banners.
+   * **Islamic Sphere:** Aniconic calligraphic/geometric medallions in burnished gold/brass (`or`), emerald (`vert`), lapis (`azure`), or alabaster (`argent`) with geometric kufic/thuluth frames—strictly zero animate charges under `tenet_aniconism`.
+   * **Steppe / Early Rus':** Raw felt/horsehair standard palettes (`gules`/`or`, `azure`/`or`, `sable`/`argent`, ochre/crimson) bearing monochrome *tamga*/*znak* glyphs, or antique lead for Christianized Rus' hanging seals (*vislye pechati*).
+   * **Indic & Japanese Spheres:** Copperplate/gold/vermilion *lāñchana* royal seals for Indic realms; monochrome sumi-ink (`sable`) or gold (`or`) circular *kamon* medallions for Heian Japan.
+
+3. **Era Visual Grammar (867–1194):**
+
+   * *Carolingian & Lothringian Cradle (867–988):* Solid or simple bipartite fields (`solid`, `per_pale`, `per_fess`), crosses, monograms, saintly attributes, and raw beasts (**pre-heraldic**; `bordure`, `chief`, `bend`, `fess`, `chevron`, `quarterly`, and `chequy` are **prohibited**).
 
    * *Tarraconian Ethnogenesis & Pre-Restoration (989–1052):* Remains pre-/proto-heraldic. Hybridizing Lothringian-Franconian and Mediterranean Hispano-Roman/Catalan administration institutionalizes county-level civic/notarial *bullae* (*Veguerîe / Magistrat*), introduces Roman architectural and Mediterranean maritime motifs (gates, arches, columns, galleys, anchors), and shifts seal legends and canting to Tarraconian.
 
-   * *Imperial Restoration & High Medieval Hegemony (1053–1194):* Revives late-Roman *Notitia* rimmed command shields upon the 1053 Restoration; unlocks full heraldic ordinaries (fess, bend, chevron, bordure, chief) once a culture reaches CK3's High Medieval Era (`innovation_heraldry`); integrates Byzantine porphyry/gold after the 1103 Eastern Reunion; and codifies the Sinosphere seal-script hierarchy after the 1154 Hegemony.
+   * *Imperial Restoration & High Medieval Hegemony (1053–1194):* Revives late-Roman *Notitia* rimmed command shields upon the 1053 Restoration; unlocks full heraldic ordinaries (`fess`, `bend`, `chevron`, `bordure`, `chief`, `quarterly`) once a culture reaches `culture_era_high_medieval` / `innovation_heraldry`; integrates Byzantine porphyry/gold after the 1103 Eastern Reunion; and codifies the Sinosphere seal-script hierarchy after the 1154 Hegemony.
 
-3. **Rank-Differentiated Physical Media:**
+4. **Rank-Differentiated Physical Media:**
 
-   * **Western / Imperial Sphere:** Hegemony/Empire → Imperial *Vexillum*; Kingdom → Three-Tailed *Gonfanon* (*Amtsvanen*); Duchy → *Notitia* Command Shield (*Gubernats-Heerschilt*); County → Circular Chancellery *Bulla* / Municipal Seal; Archdiocese/Patriarchate → Pointed *Vesica Piscis*; Barony → Civic Holding Badge (*Herren-Wâpen*).
+   * **Western / Imperial Sphere:** Hegemony/Empire → Imperial *Vexillum*; Kingdom → Three-Tailed *Gonfanon* (*Amtsvanen*); Duchy → *Notitia* Command Shield (*Gubernats-Heerschilt*); County → Circular Chancellery *Bulla* / Municipal Seal; Archdiocese/Patriarchate (`d_et_*`, `k_papal_state`, `k_orthodox`) → Pointed *Vesica Piscis* (or Byzantine lead *molybdobulla* for Eastern sees); Barony → Civic Holding Badge (*Herren-Wâpen*).
 
    * **Procedure 1 Sinosphere (Tang–Song–Liao–Jin Rank Hierarchy):**
 
-     * Empire (*Keiserrîch*): Large monumental square ***Bǎo*** **(`寶`)**, heavy/double imperial border, dense *Jiǔdié zhuàn* (nine-fold seal script).
+     * Hegemony/Empire (*Keiserrîch*): Large monumental square ***Bǎo*** **(`寶`)**, heavy/double imperial border, dense *Jiǔdié zhuàn* (nine-fold seal script).
 
      * Kingdom (*Regenat*) & Duchy (*Gubernat*): Large-to-medium square ***Yìn*** **(`印`)**, scaled border weight and fold density.
 
@@ -211,64 +248,88 @@ Assigns **tinctures** (never from house colors), **field divisions**, and **phys
 
      * Barony / Frontier Garrison / Unoccupied Reserve: **Tall rectangular *Zhūjì* (`朱記`)**, thinner border, looser seal script.
 
+5. **Canonical Text & Layout Generation:** Deterministically emits `blazon_tarr`, `blazon_en`, `legend` (Latin/Greek/Tarraconian circumferential seal text or Sinosphere Hanzi characters), `medium_label`, `adoption_year_display`, `blazon.charge_layout` (`center`, `in_chief`, `in_base`, `above_below`, `two_and_one`, `flanked`), and `sphere_payload` so the browser renderer requires zero runtime heuristics.
+
 ### Stage 4: Spatial & Hierarchical Disambiguation + Provenance Export (`scripts/symbol_stage4_disambiguation.py`)
 
-* Uses `data/ck3_adjacencies.json` and `data/ck3_title_tree.json` to detect identical `(field, pattern, charge, charge_tincture)` tuples among adjacent counties, neighboring duchies, or sibling baronies inside the same county (excluding intentional medium-differentiated upward/downward pairs).
+* **Full 5-Tier Adjacency Coverage:** Uses **all five adjacency graphs** in `data/ck3_adjacencies.json` (`empires`, `kingdoms`, `duchies`, `counties`, `baronies`) plus sibling baronies inside the same county from `data/ck3_title_tree.json` (excluding intentional medium-differentiated upward/downward pairs).
 
-* Resolves collisions using **territorial cadency** (never breaking Wave 0 anchors): (1) tincture inversion (counterchanging), (2) adding a differencing ordinary (`bordure`, `chief`, `bend`, `fess`, `per_pale`), or (3) adjusting charge count (1 → 2 or 3) or swapping to a secondary local geographic/economic charge.
+* **Sphere-Specific Collision Keys:**
+  * *Western / Imperial colored media:* `(field, pattern, secondary_tincture, charge, charge_tincture, charge_count, charge_layout)`.
+  * *Procedure 1 Sinosphere chops:* `(seal_rank, hanzi_text)` (distinct Hanzi legends naturally disambiguate neighboring vermilion chops; collisions only fire if two adjacent same-rank chops share identical Hanzi, resolved by appending administrative rank suffix `之印`/`朱記` or regional prefix).
+  * *Steppe/Rus', Byzantine, Islamic, Indic, Japanese:* sphere-specific motif + glyph/monogram/legend tuple (e.g., `(tamga_base, branch_strokes, field)`).
 
-* Exports the canonical master artifact `data/title_symbols_v2.json` (plus backward-compatible `data/title_symbol_adoption.json`), leaving `scripts/build_webapp.py` as the sole writer to `docs/data/`.
+* **Era-Grammar-Safe Iterative Graph Coloring:** Wave 0 immutable anchors are pinned first. Collisions are resolved iteratively (verifying each mutation introduces zero new neighbor collisions) using **era-legal territorial cadency**:
+  1. Tincture inversion / counterchanging (all eras);
+  2. Era-legal field division (`per_pale`, `per_fess` for pre-heraldic 867–1052 titles; `bordure`, `chief`, `bend`, `fess`, `chevron` **only** once the title's culture/adoption date has unlocked `culture_era_high_medieval` / `innovation_heraldry`);
+  3. Adjusting charge count (1 → 2 or 3 with valid `charge_layout`) or swapping to a deterministic secondary local geographic/economic charge (guaranteed finite convergence).
+
+* **Canonical Export & Web Bundle Split:**
+  * Stage 4 writes the canonical master artifact `data/title_symbols_v2.json` (plus a transitional backward-compatible `data/title_symbol_adoption.json` until v1 consumers are retired).
+  * `scripts/build_webapp.py` remains the sole writer to `docs/data/`, packaging a **performance-split web bundle** so GitHub Pages startup stays fast (avoiding a 25–40 MB upfront JSON fetch alongside the 32 MB GeoJSON layers):
+    * `docs/data/title_symbols_v2_upper.json`: compact upfront bundle for all `h_*`, `e_*`, `k_*`, `d_*`, `c_*`, `d_et_*`, and Heads of Faith (~2–4 MB).
+    * `docs/data/symbols_baronies/<empire_key>.json`: lazy-loaded per-empire barony symbol shards fetched on demand when zooming to barony tier or opening a barony drawer.
 
 ## 4. Target Data Schemas
 
 ### `data/character_personal_seals.json` (Stage 2 Output)
 
-```
+```json
 {
-  "char_id": 62400,
-  "name": "Adémar",
-  "nickname": "the Great",
+  "char_id": 83947316,
+  "name": "Amalrich",
+  "nickname": "the Lucky",
+  "birth_year": 997,
+  "death_year": 1063,
   "dynasty_id": 1582,
-  "house_id": 1582,
-  "seal_adopted_year": 1031,
+  "house_id": 33566549,
+  "house_name": "Kestenholz-Zant-Arnolt",
+  "seal_adopted_year": 1026,
   "sphere": "tarraconian_administrative",
   "format": "sigillum_wax_lead",
   "is_colorless": true,
   "motif": {
     "type": "monogram_cruciform",
-    "secondary_charge": "eagle_imperial",
-    "patron_saint": "Saint Stephen",
-    "source_signal": "vain_dynastic + kin_patronage_drift"
+    "secondary_charge": "alerion",
+    "patron_saint": "Saint Stephen & Saint Arnual",
+    "source_signal": "kin_patronage_drift + administrative_office"
   },
   "transmission_channels": ["mint_immobilization", "charter_counterseal"]
 }
-
 ```
 
 ### `data/title_symbols_v2.json` (Stage 4 Master Output)
 
-```
+```json
 {
   "d_upper_lorraine": {
     "tier": "duchy",
     "sphere": "tarraconian_administrative",
     "medium": "notitia_scutum",
-    "adoption_year": 1059,
-    "era": "Imperial Restoration & High Medieval Hegemony (1053–1194)",
+    "medium_label": "Gubernats-Heerschilt (Notitia Shield)",
+    "adoption_year": 872,
+    "adoption_year_display": "872 AD (Recodified 1059 AD)",
+    "era": "Carolingian & Lothringian Cradle (867–988)",
+    "recodification_events": [
+      {"year": 1009, "trigger": "administrative_appointment_transition", "medium_after": "magistrat_bulla"},
+      {"year": 1059, "trigger": "imperial_restoration_recodification", "petitioner_id": 83947316, "medium_after": "notitia_scutum"}
+    ],
+    "is_provisional_reserve": false,
     "inquest_dossier": {
       "inquest_year": 1059,
-      "trigger_type": "gubernat_creation_officer_elevation",
-      "petitioner_id": 62400,
+      "trigger_type": "imperial_restoration_recodification",
+      "petitioner_id": 83947316,
       "artifacts_examined": [
-        {"artifact_type": "mint_die", "durability_class": "class_1_institutional", "source_title": "c_metz", "created_year": 882, "immobilized": true, "status": "active"}
+        {"artifact_id": "art_c_metz_mint_864", "artifact_type": "mint_die", "durability_class": "class_1_institutional", "source_title": "c_metz", "created_year": 864, "immobilized": true, "status": "active"}
       ],
       "artifacts_rejected": [],
-      "winning_evidence": "upward_reuse_officer_elevation (c_metz)"
+      "winning_evidence": "upward_reuse_capital_mint (c_metz)"
     },
     "provenance": {
       "resolution_path": "upward_reuse_officer_elevation",
       "source_title": "c_metz",
-      "source_character_id": 62400,
+      "source_character_id": 11646,
+      "recodification_character_id": 83947316,
       "transmission_channel": "officer_elevation_medium_shift",
       "procedure2_tier": 1,
       "canting_used": false,
@@ -280,38 +341,66 @@ Assigns **tinctures** (never from house colors), **field divisions**, and **phys
       "secondary_tincture": "sable",
       "charge": "none",
       "charge_tincture": null,
-      "charge_count": 0
+      "charge_count": 0,
+      "charge_layout": "center"
     },
-    "rationale": "Codified in 1059 AD upon elevation of the Magistrator of Metz to Gubernator; reuses the immobilized Metz mint/civic device distinguished by the Notitia command shield."
+    "blazon_tarr": "Gespalt van Silber und Swartz",
+    "blazon_en": "Per pale Argent and Sable",
+    "legend": "+ S. GVBERNATVS • OBER-LÔTHRINGEN •",
+    "sphere_payload": null,
+    "rationale": {
+      "adoption": "Originated in 872 AD when Count Adalhard of Metz (ID 11646) erected the Duchy of Upper Lorraine from Metz; entered administrative appointment in 1009 AD and was recodified in 1059 AD under Gubernator Amalrich 'the Lucky' (ID 83947316) onto the Notitia command shield.",
+      "imagery": "Retains the immobilized civic bipartition of Metz without dynastic house tinctures.",
+      "colours": "Argent and Sable from the immobilized Metz civic seal.",
+      "splits": "Simple pre-heraldic per pale division preserved through recodification."
+    }
   }
 }
-
 ```
 
-## 5. Renderer Upgrades (`web/js/symbol_generator.js`)
+*(Non-Western titles populate `sphere_payload` with media-specific parameters, e.g., `{"seal_rank": "yin_county", "hanzi": "金州之印", "border_style": "single", "fold_density": "medium"}` for Sinosphere chops, `{"tamga_base": "trident_rurik", "branch_strokes": ["left_barb"]}` for Steppe/Rus', `{"monogram_letters": "ΘΕΟΤΟΚΕ"}` for Byzantine lead seals, or `{"calligraphy_style": "kufic_medallion", "geometric_order": 8}` for Islamic seals.)*
 
-To render v2 symbols faithfully in the web atlas, `symbol_generator.js` should be refactored from a heuristic runtime generator into a **thin deterministic renderer** reading `title_symbols_v2.json`:
+## 5. Renderer & Web Atlas Upgrades (`web/js/symbol_generator.js`, `web/js/app.js`, `scripts/build_webapp.py`)
 
-1. **Sinosphere Rank-Differentiated Chops:** Replace the single square chop renderer with a rank-aware builder supporting monumental square *Bǎo* (`寶`) with double border, scaled square *Yìn* (`印`) with fold-density levels, and **tall rectangular *Zhūjì* (`朱記`)** for baronies and frontier garrisons.
+To render v2 symbols faithfully in the web atlas without bloating startup payload, refactor `symbol_generator.js` from an 891 KB heuristic generator (which currently embeds ~380 KB of inline `CANONICAL_HERALDRY`) into a **thin deterministic renderer** consuming the v2 bundles:
 
-2. **Non-Tarraconian & Pre-Heraldic Vector Builders:** Add dedicated SVG builders for Steppe/Rus' *tamgas*/*znaki* (base glyph + branch stroke primitives), Byzantine cruciform monograms, Islamic geometric/calligraphic medallions, and Indic *lāñchana* seals.
+1. **Lazy Sharded Loading (`web/js/app.js` & `scripts/build_webapp.py`):**
+   * Update `scripts/build_webapp.py` to generate and copy `docs/data/title_symbols_v2_upper.json` and `docs/data/symbols_baronies/<empire_key>.json` (replacing `canonical_title_heraldry.json` once tests migrate, while retaining transitional `title_symbol_adoption.json` until retired).
+   * Update `web/js/app.js` to fetch `title_symbols_v2_upper.json` at startup and lazy-fetch the relevant empire's barony shard on demand when inspecting a barony, keeping initial page load well within the 20s E2E budget.
+   * Align unoccupied barony UI policy: either render `provisional_reserve` symbols with a distinct "Provisional Territorial Reserve" badge (removing the blanket `!isUnoccupiedBarony` suppression in `app.js`) or explicitly hide non-Sinosphere reserves while testing their JSON records independently.
+   * Support inspecting `h_*` Hegemonies, `d_et_*` Metropolitan Archdioceses (`vesica_seal`), and Heads of Faith cleanly from the Insignia Gallery and drawer links.
 
-3. **Inquest Dossier Sidebar Card:** Render the simulated `inquest_dossier` in the atlas inspector—showing the exact year of the *Inquisitio*, which physical artifacts were found on the ground, which deposed dynastic badges were rejected, and what won confirmation.
+2. **Sinosphere Rank-Differentiated Chops:** Replace the single square chop renderer with a rank-aware builder reading `sphere_payload`—supporting monumental square *Bǎo* (`寶`) with double border, scaled square *Yìn* (`印`) with fold-density levels, and **tall rectangular *Zhūjì* (`朱記`)** for baronies and frontier garrisons.
 
-## 6. Verification & Integrity Test Suite (`tests/test_symbols_v2.py`)
+3. **Non-Tarraconian & Pre-Heraldic Vector Builders:** Add dedicated SVG builders for Steppe/Rus' *tamgas*/*znaki* (base glyph + branch stroke primitives), Byzantine cruciform monograms & lead *molybdobulla*, Islamic geometric/calligraphic medallions, Indic *lāñchana* seals, and Heian Japanese *kamon*.
 
-Before deploying `title_symbols_v2.json` via `scripts/build_webapp.py`, automated tests should enforce seven hard invariants:
+4. **Inquest Dossier Sidebar Card:** Render the simulated `inquest_dossier` (and any `recodification_events`) in the atlas inspector—showing the exact year of the *Inquisitio*, which physical artifacts were found on the ground, which deposed dynastic badges were rejected, and what won confirmation—while preserving accessible `<details>` structure for the rationale drawer.
 
-* **100% Title Coverage:** Every Empire (47), Kingdom (213), Duchy (970), County (3,476), and Barony (11,297) resolves to a valid symbol record with zero missing fields.
+## 6. Verification, Integrity Suite & CI Migration (`tests/test_symbols_v2.py`)
+
+Before deploying `title_symbols_v2.json` via `scripts/build_webapp.py`, automated tests enforce **nine hard invariants**:
+
+* **100% Title Coverage:** Every **Hegemony (6)**, **Empire (47)**, **Kingdom (213)**, **Duchy (970)**, **County (3,476)**, **Barony (11,297)**, **Metropolitan Archdiocese (`d_et_*`, 78)**, and **active Head of Faith** resolves to a valid symbol record with zero missing renderer fields (`blazon_tarr`, `blazon_en`, `legend`, `medium`, `medium_label`, `inquest_dossier`).
 
 * **Zero House-Tincture Leakage:** No administrative title record cites a house tincture source; every personal seal in `character_personal_seals.json` has `is_colorless: true`.
 
-* **Causal Monotonicity:** For every artifact confirmation, upward reuse, downward inheritance, or personal-seal transmission, `source_year <= inquest_year <= adoption_year`.
+* **Causal Monotonicity & No Retroactive 1194 Leakage:** For every artifact confirmation, upward reuse, downward inheritance, or personal-seal transmission, `source_year <= inquest_year <= adoption_year` (and `birth_year <= seal_adopted_year <= death_year` for character seals); no High Medieval building/commune artifact is deposited prior to the local culture's exact `culture_era_data` `join` year.
 
-* **Inquest Purge Integrity:** Zero artifacts flagged `invalidated_deposed` are ever selected as `winning_evidence`, and every `immobilized: true` mint or corporate seal satisfies the uninterrupted duration threshold.
+* **Inquest Purge Integrity:** Zero artifacts flagged `invalidated_deposed` are ever selected as `winning_evidence`, and every `immobilized: true` mint or corporate seal satisfies the uninterrupted 40-year duration threshold.
 
 * **Strict Pre-867 Purity:** Zero post-867 vanilla CK3 CoAs appear in `pre867_vetted_symbols.json`.
 
-* **Procedure 1 & 2 Compliance:** Zero Tier 3 Semantic Rupture titles use canting derivation; 100% of Procedure 1 Sinosphere titles use rank-appropriate *Bǎo*/*Yìn*/*Zhūjì* media.
+* **Procedure 1 & 2 Compliance:** Zero Tier 3 Semantic Rupture titles use canting derivation; 100% of Procedure 1 Sinosphere titles use rank-appropriate *Bǎo*/*Yìn*/*Zhūjì* media; 100% of `tenet_aniconism` titles contain zero animate charges.
 
-* **Zero Collisions & Strict Contrast:** Zero identical blazons among adjacent counties or sibling baronies (outside medium-differentiated upward/downward pairs), and 100% Rule of Tincture compliance on colored Western/Imperial shields and banners.
+* **Era-Grammar Compliance:** Zero pre-heraldic (867–1052 or pre-`culture_era_high_medieval`) titles—even after Stage 4 disambiguation—use late ordinaries (`bordure`, `chief`, `bend`, `fess`, `chevron`, `quarterly`, `chequy`).
+
+* **Zero Collisions & Strict Contrast:** Zero identical sphere-appropriate collision keys across **all 5 adjacency tiers** in `data/ck3_adjacencies.json` (`empires`, `kingdoms`, `duchies`, `counties`, `baronies`) or sibling baronies inside a county (outside intentional medium-differentiated upward/downward pairs), and 100% Rule of Tincture compliance on colored Western/Imperial shields and banners.
+
+* **Byte-Identical Determinism:** Re-running Stages 0–4 on identical inputs yields byte-identical JSON outputs.
+
+### Coordinated CI & Legacy Test Migration
+
+Because `.github/workflows/deploy-pages.yml` runs `pytest` before GitHub Pages deployment, migrating `symbol_generator.js` and `build_webapp.py` to v2 requires coordinated updates to the existing test suites in the same PR:
+
+1. **`tests/test_data_integrity.py`:** Retire v1 assertions tightly coupled to the inline `const CANONICAL_HERALDRY = {` table in `symbol_generator.js` and `data/canonical_title_heraldry.json` (~lines 684–1370), replacing them with checks against `docs/data/title_symbols_v2_upper.json`, `docs/data/symbols_baronies/*.json`, and the thin v2 `symbol_generator.js` bundle.
+2. **`tests/test_webapp_e2e.cjs`:** Add Playwright assertions verifying (a) initial load remains well under the 20s startup timeout with `title_symbols_v2_upper.json`, (b) on-demand barony shard loading renders barony symbols cleanly, (c) the v2 Inquest Dossier card renders examined/rejected artifacts, and (d) Sinosphere *Bǎo*/*Yìn*/*Zhūjì* and non-Western SVG builders render with zero console/page errors.
